@@ -1,0 +1,255 @@
+{
+ "source": "google/gemini-3.5-transcribe word timestamps on narration_P3.mp3; text = locked script words",
+ "words": [
+  {
+   "text": "Maka",
+   "start": 0.1,
+   "end": 0.4
+  },
+  {
+   "text": "buruh",
+   "start": 0.4,
+   "end": 0.8
+  },
+  {
+   "text": "membayar",
+   "start": 0.8,
+   "end": 1.2
+  },
+  {
+   "text": "dia.",
+   "start": 1.2,
+   "end": 1.4
+  },
+  {
+   "text": "Dengan",
+   "start": 2.4,
+   "end": 2.6
+  },
+  {
+   "text": "galah",
+   "start": 2.6,
+   "end": 2.9
+  },
+  {
+   "text": "panjang,",
+   "start": 2.9,
+   "end": 3.4
+  },
+  {
+   "text": "dia",
+   "start": 3.4,
+   "end": 3.6
+  },
+  {
+   "text": "menyusuri",
+   "start": 3.6,
+   "end": 4
+  },
+  {
+   "text": "jalan,",
+   "start": 4,
+   "end": 4.4
+  },
+  {
+   "text": "mengetuk",
+   "start": 4.7,
+   "end": 5.2
+  },
+  {
+   "text": "jendela",
+   "start": 5.2,
+   "end": 5.6
+  },
+  {
+   "text": "kamar",
+   "start": 5.6,
+   "end": 5.9
+  },
+  {
+   "text": "di",
+   "start": 5.9,
+   "end": 6
+  },
+  {
+   "text": "lantai",
+   "start": 6,
+   "end": 6.3
+  },
+  {
+   "text": "atas.",
+   "start": 6.3,
+   "end": 6.6
+  },
+  {
+   "text": "Tok,",
+   "start": 7.2,
+   "end": 7.6
+  },
+  {
+   "text": "tok,",
+   "start": 7.7,
+   "end": 8.2
+  },
+  {
+   "text": "tok.",
+   "start": 8.4,
+   "end": 8.7
+  },
+  {
+   "text": "Dia",
+   "start": 9.1,
+   "end": 9.3
+  },
+  {
+   "text": "baru",
+   "start": 9.3,
+   "end": 9.5
+  },
+  {
+   "text": "pergi",
+   "start": 9.5,
+   "end": 9.8
+  },
+  {
+   "text": "setelah",
+   "start": 9.8,
+   "end": 10.1
+  },
+  {
+   "text": "ada",
+   "start": 10.1,
+   "end": 10.3
+  },
+  {
+   "text": "yang",
+   "start": 10.3,
+   "end": 10.4
+  },
+  {
+   "text": "menjawab.",
+   "start": 10.4,
+   "end": 10.8
+  },
+  {
+   "text": "Ada",
+   "start": 11.5,
+   "end": 11.6
+  },
+  {
+   "text": "juga",
+   "start": 11.6,
+   "end": 11.9
+  },
+  {
+   "text": "yang",
+   "start": 11.9,
+   "end": 12
+  },
+  {
+   "text": "meniup",
+   "start": 12,
+   "end": 12.3
+  },
+  {
+   "text": "kacang",
+   "start": 12.3,
+   "end": 12.7
+  },
+  {
+   "text": "kering",
+   "start": 12.7,
+   "end": 13
+  },
+  {
+   "text": "ke",
+   "start": 13,
+   "end": 13.1
+  },
+  {
+   "text": "kaca.",
+   "start": 13.1,
+   "end": 13.5
+  },
+  {
+   "text": "Upahnya",
+   "start": 13.9,
+   "end": 14.2
+  },
+  {
+   "text": "cuma",
+   "start": 14.2,
+   "end": 14.5
+  },
+  {
+   "text": "beberapa",
+   "start": 14.5,
+   "end": 14.9
+  },
+  {
+   "text": "sen",
+   "start": 14.9,
+   "end": 15.1
+  },
+  {
+   "text": "seminggu.",
+   "start": 15.1,
+   "end": 15.6
+  },
+  {
+   "text": "Lalu",
+   "start": 16.2,
+   "end": 16.3
+  },
+  {
+   "text": "siapa",
+   "start": 16.3,
+   "end": 16.6
+  },
+  {
+   "text": "yang",
+   "start": 16.6,
+   "end": 16.8
+  },
+  {
+   "text": "membangunkan",
+   "start": 16.8,
+   "end": 17.3
+  },
+  {
+   "text": "dia?",
+   "start": 17.3,
+   "end": 17.6
+  },
+  {
+   "text": "Tidak",
+   "start": 17.6,
+   "end": 17.8
+  },
+  {
+   "text": "ada.",
+   "start": 17.8,
+   "end": 18.2
+  },
+  {
+   "text": "Dia",
+   "start": 18.2,
+   "end": 18.4
+  },
+  {
+   "text": "tidur",
+   "start": 18.4,
+   "end": 18.6
+  },
+  {
+   "text": "siang",
+   "start": 18.6,
+   "end": 18.9
+  },
+  {
+   "text": "hari.",
+   "start": 18.9,
+   "end": 19.1
+  }
+ ]
+}

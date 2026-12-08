@@ -1,0 +1,30 @@
+{
+ "source": "google/gemini-3.5-transcribe word timestamps on narration_P1.mp3; text = locked script words",
+ "words": [
+  {
+   "text": "Sebelum",
+   "start": 0.1,
+   "end": 0.4
+  },
+  {
+   "text": "subuh,",
+   "start": 0.4,
+   "end": 0.9
+  },
+  {
+   "text": "dia",
+   "start": 1,
+   "end": 1.1
+  },
+  {
+   "text": "mengetuk",
+   "start": 1.1,
+   "end": 1.5
+  },
+  {
+   "text": "jendelamu.",
+   "start": 1.5,
+   "end": 2
+  }
+ ]
+}

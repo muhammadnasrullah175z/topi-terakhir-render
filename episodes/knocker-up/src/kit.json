@@ -1,0 +1,219 @@
+{
+ "version": "1.0",
+ "changelog": [
+  {
+   "version": "1.0",
+   "reason": "kunci awal episode knocker-up: Si Topi (topi pet tweed), 4 karakter pendukung, 3 lokasi + seed, 7 rig cahaya dengan kubah langit gradien, musik 54 s F minor 84 BPM, suara Lawrence, ambience + SFX + ducking"
+  }
+ ],
+ "channel": {
+  "name": "Topi Terakhir",
+  "watermark": true,
+  "outro": true,
+  "outroFromFrame": 1539
+ },
+ "characters": [
+  {
+   "id": "topi",
+   "name": "Si Topi (tukang ketuk jendela)",
+   "outfitColor": "#5b4a3a",
+   "height": 1.7,
+   "proportions": "kepala bulat putih ~40% tinggi badan, wajah minimal (2 mata titik, alis garis, mulut garis), lengan dan kaki garis hitam tipis",
+   "hat": "flat_cap",
+   "hatColor": "#6b5a45",
+   "accessories": [
+    "pole_shoulder",
+    "scarf"
+   ],
+   "notes": "topi pet tweed, syal; galah panjang bambu/kayu dengan kenop dan rumbai kawat (R5)"
+  },
+  {
+   "id": "buruh",
+   "name": "Buruh pabrik (rombongan)",
+   "hat": "flat_cap",
+   "hatColor": "#5d5446",
+   "outfitColor": "#3a3e44",
+   "height": 1.66,
+   "crowd": 5,
+   "crowdSpread": [
+    3.2,
+    1.2
+   ],
+   "crowdHats": [
+    "flat_cap",
+    "bonnet",
+    "flat_cap",
+    "cap",
+    "flat_cap"
+   ],
+   "accessories": [
+    "shawl"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "buruh pabrik kapas: topi pet, bonnet + selendang"
+  },
+  {
+   "id": "buruh_telat",
+   "name": "Buruh yang terlambat",
+   "hat": "flat_cap",
+   "hatColor": "#4a4036",
+   "outfitColor": "#4a3a2e",
+   "height": 1.64,
+   "accessories": [
+    "scarf"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "berlari, gerbang menutup"
+  },
+  {
+   "id": "buruh_tidur",
+   "name": "Buruh yang tidur (pelanggan)",
+   "hat": "cap",
+   "hatColor": "#e9e2d2",
+   "outfitColor": "#d9d0bd",
+   "height": 1.66,
+   "accessories": [],
+   "proportions": "gaya kanal yang sama",
+   "notes": "topi tidur kain, baju tidur; berbaring di ranjang"
+  },
+  {
+   "id": "penembak_kacang",
+   "name": "Penembak kacang (Mary Smith, London Timur)",
+   "hat": "bonnet",
+   "hatColor": "#3a2a3a",
+   "outfitColor": "#4a3448",
+   "height": 1.6,
+   "accessories": [
+    "pea_shooter",
+    "shawl"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "tabung tiup dan kacang kering kacang polong (R7)"
+  }
+ ],
+ "locations": [
+  {
+   "kit": "mill_street",
+   "seed": 41,
+   "notes": "jalan teras kota pabrik Lancashire: batu setts basah, rumah bata 2 lantai, toko jam, lampu gas (atau sodium 1970-an), pabrik kapas dengan jam dan gerbang besi, cerobong tinggi berasap"
+  },
+  {
+   "kit": "bedroom",
+   "seed": 47,
+   "notes": "kamar depan lantai atas: ranjang besi, selimut tambal, meja samping dengan jam weker/lilin, jendela sash, wallpaper, wastafel"
+  },
+  {
+   "kit": "ice_lake",
+   "seed": 53,
+   "notes": "danau beku: alur gergaji, kanal terbuka dengan balok es, kereta luncur balok es, rumah es kayu, cemara bersalju, salju turun"
+  }
+ ],
+ "palette": [
+  "#1d2d5c",
+  "#ffb85a",
+  "#6b5a45",
+  "#b0683a",
+  "#e8a07a",
+  "#ff9e3d",
+  "#2f5a8a",
+  "#cfe6f5"
+ ],
+ "lighting": {
+  "predawn_blue": {
+   "time_of_day": "05:00",
+   "sun_direction": [
+    -0.5,
+    0.8,
+    0.36
+   ],
+   "weather": "sebelum subuh, langit biru tua, garis ungu di timur, lampu gas menyala"
+  },
+  "dusk_gaslight": {
+   "time_of_day": "18:20",
+   "sun_direction": [
+    -0.95,
+    0.2,
+    -0.24
+   ],
+   "weather": "senja hari gajian, horizon amber, kabut tipis"
+  },
+  "first_light": {
+   "time_of_day": "06:15",
+   "sun_direction": [
+    0.97,
+    0.15,
+    0.2
+   ],
+   "weather": "fajar, horizon peach-mawar (bukan putih), semua jendela menyala"
+  },
+  "bedroom_night": {
+   "time_of_day": "05:00",
+   "sun_direction": [
+    0.25,
+    0.55,
+    -0.8
+   ],
+   "weather": "kamar gelap, cahaya biru bulan + lampu seberang lewat jendela"
+  },
+  "bedroom_day": {
+   "time_of_day": "14:00",
+   "sun_direction": [
+    0.33,
+    0.47,
+    -0.82
+   ],
+   "weather": "siang, berkas matahari keemasan lewat jendela sash"
+  },
+  "sodium_night": {
+   "time_of_day": "05:00",
+   "sun_direction": [
+    -0.5,
+    0.8,
+    0.36
+   ],
+   "weather": "1970-an, lampu sodium oranye, antena TV"
+  },
+  "winter_morning": {
+   "time_of_day": "08:30",
+   "sun_direction": [
+    0.6,
+    0.2,
+    -0.6
+   ],
+   "weather": "danau beku, matahari rendah keemasan, bayangan biru di salju"
+  }
+ },
+ "camera": {
+  "defaultFov": 40,
+  "style": "ECU kaca + kenop untuk ketukan, low angle ke jendela, OTS, tracking samping untuk ronda, shot baru tiap 1.5-3 s"
+ },
+ "music": {
+  "bpm": 84,
+  "key": "F minor",
+  "file": "public/audio/music.mp3",
+  "planFrames": 1620,
+  "measuredSeconds": 54.0,
+  "integratedLufs": -16.6,
+  "model": "elevenlabs/music_v2",
+  "job": "audio_0ehx87s146825ve178y0wkf020",
+  "note": "composition plan 5 chunk = 5 tahap (3.0/11.0/20.5/12.5/7.0 s); fade-out 1.6 s; music berhenti tipis 41.7-42.9 s (ambience menutupi)"
+ },
+ "voice": {
+  "provider": "elevenlabs",
+  "voice_id": "ktkP7Nsj67dw2zcplQYt",
+  "voice_name": "Lawrence",
+  "model_id": "eleven_multilingual_v2",
+  "language": "id",
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0.0,
+  "speed": 1.0,
+  "output_format": "mp3_44100_128",
+  "seed": 7
+ },
+ "sound": {
+  "ambience": "tools/make_audio.py: satu bed kontinu per lokasi (street_night, street_evening, street_dawn, street_70s, room_night, room_day, ice_wind), crossfade 0.3 s",
+  "sfx": "sintesis prosedural deterministik (numpy, seed tetap) di tools/make_audio.py",
+  "ducking": "musik 0.34 di jeda, x0.4 saat narasi, attack 6 / release 12 frame"
+ }
+}

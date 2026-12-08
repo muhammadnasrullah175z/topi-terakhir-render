@@ -1,0 +1,115 @@
+{
+ "source": "google/gemini-3.5-transcribe word timestamps on narration_P2.mp3; text = locked script words",
+ "words": [
+  {
+   "text": "Di",
+   "start": 0.1,
+   "end": 0.2
+  },
+  {
+   "text": "kota",
+   "start": 0.2,
+   "end": 0.5
+  },
+  {
+   "text": "pabrik",
+   "start": 0.5,
+   "end": 0.8
+  },
+  {
+   "text": "Inggris,",
+   "start": 0.8,
+   "end": 1.3
+  },
+  {
+   "text": "kerja",
+   "start": 1.5,
+   "end": 1.8
+  },
+  {
+   "text": "dimulai",
+   "start": 1.8,
+   "end": 2.1
+  },
+  {
+   "text": "tepat",
+   "start": 2.1,
+   "end": 2.5
+  },
+  {
+   "text": "pada",
+   "start": 2.5,
+   "end": 2.6
+  },
+  {
+   "text": "jamnya.",
+   "start": 2.6,
+   "end": 3.1
+  },
+  {
+   "text": "Telat",
+   "start": 4,
+   "end": 4.2
+  },
+  {
+   "text": "sedikit,",
+   "start": 4.2,
+   "end": 4.6
+  },
+  {
+   "text": "upah",
+   "start": 5,
+   "end": 5.3
+  },
+  {
+   "text": "melayang.",
+   "start": 5.3,
+   "end": 5.7
+  },
+  {
+   "text": "Jam",
+   "start": 6.8,
+   "end": 7.1
+  },
+  {
+   "text": "weker",
+   "start": 7.1,
+   "end": 7.5
+  },
+  {
+   "text": "masih",
+   "start": 7.5,
+   "end": 7.7
+  },
+  {
+   "text": "mahal,",
+   "start": 7.7,
+   "end": 8.3
+  },
+  {
+   "text": "dan",
+   "start": 8.4,
+   "end": 8.6
+  },
+  {
+   "text": "sering",
+   "start": 8.6,
+   "end": 8.9
+  },
+  {
+   "text": "tidak",
+   "start": 8.9,
+   "end": 9.1
+  },
+  {
+   "text": "bisa",
+   "start": 9.1,
+   "end": 9.4
+  },
+  {
+   "text": "diandalkan.",
+   "start": 9.4,
+   "end": 9.9
+  }
+ ]
+}

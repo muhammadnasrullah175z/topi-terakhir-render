@@ -1,0 +1,135 @@
+{
+ "source": "google/gemini-3.5-transcribe word timestamps on narration_P4.mp3; text = locked script words",
+ "words": [
+  {
+   "text": "Sampai",
+   "start": 0.1,
+   "end": 0.4
+  },
+  {
+   "text": "suatu",
+   "start": 0.4,
+   "end": 0.6
+  },
+  {
+   "text": "hari…",
+   "start": 0.6,
+   "end": 1
+  },
+  {
+   "text": "jam",
+   "start": 1.8,
+   "end": 2
+  },
+  {
+   "text": "weker",
+   "start": 2,
+   "end": 2.4
+  },
+  {
+   "text": "jadi",
+   "start": 2.4,
+   "end": 2.6
+  },
+  {
+   "text": "murah.",
+   "start": 2.6,
+   "end": 2.9
+  },
+  {
+   "text": "Bel",
+   "start": 3.7,
+   "end": 3.9
+  },
+  {
+   "text": "kecil",
+   "start": 3.9,
+   "end": 4.4
+  },
+  {
+   "text": "di",
+   "start": 4.4,
+   "end": 4.5
+  },
+  {
+   "text": "samping",
+   "start": 4.5,
+   "end": 4.9
+  },
+  {
+   "text": "ranjang",
+   "start": 4.9,
+   "end": 5.3
+  },
+  {
+   "text": "berdering",
+   "start": 5.3,
+   "end": 5.7
+  },
+  {
+   "text": "sendiri.",
+   "start": 5.7,
+   "end": 6.1
+  },
+  {
+   "text": "Di",
+   "start": 7.1,
+   "end": 7.2
+  },
+  {
+   "text": "beberapa",
+   "start": 7.2,
+   "end": 7.6
+  },
+  {
+   "text": "kota",
+   "start": 7.6,
+   "end": 7.9
+  },
+  {
+   "text": "dia",
+   "start": 7.9,
+   "end": 8.1
+  },
+  {
+   "text": "bertahan",
+   "start": 8.1,
+   "end": 8.6
+  },
+  {
+   "text": "sampai",
+   "start": 8.6,
+   "end": 8.8
+  },
+  {
+   "text": "tahun",
+   "start": 8.8,
+   "end": 9.1
+  },
+  {
+   "text": "tujuh",
+   "start": 9.1,
+   "end": 9.45
+  },
+  {
+   "text": "puluhan,",
+   "start": 9.45,
+   "end": 9.8
+  },
+  {
+   "text": "lalu",
+   "start": 10.1,
+   "end": 10.3
+  },
+  {
+   "text": "galahnya",
+   "start": 10.3,
+   "end": 10.7
+  },
+  {
+   "text": "diam.",
+   "start": 10.7,
+   "end": 11
+  }
+ ]
+}
