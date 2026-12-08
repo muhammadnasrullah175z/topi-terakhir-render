@@ -3,6 +3,7 @@ import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
 import * as THREE from "three";
 import { ShotCamera } from "../engine/camera";
+import { ShotDOF } from "../engine/dof";
 import { LightingRig } from "../engine/lighting/rigs";
 import { KITS } from "../engine/environments/registry";
 import { Character2D } from "../engine/characters/Character2D";
@@ -24,6 +25,7 @@ export const StoryboardShot: React.FC<{ shot: Shot; board: Storyboard; lead?: nu
         gl={{ antialias: true, toneMapping: THREE.ACESFilmicToneMapping, outputColorSpace: THREE.SRGBColorSpace, preserveDrawingBuffer: true }}
         camera={{ fov: shot.camera.fov, position: shot.camera.path[0] }}>
         <ShotCamera def={shot.camera} u={u} t={t} />
+        <ShotDOF def={shot.camera} u={u} scale={shot.scale} />
         <LightingRig name={shot.lighting} t={t} />
         <kit.Component seed={shot.environment.seed} t={t + shot.start} props={shot.environment.props} />
         {(shot.extras ?? []).map((x, i) => {
