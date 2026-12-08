@@ -58,11 +58,14 @@ function drawHat(ctx: CanvasRenderingContext2D, kind: HatKind, color: string, cx
 }
 
 const CROUCH_DROP = 170;
-type DrawOpts = { face: Face; blink: boolean; mouthOpen: number; step: number; crouch: boolean; reach: boolean; hat: HatKind; hatColor: string; acc: Set<Accessory>; poleFlame: number; flick: number; hatLift: number; hatSpin: number; outfit: string; trim?: string };
+/** Texture headroom for the hat transfer: hat top sits at y = 100 - lift - ~120 px, lift peaks at 230. */
+export const HAT_PAD = 300;
+type DrawOpts = { face: Face; blink: boolean; mouthOpen: number; step: number; crouch: boolean; reach: boolean; hat: HatKind; hatColor: string; acc: Set<Accessory>; poleFlame: number; flick: number; hatLift: number; hatSpin: number; outfit: string; trim?: string; pad?: number };
 
 function drawCharacter(ctx: CanvasRenderingContext2D, o: DrawOpts) {
-  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, TEX_W, TEX_H);
-  if (o.crouch) ctx.setTransform(1, 0, 0, 1, 0, CROUCH_DROP);
+  const pad = o.pad ?? 0; // headroom above the head so a lifted hat stays inside the texture (M-016)
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, TEX_W, TEX_H + pad);
+  ctx.setTransform(1, 0, 0, 1, 0, pad + (o.crouch ? CROUCH_DROP : 0));
   ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.strokeStyle = INK;
   const cx = TEX_W / 2, headR = 150, headY = 250, torsoTop = 420, torsoBot = 700; const acc = o.acc;
   // --- behind the body: ladder on the shoulder (rails + rungs, crossing the frame diagonally)
@@ -83,7 +86,7 @@ function drawCharacter(ctx: CanvasRenderingContext2D, o: DrawOpts) {
   const swing = o.crouch ? 0 : Math.sin(o.step) * 40;
   ctx.lineWidth = 12; ctx.fillStyle = INK;
   if (o.crouch) {
-    ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); const hip = torsoBot - 10 + CROUCH_DROP; ctx.lineWidth = 14;
+    ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, pad); const hip = torsoBot - 10 + CROUCH_DROP; ctx.lineWidth = 14;
     for (const sx of [-1, 1]) { ctx.beginPath(); ctx.moveTo(cx + sx * 35, hip); ctx.lineTo(cx + sx * 165, hip - 70); ctx.lineTo(cx + sx * 90, 1000); ctx.stroke(); }
     for (const sx of [-1, 1]) { ctx.beginPath(); ctx.ellipse(cx + sx * 90, 1004, 26, 12, 0, 0, Math.PI * 2); ctx.fill(); }
     ctx.restore();
@@ -201,14 +204,15 @@ const Character2DSingle: React.FC<Props> = ({ def, shot, t, groundY }) => {
     if (u > 0 && u < 1) { hatLift = Math.sin(u * Math.PI) * 230; hatSpin = ease("easeInOutCubic", u) * Math.PI * 6; }
     if (u >= 0.5) { hat = s.to; hatColor = s.toColor; } }
   const crouch = pose === "crouch", reach = pose === "reach";
-  const key = `${expr}|${blink}|${Math.round(mouthOpen * 6)}|${Math.round(step * 4)}|${pose}|${hat}|${Math.round(hatLift)}|${Math.round(hatSpin * 20)}|${Math.round(poleFlame * 10)}|${flick}|${[...acc].join(",")}`;
+  const pad = shot.hatSwap ? HAT_PAD : 0;
+  const key = `${pad}|${expr}|${blink}|${Math.round(mouthOpen * 6)}|${Math.round(step * 4)}|${pose}|${hat}|${Math.round(hatLift)}|${Math.round(hatSpin * 20)}|${Math.round(poleFlame * 10)}|${flick}|${[...acc].join(",")}`;
   const tex = useMemo(() => {
-    const c = document.createElement("canvas"); c.width = TEX_W; c.height = TEX_H;
-    drawCharacter(c.getContext("2d")!, { face: FACES[expr], blink, mouthOpen, step, crouch, reach, hat, hatColor, acc, poleFlame, flick, hatLift, hatSpin, outfit: def.outfitColor, trim: def.trimColor });
+    const c = document.createElement("canvas"); c.width = TEX_W; c.height = TEX_H + pad;
+    drawCharacter(c.getContext("2d")!, { pad, face: FACES[expr], blink, mouthOpen, step, crouch, reach, hat, hatColor, acc, poleFlame, flick, hatLift, hatSpin, outfit: def.outfitColor, trim: def.trimColor });
     const tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace; tx.anisotropy = 8; return tx;
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [key, def]);
-  const h = def.height, w = h * (TEX_W / TEX_H);
+  const h = def.height, w = h * (TEX_W / TEX_H), hp = h * (TEX_H + pad) / TEX_H;
   const depthMat = useMemo(() => new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking, map: tex, alphaTest: 0.5 }), [tex]);
   const hasFire = (acc.has("lighting_pole") && poleFlame > 0.05) || acc.has("torch");
   if (shot.lying) return ( // asleep in bed: flat cut-out lying along +X, head at -X, seen from the side
@@ -226,8 +230,8 @@ const Character2DSingle: React.FC<Props> = ({ def, shot, t, groundY }) => {
           <meshBasicMaterial color="#000" transparent opacity={0.5} depthWrite={false} />
         </mesh>)}
       <Billboard lockX lockZ>
-        <mesh position={[0, h / 2, 0]} castShadow customDepthMaterial={depthMat}>
-          <planeGeometry args={[w, h]} />
+        <mesh position={[0, hp / 2, 0]} castShadow customDepthMaterial={depthMat}>
+          <planeGeometry args={[w, hp]} />
           <meshStandardMaterial map={tex} emissiveMap={tex} emissive="#ffffff" emissiveIntensity={0.5} roughness={1} metalness={0} alphaTest={0.5} side={THREE.DoubleSide} />
         </mesh>
       </Billboard>
