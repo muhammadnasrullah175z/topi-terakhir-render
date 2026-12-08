@@ -1,0 +1,128 @@
+# Root of muhammadnasrullah175z/topi-terakhir-render: .github/workflows/render.yml
+# PUBLIC render-only repo. The private workshop (cinematic-video-studio) exports one episode here
+# during CHECK (scripts/render_export.py + scripts/push_render_repo.py) and dispatches this workflow.
+#   plan   : public-content guard, bundle the Remotion project once, split the frames into N chunks
+#   render : N jobs at the same time (default 20), each renders its chunk muted from the bundle
+#   merge  : joins the chunks, renders the audio once for the whole range, encodes, QC, uploads the MP4
+# Manual only (workflow_dispatch): never runs on push. Only the repo owner can dispatch it.
+# No secrets, no research, no scripts, no reference videos here: scripts/guard_public.py fails the run otherwise.
+# Public repo: standard runners are free; every artifact here is downloadable by any GitHub user.
+name: Render episode
+on:
+  workflow_dispatch:
+    inputs:
+      episode: { description: "Episode slug (folder under episodes/)", required: true, type: string }
+      chunks: { description: "Parallel jobs (1-20)", required: false, default: "20", type: string }
+      from_frame: { description: "First frame (empty = 0)", required: false, type: string }
+      to_frame: { description: "Last frame (empty = last frame of the episode)", required: false, type: string }
+concurrency:
+  group: render-${{ inputs.episode }}
+  cancel-in-progress: false
+env:
+  EP: episodes/${{ inputs.episode }}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      matrix: ${{ steps.split.outputs.matrix }}
+      from: ${{ steps.split.outputs.from }}
+      to: ${{ steps.split.outputs.to }}
+      name: ${{ steps.split.outputs.name }}
+    defaults: { run: { working-directory: "episodes/${{ inputs.episode }}" } }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Public-content guard (no research, references, videos or secrets in this repo)
+        working-directory: .
+        run: python3 scripts/guard_public.py . --episode "${{ inputs.episode }}"
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: npm, cache-dependency-path: "episodes/${{ inputs.episode }}/package-lock.json" }
+      - run: npm ci --no-audit --no-fund
+      - name: Bundle once
+        run: npx remotion bundle src/index.ts --out-dir build
+      - name: Split frames into chunks
+        id: split
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, math
+          total = json.load(open('src/storyboard.json'))['episode']['durationInFrames']
+          a = int('${{ inputs.from_frame }}' or 0); b = int('${{ inputs.to_frame }}' or total - 1)
+          assert 0 <= a <= b < total, f'frame range {a}-{b} outside 0-{total-1}'
+          n = max(1, min(20, int('${{ inputs.chunks }}' or 20), b - a + 1))
+          size = math.ceil((b - a + 1) / n); items = []
+          for i in range(n):
+              s = a + i * size; e = min(b, s + size - 1)
+              if s <= e: items.append({'i': f'{i:02d}', 'frames': f'{s}-{e}'})
+          print('matrix=' + json.dumps({'include': items}))
+          print(f'from={a}'); print(f'to={b}'); print(f"name=${{ inputs.episode }}_{a}-{b}")
+          PY
+      - uses: actions/upload-artifact@v4
+        with: { name: bundle, path: "episodes/${{ inputs.episode }}/build", retention-days: 1, if-no-files-found: error }
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: true
+      max-parallel: 20
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    defaults: { run: { working-directory: "episodes/${{ inputs.episode }}" } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: npm, cache-dependency-path: "episodes/${{ inputs.episode }}/package-lock.json" }
+      - run: npm ci --no-audit --no-fund
+      - uses: actions/download-artifact@v4
+        with: { name: bundle, path: "episodes/${{ inputs.episode }}/build" }
+      - name: Render chunk ${{ matrix.i }} (frames ${{ matrix.frames }}, muted, software GL)
+        run: |
+          mkdir -p out
+          npx remotion render build Main "out/chunk_${{ matrix.i }}.mp4" --codec=h264 --crf=16 --pixel-format=yuv420p \
+            --muted --gl=swangle --concurrency=2 --timeout=180000 --frames=${{ matrix.frames }}
+      - uses: actions/upload-artifact@v4
+        with: { name: "chunk_${{ matrix.i }}", path: "episodes/${{ inputs.episode }}/out/chunk_${{ matrix.i }}.mp4", retention-days: 1, if-no-files-found: error }
+
+  merge:
+    needs: [plan, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults: { run: { working-directory: "episodes/${{ inputs.episode }}" } }
+    env:
+      FROM: ${{ needs.plan.outputs.from }}
+      TO: ${{ needs.plan.outputs.to }}
+      NAME: ${{ needs.plan.outputs.name }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: npm, cache-dependency-path: "episodes/${{ inputs.episode }}/package-lock.json" }
+      - run: npm ci --no-audit --no-fund
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/download-artifact@v4
+        with: { name: bundle, path: "episodes/${{ inputs.episode }}/build" }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "chunk_*", path: "episodes/${{ inputs.episode }}/out/chunks", merge-multiple: true }
+      - name: Join chunks (stream copy, in frame order)
+        run: |
+          cd out && ls chunks/chunk_*.mp4 | sort | sed "s|^|file '|; s|$|'|" > list.txt && cat list.txt
+          ffmpeg -v error -y -f concat -safe 0 -i list.txt -c copy video.mp4
+      - name: Audio once for the whole range (no frames rendered)
+        run: npx remotion render build Main out/audio.aac --codec=aac --gl=swangle --timeout=180000 --frames=${FROM}-${TO}
+      - name: Encode, normalize audio, QC
+        run: |
+          EXPECT=$((TO-FROM+1)); DUR=$(python3 -c "print(${EXPECT}/30)")
+          ffmpeg -v error -y -i out/video.mp4 -i out/audio.aac -map 0:v:0 -map 1:a:0 \
+            -vf scale=out_range=tv,format=yuv420p -c:v libx264 -crf 16 -preset slow -color_range tv \
+            -af "loudnorm=I=-14:TP=-1.5:LRA=11" -c:a aac -b:a 192k -t "$DUR" -movflags +faststart "out/${NAME}.mp4"
+          python3 ../../scripts/qc_video.py "out/${NAME}.mp4" --expect-fps 30 --expect-size 1080x1920 \
+            --expect-frames ${EXPECT} --report "out/${NAME}-qc.md"
+      - name: Upload MP4 + QC report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.NAME }}
+          retention-days: 7
+          path: |
+            episodes/${{ inputs.episode }}/out/${{ env.NAME }}.mp4
+            episodes/${{ inputs.episode }}/out/${{ env.NAME }}-qc.md
+          if-no-files-found: error
