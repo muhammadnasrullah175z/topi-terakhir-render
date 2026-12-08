@@ -1,6 +1,6 @@
 export type Vec3 = [number, number, number];
 export type Expression = "neutral" | "smirk" | "wink" | "shocked" | "angry" | "sad" | "smug" | "scared" | "laughing" | "thinking" | "deadpan" | "tired" | "asleep";
-export type EasingName = "linear" | "easeInOutCubic" | "easeOutQuart" | "easeOutBack" | "easeInCubic";
+export type EasingName = "linear" | "easeInOutCubic" | "easeOutQuart" | "easeOutBack" | "easeInCubic" | "easeOutCubic";
 
 /** Hat = identity (guide 17). flat_cap = knocker-up (this episode), knit_cap = ice cutter (next episode). */
 export type HatKind = "cap" | "top_hat" | "cowboy" | "helmet" | "chef" | "none" | "peaked_cap" | "flat_cap" | "bonnet" | "bowler" | "knit_cap";
