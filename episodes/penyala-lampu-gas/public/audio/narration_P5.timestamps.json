@@ -1,0 +1,75 @@
+{
+ "source": "ElevenLabs speech-to-text on narration_P5.mp3",
+ "words": [
+  {
+   "text": "Topi",
+   "start": 0.2,
+   "end": 0.4
+  },
+  {
+   "text": "berikutnya.",
+   "start": 0.4,
+   "end": 0.9
+  },
+  {
+   "text": "Orang",
+   "start": 1.2,
+   "end": 1.5
+  },
+  {
+   "text": "yang",
+   "start": 1.5,
+   "end": 1.6
+  },
+  {
+   "text": "dibayar",
+   "start": 1.6,
+   "end": 2
+  },
+  {
+   "text": "untuk",
+   "start": 2,
+   "end": 2.3
+  },
+  {
+   "text": "mengetuk",
+   "start": 2.3,
+   "end": 2.8
+  },
+  {
+   "text": "jendelamu",
+   "start": 2.8,
+   "end": 3.2
+  },
+  {
+   "text": "sebelum",
+   "start": 3.2,
+   "end": 3.5
+  },
+  {
+   "text": "subuh,",
+   "start": 3.5,
+   "end": 4
+  },
+  {
+   "text": "satu",
+   "start": 4.3,
+   "end": 4.6
+  },
+  {
+   "text": "topi",
+   "start": 4.6,
+   "end": 4.8
+  },
+  {
+   "text": "lagi",
+   "start": 4.8,
+   "end": 5
+  },
+  {
+   "text": "pensiun.",
+   "start": 5,
+   "end": 5.6
+  }
+ ]
+}

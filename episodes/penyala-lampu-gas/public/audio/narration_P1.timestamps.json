@@ -1,0 +1,35 @@
+{
+ "source": "ElevenLabs speech-to-text on narration_P1.mp3",
+ "words": [
+  {
+   "text": "Setiap",
+   "start": 0.1,
+   "end": 0.5
+  },
+  {
+   "text": "senja,",
+   "start": 0.5,
+   "end": 1
+  },
+  {
+   "text": "dia",
+   "start": 1.1,
+   "end": 1.2
+  },
+  {
+   "text": "menyalakan",
+   "start": 1.2,
+   "end": 1.7
+  },
+  {
+   "text": "seluruh",
+   "start": 1.7,
+   "end": 2.2
+  },
+  {
+   "text": "kota.",
+   "start": 2.2,
+   "end": 2.5
+  }
+ ]
+}

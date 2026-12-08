@@ -1,0 +1,135 @@
+{
+ "source": "ElevenLabs speech-to-text on narration_P2.mp3",
+ "words": [
+  {
+   "text": "Dulu,",
+   "start": 0.1,
+   "end": 0.4
+  },
+  {
+   "text": "malam",
+   "start": 0.8,
+   "end": 1.2
+  },
+  {
+   "text": "di",
+   "start": 1.2,
+   "end": 1.3
+  },
+  {
+   "text": "London",
+   "start": 1.3,
+   "end": 1.6
+  },
+  {
+   "text": "hanya",
+   "start": 1.6,
+   "end": 1.8
+  },
+  {
+   "text": "diterangi",
+   "start": 1.8,
+   "end": 2.2
+  },
+  {
+   "text": "bulan,",
+   "start": 2.2,
+   "end": 2.7
+  },
+  {
+   "text": "lilin,",
+   "start": 3,
+   "end": 3.4
+  },
+  {
+   "text": "dan",
+   "start": 3.5,
+   "end": 3.7
+  },
+  {
+   "text": "obor.",
+   "start": 3.7,
+   "end": 4
+  },
+  {
+   "text": "Tahun",
+   "start": 4.9,
+   "end": 5.1
+  },
+  {
+   "text": "1807",
+   "start": 5.1,
+   "end": 6.5
+  },
+  {
+   "text": "lampu",
+   "start": 6.7,
+   "end": 7
+  },
+  {
+   "text": "gas",
+   "start": 7,
+   "end": 7.2
+  },
+  {
+   "text": "pertama",
+   "start": 7.2,
+   "end": 7.6
+  },
+  {
+   "text": "menyala",
+   "start": 7.6,
+   "end": 7.9
+  },
+  {
+   "text": "di",
+   "start": 7.9,
+   "end": 8
+  },
+  {
+   "text": "Pall",
+   "start": 8,
+   "end": 8.4
+  },
+  {
+   "text": "Mall,",
+   "start": 8.4,
+   "end": 8.7
+  },
+  {
+   "text": "tapi",
+   "start": 8.9,
+   "end": 9.1
+  },
+  {
+   "text": "lampu",
+   "start": 9.1,
+   "end": 9.4
+  },
+  {
+   "text": "gas",
+   "start": 9.4,
+   "end": 9.6
+  },
+  {
+   "text": "tidak",
+   "start": 9.6,
+   "end": 10
+  },
+  {
+   "text": "bisa",
+   "start": 10,
+   "end": 10.2
+  },
+  {
+   "text": "menyala",
+   "start": 10.2,
+   "end": 10.5
+  },
+  {
+   "text": "sendiri.",
+   "start": 10.5,
+   "end": 11
+  }
+ ]
+}

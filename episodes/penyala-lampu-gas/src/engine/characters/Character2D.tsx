@@ -1,0 +1,226 @@
+import React, { useMemo } from "react";
+import * as THREE from "three";
+import { Billboard } from "@react-three/drei";
+import { hash, mulberry32 } from "../random";
+import { ease } from "../easing";
+import type { Accessory, CharacterDef, Expression, HatKind, ShotCharacter, Vec3 } from "../../types";
+
+/**
+ * Channel character system (guide 04, guide 17): round white head, minimal face, thin black line limbs,
+ * a hat that carries the profession. Canvas-drawn 2D billboard inside the 3D world with
+ * alphaTest occlusion, shadow-casting silhouette, scene-light tint, contact shadow and ground snap.
+ * New in penyala-lampu-gas: peaked_cap / flat_cap / bonnet / bowler hats, ladder on the shoulder,
+ * flaming lighting pole, torch, "reach" pose, offGround (ladder) and the stage-5 hat swap.
+ */
+const TEX_W = 512, TEX_H = 1024;
+type Eye = "dot" | "wide" | "closed" | "half";
+type Face = { browL: number; browR: number; eyeL: Eye; eyeR: Eye; mouth: "line" | "smile" | "grin" | "o" | "frown" | "smirk" | "open" };
+const FACES: Record<Expression, Face> = {
+  neutral: { browL: 0, browR: 0, eyeL: "dot", eyeR: "dot", mouth: "line" },
+  smirk: { browL: -0.1, browR: 0.25, eyeL: "half", eyeR: "half", mouth: "smirk" },
+  wink: { browL: 0, browR: 0.2, eyeL: "dot", eyeR: "closed", mouth: "smile" },
+  shocked: { browL: 0.5, browR: 0.5, eyeL: "wide", eyeR: "wide", mouth: "o" },
+  angry: { browL: -0.5, browR: -0.5, eyeL: "dot", eyeR: "dot", mouth: "frown" },
+  sad: { browL: 0.4, browR: 0.4, eyeL: "dot", eyeR: "dot", mouth: "frown" },
+  smug: { browL: 0.1, browR: 0.1, eyeL: "half", eyeR: "half", mouth: "smile" },
+  scared: { browL: 0.6, browR: 0.6, eyeL: "wide", eyeR: "wide", mouth: "open" },
+  laughing: { browL: 0.2, browR: 0.2, eyeL: "closed", eyeR: "closed", mouth: "grin" },
+  thinking: { browL: -0.2, browR: 0.35, eyeL: "dot", eyeR: "dot", mouth: "line" },
+  deadpan: { browL: -0.05, browR: -0.05, eyeL: "half", eyeR: "half", mouth: "line" },
+  tired: { browL: 0.25, browR: 0.25, eyeL: "half", eyeR: "half", mouth: "frown" },
+};
+const INK = "#1a1a1a";
+
+/** The hat is drawn on its own so stage 5 can lift and spin it (scaleX = cos of the spin). */
+function drawHat(ctx: CanvasRenderingContext2D, kind: HatKind, color: string, cx: number, top: number) {
+  ctx.fillStyle = color; ctx.strokeStyle = INK; ctx.lineWidth = 8;
+  if (kind === "peaked_cap") { // lamplighter's uniform cap: tall crown, hard black peak, brass badge
+    ctx.beginPath(); ctx.moveTo(cx - 140, top + 72); ctx.lineTo(cx - 150, top - 10); ctx.quadraticCurveTo(cx, top - 70, cx + 150, top - 10); ctx.lineTo(cx + 140, top + 72); ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = "#151515"; ctx.beginPath(); ctx.moveTo(cx - 120, top + 66); ctx.quadraticCurveTo(cx + 40, top + 128, cx + 200, top + 80); ctx.lineTo(cx + 140, top + 64); ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = "rgba(0,0,0,0.25)"; ctx.fillRect(cx - 142, top + 40, 284, 18);
+    ctx.fillStyle = "#d9a93c"; ctx.beginPath(); ctx.arc(cx, top + 18, 18, 0, Math.PI * 2); ctx.fill(); ctx.lineWidth = 4; ctx.stroke(); }
+  if (kind === "flat_cap") { // knocker-up: soft tweed flat cap, short brim to the side
+    ctx.beginPath(); ctx.moveTo(cx - 150, top + 78); ctx.quadraticCurveTo(cx - 150, top - 20, cx + 10, top - 22); ctx.quadraticCurveTo(cx + 175, top - 10, cx + 190, top + 60); ctx.lineTo(cx + 150, top + 78); ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(cx + 120, top + 70); ctx.quadraticCurveTo(cx + 220, top + 80, cx + 230, top + 100); ctx.quadraticCurveTo(cx + 170, top + 104, cx + 110, top + 86); ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.strokeStyle = "rgba(0,0,0,0.28)"; ctx.lineWidth = 3; for (let k = -4; k <= 4; k++) { ctx.beginPath(); ctx.moveTo(cx + k * 30, top - 12); ctx.lineTo(cx + k * 34, top + 70); ctx.stroke(); } ctx.strokeStyle = INK; }
+  if (kind === "top_hat") { ctx.fillRect(cx - 85, top - 150, 170, 170); ctx.strokeRect(cx - 85, top - 150, 170, 170); ctx.fillStyle = "rgba(0,0,0,0.3)"; ctx.fillRect(cx - 85, top - 10, 170, 22); ctx.fillStyle = color; ctx.beginPath(); ctx.ellipse(cx, top + 22, 150, 26, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke(); }
+  if (kind === "bowler") { ctx.beginPath(); ctx.arc(cx, top + 20, 115, Math.PI, 0); ctx.closePath(); ctx.fill(); ctx.stroke(); ctx.beginPath(); ctx.ellipse(cx, top + 24, 160, 24, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke(); }
+  if (kind === "bonnet") { ctx.beginPath(); ctx.moveTo(cx - 175, top + 175); ctx.quadraticCurveTo(cx - 200, top - 40, cx, top - 45); ctx.quadraticCurveTo(cx + 200, top - 40, cx + 175, top + 175); ctx.quadraticCurveTo(cx + 140, top + 20, cx, top + 10); ctx.quadraticCurveTo(cx - 140, top + 20, cx - 175, top + 175); ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.strokeStyle = "#f1e6d0"; ctx.lineWidth = 10; ctx.beginPath(); ctx.moveTo(cx - 160, top + 170); ctx.lineTo(cx - 60, top + 330); ctx.stroke(); ctx.strokeStyle = INK; }
+  if (kind === "cap") { ctx.beginPath(); ctx.arc(cx, top + 70, 140, Math.PI, 0); ctx.closePath(); ctx.fill(); ctx.stroke(); ctx.beginPath(); ctx.ellipse(cx + 70, top + 70, 110, 22, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke(); }
+  if (kind === "helmet") { ctx.beginPath(); ctx.arc(cx, top + 90, 155, Math.PI, 0); ctx.closePath(); ctx.fill(); ctx.stroke(); }
+}
+
+const CROUCH_DROP = 170;
+type DrawOpts = { face: Face; blink: boolean; mouthOpen: number; step: number; crouch: boolean; reach: boolean; hat: HatKind; hatColor: string; acc: Set<Accessory>; poleFlame: number; flick: number; hatLift: number; hatSpin: number; outfit: string; trim?: string };
+
+function drawCharacter(ctx: CanvasRenderingContext2D, o: DrawOpts) {
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, TEX_W, TEX_H);
+  if (o.crouch) ctx.setTransform(1, 0, 0, 1, 0, CROUCH_DROP);
+  ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.strokeStyle = INK;
+  const cx = TEX_W / 2, headR = 150, headY = 250, torsoTop = 420, torsoBot = 700; const acc = o.acc;
+  // --- behind the body: ladder on the shoulder (rails + rungs, crossing the frame diagonally)
+  if (acc.has("ladder_shoulder")) {
+    ctx.save(); ctx.translate(cx - 30, torsoTop + 10); ctx.rotate(-0.32);
+    ctx.fillStyle = "#9c6f3e"; ctx.strokeStyle = "#3a2612"; ctx.lineWidth = 4;
+    for (const dy of [-26, 26]) { ctx.fillRect(-250, dy - 7, 500, 14); ctx.strokeRect(-250, dy - 7, 500, 14); }
+    for (let k = -230; k <= 230; k += 46) { ctx.fillRect(k - 5, -26, 10, 52); }
+    ctx.restore(); ctx.strokeStyle = INK;
+  }
+  // legs with walk swing
+  const swing = o.crouch ? 0 : Math.sin(o.step) * 40;
+  ctx.lineWidth = 12; ctx.fillStyle = INK;
+  if (o.crouch) {
+    ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); const hip = torsoBot - 10 + CROUCH_DROP; ctx.lineWidth = 14;
+    for (const sx of [-1, 1]) { ctx.beginPath(); ctx.moveTo(cx + sx * 35, hip); ctx.lineTo(cx + sx * 165, hip - 70); ctx.lineTo(cx + sx * 90, 1000); ctx.stroke(); }
+    for (const sx of [-1, 1]) { ctx.beginPath(); ctx.ellipse(cx + sx * 90, 1004, 26, 12, 0, 0, Math.PI * 2); ctx.fill(); }
+    ctx.restore();
+  } else {
+    ctx.beginPath(); ctx.moveTo(cx - 35, torsoBot - 10); ctx.lineTo(cx - 45 + swing, 1000); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(cx + 35, torsoBot - 10); ctx.lineTo(cx + 45 - swing, 1000); ctx.stroke();
+    ctx.beginPath(); ctx.ellipse(cx - 45 + swing, 1004, 26, 12, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.ellipse(cx + 45 - swing, 1004, 26, 12, 0, 0, Math.PI * 2); ctx.fill();
+  }
+  // arms (reach = both hands up towards the lamp)
+  const handR: [number, number] = o.reach ? [cx + 175, torsoTop - 150] : [cx + 150 + swing * 0.5, torsoTop + 240];
+  const handL: [number, number] = o.reach ? [cx - 120, torsoTop - 110] : [cx - 150 - swing * 0.5, torsoTop + 240];
+  ctx.lineWidth = 12;
+  ctx.beginPath(); ctx.moveTo(cx - 95, torsoTop + 40); ctx.lineTo(handL[0], handL[1]); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(cx + 95, torsoTop + 40); ctx.lineTo(handR[0], handR[1]); ctx.stroke();
+  // coat
+  ctx.fillStyle = o.outfit; ctx.lineWidth = 8;
+  ctx.beginPath(); ctx.moveTo(cx - 100, torsoTop); ctx.quadraticCurveTo(cx, torsoTop - 25, cx + 100, torsoTop);
+  ctx.lineTo(cx + 118, torsoBot + 30); ctx.quadraticCurveTo(cx, torsoBot + 48, cx - 118, torsoBot + 30); ctx.closePath(); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = "rgba(0,0,0,0.14)"; ctx.fillRect(cx - 4, torsoTop + 10, 8, torsoBot - torsoTop);
+  ctx.fillStyle = "#d9a93c"; for (let k = 0; k < 4; k++) { ctx.beginPath(); ctx.arc(cx + 22, torsoTop + 60 + k * 62, 9, 0, Math.PI * 2); ctx.fill(); }
+  if (o.trim) { ctx.fillStyle = o.trim; ctx.fillRect(cx - 112, torsoBot - 30, 224, 22); ctx.lineWidth = 4; ctx.strokeRect(cx - 112, torsoBot - 30, 224, 22); }
+  if (acc.has("shawl")) { ctx.fillStyle = "#7b3b4a"; ctx.beginPath(); ctx.moveTo(cx - 120, torsoTop + 10); ctx.lineTo(cx + 120, torsoTop + 10); ctx.lineTo(cx, torsoTop + 190); ctx.closePath(); ctx.fill(); ctx.lineWidth = 5; ctx.stroke(); }
+  if (acc.has("scarf")) { ctx.fillStyle = "#a33a2c"; ctx.fillRect(cx - 90, torsoTop - 18, 180, 36); ctx.fillRect(cx + 30, torsoTop + 10, 34, 120); }
+  if (acc.has("lamp_badge")) { ctx.fillStyle = "#d9a93c"; ctx.beginPath(); ctx.moveTo(cx - 70, torsoTop + 70); ctx.lineTo(cx - 40, torsoTop + 70); ctx.lineTo(cx - 55, torsoTop + 105); ctx.closePath(); ctx.fill(); }
+  // head
+  const g = ctx.createRadialGradient(cx - 40, headY - 50, 20, cx, headY, headR);
+  g.addColorStop(0, "#ffffff"); g.addColorStop(1, "#e6e2dc");
+  ctx.fillStyle = g; ctx.lineWidth = 9; ctx.beginPath(); ctx.arc(cx, headY, headR, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+  // eyes
+  const eye = (x: number, kind: Eye) => {
+    const k = o.blink ? "closed" : kind; ctx.fillStyle = INK; ctx.strokeStyle = INK;
+    if (k === "closed") { ctx.lineWidth = 7; ctx.beginPath(); ctx.arc(x, headY - 5, 16, Math.PI * 0.15, Math.PI * 0.85); ctx.stroke(); return; }
+    if (k === "wide") { ctx.fillStyle = "#fff"; ctx.lineWidth = 6; ctx.beginPath(); ctx.arc(x, headY - 10, 26, 0, Math.PI * 2); ctx.fill(); ctx.stroke(); ctx.fillStyle = INK; ctx.beginPath(); ctx.arc(x, headY - 10, 8, 0, Math.PI * 2); ctx.fill(); return; }
+    ctx.beginPath(); ctx.ellipse(x, headY - 8, 11, k === "half" ? 8 : 15, 0, 0, Math.PI * 2); ctx.fill();
+    if (k === "half") { ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(x - 18, headY - 16); ctx.lineTo(x + 18, headY - 16); ctx.stroke(); }
+  };
+  eye(cx - 50, o.face.eyeL); eye(cx + 50, o.face.eyeR);
+  ctx.lineWidth = 8; ctx.strokeStyle = INK;
+  const brow = (x: number, a: number, side: number) => { ctx.beginPath(); ctx.moveTo(x - 22, headY - 45 - a * 20 + (a < 0 ? side * a * 22 : 0)); ctx.lineTo(x + 22, headY - 45 - a * 20 + (a < 0 ? -side * a * 22 : 0)); ctx.stroke(); };
+  brow(cx - 50, o.face.browL, 1); brow(cx + 50, o.face.browR, -1);
+  const my = headY + 70; ctx.lineWidth = 8; ctx.fillStyle = "#3a1414";
+  const m = o.mouthOpen > 0.15 ? "talk" : o.face.mouth;
+  ctx.beginPath();
+  if (m === "talk") { ctx.ellipse(cx, my, 26, 6 + 22 * o.mouthOpen, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke(); }
+  else if (m === "smile") { ctx.arc(cx, my - 25, 38, Math.PI * 0.2, Math.PI * 0.8); ctx.stroke(); }
+  else if (m === "grin") { ctx.moveTo(cx - 50, my - 10); ctx.quadraticCurveTo(cx, my + 60, cx + 50, my - 10); ctx.closePath(); ctx.fill(); ctx.stroke(); }
+  else if (m === "o") { ctx.ellipse(cx, my, 18, 24, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke(); }
+  else if (m === "open") { ctx.ellipse(cx, my, 32, 18, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke(); }
+  else if (m === "frown") { ctx.arc(cx, my + 30, 34, Math.PI * 1.2, Math.PI * 1.8); ctx.stroke(); }
+  else if (m === "smirk") { ctx.moveTo(cx - 30, my + 4); ctx.quadraticCurveTo(cx + 10, my + 10, cx + 38, my - 14); ctx.stroke(); }
+  else { ctx.moveTo(cx - 28, my); ctx.lineTo(cx + 28, my); ctx.stroke(); }
+  if (acc.has("mustache")) { ctx.fillStyle = INK; ctx.beginPath(); ctx.moveTo(cx, my - 22); ctx.quadraticCurveTo(cx - 40, my - 40, cx - 85, my - 2); ctx.quadraticCurveTo(cx - 40, my - 18, cx, my - 8); ctx.quadraticCurveTo(cx + 40, my - 18, cx + 85, my - 2); ctx.quadraticCurveTo(cx + 40, my - 40, cx, my - 22); ctx.fill(); }
+  // hat (lift + spin for the hat transfer)
+  const top = headY - headR;
+  ctx.save(); ctx.translate(cx, top - o.hatLift); ctx.scale(Math.max(0.04, Math.abs(Math.cos(o.hatSpin))), 1); ctx.rotate(Math.sin(o.hatSpin) * 0.12);
+  drawHat(ctx, o.hat, o.hatColor, 0, 0); ctx.restore();
+  // --- in front: poles held in the right hand, torch
+  if (acc.has("lighting_pole") || acc.has("knocker_pole")) {
+    const [hx, hy] = handR; const ang = o.reach ? -1.25 : -1.05; const len = 470;
+    const tx = hx + Math.cos(ang) * len * 0.62, ty = hy + Math.sin(ang) * len * 0.62;
+    const bx = hx - Math.cos(ang) * len * 0.38, by = hy - Math.sin(ang) * len * 0.38;
+    ctx.strokeStyle = acc.has("knocker_pole") ? "#7a5a34" : "#b08a3e"; ctx.lineWidth = 11; ctx.beginPath(); ctx.moveTo(bx, by); ctx.lineTo(tx, ty); ctx.stroke();
+    ctx.strokeStyle = INK; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(bx, by); ctx.lineTo(tx, ty); ctx.stroke();
+    if (acc.has("lighting_pole")) {
+      ctx.fillStyle = "#6d5a2c"; ctx.fillRect(tx - 12, ty - 4, 24, 26); // brass wick holder + hook
+      ctx.strokeStyle = "#4a3c1e"; ctx.lineWidth = 6; ctx.beginPath(); ctx.arc(tx + 16, ty + 8, 14, Math.PI, Math.PI * 1.9); ctx.stroke();
+      if (o.poleFlame > 0.02) { const fh = 60 * o.poleFlame * (0.9 + 0.2 * o.flick);
+        const fg = ctx.createRadialGradient(tx, ty - fh * 0.4, 4, tx, ty - fh * 0.4, fh); fg.addColorStop(0, "rgba(255,250,210,1)"); fg.addColorStop(0.4, "rgba(255,190,70,0.95)"); fg.addColorStop(1, "rgba(255,120,20,0)");
+        ctx.fillStyle = fg; ctx.beginPath(); ctx.moveTo(tx - 16 * o.poleFlame, ty); ctx.quadraticCurveTo(tx - 20, ty - fh * 0.6, tx + (o.flick - 0.5) * 12, ty - fh); ctx.quadraticCurveTo(tx + 20, ty - fh * 0.6, tx + 16 * o.poleFlame, ty); ctx.closePath(); ctx.fill(); }
+    } else { ctx.fillStyle = "#3a2a18"; ctx.beginPath(); ctx.arc(tx, ty, 14, 0, Math.PI * 2); ctx.fill(); }
+  }
+  if (acc.has("torch")) { const [hx, hy] = handR; ctx.strokeStyle = "#5a3c1e"; ctx.lineWidth = 14; ctx.beginPath(); ctx.moveTo(hx - 10, hy + 60); ctx.lineTo(hx + 20, hy - 120); ctx.stroke();
+    const fh = 70 * (0.9 + 0.2 * o.flick); const fg = ctx.createRadialGradient(hx + 22, hy - 150, 4, hx + 22, hy - 150, fh);
+    fg.addColorStop(0, "rgba(255,245,200,1)"); fg.addColorStop(0.45, "rgba(255,160,50,0.95)"); fg.addColorStop(1, "rgba(220,70,10,0)");
+    ctx.fillStyle = fg; ctx.beginPath(); ctx.ellipse(hx + 22, hy - 150, 32, fh, 0, 0, Math.PI * 2); ctx.fill(); }
+}
+
+type Props = { def: CharacterDef; shot: ShotCharacter; t: number; groundY?: (x: number, z: number) => number };
+
+const Character2DSingle: React.FC<Props> = ({ def, shot, t, groundY }) => {
+  let expr = shot.expression; for (const c of shot.expressionChanges ?? []) if (t >= c.t) expr = c.expression;
+  let pose = shot.pose ?? "stand"; for (const c of shot.poseChanges ?? []) if (t >= c.t) pose = c.pose;
+  const seed = def.id.length * 13.7;
+  const cycle = 2 + 3 * hash(Math.floor(t / 3.5) + seed);
+  const blink = (t % cycle) < 0.13;
+  const mouthOpen = shot.talking ? Math.max(0, Math.sin(t * 17) * 0.6 + Math.sin(t * 7.1) * 0.4) : 0;
+  let pos: Vec3 = shot.position, step = 0, bob = 0;
+  if (shot.walk && t >= shot.walk.start) {
+    const u = ease("easeInOutCubic", (t - shot.walk.start) / (shot.walk.end - shot.walk.start));
+    pos = [0, 1, 2].map((i) => shot.position[i] + (shot.walk!.to[i] - shot.position[i]) * u) as Vec3;
+    if (u > 0 && u < 1) { step = t * 8; bob = Math.abs(Math.sin(step)) * 0.04 * def.height; }
+  }
+  // offGround (on the ladder): the declared y is used instead of the ground
+  const y = (shot.offGround ? pos[1] : (groundY ? groundY(pos[0], pos[2]) : pos[1])) + bob;
+  const acc = new Set<Accessory>(shot.accessories ?? def.accessories ?? []);
+  // pole flame: on unless poleLit === false; dies over 0.5 s after poleOutAt
+  const poleFlame = shot.poleLit === false ? 0 : shot.poleOutAt !== undefined ? Math.max(0, Math.min(1, 1 - (t - shot.poleOutAt) / 0.5)) : 1;
+  const flick = Math.round(hash(Math.floor(t * 15) + seed) * 4) / 4;
+  // hat swap: lift 0..0.35, spin 3 turns, kind switches at the middle, settle back
+  let hat = shot.hat ?? def.hat, hatColor = shot.hatColor ?? def.hatColor, hatLift = 0, hatSpin = 0;
+  if (shot.hatSwap) { const s = shot.hatSwap, u = Math.max(0, Math.min(1, (t - s.at) / s.dur));
+    if (u > 0 && u < 1) { hatLift = Math.sin(u * Math.PI) * 230; hatSpin = ease("easeInOutCubic", u) * Math.PI * 6; }
+    if (u >= 0.5) { hat = s.to; hatColor = s.toColor; } }
+  const crouch = pose === "crouch", reach = pose === "reach";
+  const key = `${expr}|${blink}|${Math.round(mouthOpen * 6)}|${Math.round(step * 4)}|${pose}|${hat}|${Math.round(hatLift)}|${Math.round(hatSpin * 20)}|${Math.round(poleFlame * 10)}|${flick}|${[...acc].join(",")}`;
+  const tex = useMemo(() => {
+    const c = document.createElement("canvas"); c.width = TEX_W; c.height = TEX_H;
+    drawCharacter(c.getContext("2d")!, { face: FACES[expr], blink, mouthOpen, step, crouch, reach, hat, hatColor, acc, poleFlame, flick, hatLift, hatSpin, outfit: def.outfitColor, trim: def.trimColor });
+    const tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace; tx.anisotropy = 8; return tx;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [key, def]);
+  const h = def.height, w = h * (TEX_W / TEX_H);
+  const depthMat = useMemo(() => new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking, map: tex, alphaTest: 0.5 }), [tex]);
+  const hasFire = (acc.has("lighting_pole") && poleFlame > 0.05) || acc.has("torch");
+  return (
+    <group position={[pos[0], y, pos[2]]}>
+      {!shot.offGround && (
+        <mesh rotation-x={-Math.PI / 2} position={[0, 0.012, 0]}>
+          <circleGeometry args={[w * 0.42, 32]} />
+          <meshBasicMaterial color="#000" transparent opacity={0.5} depthWrite={false} />
+        </mesh>)}
+      <Billboard lockX lockZ>
+        <mesh position={[0, h / 2, 0]} castShadow customDepthMaterial={depthMat}>
+          <planeGeometry args={[w, h]} />
+          <meshStandardMaterial map={tex} emissiveMap={tex} emissive="#ffffff" emissiveIntensity={0.5} roughness={1} metalness={0} alphaTest={0.5} side={THREE.DoubleSide} />
+        </mesh>
+      </Billboard>
+      {/* the pole flame / torch is a real light: it lights the coat, the wall and the lamp glass */}
+      {hasFire && <pointLight position={[w * 0.3, h * 0.95, 0.15]} intensity={(1.6 + 0.3 * flick) * (acc.has("torch") ? 1.4 : poleFlame)} distance={4.5} decay={2} color="#ffb04a" />}
+    </group>
+  );
+};
+
+/** Public entry: one character, or a seeded crowd when def.crowd > 1 (background extras). */
+export const Character2D: React.FC<Props> = ({ def, shot, t, groundY }) => {
+  const n = def.crowd ?? 1; const spread = def.crowdSpread ?? [6, 3];
+  const members = useMemo(() => {
+    const r = mulberry32(def.id.length * 101 + n);
+    const hats: HatKind[] = ["top_hat", "bonnet", "bowler", "top_hat", "cap"];
+    const coats = ["#2c2f3a", "#5a2a2e", "#3b4a3a", "#4a3b2c", "#262626", "#6a5a3c"];
+    return Array.from({ length: n }, (_, i) => ({ dx: i === 0 ? 0 : (r() - 0.5) * spread[0], dz: i === 0 ? 0 : -r() * spread[1], h: 0.92 + r() * 0.14, dt: r() * 3,
+      hat: hats[Math.floor(r() * hats.length)], coat: coats[Math.floor(r() * coats.length)] }));
+  }, [def.id, n, spread]);
+  if (n <= 1) return <Character2DSingle def={def} shot={shot} t={t} groundY={groundY} />;
+  return (<>{members.map((m, i) => {
+    const p: Vec3 = [shot.position[0] + m.dx, shot.position[1], shot.position[2] + m.dz];
+    const walk = shot.walk ? { ...shot.walk, to: [shot.walk.to[0] + m.dx, shot.walk.to[1], shot.walk.to[2] + m.dz] as Vec3 } : undefined;
+    const hat = m.hat; const accessories = hat === "bonnet" ? ["shawl" as Accessory] : (shot.accessories ?? def.accessories);
+    return <Character2DSingle key={i} def={{ ...def, id: `${def.id}_${i}`, height: def.height * m.h, outfitColor: m.coat }} shot={{ ...shot, position: p, walk, hat, hatColor: hat === "bonnet" ? "#8a6a4a" : "#1c1c1c", accessories }} t={t + m.dt} groundY={groundY} />;
+  })}</>);
+};

@@ -1,0 +1,3846 @@
+{
+ "title": "Penyala Lampu Gas: Orang yang Menyalakan Kota",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "dissolveFrames": 8,
+ "episode": {
+  "slug": "penyala-lampu-gas",
+  "title": "Penyala Lampu Gas: Orang yang Menyalakan Kota",
+  "kitVersion": "1.0",
+  "durationInFrames": 1785,
+  "profession": "penyala lampu gas",
+  "aliases": [
+   "lamplighter",
+   "tukang lampu jalan",
+   "penyulut lampu jalan",
+   "lamp-lighter"
+  ],
+  "next_profession": "knocker-up (tukang ketuk jendela pembangun pagi)",
+  "music": {
+   "bpm": 92,
+   "key": "D minor",
+   "file": "public/audio/music.mp3",
+   "planFrames": 1785
+  },
+  "parts": [
+   {
+    "n": 1,
+    "title": "HOOK: dia menyalakan kota",
+    "stage": 1,
+    "narration": "public/audio/narration_P1.mp3",
+    "timestamps": "public/audio/narration_P1.timestamps.json",
+    "measuredDuration": 2.7
+   },
+   {
+    "n": 2,
+    "title": "Kenapa ini ada: London gelap, 1807",
+    "stage": 2,
+    "narration": "public/audio/narration_P2.mp3",
+    "timestamps": "public/audio/narration_P2.timestamps.json",
+    "measuredDuration": 11.311
+   },
+   {
+    "n": 3,
+    "title": "Prosesnya: tangga, galah, 110 lampu",
+    "stage": 3,
+    "narration": "public/audio/narration_P3.mp3",
+    "timestamps": "public/audio/narration_P3.timestamps.json",
+    "measuredDuration": 23.242041
+   },
+   {
+    "n": 4,
+    "title": "Twist: jam berpegas dan listrik",
+    "stage": 4,
+    "narration": "public/audio/narration_P4.mp3",
+    "timestamps": "public/audio/narration_P4.timestamps.json",
+    "measuredDuration": 13.967143
+   },
+   {
+    "n": 5,
+    "title": "Topi berpindah",
+    "stage": 5,
+    "narration": "public/audio/narration_P5.mp3",
+    "timestamps": "public/audio/narration_P5.timestamps.json",
+    "measuredDuration": 5.799125
+   }
+  ],
+  "outro": {
+   "fromFrame": 1704
+  }
+ },
+ "characters": [
+  {
+   "id": "topi",
+   "name": "Si Topi (penyala lampu)",
+   "outfitColor": "#5b4a3a",
+   "height": 1.7,
+   "proportions": "kepala bulat putih ~40% tinggi badan, wajah minimal (2 mata titik, alis garis, mulut garis), lengan dan kaki garis hitam tipis",
+   "hat": "peaked_cap",
+   "hatColor": "#22324a",
+   "accessories": [
+    "ladder_shoulder",
+    "lighting_pole",
+    "lamp_badge"
+   ],
+   "notes": "topi petugas lampu biru tua berlencana kuningan; tangga kayu di bahu, galah kuningan berapi"
+  },
+  {
+   "id": "pembawa_obor",
+   "name": "Pembawa obor (linkboy)",
+   "hat": "cap",
+   "hatColor": "#4a3b2c",
+   "outfitColor": "#6a4a30",
+   "height": 1.35,
+   "accessories": [
+    "torch",
+    "scarf"
+   ],
+   "proportions": "anak: kepala bulat putih, badan kecil",
+   "notes": "sebelum lampu gas, orang membayar pembawa obor untuk diantar di malam hari"
+  },
+  {
+   "id": "warga",
+   "name": "Warga London (kerumunan)",
+   "hat": "top_hat",
+   "hatColor": "#1c1c1c",
+   "outfitColor": "#2c2f3a",
+   "height": 1.68,
+   "crowd": 7,
+   "crowdSpread": [
+    7,
+    1.4
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "kerumunan seeded: topi tinggi, bowler, bonnet+selendang"
+  },
+  {
+   "id": "warga_gelap",
+   "name": "Warga di jalan gelap",
+   "hat": "bowler",
+   "hatColor": "#1c1c1c",
+   "outfitColor": "#262626",
+   "height": 1.66,
+   "crowd": 2,
+   "crowdSpread": [
+    2,
+    0.8
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "dua siluet meraba di jalan tanpa lampu"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "part": 1,
+   "stage": 1,
+   "start": 0.0,
+   "duration": 1.5,
+   "narration": "Setiap senja,",
+   "purpose": "HOOK: galah berapi naik ke lentera, api menyambar",
+   "action": "ujung galah yang menyala naik ke lentera kaca; lampu menyala dengan semburan api pada 0.95 s",
+   "scale": "ECU low",
+   "cameraPlan": "push-in pelan ke lentera",
+   "environment": {
+    "kit": "london_street",
+    "seed": 7,
+    "props": {
+     "era": "victorian",
+     "windows": 0.55,
+     "ignite": {
+      "5": 0.95
+     },
+     "seq": {
+      "from": 1.7,
+      "step": 0.1,
+      "order": [
+       4,
+       15,
+       3,
+       14,
+       2,
+       13,
+       1,
+       12,
+       0,
+       11,
+       16,
+       6,
+       17,
+       7,
+       18,
+       8,
+       19,
+       9,
+       20,
+       10,
+       21
+      ]
+     },
+     "focusX": 0
+    }
+   },
+   "lighting": "dusk_gaslight",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.85,
+      0,
+      -2.6
+     ],
+     "facing": 0,
+     "expression": "deadpan",
+     "pose": "reach",
+     "accessories": [
+      "lighting_pole",
+      "lamp_badge"
+     ],
+     "state": "lighting"
+    }
+   ],
+   "camera": {
+    "fov": 34,
+    "path": [
+     [
+      1.1,
+      2.35,
+      -1.25
+     ],
+     [
+      0.85,
+      2.55,
+      -1.65
+     ]
+    ],
+    "target": [
+     [
+      0.0,
+      2.95,
+      -3.6
+     ],
+     [
+      0.0,
+      3.02,
+      -3.6
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "pole",
+     "p": [
+      0.75,
+      1.55,
+      -2.5
+     ],
+     "top": [
+      0.03,
+      2.9,
+      -3.52
+     ],
+     "lift": [
+      0.0,
+      0.9
+     ],
+     "window": [
+      0.0,
+      1.2
+     ]
+    }
+   ],
+   "transition_out": "hard_cut",
+   "props": [
+    "galah penyulut (menyala)"
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "18:10",
+    "sun_direction": [
+     -0.95,
+     0.04,
+     -0.24
+    ],
+    "weather": "senja London, langit amber-ungu, kabut tipis"
+   }
+  },
+  {
+   "id": "S02",
+   "part": 1,
+   "stage": 1,
+   "start": 1.5,
+   "duration": 1.5,
+   "narration": "dia menyalakan seluruh kota.",
+   "purpose": "HOOK: lampu menyala berantai sampai ujung jalan",
+   "action": "Si Topi menurunkan galah dan melangkah; deretan lampu menyala satu per satu menjauh",
+   "scale": "wide crane-up",
+   "cameraPlan": "crane naik + dolly mundur",
+   "environment": {
+    "kit": "london_street",
+    "seed": 7,
+    "props": {
+     "era": "victorian",
+     "windows": 0.55,
+     "ignite": {
+      "5": 0.95
+     },
+     "seq": {
+      "from": 1.7,
+      "step": 0.1,
+      "order": [
+       4,
+       15,
+       3,
+       14,
+       2,
+       13,
+       1,
+       12,
+       0,
+       11,
+       16,
+       6,
+       17,
+       7,
+       18,
+       8,
+       19,
+       9,
+       20,
+       10,
+       21
+      ]
+     },
+     "focusX": 0
+    }
+   },
+   "lighting": "dusk_gaslight",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      1.2,
+      0,
+      -2.6
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "walk": {
+      "to": [
+       0.2,
+       0,
+       -2.5
+      ],
+      "start": 0.2,
+      "end": 1.5
+     },
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "path": [
+     [
+      3.2,
+      1.6,
+      2.6
+     ],
+     [
+      3.8,
+      4.4,
+      4.2
+     ]
+    ],
+    "target": [
+     [
+      -6.0,
+      2.4,
+      -3.0
+     ],
+     [
+      -11.0,
+      2.0,
+      -2.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "transition_out": "dissolve",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "potong ke sudut lebar sesaat kemudian: Si Topi sudah turun dari pijakan ke trotoar"
+    }
+   ],
+   "partEnd": {
+    "calm": true,
+    "type": "camera_rest"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "18:10",
+    "sun_direction": [
+     -0.95,
+     0.04,
+     -0.24
+    ],
+    "weather": "senja London, langit amber-ungu, kabut tipis"
+   }
+  },
+  {
+   "id": "S03",
+   "part": 2,
+   "stage": 2,
+   "start": 3.0,
+   "duration": 2.0,
+   "narration": "Dulu, malam di London",
+   "purpose": "London sebelum gas: gelap total",
+   "action": "jalan yang sama tanpa tiang lampu, hanya bulan; dua warga berjalan meraba di kejauhan",
+   "scale": "wide",
+   "cameraPlan": "dolly maju pelan",
+   "environment": {
+    "kit": "dark_london_1700s",
+    "seed": 13,
+    "props": {
+     "era": "dark",
+     "windows": 0.35,
+     "focusX": 0
+    }
+   },
+   "lighting": "moonlit_dark",
+   "characters": [
+    {
+     "id": "warga_gelap",
+     "position": [
+      -6.0,
+      0,
+      -1.0
+     ],
+     "facing": 0,
+     "expression": "scared",
+     "walk": {
+      "to": [
+       -4.6,
+       0,
+       -1.0
+      ],
+      "start": 0.0,
+      "end": 2.0
+     },
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "path": [
+     [
+      6.5,
+      1.7,
+      1.6
+     ],
+     [
+      5.0,
+      1.8,
+      1.4
+     ]
+    ],
+    "target": [
+     [
+      -8.0,
+      2.6,
+      -2.0
+     ],
+     [
+      -9.0,
+      2.4,
+      -2.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "22:30",
+    "sun_direction": [
+     0.5,
+     0.8,
+     0.36
+    ],
+    "weather": "malam tanpa lampu jalan, bulan, kabut biru"
+   }
+  },
+  {
+   "id": "S04",
+   "part": 2,
+   "stage": 2,
+   "start": 5.0,
+   "duration": 2.4,
+   "narration": "hanya diterangi bulan, lilin, dan obor.",
+   "purpose": "bulan, lilin di jendela, obor pembawa obor",
+   "action": "pembawa obor berjalan di trotoar, lilin di jendela; kamera mengikuti dari samping",
+   "scale": "medium tracking",
+   "cameraPlan": "tracking samping",
+   "environment": {
+    "kit": "dark_london_1700s",
+    "seed": 13,
+    "props": {
+     "era": "dark",
+     "windows": 0.35,
+     "focusX": 0
+    }
+   },
+   "lighting": "moonlit_dark",
+   "characters": [
+    {
+     "id": "pembawa_obor",
+     "position": [
+      3.0,
+      0,
+      -3.3
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       -0.2,
+       0,
+       -3.3
+      ],
+      "start": 0.0,
+      "end": 2.4
+     },
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      2.6,
+      1.3,
+      0.4
+     ],
+     [
+      -0.6,
+      1.4,
+      0.4
+     ]
+    ],
+    "target": [
+     [
+      2.2,
+      1.6,
+      -3.8
+     ],
+     [
+      -0.9,
+      1.7,
+      -3.8
+     ]
+    ],
+    "easing": "linear"
+   },
+   "transition_out": "dissolve",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "22:30",
+    "sun_direction": [
+     0.5,
+     0.8,
+     0.36
+    ],
+    "weather": "malam tanpa lampu jalan, bulan, kabut biru"
+   }
+  },
+  {
+   "id": "S05",
+   "part": 2,
+   "stage": 2,
+   "start": 7.4,
+   "duration": 2.2,
+   "narration": "Tahun 1807,",
+   "purpose": "Pall Mall 1807: kerumunan menunggu, tiang gas pertama",
+   "action": "kerumunan bertopi tinggi berkumpul di trotoar menghadap deret tiang baru yang masih gelap",
+   "scale": "high wide",
+   "cameraPlan": "crane turun",
+   "environment": {
+    "kit": "pall_mall_1807",
+    "seed": 19,
+    "props": {
+     "era": "pallmall",
+     "windows": 0.5,
+     "ignite": {
+      "5": 9.9
+     },
+     "seq": {
+      "from": 10.3,
+      "step": 0.22,
+      "order": [
+       4,
+       6,
+       3,
+       7,
+       2,
+       8,
+       1,
+       9
+      ]
+     },
+     "focusX": 0
+    }
+   },
+   "lighting": "dusk_gaslight",
+   "characters": [
+    {
+     "id": "warga",
+     "position": [
+      1.5,
+      0,
+      -1.4
+     ],
+     "facing": 0,
+     "expression": "thinking"
+    }
+   ],
+   "camera": {
+    "fov": 48,
+    "path": [
+     [
+      10.0,
+      7.0,
+      8.5
+     ],
+     [
+      8.0,
+      4.6,
+      7.0
+     ]
+    ],
+    "target": [
+     [
+      0.0,
+      1.8,
+      -3.0
+     ],
+     [
+      0.5,
+      2.2,
+      -3.2
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "18:10",
+    "sun_direction": [
+     -0.95,
+     0.04,
+     -0.24
+    ],
+    "weather": "senja London, langit amber-ungu, kabut tipis"
+   }
+  },
+  {
+   "id": "S06",
+   "part": 2,
+   "stage": 2,
+   "start": 9.6,
+   "duration": 2.2,
+   "narration": "lampu gas pertama menyala di Pall Mall,",
+   "purpose": "lampu gas pertama menyala, kerumunan takjub",
+   "action": "lampu tengah menyala pada 9.9 s, lalu tetangganya berantai; kerumunan kaget lalu tersenyum",
+   "scale": "medium low",
+   "cameraPlan": "push-in + tilt up",
+   "environment": {
+    "kit": "pall_mall_1807",
+    "seed": 19,
+    "props": {
+     "era": "pallmall",
+     "windows": 0.5,
+     "ignite": {
+      "5": 9.9
+     },
+     "seq": {
+      "from": 10.3,
+      "step": 0.22,
+      "order": [
+       4,
+       6,
+       3,
+       7,
+       2,
+       8,
+       1,
+       9
+      ]
+     },
+     "focusX": 0
+    }
+   },
+   "lighting": "dusk_gaslight",
+   "characters": [
+    {
+     "id": "warga",
+     "position": [
+      1.5,
+      0,
+      -1.4
+     ],
+     "facing": 0,
+     "expression": "thinking",
+     "expressionChanges": [
+      {
+       "t": 0.45,
+       "expression": "shocked"
+      },
+      {
+       "t": 1.3,
+       "expression": "laughing"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      2.8,
+      1.3,
+      1.6
+     ],
+     [
+      2.2,
+      1.5,
+      0.9
+     ]
+    ],
+    "target": [
+     [
+      0.3,
+      2.3,
+      -3.6
+     ],
+     [
+      0.1,
+      2.9,
+      -3.6
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "transition_out": "dissolve",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "18:10",
+    "sun_direction": [
+     -0.95,
+     0.04,
+     -0.24
+    ],
+    "weather": "senja London, langit amber-ungu, kabut tipis"
+   }
+  },
+  {
+   "id": "S07",
+   "part": 2,
+   "stage": 2,
+   "start": 11.8,
+   "duration": 2.8,
+   "narration": "tapi lampu gas tidak bisa menyala sendiri.",
+   "purpose": "lampu gelap menunggu; Si Topi datang",
+   "action": "tiang gelap di senja; Si Topi masuk frame dengan tangga dan galah, menatap lentera",
+   "scale": "medium",
+   "cameraPlan": "orbit pelan lalu diam",
+   "environment": {
+    "kit": "london_street",
+    "seed": 7,
+    "props": {
+     "era": "victorian",
+     "windows": 0.45,
+     "focusX": 0
+    }
+   },
+   "lighting": "dusk_gaslight",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      2.6,
+      0,
+      -2.6
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       0.9,
+       0,
+       -2.8
+      ],
+      "start": 0.3,
+      "end": 1.9
+     },
+     "expressionChanges": [
+      {
+       "t": 2.0,
+       "expression": "thinking"
+      }
+     ],
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      2.4,
+      1.2,
+      0.2
+     ],
+     [
+      1.6,
+      1.3,
+      -0.2
+     ]
+    ],
+    "target": [
+     [
+      0.0,
+      2.5,
+      -3.6
+     ],
+     [
+      0.4,
+      2.1,
+      -3.4
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "lompatan waktu/era: kembali ke masa Si Topi"
+    }
+   ],
+   "partEnd": {
+    "calm": true,
+    "type": "camera_rest"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "18:10",
+    "sun_direction": [
+     -0.95,
+     0.04,
+     -0.24
+    ],
+    "weather": "senja London, langit amber-ungu, kabut tipis"
+   }
+  },
+  {
+   "id": "S08",
+   "part": 3,
+   "stage": 3,
+   "start": 14.6,
+   "duration": 2.0,
+   "narration": "Maka setiap sore dia berjalan,",
+   "purpose": "ronda sore: berjalan dari lampu menyala ke lampu gelap",
+   "action": "Si Topi berjalan ke kanan; di belakangnya lampu sudah menyala, di depan masih gelap",
+   "scale": "wide tracking",
+   "cameraPlan": "tracking samping",
+   "environment": {
+    "kit": "london_street",
+    "seed": 7,
+    "props": {
+     "era": "victorian",
+     "windows": 0.5,
+     "ignite": {
+      "0": 14.0,
+      "1": 14.0,
+      "2": 14.0,
+      "3": 14.0,
+      "4": 14.0,
+      "5": 14.0,
+      "11": 14.0,
+      "12": 14.0,
+      "13": 14.0,
+      "14": 14.0,
+      "15": 14.0,
+      "6": 23.95
+     },
+     "focusX": 4
+    }
+   },
+   "lighting": "dusk_gaslight",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.4,
+      0,
+      -2.7
+     ],
+     "facing": 0,
+     "expression": "deadpan",
+     "walk": {
+      "to": [
+       3.2,
+       0,
+       -2.7
+      ],
+      "start": 0.0,
+      "end": 2.0
+     },
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      0.2,
+      1.4,
+      2.4
+     ],
+     [
+      3.0,
+      1.4,
+      2.4
+     ]
+    ],
+    "target": [
+     [
+      0.6,
+      1.5,
+      -2.7
+     ],
+     [
+      3.4,
+      1.5,
+      -2.7
+     ]
+    ],
+    "easing": "linear"
+   },
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "sore berikutnya: ronda dimulai"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "18:10",
+    "sun_direction": [
+     -0.95,
+     0.04,
+     -0.24
+    ],
+    "weather": "senja London, langit amber-ungu, kabut tipis"
+   }
+  },
+  {
+   "id": "S09",
+   "part": 3,
+   "stage": 3,
+   "start": 16.6,
+   "duration": 2.5,
+   "narration": "tangga di bahu, galah berapi di tangan.",
+   "purpose": "detail: tangga di bahu, api di galah",
+   "action": "low angle mengikuti langkah; tangga bergoyang di bahu, api galah berkedip menerangi mantel",
+   "scale": "MCU low tracking",
+   "cameraPlan": "tracking rendah",
+   "environment": {
+    "kit": "london_street",
+    "seed": 7,
+    "props": {
+     "era": "victorian",
+     "windows": 0.5,
+     "ignite": {
+      "0": 14.0,
+      "1": 14.0,
+      "2": 14.0,
+      "3": 14.0,
+      "4": 14.0,
+      "5": 14.0,
+      "11": 14.0,
+      "12": 14.0,
+      "13": 14.0,
+      "14": 14.0,
+      "15": 14.0,
+      "6": 23.95
+     },
+     "focusX": 4
+    }
+   },
+   "lighting": "dusk_gaslight",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      3.2,
+      0,
+      -2.7
+     ],
+     "facing": 0,
+     "expression": "deadpan",
+     "walk": {
+      "to": [
+       5.9,
+       0,
+       -2.6
+      ],
+      "start": 0.0,
+      "end": 2.5
+     },
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 36,
+    "path": [
+     [
+      2.7,
+      0.55,
+      -0.9
+     ],
+     [
+      5.4,
+      0.65,
+      -1.0
+     ]
+    ],
+    "target": [
+     [
+      3.3,
+      1.55,
+      -2.7
+     ],
+     [
+      6.0,
+      1.6,
+      -2.6
+     ]
+    ],
+    "easing": "linear"
+   },
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "18:10",
+    "sun_direction": [
+     -0.95,
+     0.04,
+     -0.24
+    ],
+    "weather": "senja London, langit amber-ungu, kabut tipis"
+   }
+  },
+  {
+   "id": "S10",
+   "part": 3,
+   "stage": 3,
+   "start": 19.1,
+   "duration": 2.5,
+   "narration": "Tangga disandarkan ke palang tiang.",
+   "purpose": "tangga diangkat dan bersandar di palang",
+   "action": "tangga berayun dari bahu dan bersandar di palang di bawah lentera (0.1-1.1 s); Si Topi menahan dan mengecek",
+   "scale": "medium 3/4",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "london_street",
+    "seed": 7,
+    "props": {
+     "era": "victorian",
+     "windows": 0.5,
+     "ignite": {
+      "0": 14.0,
+      "1": 14.0,
+      "2": 14.0,
+      "3": 14.0,
+      "4": 14.0,
+      "5": 14.0,
+      "11": 14.0,
+      "12": 14.0,
+      "13": 14.0,
+      "14": 14.0,
+      "15": 14.0,
+      "6": 23.95
+     },
+     "focusX": 4
+    }
+   },
+   "lighting": "dusk_gaslight",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      5.9,
+      0,
+      -2.6
+     ],
+     "facing": 0,
+     "expression": "deadpan",
+     "walk": {
+      "to": [
+       6.45,
+       0,
+       -2.25
+      ],
+      "start": 0.0,
+      "end": 0.9
+     },
+     "accessories": [
+      "lighting_pole",
+      "lamp_badge"
+     ],
+     "expressionChanges": [
+      {
+       "t": 1.4,
+       "expression": "smug"
+      }
+     ],
+     "state": "placing_ladder"
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      9.6,
+      1.6,
+      0.9
+     ],
+     [
+      9.0,
+      1.9,
+      0.3
+     ]
+    ],
+    "target": [
+     [
+      7.0,
+      1.7,
+      -3.0
+     ],
+     [
+      7.0,
+      1.9,
+      -3.1
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "ladder",
+     "p": [
+      7.0,
+      0,
+      -2.3
+     ],
+     "top": [
+      7.0,
+      2.55,
+      -3.45
+     ],
+     "lift": [
+      0.1,
+      1.1
+     ]
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "props": [
+    "tangga (bersandar)"
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "18:10",
+    "sun_direction": [
+     -0.95,
+     0.04,
+     -0.24
+    ],
+    "weather": "senja London, langit amber-ungu, kabut tipis"
+   }
+  },
+  {
+   "id": "S11",
+   "part": 3,
+   "stage": 3,
+   "start": 21.6,
+   "duration": 2.1,
+   "narration": "Dia naik, membuka gas,",
+   "purpose": "naik tangga, membuka keran gas",
+   "action": "Si Topi memanjat 0.15 -> 1.0 m, lalu kedua tangan naik ke keran (pose reach)",
+   "scale": "low angle medium",
+   "cameraPlan": "tilt up mengikuti naik",
+   "environment": {
+    "kit": "london_street",
+    "seed": 7,
+    "props": {
+     "era": "victorian",
+     "windows": 0.5,
+     "ignite": {
+      "0": 14.0,
+      "1": 14.0,
+      "2": 14.0,
+      "3": 14.0,
+      "4": 14.0,
+      "5": 14.0,
+      "11": 14.0,
+      "12": 14.0,
+      "13": 14.0,
+      "14": 14.0,
+      "15": 14.0,
+      "6": 23.95
+     },
+     "focusX": 4
+    }
+   },
+   "lighting": "dusk_gaslight",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      7.0,
+      0.15,
+      -2.1
+     ],
+     "facing": 0,
+     "expression": "deadpan",
+     "offGround": "memanjat tangga yang bersandar di palang tiang",
+     "walk": {
+      "to": [
+       7.0,
+       1.0,
+       -2.45
+      ],
+      "start": 0.0,
+      "end": 1.0
+     },
+     "accessories": [
+      "lighting_pole",
+      "lamp_badge"
+     ],
+     "poseChanges": [
+      {
+       "t": 1.1,
+       "pose": "reach"
+      }
+     ],
+     "state": "climb"
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      8.7,
+      0.6,
+      0.3
+     ],
+     [
+      8.4,
+      0.8,
+      -0.1
+     ]
+    ],
+    "target": [
+     [
+      7.0,
+      1.6,
+      -2.6
+     ],
+     [
+      7.0,
+      2.7,
+      -3.3
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "ladder",
+     "p": [
+      7.0,
+      0,
+      -2.3
+     ],
+     "top": [
+      7.0,
+      2.55,
+      -3.45
+     ]
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "potong saat kaki pertama sudah di anak tangga"
+    }
+   ],
+   "props": [
+    "tangga (bersandar)"
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "18:10",
+    "sun_direction": [
+     -0.95,
+     0.04,
+     -0.24
+    ],
+    "weather": "senja London, langit amber-ungu, kabut tipis"
+   }
+  },
+  {
+   "id": "S12",
+   "part": 3,
+   "stage": 3,
+   "start": 23.7,
+   "duration": 1.5,
+   "narration": "dan menyulut apinya.",
+   "purpose": "ECU: sumbu galah menyulut, lampu menyala",
+   "action": "ujung galah masuk ke lentera, api menyambar pada 0.25 s, kaca menyala keemasan",
+   "scale": "ECU",
+   "cameraPlan": "micro push-in",
+   "environment": {
+    "kit": "london_street",
+    "seed": 7,
+    "props": {
+     "era": "victorian",
+     "windows": 0.5,
+     "ignite": {
+      "0": 14.0,
+      "1": 14.0,
+      "2": 14.0,
+      "3": 14.0,
+      "4": 14.0,
+      "5": 14.0,
+      "11": 14.0,
+      "12": 14.0,
+      "13": 14.0,
+      "14": 14.0,
+      "15": 14.0,
+      "6": 23.95
+     },
+     "focusX": 4
+    }
+   },
+   "lighting": "dusk_gaslight",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      7.0,
+      1.0,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "deadpan",
+     "offGround": "masih di anak tangga",
+     "pose": "reach",
+     "accessories": [
+      "lighting_pole",
+      "lamp_badge"
+     ],
+     "state": "lighting"
+    }
+   ],
+   "camera": {
+    "fov": 30,
+    "path": [
+     [
+      7.75,
+      2.85,
+      -2.55
+     ],
+     [
+      7.6,
+      2.95,
+      -2.8
+     ]
+    ],
+    "target": [
+     [
+      7.0,
+      3.0,
+      -3.6
+     ],
+     [
+      7.0,
+      3.04,
+      -3.6
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "ladder",
+     "p": [
+      7.0,
+      0,
+      -2.3
+     ],
+     "top": [
+      7.0,
+      2.55,
+      -3.45
+     ]
+    },
+    {
+     "type": "pole",
+     "p": [
+      7.55,
+      1.9,
+      -2.5
+     ],
+     "top": [
+      7.03,
+      2.9,
+      -3.53
+     ],
+     "lift": [
+      0.0,
+      0.25
+     ],
+     "window": [
+      0.0,
+      0.9
+     ]
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "18:10",
+    "sun_direction": [
+     -0.95,
+     0.04,
+     -0.24
+    ],
+    "weather": "senja London, langit amber-ungu, kabut tipis"
+   }
+  },
+  {
+   "id": "S13",
+   "part": 3,
+   "stage": 3,
+   "start": 25.2,
+   "duration": 2.2,
+   "narration": "Turun, lalu ke tiang berikutnya.",
+   "purpose": "turun, pindah ke tiang berikutnya",
+   "action": "Si Topi memanggul tangga lagi dan berjalan menjauh dari lampu yang baru menyala",
+   "scale": "high wide",
+   "cameraPlan": "crane naik",
+   "environment": {
+    "kit": "london_street",
+    "seed": 7,
+    "props": {
+     "era": "victorian",
+     "windows": 0.5,
+     "ignite": {
+      "0": 14.0,
+      "1": 14.0,
+      "2": 14.0,
+      "3": 14.0,
+      "4": 14.0,
+      "5": 14.0,
+      "11": 14.0,
+      "12": 14.0,
+      "13": 14.0,
+      "14": 14.0,
+      "15": 14.0,
+      "6": 23.95
+     },
+     "focusX": 4
+    }
+   },
+   "lighting": "dusk_gaslight",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      7.6,
+      0,
+      -2.5
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "walk": {
+      "to": [
+       10.6,
+       0,
+       -2.6
+      ],
+      "start": 0.1,
+      "end": 2.2
+     },
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "path": [
+     [
+      4.0,
+      4.2,
+      3.6
+     ],
+     [
+      5.2,
+      5.6,
+      4.6
+     ]
+    ],
+    "target": [
+     [
+      9.0,
+      1.5,
+      -3.0
+     ],
+     [
+      10.0,
+      1.4,
+      -3.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "transition_out": "dissolve",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "potong waktu: sudah turun dan memanggul tangga"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "18:10",
+    "sun_direction": [
+     -0.95,
+     0.04,
+     -0.24
+    ],
+    "weather": "senja London, langit amber-ungu, kabut tipis"
+   }
+  },
+  {
+   "id": "S14",
+   "part": 3,
+   "stage": 3,
+   "start": 27.4,
+   "duration": 2.6,
+   "narration": "Di Birmingham, satu orang mengurus 110 lampu,",
+   "purpose": "skala: jalan panjang Birmingham, lampu menyala berantai",
+   "action": "dari atas: jalan lurus, lampu menyala satu per satu seperti hitungan; Si Topi kecil di trotoar",
+   "scale": "extreme wide high",
+   "cameraPlan": "crane maju di atas jalan",
+   "environment": {
+    "kit": "birmingham_street",
+    "seed": 29,
+    "props": {
+     "era": "victorian",
+     "windows": 0.5,
+     "seq": {
+      "from": 27.4,
+      "step": 0.1,
+      "order": [
+       0,
+       11,
+       1,
+       12,
+       2,
+       13,
+       3,
+       14,
+       4,
+       15,
+       5,
+       16,
+       6,
+       17,
+       7,
+       18,
+       8,
+       19,
+       9,
+       20,
+       10,
+       21
+      ]
+     },
+     "focusX": -12
+    }
+   },
+   "lighting": "dusk_gaslight",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      -18.0,
+      0,
+      -2.6
+     ],
+     "facing": 0,
+     "expression": "deadpan",
+     "walk": {
+      "to": [
+       -15.0,
+       0,
+       -2.6
+      ],
+      "start": 0.0,
+      "end": 2.6
+     },
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "path": [
+     [
+      -22.0,
+      9.5,
+      8.5
+     ],
+     [
+      -16.0,
+      10.0,
+      8.5
+     ]
+    ],
+    "target": [
+     [
+      -6.0,
+      0.5,
+      -2.0
+     ],
+     [
+      2.0,
+      0.5,
+      -2.0
+     ]
+    ],
+    "easing": "linear"
+   },
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "lokasi baru (Birmingham)"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "18:10",
+    "sun_direction": [
+     -0.95,
+     0.04,
+     -0.24
+    ],
+    "weather": "senja London, langit amber-ungu, kabut tipis"
+   }
+  },
+  {
+   "id": "S15",
+   "part": 3,
+   "stage": 3,
+   "start": 30.0,
+   "duration": 1.9,
+   "narration": "lampu, dan berjalan",
+   "purpose": "kaki melangkah di batu bulat",
+   "action": "close-up kaki dan ujung tangga bergerak di atas batu bulat basah, pantulan lampu",
+   "scale": "CU low tracking",
+   "cameraPlan": "tracking setinggi kaki",
+   "environment": {
+    "kit": "birmingham_street",
+    "seed": 29,
+    "props": {
+     "era": "victorian",
+     "windows": 0.5,
+     "seq": {
+      "from": 27.4,
+      "step": 0.1,
+      "order": [
+       0,
+       11,
+       1,
+       12,
+       2,
+       13,
+       3,
+       14,
+       4,
+       15,
+       5,
+       16,
+       6,
+       17,
+       7,
+       18,
+       8,
+       19,
+       9,
+       20,
+       10,
+       21
+      ]
+     },
+     "focusX": -10
+    }
+   },
+   "lighting": "dusk_gaslight",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      -12.0,
+      0,
+      -2.7
+     ],
+     "facing": 0,
+     "expression": "tired",
+     "walk": {
+      "to": [
+       -9.4,
+       0,
+       -2.7
+      ],
+      "start": 0.0,
+      "end": 1.9
+     },
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 38,
+    "path": [
+     [
+      -12.4,
+      0.35,
+      -1.2
+     ],
+     [
+      -9.8,
+      0.35,
+      -1.2
+     ]
+    ],
+    "target": [
+     [
+      -11.9,
+      0.45,
+      -2.7
+     ],
+     [
+      -9.3,
+      0.45,
+      -2.7
+     ]
+    ],
+    "easing": "linear"
+   },
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "montase ronda: titik lain di jalan yang sama"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "18:10",
+    "sun_direction": [
+     -0.95,
+     0.04,
+     -0.24
+    ],
+    "weather": "senja London, langit amber-ungu, kabut tipis"
+   }
+  },
+  {
+   "id": "S16",
+   "part": 3,
+   "stage": 3,
+   "start": 31.9,
+   "duration": 2.1,
+   "narration": "hampir 20 km sehari.",
+   "purpose": "malam makin larut, masih berjalan",
+   "action": "malam biru; Si Topi lelah tetap berjalan, deret lampu menyala sampai ujung",
+   "scale": "wide dolly",
+   "cameraPlan": "dolly samping panjang",
+   "environment": {
+    "kit": "birmingham_street",
+    "seed": 29,
+    "props": {
+     "era": "victorian",
+     "windows": 0.5,
+     "seq": {
+      "from": 27.4,
+      "step": 0.1,
+      "order": [
+       0,
+       11,
+       1,
+       12,
+       2,
+       13,
+       3,
+       14,
+       4,
+       15,
+       5,
+       16,
+       6,
+       17,
+       7,
+       18,
+       8,
+       19,
+       9,
+       20,
+       10,
+       21
+      ]
+     },
+     "focusX": -2
+    }
+   },
+   "lighting": "night_gaslit",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      -6.0,
+      0,
+      -2.7
+     ],
+     "facing": 0,
+     "expression": "tired",
+     "walk": {
+      "to": [
+       -3.2,
+       0,
+       -2.7
+      ],
+      "start": 0.0,
+      "end": 2.1
+     },
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "path": [
+     [
+      -6.5,
+      2.0,
+      2.6
+     ],
+     [
+      -1.5,
+      2.3,
+      2.6
+     ]
+    ],
+    "target": [
+     [
+      -3.0,
+      1.5,
+      -3.0
+     ],
+     [
+      2.0,
+      1.6,
+      -3.0
+     ]
+    ],
+    "easing": "linear"
+   },
+   "transition_out": "dissolve",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "montase ronda: jam berikutnya"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "21:00",
+    "sun_direction": [
+     0.5,
+     0.8,
+     0.36
+    ],
+    "weather": "malam biru tua, lampu gas jadi sumber cahaya, kabut"
+   }
+  },
+  {
+   "id": "S17",
+   "part": 3,
+   "stage": 3,
+   "start": 34.0,
+   "duration": 2.0,
+   "narration": "Saat fajar, dia kembali",
+   "purpose": "fajar berkabut, lampu masih menyala",
+   "action": "kabut fajar; Si Topi kembali menyusuri jalan, galah tidak menyala lagi",
+   "scale": "medium wide",
+   "cameraPlan": "push-in lambat",
+   "environment": {
+    "kit": "london_street",
+    "seed": 7,
+    "props": {
+     "era": "victorian",
+     "windows": 0.15,
+     "lampsLitFrom": 0,
+     "off": {
+      "5": 36.4,
+      "4": 36.6,
+      "16": 36.75,
+      "6": 36.9,
+      "15": 37.05,
+      "3": 37.2,
+      "17": 37.35,
+      "7": 37.5,
+      "14": 37.6,
+      "2": 37.7
+     },
+     "focusX": 0
+    }
+   },
+   "lighting": "dawn_mist",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      -3.0,
+      0,
+      -2.7
+     ],
+     "facing": 0,
+     "expression": "tired",
+     "walk": {
+      "to": [
+       -0.4,
+       0,
+       -2.75
+      ],
+      "start": 0.0,
+      "end": 2.0
+     },
+     "poleLit": false,
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      -1.2,
+      1.4,
+      2.2
+     ],
+     [
+      -0.6,
+      1.6,
+      1.6
+     ]
+    ],
+    "target": [
+     [
+      -2.0,
+      1.7,
+      -3.0
+     ],
+     [
+      -0.6,
+      1.8,
+      -3.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "lompatan waktu ke fajar, kembali ke London"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "05:40",
+    "sun_direction": [
+     0.95,
+     0.09,
+     0.3
+    ],
+    "weather": "fajar pucat, kabut sungai"
+   }
+  },
+  {
+   "id": "S18",
+   "part": 3,
+   "stage": 3,
+   "start": 36.0,
+   "duration": 2.2,
+   "narration": "untuk memadamkan semuanya.",
+   "purpose": "memadamkan: lampu padam berantai",
+   "action": "Si Topi mengait keran dengan galah (pose reach); lampu padam satu per satu menjauh",
+   "scale": "medium",
+   "cameraPlan": "pull-back lalu diam",
+   "environment": {
+    "kit": "london_street",
+    "seed": 7,
+    "props": {
+     "era": "victorian",
+     "windows": 0.15,
+     "lampsLitFrom": 0,
+     "off": {
+      "5": 36.4,
+      "4": 36.6,
+      "16": 36.75,
+      "6": 36.9,
+      "15": 37.05,
+      "3": 37.2,
+      "17": 37.35,
+      "7": 37.5,
+      "14": 37.6,
+      "2": 37.7
+     },
+     "focusX": 0
+    }
+   },
+   "lighting": "dawn_mist",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      -0.4,
+      0,
+      -2.75
+     ],
+     "facing": 0,
+     "expression": "tired",
+     "pose": "reach",
+     "poleLit": false,
+     "accessories": [
+      "lighting_pole",
+      "lamp_badge"
+     ],
+     "expressionChanges": [
+      {
+       "t": 1.5,
+       "expression": "deadpan"
+      }
+     ],
+     "state": "extinguish"
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      2.4,
+      1.5,
+      0.9
+     ],
+     [
+      3.0,
+      1.6,
+      1.6
+     ]
+    ],
+    "target": [
+     [
+      -1.0,
+      2.3,
+      -3.2
+     ],
+     [
+      -2.0,
+      2.2,
+      -3.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "transition_out": "dissolve",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "still_character"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "05:40",
+    "sun_direction": [
+     0.95,
+     0.09,
+     0.3
+    ],
+    "weather": "fajar pucat, kabut sungai"
+   }
+  },
+  {
+   "id": "S19",
+   "part": 4,
+   "stage": 4,
+   "start": 38.2,
+   "duration": 2.0,
+   "narration": "Sampai suatu hari...",
+   "purpose": "TWIST dibuka: berhenti melangkah",
+   "action": "Si Topi berjalan dengan tangga lalu berhenti; push-in ke wajah",
+   "scale": "medium -> MCU",
+   "cameraPlan": "push-in",
+   "environment": {
+    "kit": "london_street",
+    "seed": 7,
+    "props": {
+     "era": "victorian",
+     "windows": 0.5,
+     "ignite": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "6": 41.0,
+      "7": 43.85
+     },
+     "timer": [
+      6,
+      7
+     ],
+     "focusX": 5
+    }
+   },
+   "lighting": "dusk_gaslight",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      3.0,
+      0,
+      -2.7
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       4.6,
+       0,
+       -2.7
+      ],
+      "start": 0.0,
+      "end": 1.2
+     },
+     "expressionChanges": [
+      {
+       "t": 1.3,
+       "expression": "thinking"
+      }
+     ],
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      6.4,
+      1.5,
+      1.6
+     ],
+     [
+      5.6,
+      1.6,
+      0.2
+     ]
+    ],
+    "target": [
+     [
+      4.0,
+      1.4,
+      -2.7
+     ],
+     [
+      4.6,
+      1.5,
+      -2.7
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "hari lain, beberapa tahun kemudian"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "18:10",
+    "sun_direction": [
+     -0.95,
+     0.04,
+     -0.24
+    ],
+    "weather": "senja London, langit amber-ungu, kabut tipis"
+   }
+  },
+  {
+   "id": "S20",
+   "part": 4,
+   "stage": 4,
+   "start": 40.2,
+   "duration": 2.2,
+   "narration": "lampu tidak lagi menunggunya.",
+   "purpose": "lampu menyala sendiri sebelum didatangi",
+   "action": "dari balik bahu Si Topi: lampu di depan menyala sendiri pada 0.8 s; Si Topi kaget",
+   "scale": "OTS medium",
+   "cameraPlan": "tilt up kecil",
+   "environment": {
+    "kit": "london_street",
+    "seed": 7,
+    "props": {
+     "era": "victorian",
+     "windows": 0.5,
+     "ignite": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "6": 41.0,
+      "7": 43.85
+     },
+     "timer": [
+      6,
+      7
+     ],
+     "focusX": 5
+    }
+   },
+   "lighting": "dusk_gaslight",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      4.6,
+      0,
+      -2.7
+     ],
+     "facing": 0,
+     "expression": "thinking",
+     "expressionChanges": [
+      {
+       "t": 0.9,
+       "expression": "shocked"
+      }
+     ],
+     "state": "idle"
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      3.4,
+      1.7,
+      -1.1
+     ],
+     [
+      3.7,
+      1.8,
+      -1.3
+     ]
+    ],
+    "target": [
+     [
+      7.0,
+      2.4,
+      -3.6
+     ],
+     [
+      7.0,
+      2.8,
+      -3.6
+     ]
+    ],
+    "easing": "easeInOutCubic",
+    "shake": [
+     {
+      "t": 0.85,
+      "strength": 0.15
+     }
+    ]
+   },
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "18:10",
+    "sun_direction": [
+     -0.95,
+     0.04,
+     -0.24
+    ],
+    "weather": "senja London, langit amber-ungu, kabut tipis"
+   }
+  },
+  {
+   "id": "S21",
+   "part": 4,
+   "stage": 4,
+   "start": 42.4,
+   "duration": 2.4,
+   "narration": "Jam berpegas mulai membuka gas sendiri,",
+   "purpose": "ECU jam berpegas, jarum sampai, lampu menyala",
+   "action": "jarum jam kuningan bergerak ke angka 12 pada 1.4 s; kamera naik ke lentera yang menyala sendiri",
+   "scale": "ECU",
+   "cameraPlan": "tilt up dari jam ke lentera",
+   "environment": {
+    "kit": "london_street",
+    "seed": 7,
+    "props": {
+     "era": "victorian",
+     "windows": 0.5,
+     "ignite": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "6": 41.0,
+      "7": 43.85
+     },
+     "timer": [
+      6
+     ],
+     "focusX": 14
+    }
+   },
+   "lighting": "dusk_gaslight",
+   "characters": [],
+   "camera": {
+    "fov": 32,
+    "path": [
+     [
+      14.4,
+      2.3,
+      -2.95
+     ],
+     [
+      14.35,
+      2.6,
+      -3.0
+     ]
+    ],
+    "target": [
+     [
+      14.0,
+      2.27,
+      -3.55
+     ],
+     [
+      14.0,
+      2.85,
+      -3.6
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "timer",
+     "p": [
+      14.0,
+      2.25,
+      -3.5
+     ],
+     "trigger": 1.4,
+     "size": 1.3
+    }
+   ],
+   "transition_out": "dissolve",
+   "cutType": "new_angle",
+   "props": [
+    "jam berpegas"
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "18:10",
+    "sun_direction": [
+     -0.95,
+     0.04,
+     -0.24
+    ],
+    "weather": "senja London, langit amber-ungu, kabut tipis"
+   }
+  },
+  {
+   "id": "S22",
+   "part": 4,
+   "stage": 4,
+   "start": 44.8,
+   "duration": 2.8,
+   "narration": "dan sejak 1878,",
+   "purpose": "lampu busur listrik menyala putih di ujung jalan",
+   "action": "malam; lampu gas kuning redup, lalu lampu busur di ujung jalan menyala putih dingin (1.8 s); Si Topi menoleh",
+   "scale": "wide",
+   "cameraPlan": "dolly maju pelan",
+   "environment": {
+    "kit": "london_street",
+    "seed": 7,
+    "props": {
+     "era": "victorian",
+     "windows": 0.6,
+     "lampsLitFrom": 0,
+     "arc": [
+      {
+       "x": -17.5,
+       "z": -2.9,
+       "on": 46.6
+      },
+      {
+       "x": -28,
+       "z": 2.9,
+       "on": 46.85
+      }
+     ],
+     "focusX": 0
+    }
+   },
+   "lighting": "night_gaslit",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      4.0,
+      0,
+      -2.5
+     ],
+     "facing": 0,
+     "expression": "thinking",
+     "expressionChanges": [
+      {
+       "t": 1.95,
+       "expression": "shocked"
+      }
+     ],
+     "state": "idle"
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "path": [
+     [
+      8.0,
+      2.0,
+      3.0
+     ],
+     [
+      7.0,
+      2.4,
+      2.6
+     ]
+    ],
+    "target": [
+     [
+      -12.0,
+      3.0,
+      -2.0
+     ],
+     [
+      -15.0,
+      3.4,
+      -1.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "malam lain"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "21:00",
+    "sun_direction": [
+     0.5,
+     0.8,
+     0.36
+    ],
+    "weather": "malam biru tua, lampu gas jadi sumber cahaya, kabut"
+   }
+  },
+  {
+   "id": "S23",
+   "part": 4,
+   "stage": 4,
+   "start": 47.6,
+   "duration": 2.6,
+   "narration": "listrik datang menerangi jalanan London.",
+   "purpose": "jalan diterangi listrik; warga berlalu, Si Topi di pinggir",
+   "action": "lampu busur terang, tiang gas gelap; kerumunan warga lewat, Si Topi berdiri diam memegang tangga",
+   "scale": "wide",
+   "cameraPlan": "crane turun",
+   "environment": {
+    "kit": "london_street",
+    "seed": 7,
+    "props": {
+     "era": "victorian",
+     "windows": 0.6,
+     "arc": [
+      {
+       "x": 3.5,
+       "z": -2.9,
+       "on": -10
+      },
+      {
+       "x": -10.5,
+       "z": -2.9,
+       "on": -10
+      },
+      {
+       "x": 10.5,
+       "z": -2.9,
+       "on": -10
+      },
+      {
+       "x": 0,
+       "z": 2.9,
+       "on": -10
+      },
+      {
+       "x": -14,
+       "z": 2.9,
+       "on": -10
+      }
+     ],
+     "focusX": 4
+    }
+   },
+   "lighting": "electric_night",
+   "characters": [
+    {
+     "id": "warga",
+     "position": [
+      -3.0,
+      0,
+      -0.6
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       1.0,
+       0,
+       -0.6
+      ],
+      "start": 0.0,
+      "end": 2.6
+     },
+     "state": "walk"
+    },
+    {
+     "id": "topi",
+     "position": [
+      5.6,
+      0,
+      -3.0
+     ],
+     "facing": 0,
+     "expression": "sad",
+     "state": "idle"
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "path": [
+     [
+      9.5,
+      3.4,
+      4.6
+     ],
+     [
+      8.6,
+      2.6,
+      4.2
+     ]
+    ],
+    "target": [
+     [
+      -2.0,
+      2.0,
+      -2.0
+     ],
+     [
+      -1.0,
+      1.9,
+      -2.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "era listrik, malam lain"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "21:00",
+    "sun_direction": [
+     -0.45,
+     0.85,
+     0.3
+    ],
+    "weather": "malam, lampu busur listrik putih dingin"
+   }
+  },
+  {
+   "id": "S24",
+   "part": 4,
+   "stage": 4,
+   "start": 50.2,
+   "duration": 2.3,
+   "narration": "Galahnya tidak dibutuhkan lagi.",
+   "purpose": "api galah padam",
+   "action": "close-up Si Topi menatap galah; api kecil di ujung galah padam (1.0 s), cahaya putih dingin",
+   "scale": "CU",
+   "cameraPlan": "push-in sangat pelan lalu diam",
+   "environment": {
+    "kit": "london_street",
+    "seed": 7,
+    "props": {
+     "era": "victorian",
+     "windows": 0.6,
+     "arc": [
+      {
+       "x": 3.5,
+       "z": -2.9,
+       "on": -10
+      },
+      {
+       "x": -10.5,
+       "z": -2.9,
+       "on": -10
+      },
+      {
+       "x": 10.5,
+       "z": -2.9,
+       "on": -10
+      },
+      {
+       "x": 0,
+       "z": 2.9,
+       "on": -10
+      },
+      {
+       "x": -14,
+       "z": 2.9,
+       "on": -10
+      }
+     ],
+     "focusX": 4
+    }
+   },
+   "lighting": "electric_night",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      5.6,
+      0,
+      -3.0
+     ],
+     "facing": 0,
+     "expression": "sad",
+     "poleOutAt": 1.0,
+     "accessories": [
+      "lighting_pole",
+      "lamp_badge"
+     ],
+     "expressionChanges": [
+      {
+       "t": 1.2,
+       "expression": "tired"
+      }
+     ],
+     "state": "idle"
+    }
+   ],
+   "camera": {
+    "fov": 36,
+    "path": [
+     [
+      6.5,
+      1.5,
+      -1.0
+     ],
+     [
+      6.35,
+      1.48,
+      -1.3
+     ]
+    ],
+    "target": [
+     [
+      5.6,
+      1.4,
+      -3.0
+     ],
+     [
+      5.6,
+      1.42,
+      -3.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "still_character"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "21:00",
+    "sun_direction": [
+     -0.45,
+     0.85,
+     0.3
+    ],
+    "weather": "malam, lampu busur listrik putih dingin"
+   }
+  },
+  {
+   "id": "S25",
+   "part": 5,
+   "stage": 5,
+   "start": 52.5,
+   "duration": 2.8,
+   "narration": "Topi berikutnya: orang yang dibayar untuk mengetuk",
+   "purpose": "TOPI BERPINDAH: topi petugas lampu terangkat, berputar, menjadi topi pet tukang ketuk",
+   "action": "topi berkancing kuningan terangkat 0.6 s, berputar 3 kali, berubah jadi flat cap tweed, turun lagi (1.9 s); wajah sedih -> senyum",
+   "scale": "MCU",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "london_street",
+    "seed": 7,
+    "props": {
+     "era": "victorian",
+     "windows": 0.6,
+     "arc": [
+      {
+       "x": 3.5,
+       "z": -2.9,
+       "on": -10
+      },
+      {
+       "x": -10.5,
+       "z": -2.9,
+       "on": -10
+      },
+      {
+       "x": 10.5,
+       "z": -2.9,
+       "on": -10
+      },
+      {
+       "x": 0,
+       "z": 2.9,
+       "on": -10
+      },
+      {
+       "x": -14,
+       "z": 2.9,
+       "on": -10
+      }
+     ],
+     "focusX": 4
+    }
+   },
+   "lighting": "electric_night",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      5.6,
+      0,
+      -3.0
+     ],
+     "facing": 0,
+     "expression": "tired",
+     "poleLit": false,
+     "accessories": [
+      "lighting_pole",
+      "lamp_badge"
+     ],
+     "hatSwap": {
+      "at": 0.6,
+      "dur": 1.3,
+      "to": "flat_cap",
+      "toColor": "#6b5a45"
+     },
+     "expressionChanges": [
+      {
+       "t": 1.2,
+       "expression": "shocked"
+      },
+      {
+       "t": 2.0,
+       "expression": "smirk"
+      }
+     ],
+     "state": "hat_transfer"
+    }
+   ],
+   "camera": {
+    "fov": 36,
+    "path": [
+     [
+      6.3,
+      1.65,
+      -1.2
+     ],
+     [
+      6.2,
+      1.7,
+      -1.6
+     ]
+    ],
+    "target": [
+     [
+      5.6,
+      1.6,
+      -3.0
+     ],
+     [
+      5.6,
+      1.7,
+      -3.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "transition_out": "dissolve",
+   "cutType": "new_angle",
+   "hatTransfer": {
+    "fromHat": "peaked_cap (topi petugas lampu, lencana kuningan)",
+    "toHat": "flat_cap (topi pet tweed tukang ketuk jendela)",
+    "nextProfession": "knocker-up (tukang ketuk jendela pembangun pagi)"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "21:00",
+    "sun_direction": [
+     -0.45,
+     0.85,
+     0.3
+    ],
+    "weather": "malam, lampu busur listrik putih dingin"
+   }
+  },
+  {
+   "id": "S26",
+   "part": 5,
+   "stage": 5,
+   "start": 55.3,
+   "duration": 2.1,
+   "narration": "jendelamu sebelum subuh. Satu topi lagi",
+   "purpose": "teaser: galah panjang mengetuk jendela sebelum subuh",
+   "action": "subuh berkabut; Si Topi bertopi pet mengangkat galah panjang ke jendela lantai atas (pose reach)",
+   "scale": "low medium",
+   "cameraPlan": "tilt up ke jendela",
+   "environment": {
+    "kit": "london_street",
+    "seed": 7,
+    "props": {
+     "era": "victorian",
+     "windows": 0.1,
+     "focusX": 2
+    }
+   },
+   "lighting": "dawn_mist",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      2.0,
+      0,
+      -4.6
+     ],
+     "facing": 0,
+     "expression": "smirk",
+     "pose": "reach",
+     "hat": "flat_cap",
+     "hatColor": "#6b5a45",
+     "accessories": [
+      "knocker_pole",
+      "scarf"
+     ],
+     "state": "knock"
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      3.6,
+      1.1,
+      -1.4
+     ],
+     [
+      3.3,
+      1.3,
+      -1.9
+     ]
+    ],
+    "target": [
+     [
+      1.8,
+      2.6,
+      -5.3
+     ],
+     [
+      1.7,
+      3.4,
+      -5.3
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "teaser episode berikutnya: subuh, profesi baru"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "05:40",
+    "sun_direction": [
+     0.95,
+     0.09,
+     0.3
+    ],
+    "weather": "fajar pucat, kabut sungai"
+   }
+  },
+  {
+   "id": "S27",
+   "part": 5,
+   "stage": 5,
+   "start": 57.4,
+   "duration": 2.1,
+   "narration": "pensiun.",
+   "purpose": "tutup di topi, outro Topi Terakhir",
+   "action": "close di topi pet baru; Si Topi mengedip, kamera diam; watermark membesar jadi outro",
+   "scale": "CU hat",
+   "cameraPlan": "drift sangat pelan lalu diam",
+   "environment": {
+    "kit": "london_street",
+    "seed": 7,
+    "props": {
+     "era": "victorian",
+     "windows": 0.1,
+     "focusX": 2
+    }
+   },
+   "lighting": "dawn_mist",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      2.0,
+      0,
+      -4.6
+     ],
+     "facing": 0,
+     "expression": "smirk",
+     "hat": "flat_cap",
+     "hatColor": "#6b5a45",
+     "accessories": [
+      "knocker_pole",
+      "scarf"
+     ],
+     "expressionChanges": [
+      {
+       "t": 0.7,
+       "expression": "wink"
+      },
+      {
+       "t": 1.1,
+       "expression": "smirk"
+      }
+     ],
+     "state": "idle"
+    }
+   ],
+   "camera": {
+    "fov": 34,
+    "path": [
+     [
+      2.7,
+      1.85,
+      -3.3
+     ],
+     [
+      2.6,
+      1.88,
+      -3.45
+     ]
+    ],
+    "target": [
+     [
+      2.0,
+      1.72,
+      -4.6
+     ],
+     [
+      2.0,
+      1.74,
+      -4.6
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "camera_rest"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "05:40",
+    "sun_direction": [
+     0.95,
+     0.09,
+     0.3
+    ],
+    "weather": "fajar pucat, kabut sungai"
+   }
+  }
+ ],
+ "captions": [
+  {
+   "text": "Setiap",
+   "from": 3,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "senja",
+   "from": 15,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "dia",
+   "from": 33,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "menyalakan",
+   "from": 36,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "seluruh",
+   "from": 51,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "kota",
+   "from": 66,
+   "durationInFrames": 18,
+   "emphasis": true
+  },
+  {
+   "text": "Dulu",
+   "from": 93,
+   "durationInFrames": 13,
+   "emphasis": false
+  },
+  {
+   "text": "malam",
+   "from": 114,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "di",
+   "from": 126,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "London",
+   "from": 129,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "hanya",
+   "from": 138,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "diterangi",
+   "from": 144,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "bulan",
+   "from": 156,
+   "durationInFrames": 24,
+   "emphasis": false
+  },
+  {
+   "text": "lilin",
+   "from": 180,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "dan",
+   "from": 195,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "obor",
+   "from": 201,
+   "durationInFrames": 13,
+   "emphasis": false
+  },
+  {
+   "text": "Tahun",
+   "from": 237,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "1807",
+   "from": 243,
+   "durationInFrames": 48,
+   "emphasis": true
+  },
+  {
+   "text": "lampu",
+   "from": 291,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "gas",
+   "from": 300,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "pertama",
+   "from": 306,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "menyala",
+   "from": 318,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "di",
+   "from": 327,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "Pall",
+   "from": 330,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "Mall",
+   "from": 342,
+   "durationInFrames": 15,
+   "emphasis": true
+  },
+  {
+   "text": "tapi",
+   "from": 357,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "lampu",
+   "from": 363,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "gas",
+   "from": 372,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "tidak",
+   "from": 378,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "bisa",
+   "from": 390,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "menyala",
+   "from": 396,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "sendiri",
+   "from": 405,
+   "durationInFrames": 24,
+   "emphasis": true
+  },
+  {
+   "text": "Maka",
+   "from": 441,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "setiap",
+   "from": 450,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "sore",
+   "from": 459,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "dia",
+   "from": 468,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "berjalan",
+   "from": 471,
+   "durationInFrames": 23,
+   "emphasis": false
+  },
+  {
+   "text": "tangga",
+   "from": 501,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "di",
+   "from": 510,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "bahu",
+   "from": 513,
+   "durationInFrames": 21,
+   "emphasis": false
+  },
+  {
+   "text": "galah",
+   "from": 534,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "berapi",
+   "from": 546,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "di",
+   "from": 555,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "tangan",
+   "from": 558,
+   "durationInFrames": 13,
+   "emphasis": false
+  },
+  {
+   "text": "Tangga",
+   "from": 585,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "disandarkan",
+   "from": 594,
+   "durationInFrames": 21,
+   "emphasis": false
+  },
+  {
+   "text": "ke",
+   "from": 615,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "palang",
+   "from": 618,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "tiang",
+   "from": 627,
+   "durationInFrames": 13,
+   "emphasis": false
+  },
+  {
+   "text": "Dia",
+   "from": 657,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "naik",
+   "from": 663,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "membuka",
+   "from": 678,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "gas",
+   "from": 690,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "dan",
+   "from": 705,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "menyulut",
+   "from": 711,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "apinya",
+   "from": 723,
+   "durationInFrames": 17,
+   "emphasis": false
+  },
+  {
+   "text": "Turun",
+   "from": 750,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "lalu",
+   "from": 768,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "ke",
+   "from": 777,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "tiang",
+   "from": 783,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "berikutnya",
+   "from": 792,
+   "durationInFrames": 19,
+   "emphasis": true
+  },
+  {
+   "text": "Di",
+   "from": 825,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "Birmingham",
+   "from": 831,
+   "durationInFrames": 24,
+   "emphasis": false
+  },
+  {
+   "text": "satu",
+   "from": 855,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "orang",
+   "from": 864,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "mengurus",
+   "from": 870,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "110",
+   "from": 885,
+   "durationInFrames": 24,
+   "emphasis": true
+  },
+  {
+   "text": "lampu",
+   "from": 909,
+   "durationInFrames": 17,
+   "emphasis": false
+  },
+  {
+   "text": "dan",
+   "from": 933,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "berjalan",
+   "from": 936,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "hampir",
+   "from": 951,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "20",
+   "from": 960,
+   "durationInFrames": 15,
+   "emphasis": true
+  },
+  {
+   "text": "km",
+   "from": 975,
+   "durationInFrames": 15,
+   "emphasis": true
+  },
+  {
+   "text": "sehari",
+   "from": 990,
+   "durationInFrames": 13,
+   "emphasis": false
+  },
+  {
+   "text": "Saat",
+   "from": 1026,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "fajar",
+   "from": 1032,
+   "durationInFrames": 27,
+   "emphasis": true
+  },
+  {
+   "text": "dia",
+   "from": 1059,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "kembali",
+   "from": 1062,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "untuk",
+   "from": 1077,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "memadamkan",
+   "from": 1083,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "semuanya",
+   "from": 1101,
+   "durationInFrames": 24,
+   "emphasis": true
+  },
+  {
+   "text": "Sampai",
+   "from": 1149,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "suatu",
+   "from": 1158,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "hari",
+   "from": 1164,
+   "durationInFrames": 20,
+   "emphasis": false
+  },
+  {
+   "text": "lampu",
+   "from": 1206,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "tidak",
+   "from": 1218,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "lagi",
+   "from": 1224,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "menunggunya",
+   "from": 1233,
+   "durationInFrames": 23,
+   "emphasis": false
+  },
+  {
+   "text": "Jam",
+   "from": 1275,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "berpegas",
+   "from": 1281,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "mulai",
+   "from": 1296,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "membuka",
+   "from": 1305,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "gas",
+   "from": 1314,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "sendiri",
+   "from": 1320,
+   "durationInFrames": 24,
+   "emphasis": true
+  },
+  {
+   "text": "dan",
+   "from": 1344,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "sejak",
+   "from": 1347,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "1878",
+   "from": 1359,
+   "durationInFrames": 75,
+   "emphasis": true
+  },
+  {
+   "text": "listrik",
+   "from": 1434,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "datang",
+   "from": 1443,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "menerangi",
+   "from": 1455,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "jalanan",
+   "from": 1467,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "London",
+   "from": 1479,
+   "durationInFrames": 17,
+   "emphasis": true
+  },
+  {
+   "text": "Galahnya",
+   "from": 1512,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "tidak",
+   "from": 1521,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "dibutuhkan",
+   "from": 1530,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "lagi",
+   "from": 1545,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "Topi",
+   "from": 1581,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "berikutnya",
+   "from": 1587,
+   "durationInFrames": 24,
+   "emphasis": true
+  },
+  {
+   "text": "Orang",
+   "from": 1611,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "yang",
+   "from": 1620,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "dibayar",
+   "from": 1623,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "untuk",
+   "from": 1635,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "mengetuk",
+   "from": 1644,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "jendelamu",
+   "from": 1659,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "sebelum",
+   "from": 1671,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "subuh",
+   "from": 1680,
+   "durationInFrames": 24,
+   "emphasis": true
+  },
+  {
+   "text": "satu",
+   "from": 1704,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "topi",
+   "from": 1713,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "lagi",
+   "from": 1719,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "pensiun",
+   "from": 1725,
+   "durationInFrames": 27,
+   "emphasis": true
+  }
+ ],
+ "audio": {
+  "vo": [
+   "narration_P1.mp3",
+   "narration_P2.mp3",
+   "narration_P3.mp3",
+   "narration_P4.mp3",
+   "narration_P5.mp3"
+  ],
+  "music": "music.mp3",
+  "musicVolume": 0.16
+ }
+}

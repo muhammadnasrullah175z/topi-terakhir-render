@@ -1,0 +1,183 @@
+{
+ "version": "1.0",
+ "changelog": [
+  {
+   "version": "1.0",
+   "reason": "kunci awal episode penyala-lampu-gas: Si Topi (topi petugas lampu), 3 karakter pendukung, 4 lokasi + seed, 5 rig cahaya, musik 59.5 s D minor 92 BPM, suara Lawrence"
+  }
+ ],
+ "channel": {
+  "name": "Topi Terakhir",
+  "watermark": true,
+  "outro": true,
+  "outroFromFrame": 1704
+ },
+ "characters": [
+  {
+   "id": "topi",
+   "name": "Si Topi (penyala lampu)",
+   "outfitColor": "#5b4a3a",
+   "height": 1.7,
+   "proportions": "kepala bulat putih ~40% tinggi badan, wajah minimal (2 mata titik, alis garis, mulut garis), lengan dan kaki garis hitam tipis",
+   "hat": "peaked_cap",
+   "hatColor": "#22324a",
+   "accessories": [
+    "ladder_shoulder",
+    "lighting_pole",
+    "lamp_badge"
+   ],
+   "notes": "topi petugas lampu biru tua berlencana kuningan; tangga kayu di bahu, galah kuningan berapi"
+  },
+  {
+   "id": "pembawa_obor",
+   "name": "Pembawa obor (linkboy)",
+   "hat": "cap",
+   "hatColor": "#4a3b2c",
+   "outfitColor": "#6a4a30",
+   "height": 1.35,
+   "accessories": [
+    "torch",
+    "scarf"
+   ],
+   "proportions": "anak: kepala bulat putih, badan kecil",
+   "notes": "sebelum lampu gas, orang membayar pembawa obor untuk diantar di malam hari"
+  },
+  {
+   "id": "warga",
+   "name": "Warga London (kerumunan)",
+   "hat": "top_hat",
+   "hatColor": "#1c1c1c",
+   "outfitColor": "#2c2f3a",
+   "height": 1.68,
+   "crowd": 7,
+   "crowdSpread": [
+    7,
+    1.4
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "kerumunan seeded: topi tinggi, bowler, bonnet+selendang"
+  },
+  {
+   "id": "warga_gelap",
+   "name": "Warga di jalan gelap",
+   "hat": "bowler",
+   "hatColor": "#1c1c1c",
+   "outfitColor": "#262626",
+   "height": 1.66,
+   "crowd": 2,
+   "crowdSpread": [
+    2,
+    0.8
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "dua siluet meraba di jalan tanpa lampu"
+  }
+ ],
+ "locations": [
+  {
+   "kit": "london_street",
+   "seed": 7,
+   "notes": "jalan teras Victoria: batu bulat, trotoar batu, rumah bata 3 lantai, jendela sash, pagar besi, cerobong berasap, 22 tiang gas cast-iron dengan palang tangga"
+  },
+  {
+   "kit": "dark_london_1700s",
+   "seed": 13,
+   "notes": "jalan yang sama sebelum gas: tanpa tiang, lumpur dan genangan, lilin di jendela, hanya bulan"
+  },
+  {
+   "kit": "pall_mall_1807",
+   "seed": 19,
+   "notes": "jalan lebih lebar, satu deret tiang gas pertama di sisi utara, ruang untuk kerumunan"
+  },
+  {
+   "kit": "birmingham_street",
+   "seed": 29,
+   "notes": "jalan panjang lurus untuk montase 110 lampu, kit jalan yang sama dengan seed sendiri"
+  }
+ ],
+ "palette": [
+  "#ffb85a",
+  "#22324a",
+  "#5b4a3a",
+  "#d9a93c",
+  "#8d8fc8",
+  "#4a2e24",
+  "#dce8ff",
+  "#1f2a26"
+ ],
+ "lighting": {
+  "dusk_gaslight": {
+   "time_of_day": "18:10",
+   "sun_direction": [
+    -0.95,
+    0.04,
+    -0.24
+   ],
+   "weather": "senja London, langit amber-ungu, kabut tipis"
+  },
+  "moonlit_dark": {
+   "time_of_day": "22:30",
+   "sun_direction": [
+    0.5,
+    0.8,
+    0.36
+   ],
+   "weather": "malam tanpa lampu jalan, bulan, kabut biru"
+  },
+  "night_gaslit": {
+   "time_of_day": "21:00",
+   "sun_direction": [
+    0.5,
+    0.8,
+    0.36
+   ],
+   "weather": "malam biru tua, lampu gas jadi sumber cahaya, kabut"
+  },
+  "dawn_mist": {
+   "time_of_day": "05:40",
+   "sun_direction": [
+    0.95,
+    0.09,
+    0.3
+   ],
+   "weather": "fajar pucat, kabut sungai"
+  },
+  "electric_night": {
+   "time_of_day": "21:00",
+   "sun_direction": [
+    -0.45,
+    0.85,
+    0.3
+   ],
+   "weather": "malam, lampu busur listrik putih dingin"
+  }
+ },
+ "camera": {
+  "defaultFov": 40,
+  "style": "spline + easing, low angle ke lentera, crane untuk skala, push-in pada reaksi, shot baru tiap 1.5-3 s"
+ },
+ "music": {
+  "bpm": 92,
+  "key": "D minor",
+  "file": "public/audio/music.mp3",
+  "planFrames": 1785,
+  "measuredSeconds": 59.5,
+  "integratedLufs": -18.0,
+  "model": "elevenlabs/music_v2",
+  "job": "audio_2fvm838j279rjrxhrqhm1kfx0z",
+  "note": "composition plan 5 chunk mengikuti 5 tahap; asli 59.544 s, dipotong 59.5 s dengan fade-out 1.7 s"
+ },
+ "voice": {
+  "provider": "elevenlabs",
+  "voice_id": "ktkP7Nsj67dw2zcplQYt",
+  "voice_name": "Lawrence",
+  "model_id": "eleven_multilingual_v2",
+  "language": "id",
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0.0,
+  "speed": 1.0,
+  "output_format": "mp3_44100_128",
+  "seed": 7
+ }
+}
