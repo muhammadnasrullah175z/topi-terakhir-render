@@ -1,6 +1,6 @@
 import React, { useMemo } from "react";
 import * as THREE from "three";
-import { Billboard } from "@react-three/drei";
+import { YBillboard } from "../characters/Character2D";
 import { hash, mulberry32 } from "../random";
 import { ease } from "../easing";
 import { ramp } from "./props";
@@ -61,11 +61,11 @@ export const Horse2D: React.FC<{ p: Vec3; t: number; walking: boolean; dir?: num
   return (
     <group position={[p[0], p[1] + bob, p[2]]}>
       <mesh rotation-x={-Math.PI / 2} position={[0, 0.012, 0]}><circleGeometry args={[w * 0.36, 32]} /><meshBasicMaterial color="#000" transparent opacity={0.42} depthWrite={false} /></mesh>
-      <Billboard lockX lockZ>
+      <YBillboard>
         <mesh position={[0, h / 2, 0]} scale={[dir, 1, 1]} castShadow customDepthMaterial={depthMat}>
           <planeGeometry args={[w, h]} /><meshStandardMaterial map={tex} emissiveMap={tex} emissive="#ffffff" emissiveIntensity={0.45} roughness={1} alphaTest={0.5} side={THREE.DoubleSide} />
         </mesh>
-      </Billboard>
+      </YBillboard>
     </group>);
 };
 
@@ -155,12 +155,12 @@ export const TongLift: React.FC<{ p: Vec3; to: Vec3; t: number; span: [number, n
 };
 
 /** Sawdust thrown from a shovel at p: a falling shower during span (deterministic). */
-export const Sawdust: React.FC<{ p: Vec3; t: number; span: [number, number]; n?: number; seed?: number; dir?: number }> = ({ p, t, span, n = 160, seed = 21, dir = 1 }) => {
+export const Sawdust: React.FC<{ p: Vec3; t: number; span: [number, number]; n?: number; seed?: number; dir?: number; scale?: number; floor?: number }> = ({ p, t, span, n = 160, seed = 21, dir = 1, scale = 1, floor = 0.02 }) => {
   const parts = useMemo(() => { const r = mulberry32(seed); return Array.from({ length: n }, () => ({ t0: r(), vx: 0.6 + r() * 1.1, vy: 0.4 + r() * 0.8, vz: (r() - 0.5) * 0.9, s: 0.01 + r() * 0.02, ph: r() * 6 })); }, [n, seed]);
   const life = 1.3;
   return <>{parts.map((q, i) => { const born = span[0] + q.t0 * Math.max(0.1, span[1] - span[0] - 0.4); const a = t - born; if (a < 0 || a > life) return null;
-    const y = p[1] + q.vy * a - 2.4 * a * a; if (y < 0.02) return null;
-    return <mesh key={i} position={[p[0] + dir * q.vx * a + Math.sin(a * 6 + q.ph) * 0.03, y, p[2] + q.vz * a]}><boxGeometry args={[q.s, q.s * 0.4, q.s]} /><meshStandardMaterial color="#c99c5e" roughness={1} /></mesh>; })}</>;
+    const y = p[1] + q.vy * a - 2.4 * a * a; if (y < floor) return null;
+    return <mesh key={i} position={[p[0] + dir * q.vx * a + Math.sin(a * 6 + q.ph) * 0.03, y, p[2] + q.vz * a]}><boxGeometry args={[q.s * scale, q.s * 0.4 * scale, q.s * scale]} /><meshStandardMaterial color="#d8a868" emissive="#5a3a14" emissiveIntensity={0.35} roughness={1} /></mesh>; })}</>;
 };
 
 /** Flies buzzing around spoiled food at p. */
@@ -173,7 +173,8 @@ export const Flies: React.FC<{ p: Vec3; t: number; n?: number; r?: number }> = (
 /** Cold breath puffs (secondary motion in winter shots): a soft white cloud every `every` s from p. */
 export const Breath: React.FC<{ p: Vec3; t: number; every?: number; dir?: number }> = ({ p, t, every = 1.4, dir = 1 }) => {
   const a = ((t % every) + every) % every; const k = a / 0.9; if (k > 1) return null;
-  return <mesh position={[p[0] + dir * k * 0.25, p[1] + k * 0.08, p[2] + 0.05]}><sphereGeometry args={[0.05 + k * 0.12, 10, 8]} /><meshBasicMaterial color="#ffffff" transparent opacity={0.45 * (1 - k)} depthWrite={false} /></mesh>;
+  // starts just outside the cheek (head radius ~0.25 m) at mouth height and drifts away, so it never covers the face (CHECK 2026-12-09)
+  return <mesh position={[p[0] + dir * (0.3 + k * 0.28), p[1] - 0.14 + k * 0.06, p[2] + 0.05]}><sphereGeometry args={[0.035 + k * 0.08, 10, 8]} /><meshBasicMaterial color="#ffffff" transparent opacity={0.38 * (1 - k)} depthWrite={false} /></mesh>;
 };
 
 /** Three-masted sailing ship (ice trade to India, R7): hull, cargo hatch, square sails that billow, rigging; sails from p to `to`. */
@@ -222,7 +223,7 @@ export const Fridge: React.FC<{ p: Vec3; t: number; openAt?: number; rotY?: numb
     <group position={p} rotation-y={rotY}>
       {[[-0.3, -0.22], [0.3, -0.22], [-0.3, 0.22], [0.3, 0.22]].map(([x, z], i) => <mesh key={i} castShadow position={[x, 0.12, z]}><cylinderGeometry args={[0.03, 0.025, 0.24, 8]} /><meshStandardMaterial color="#2a2a2a" /></mesh>)}
       <mesh castShadow receiveShadow position={[0, 0.94, 0]}><boxGeometry args={[0.78, 1.4, 0.62]} /><meshPhysicalMaterial color="#f3f1ea" roughness={0.25} clearcoat={0.8} /></mesh>
-      <mesh position={[0, 0.94, 0.25]}><boxGeometry args={[0.66, 1.26, 0.2]} /><meshStandardMaterial color="#e9eef2" emissive="#fff4d6" emissiveIntensity={o * 1.4} /></mesh>
+      <mesh position={[0, 0.94, 0.25]}><boxGeometry args={[0.66, 1.26, 0.2]} /><meshStandardMaterial color="#e9eef2" emissive="#fff4d6" emissiveIntensity={o * 0.55} /></mesh>
       {[0.6, 1.0, 1.3].map((y) => <mesh key={y} position={[0, y, 0.24]}><boxGeometry args={[0.62, 0.015, 0.22]} /><meshStandardMaterial color="#b9c0c6" metalness={0.6} /></mesh>)}
       <mesh position={[-0.12, 1.05, 0.25]}><cylinderGeometry args={[0.06, 0.06, 0.18, 12]} /><meshStandardMaterial color="#f2f2f2" /></mesh>
       <group position={[-0.39, 0.94, 0.31]} rotation-y={-o * 1.9}>
@@ -234,7 +235,7 @@ export const Fridge: React.FC<{ p: Vec3; t: number; openAt?: number; rotY?: numb
         <mesh castShadow position={[0, 0.25, 0]}><cylinderGeometry args={[0.24, 0.24, 0.3, 24]} /><meshPhysicalMaterial color="#f3f1ea" roughness={0.3} clearcoat={0.6} /></mesh>
         {Array.from({ length: 10 }, (_, i) => <mesh key={i} position={[0, 0.14 + i * 0.025, 0]}><torusGeometry args={[0.245, 0.006, 4, 24]} /><meshStandardMaterial color="#c7c3b8" /></mesh>)}
       </group>
-      {o > 0.05 && <pointLight position={[0, 1.0, 0.7]} intensity={1.6 * o} distance={2.6} decay={2} color="#fff1cc" />}
+      {o > 0.05 && <pointLight position={[0, 1.0, 0.7]} intensity={1.1 * o} distance={2.6} decay={2} color="#fff1cc" />}
     </group>);
 };
 

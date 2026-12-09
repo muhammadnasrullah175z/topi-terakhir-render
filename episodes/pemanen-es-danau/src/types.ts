@@ -64,6 +64,8 @@ export interface Shot {
   continuityExceptions?: { field: string; reason: string }[];
   hatTransfer?: { fromHat: string; toHat: string; nextProfession: string };
   props?: string[];
+  /** caption centre as a fraction of frame height for this shot (default 0.7): lower it in CU so words never cover the face */
+  captionY?: number;
 }
 export interface EpisodeInfo { slug: string; title: string; kitVersion: string; durationInFrames: number; profession: string; aliases: string[]; next_profession: string; music?: { bpm: number; key: string; file?: string; planFrames?: number }; parts: { n: number; title: string; stage: number; narration?: string; timestamps?: string; measuredDuration?: number }[]; outro?: { fromFrame: number } }
 export interface Storyboard { title: string; episode: EpisodeInfo; fps: number; width: number; height: number; dissolveFrames: number; characters: CharacterDef[]; shots: Shot[]; captions?: { text: string; from: number; durationInFrames: number; emphasis?: boolean }[]; audio?: AudioPlan; }

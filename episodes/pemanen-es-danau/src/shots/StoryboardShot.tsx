@@ -35,7 +35,7 @@ export const StoryboardShot: React.FC<{ shot: Shot; board: Storyboard; lead?: nu
           if (x.type === "crack") return <Crack key={i} p={x.p} to={x.to ?? x.p} t={t} at={x.at ?? 0} />;
           if (x.type === "block_float") return <BlockFloat key={i} p={x.p} to={x.to} t={t} span={x.span} n={x.size ?? 5} />;
           if (x.type === "tong_lift") return <TongLift key={i} p={x.p} to={x.to ?? x.p} t={t} span={x.span ?? [0, 1]} top={x.top} />;
-          if (x.type === "sawdust") return <Sawdust key={i} p={x.p} t={t} span={x.span ?? [0, shot.duration]} dir={x.dir} />;
+          if (x.type === "sawdust") return <Sawdust key={i} p={x.p} t={t} span={x.span ?? [0, shot.duration]} dir={x.dir} scale={x.size} floor={x.to ? x.to[1] : undefined} />;
           if (x.type === "flies") return <Flies key={i} p={x.p} t={t} n={x.size ?? 14} />;
           if (x.type === "ship") return <SailShip key={i} p={x.p} to={x.to} t={t} span={x.span} rotY={x.dir ?? 0} />;
           if (x.type === "chips") return <Chips key={i} p={x.p} t={t} span={x.span ?? [0, shot.duration]} />;

@@ -1,9 +1,14 @@
 {
- "version": "1.0",
+ "version": "1.1",
  "changelog": [
   {
    "version": "1.0",
    "reason": "kunci awal episode pemanen-es-danau: Si Topi (kupluk wol biru), 9 karakter pendukung, 5 lokasi + seed, 6 rig cahaya kubah gradien, musik 45 s D minor 90 BPM, suara Lawrence, ambience + SFX + ducking"
+  },
+  {
+   "version": "1.1",
+   "date": "2026-12-09",
+   "reason": "CHECK: Y-axis billboard toward camera position (drei lockX/lockZ turned cut-outs edge-on when the camera looks along +z or down, M-018); ice_lake shore in world z so it no longer cuts through the ice house; ice-house roof ridge along x"
   }
  ],
  "channel": {

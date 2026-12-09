@@ -7,7 +7,7 @@
  "episode": {
   "slug": "pemanen-es-danau",
   "title": "Pemanen Es: Panen dari Danau Beku",
-  "kitVersion": "1.0",
+  "kitVersion": "1.1",
   "durationInFrames": 1350,
   "profession": "pemanen es danau (ice harvester)",
   "aliases": [
@@ -1130,17 +1130,17 @@
     {
      "id": "pemanen",
      "position": [
-      6.4,
+      6.9,
       0,
-      0.0
+      -0.7
      ],
      "facing": 0,
      "expression": "neutral",
      "walk": {
       "to": [
-       4.2,
+       4.7,
        0,
-       0.0
+       -0.7
       ],
       "start": 0.0,
       "end": 2.0
@@ -1416,8 +1416,8 @@
    "narration": "menggaris danau jadi kotak-kotak.",
    "purpose": "top-down: garis bajak membentuk papan catur di danau",
    "action": "dari atas: lima baris dan garis silang sudah terbentuk; kuda menggores baris keenam, kusir mengikuti",
-   "scale": "top-down",
-   "cameraPlan": "turun pelan dari atas",
+   "scale": "high angle",
+   "cameraPlan": "high angle ~48 derajat ke bawah, turun pelan (bukan top-down lurus: potongan 2D tegak terlihat dari tepinya)",
    "environment": {
     "kit": "ice_lake",
     "seed": 53,
@@ -1454,26 +1454,26 @@
     "fov": 44,
     "path": [
      [
-      6.0,
-      21.0,
-      -4.6
+      3.4,
+      12.0,
+      1.4
      ],
      [
-      6.0,
-      18.5,
-      -5.6
+      4.0,
+      10.6,
+      0.4
      ]
     ],
     "target": [
      [
-      5.5,
+      3.4,
       0.0,
-      -9.6
+      -10.2
      ],
      [
-      5.5,
+      4.0,
       0.0,
-      -9.8
+      -10.3
      ]
     ],
     "easing": "easeInOutCubic"
@@ -1728,26 +1728,26 @@
     "fov": 38,
     "path": [
      [
-      6.5,
-      0.62,
-      -1.85
+      6.6,
+      1.05,
+      -1.1
      ],
      [
-      6.15,
-      0.55,
-      -2.2
+      6.3,
+      0.95,
+      -1.4
      ]
     ],
     "target": [
      [
-      5.2,
-      0.35,
-      -3.3
+      5.1,
+      0.45,
+      -3.6
      ],
      [
-      5.0,
-      0.3,
-      -3.2
+      4.9,
+      0.4,
+      -3.6
      ]
     ],
     "easing": "easeInOutCubic"
@@ -1756,12 +1756,12 @@
     {
      "type": "block_float",
      "p": [
-      5.4,
+      5.0,
       -0.02,
       -3.0
      ],
      "to": [
-      3.9,
+      3.5,
       -0.02,
       -3.0
      ],
@@ -2344,15 +2344,21 @@
     {
      "type": "sawdust",
      "p": [
-      1.8,
-      2.7,
-      -1.7
+      0.4,
+      2.75,
+      -1.9
      ],
      "span": [
       0.0,
       1.8
      ],
-     "dir": -1
+     "dir": -1,
+     "size": 2.6,
+     "to": [
+      0,
+      1.95,
+      0
+     ]
     }
    ],
    "sfx": [
@@ -3215,7 +3221,8 @@
     ],
     "weather": "senja di danau kosong, horizon jingga-mawar, bayangan biru panjang"
    },
-   "ambience": "lake_dusk"
+   "ambience": "lake_dusk",
+   "captionY": 0.88
   },
   {
    "id": "S22",
@@ -3264,28 +3271,28 @@
     }
    ],
    "camera": {
-    "fov": 34,
+    "fov": 40,
     "path": [
      [
       2.5,
-      1.5,
+      1.36,
       -3.6
      ],
      [
       2.48,
-      1.51,
+      1.37,
       -3.7
      ]
     ],
     "target": [
      [
       2.2,
-      1.42,
+      1.3,
       -5.0
      ],
      [
       2.2,
-      1.43,
+      1.31,
       -5.0
      ]
     ],
@@ -3320,7 +3327,8 @@
     ],
     "weather": "senja di danau kosong, horizon jingga-mawar, bayangan biru panjang"
    },
-   "ambience": "lake_dusk"
+   "ambience": "lake_dusk",
+   "captionY": 0.87
   }
  ],
  "captions": [

@@ -1,6 +1,6 @@
 import React, { useMemo } from "react";
 import * as THREE from "three";
-import { Billboard } from "@react-three/drei";
+import { useFrame } from "@react-three/fiber";
 import { hash, mulberry32 } from "../random";
 import { ease } from "../easing";
 import type { Accessory, CharacterDef, Expression, HatKind, ShotCharacter, Vec3 } from "../../types";
@@ -14,6 +14,22 @@ import type { Accessory, CharacterDef, Expression, HatKind, ShotCharacter, Vec3 
  * pemanen-es-danau: sawing stroke (state "saw"), pike pole push (state "push"), ice tongs (+ block), shovel throw, hand fan, apron.
  */
 const TEX_W = 512, TEX_H = 1024;
+
+/**
+ * Upright (Y-axis) billboard that turns to the camera POSITION. Replaces the drei Billboard with lockX/lockZ: that one keeps the
+ * Y angle of the camera's XYZ Euler, which is only right while the camera looks roughly along -z; with the camera looking
+ * along +z (S15, S16) or straight down (S08) the cut-outs turned edge-on and vanished (M-018).
+ */
+export const YBillboard: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  const ref = React.useRef<THREE.Group>(null);
+  const wp = useMemo(() => new THREE.Vector3(), []);
+  useFrame(({ camera }) => {
+    const g = ref.current; if (!g) return;
+    g.parent?.getWorldPosition(wp);
+    g.rotation.set(0, Math.atan2(camera.position.x - wp.x, camera.position.z - wp.z), 0);
+  });
+  return <group ref={ref}>{children}</group>;
+};
 type Eye = "dot" | "wide" | "closed" | "half";
 type Face = { browL: number; browR: number; eyeL: Eye; eyeR: Eye; mouth: "line" | "smile" | "grin" | "o" | "frown" | "smirk" | "open" };
 const FACES: Record<Expression, Face> = {
@@ -264,12 +280,12 @@ const Character2DSingle: React.FC<Props> = ({ def, shot, t, groundY }) => {
           <circleGeometry args={[w * 0.42, 32]} />
           <meshBasicMaterial color="#000" transparent opacity={0.5} depthWrite={false} />
         </mesh>)}
-      <Billboard lockX lockZ>
+      <YBillboard>
         <mesh position={[0, hp / 2, 0]} castShadow customDepthMaterial={depthMat}>
           <planeGeometry args={[w, hp]} />
           <meshStandardMaterial map={tex} emissiveMap={tex} emissive="#ffffff" emissiveIntensity={0.5} roughness={1} metalness={0} alphaTest={0.5} side={THREE.DoubleSide} />
         </mesh>
-      </Billboard>
+      </YBillboard>
       {/* the pole flame / torch is a real light: it lights the coat, the wall and the lamp glass */}
       {hasFire && <pointLight position={[w * 0.3, h * 0.95, 0.15]} intensity={(1.6 + 0.3 * flick) * (acc.has("torch") ? 1.4 : poleFlame)} distance={4.5} decay={2} color="#ffb04a" />}
     </group>

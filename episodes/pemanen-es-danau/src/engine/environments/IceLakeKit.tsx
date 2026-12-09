@@ -29,8 +29,9 @@ export const IceLakeKit: React.FC<KitProps> = ({ seed, t, props }) => {
     g.setAttribute("color", new THREE.Float32BufferAttribute(cols, 3)); return g;
   }), [seed]);
   const shore = useMemo(() => {
-    const g = new THREE.PlaneGeometry(240, 170, 120, 85); g.rotateX(-Math.PI / 2); const p = g.attributes.position as THREE.BufferAttribute; const cols: number[] = []; const c = new THREE.Color();
-    for (let i = 0; i < p.count; i++) { const x = p.getX(i), z = p.getZ(i) - 11; const inLake = Math.abs(x) < 41 && z > -31 && z < 9;
+    const g = new THREE.PlaneGeometry(240, 170, 120, 85); g.rotateX(-Math.PI / 2); g.translate(0, 0, -11); const p = g.attributes.position as THREE.BufferAttribute; const cols: number[] = []; const c = new THREE.Color();
+    // world z (kit 1.1): the shore starts where the ice ends (z = -31 / 9), not 11 m too early through the ice house
+    for (let i = 0; i < p.count; i++) { const x = p.getX(i), z = p.getZ(i); const inLake = Math.abs(x) < 41 && z > -31 && z < 9;
       const d = inLake ? 0 : Math.min(Math.abs(Math.abs(x) - 41), z > 9 ? z - 9 : z < -31 ? -31 - z : 99, 99);
       const h = inLake ? -0.3 : Math.min(14, d * 0.22) + fbm2(x * 0.05, z * 0.05) * 3 - 0.2; p.setY(i, h);
       const n = fbm2(x * 0.2, z * 0.2); c.setHSL(0.6, 0.2, 0.86 + n * 0.1); cols.push(c.r, c.g, c.b); }
@@ -65,7 +66,7 @@ export const IceLakeKit: React.FC<KitProps> = ({ seed, t, props }) => {
       {/* the big wooden ice house on the shore */}
       <group position={[-16, 0, -22]}>
         <mesh castShadow receiveShadow position={[0, 5, 0]}><boxGeometry args={[18, 10, 9]} /><meshStandardMaterial map={wall} roughness={0.95} /></mesh>
-        <mesh castShadow position={[0, 11.4, 0]} rotation-z={Math.PI / 4}><boxGeometry args={[6.6, 6.6, 9.4]} /><meshStandardMaterial color="#e9eef3" roughness={0.9} /></mesh>
+        <mesh castShadow position={[0, 10.2, 0]} rotation-x={Math.PI / 4}><boxGeometry args={[18.6, 6.4, 6.4]} /><meshStandardMaterial color="#e9eef3" roughness={0.9} /></mesh>
         {Array.from({ length: 4 }, (_, i) => <mesh key={i} position={[-6 + i * 4, 3 + (i % 2) * 3, 4.52]}><planeGeometry args={[1.6, 2.2]} /><meshStandardMaterial color={empty ? "#1a120c" : "#2a1a10"} /></mesh>)}
         <mesh position={[0.2, 8.6, 4.55]}><planeGeometry args={[6, 1.1]} /><meshStandardMaterial map={sign} roughness={0.8} /></mesh>
         <mesh position={[0.2, 6.6, 4.53]}><planeGeometry args={[2.0, 2.4]} /><meshStandardMaterial color="#120a06" /></mesh>
