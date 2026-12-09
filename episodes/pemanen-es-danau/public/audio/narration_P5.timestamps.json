@@ -1,0 +1,60 @@
+{
+ "source": "google/gemini-3.5-transcribe word timestamps on narration_P5.mp3; text = locked script words",
+ "words": [
+  {
+   "text": "Topi",
+   "start": 0.2,
+   "end": 0.4
+  },
+  {
+   "text": "berikutnya:",
+   "start": 0.4,
+   "end": 1.1
+  },
+  {
+   "text": "anak",
+   "start": 1.1,
+   "end": 1.5
+  },
+  {
+   "text": "yang",
+   "start": 1.5,
+   "end": 1.6
+  },
+  {
+   "text": "memasang",
+   "start": 1.6,
+   "end": 2.2
+  },
+  {
+   "text": "pin",
+   "start": 2.2,
+   "end": 2.5
+  },
+  {
+   "text": "bowling.",
+   "start": 2.5,
+   "end": 2.9
+  },
+  {
+   "text": "Satu",
+   "start": 3.4,
+   "end": 3.6
+  },
+  {
+   "text": "topi",
+   "start": 3.6,
+   "end": 3.9
+  },
+  {
+   "text": "lagi",
+   "start": 3.9,
+   "end": 4.2
+  },
+  {
+   "text": "pensiun.",
+   "start": 4.2,
+   "end": 4.8
+  }
+ ]
+}

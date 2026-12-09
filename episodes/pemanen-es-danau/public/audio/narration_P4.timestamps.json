@@ -1,0 +1,90 @@
+{
+ "source": "google/gemini-3.5-transcribe word timestamps on narration_P4.mp3; text = locked script words",
+ "words": [
+  {
+   "text": "Sampai",
+   "start": 0.1,
+   "end": 0.4
+  },
+  {
+   "text": "suatu",
+   "start": 0.4,
+   "end": 0.6
+  },
+  {
+   "text": "hari…",
+   "start": 0.6,
+   "end": 1.1
+  },
+  {
+   "text": "kulkas",
+   "start": 1.4,
+   "end": 1.8
+  },
+  {
+   "text": "listrik",
+   "start": 1.8,
+   "end": 2.3
+  },
+  {
+   "text": "masuk",
+   "start": 2.3,
+   "end": 2.6
+  },
+  {
+   "text": "ke",
+   "start": 2.6,
+   "end": 2.7
+  },
+  {
+   "text": "dapur.",
+   "start": 2.7,
+   "end": 3.1
+  },
+  {
+   "text": "Es",
+   "start": 3.6,
+   "end": 3.7
+  },
+  {
+   "text": "tidak",
+   "start": 3.7,
+   "end": 4
+  },
+  {
+   "text": "perlu",
+   "start": 4,
+   "end": 4.2
+  },
+  {
+   "text": "lagi",
+   "start": 4.2,
+   "end": 4.4
+  },
+  {
+   "text": "dipanen.",
+   "start": 4.4,
+   "end": 4.9
+  },
+  {
+   "text": "Danau",
+   "start": 5.5,
+   "end": 5.9
+  },
+  {
+   "text": "dibiarkan",
+   "start": 5.9,
+   "end": 6.4
+  },
+  {
+   "text": "membeku",
+   "start": 6.4,
+   "end": 6.7
+  },
+  {
+   "text": "sendiri.",
+   "start": 6.7,
+   "end": 7
+  }
+ ]
+}

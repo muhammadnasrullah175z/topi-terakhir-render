@@ -1,0 +1,314 @@
+{
+ "version": "1.0",
+ "changelog": [
+  {
+   "version": "1.0",
+   "reason": "kunci awal episode pemanen-es-danau: Si Topi (kupluk wol biru), 9 karakter pendukung, 5 lokasi + seed, 6 rig cahaya kubah gradien, musik 45 s D minor 90 BPM, suara Lawrence, ambience + SFX + ducking"
+  }
+ ],
+ "channel": {
+  "name": "Topi Terakhir",
+  "watermark": true,
+  "outro": true,
+  "outroFromFrame": 1272
+ },
+ "characters": [
+  {
+   "id": "topi",
+   "name": "Si Topi (pemanen es danau)",
+   "outfitColor": "#5b4a3a",
+   "height": 1.7,
+   "proportions": "kepala bulat putih ~40% tinggi badan, wajah minimal (2 mata titik, alis garis, mulut garis), lengan dan kaki garis hitam tipis",
+   "hat": "knit_cap",
+   "hatColor": "#2f5a8a",
+   "accessories": [
+    "scarf"
+   ],
+   "notes": "kupluk wol biru berpompon (topi dari akhir episode knocker-up), syal merah; gergaji es, galah berkait, capit es"
+  },
+  {
+   "id": "pemanen",
+   "name": "Rombongan pemanen es",
+   "hat": "knit_cap",
+   "hatColor": "#6a4a3a",
+   "outfitColor": "#3a4a5a",
+   "height": 1.68,
+   "crowd": 4,
+   "crowdSpread": [
+    2.6,
+    1.0
+   ],
+   "crowdHats": [
+    "knit_cap",
+    "flat_cap",
+    "bowler",
+    "knit_cap"
+   ],
+   "accessories": [
+    "pike_pole"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "pekerja musiman: galah berkait (R4)"
+  },
+  {
+   "id": "pemanen_satu",
+   "name": "Rekan pemanen",
+   "hat": "flat_cap",
+   "hatColor": "#4a4036",
+   "outfitColor": "#4a3a2e",
+   "height": 1.66,
+   "accessories": [
+    "pike_pole"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "galah berkait / gergaji"
+  },
+  {
+   "id": "kusir",
+   "name": "Kusir kuda bajak",
+   "hat": "flat_cap",
+   "hatColor": "#5d5446",
+   "outfitColor": "#5a4a3a",
+   "height": 1.66,
+   "accessories": [
+    "scarf"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "mengikuti kuda dan bajak es (R3)"
+  },
+  {
+   "id": "pedagang",
+   "name": "Pedagang daging",
+   "hat": "bowler",
+   "hatColor": "#2a2420",
+   "outfitColor": "#6a3a2e",
+   "height": 1.7,
+   "accessories": [
+    "fan",
+    "apron"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "mengipas daging yang dikerubungi lalat (R1)"
+  },
+  {
+   "id": "pembeli",
+   "name": "Pembeli di pasar",
+   "hat": "top_hat",
+   "hatColor": "#1c1c1c",
+   "outfitColor": "#4a3b2c",
+   "height": 1.66,
+   "crowd": 5,
+   "crowdSpread": [
+    4.0,
+    1.6
+   ],
+   "crowdHats": [
+    "top_hat",
+    "bonnet",
+    "bowler",
+    "bonnet",
+    "cap"
+   ],
+   "accessories": [],
+   "proportions": "gaya kanal yang sama",
+   "notes": "keramaian pasar musim panas"
+  },
+  {
+   "id": "ibu_pasar",
+   "name": "Ibu pembeli susu",
+   "hat": "bonnet",
+   "hatColor": "#8a6a4a",
+   "outfitColor": "#5a3a4a",
+   "height": 1.6,
+   "accessories": [
+    "shawl"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "mencium susu yang menggumpal"
+  },
+  {
+   "id": "pekerja_es",
+   "name": "Pekerja rumah es",
+   "hat": "flat_cap",
+   "hatColor": "#3e3a34",
+   "outfitColor": "#6a5a3c",
+   "height": 1.66,
+   "accessories": [
+    "shovel"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "menyekop serbuk gergaji (R6)"
+  },
+  {
+   "id": "buruh_dermaga",
+   "name": "Buruh dermaga",
+   "hat": "cap",
+   "hatColor": "#2a3a4a",
+   "outfitColor": "#3b4a3a",
+   "height": 1.66,
+   "crowd": 3,
+   "crowdSpread": [
+    2.4,
+    1.2
+   ],
+   "crowdHats": [
+    "cap",
+    "flat_cap",
+    "knit_cap"
+   ],
+   "accessories": [
+    "ice_tongs",
+    "tongs_block"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "memuat balok berbalut serbuk ke kapal (R7)"
+  },
+  {
+   "id": "ibu_rumah",
+   "name": "Ibu rumah 1930-an",
+   "hat": "none",
+   "hatColor": "#000000",
+   "outfitColor": "#6a8a9a",
+   "height": 1.62,
+   "accessories": [
+    "apron"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "membuka kulkas listrik baru (R8)"
+  }
+ ],
+ "locations": [
+  {
+   "kit": "ice_lake",
+   "seed": 53,
+   "notes": "danau beku (kit knocker-up diperluas): petak bajak 1.1 m, kanal terbuka berlubang di es, landasan + elevator miring, rumah es ICE CO., kandang kuda, cemara bersalju; mode empty = senja tanpa panen"
+  },
+  {
+   "kit": "town_market",
+   "seed": 61,
+   "notes": "pasar kota abad ke-19 musim panas: batu bulat, rumah bata, 4 lapak berkanopi garis (DAGING, SUSU, SAYUR, IKAN), daging gantung, ember susu, lalat"
+  },
+  {
+   "kit": "ice_house",
+   "seed": 67,
+   "notes": "interior rumah es: dinding papan ganda, tumpukan 4 lapis balok, serbuk gergaji, berkas cahaya dari celah, lentera, tangga"
+  },
+  {
+   "kit": "harbor",
+   "seed": 71,
+   "notes": "dermaga kayu Boston saat matahari terbit: gudang bata TUDOR ICE CO., tiang tambat, peti, tong, balok berbalut serbuk, laut beriak, mercusuar, camar; kapal layar = extra"
+  },
+  {
+   "kit": "kitchen",
+   "seed": 73,
+   "notes": "dapur 1930-an: lantai kotak hitam-putih, ubin dinding, jendela salju, kompor besi, meja bertaplak, icebox kayu, kulkas listrik monitor-top"
+  }
+ ],
+ "palette": [
+  "#2f5a8a",
+  "#bfe0f2",
+  "#f0c49a",
+  "#7a5034",
+  "#b8433f",
+  "#c99c5e",
+  "#f3f1ea",
+  "#b03a2e"
+ ],
+ "lighting": {
+  "winter_morning": {
+   "time_of_day": "08:30",
+   "sun_direction": [
+    0.68,
+    0.2,
+    -0.68
+   ],
+   "weather": "danau beku, matahari rendah keemasan dari timur laut, bayangan biru di salju, salju tipis turun"
+  },
+  "summer_noon": {
+   "time_of_day": "12:30",
+   "sun_direction": [
+    0.53,
+    0.77,
+    0.41
+   ],
+   "weather": "siang musim panas yang terik, kabut panas keemasan, debu di udara"
+  },
+  "icehouse_dim": {
+   "time_of_day": "10:00",
+   "sun_direction": [
+    0.81,
+    0.58,
+    0.06
+   ],
+   "weather": "di dalam rumah es: gelap hangat, berkas matahari lewat celah papan, lentera"
+  },
+  "harbor_morning": {
+   "time_of_day": "06:30",
+   "sun_direction": [
+    0.39,
+    0.22,
+    0.89
+   ],
+   "weather": "matahari terbit di atas laut, horizon peach, camar"
+  },
+  "kitchen_day": {
+   "time_of_day": "11:00",
+   "sun_direction": [
+    -0.11,
+    0.44,
+    -0.89
+   ],
+   "weather": "dapur 1930-an, cahaya musim dingin dari jendela, lampu gantung hangat"
+  },
+  "winter_dusk": {
+   "time_of_day": "16:40",
+   "sun_direction": [
+    0.7,
+    0.12,
+    -0.7
+   ],
+   "weather": "senja di danau kosong, horizon jingga-mawar, bayangan biru panjang"
+  }
+ },
+ "camera": {
+  "defaultFov": 42,
+  "style": "ECU rendah di permukaan es untuk aksi gergaji/retakan, tracking samping untuk kuda dan galah, top-down untuk petak, interior hangat berkas cahaya, shot baru tiap 1.5-3 s"
+ },
+ "music": {
+  "bpm": 90,
+  "key": "D minor",
+  "file": "public/audio/music.mp3",
+  "planFrames": 1350,
+  "measuredSeconds": 45.0,
+  "integratedLufs": -13.8,
+  "model": "elevenlabs/music_v2",
+  "job": "audio_167ceb8a249tg92m2q1tjs0khv",
+  "note": "composition plan 5 chunk = 5 tahap (3.0/9.0/18.6/8.4/6.0 s); dipotong 45.0 s, fade-out 1.6 s; musicBase 0.3 karena trek -13.8 LUFS"
+ },
+ "voice": {
+  "provider": "elevenlabs",
+  "voice_id": "ktkP7Nsj67dw2zcplQYt",
+  "voice_name": "Lawrence",
+  "model_id": "eleven_multilingual_v2",
+  "language": "id",
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0.0,
+  "speed": 1.0,
+  "output_format": "mp3_44100_128",
+  "seed": 7,
+  "jobs": [
+   "aud_f3b7d715745a483893e495a823549e34",
+   "aud_28941a7012134944bea4f99cf20c5df0",
+   "aud_e0bc367ed52b4f6f8363f980ce3c8a1a",
+   "aud_0a3b1f00f6af4dc894db478d37ffd96f",
+   "aud_d4c57f2ed86148589f8aee1c544ffc29"
+  ],
+  "timestamps": "google/gemini-3.5-transcribe, granularity word; teks = kata naskah terkunci"
+ },
+ "sound": {
+  "ambience": "tools/make_audio.py: satu bed kontinu per lokasi (ice_wind, market_summer, ice_house, harbor, kitchen, lake_dusk), crossfade 0.3 s",
+  "sfx": "sintesis prosedural deterministik (numpy, seed tetap) di tools/make_audio.py",
+  "ducking": "musik 0.3 di jeda, x0.4 saat narasi, attack 6 / release 12 frame"
+ }
+}

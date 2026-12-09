@@ -1,0 +1,4638 @@
+{
+ "title": "Pemanen Es: Panen dari Danau Beku",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "dissolveFrames": 8,
+ "episode": {
+  "slug": "pemanen-es-danau",
+  "title": "Pemanen Es: Panen dari Danau Beku",
+  "kitVersion": "1.0",
+  "durationInFrames": 1350,
+  "profession": "pemanen es danau (ice harvester)",
+  "aliases": [
+   "ice harvester",
+   "ice cutter",
+   "pemotong es danau",
+   "pemanen es",
+   "penambang es alam",
+   "ice harvesting"
+  ],
+  "next_profession": "pemasang pin bowling (pinboy)",
+  "music": {
+   "bpm": 90,
+   "key": "D minor",
+   "file": "public/audio/music.mp3",
+   "planFrames": 1350
+  },
+  "parts": [
+   {
+    "n": 1,
+    "title": "HOOK: satu potongan salah",
+    "stage": 1,
+    "narration": "public/audio/narration_P1.mp3",
+    "timestamps": "public/audio/narration_P1.timestamps.json",
+    "measuredDuration": 2.115875
+   },
+   {
+    "n": 2,
+    "title": "Kenapa ini ada: belum ada kulkas",
+    "stage": 2,
+    "narration": "public/audio/narration_P2.mp3",
+    "timestamps": "public/audio/narration_P2.timestamps.json",
+    "measuredDuration": 8.59425
+   },
+   {
+    "n": 3,
+    "title": "Prosesnya: bajak, gergaji, kanal, capit, rumah es, kapal",
+    "stage": 3,
+    "narration": "public/audio/narration_P3.mp3",
+    "timestamps": "public/audio/narration_P3.timestamps.json",
+    "measuredDuration": 18.102813
+   },
+   {
+    "n": 4,
+    "title": "Twist: kulkas listrik",
+    "stage": 4,
+    "narration": "public/audio/narration_P4.mp3",
+    "timestamps": "public/audio/narration_P4.timestamps.json",
+    "measuredDuration": 8.019563
+   },
+   {
+    "n": 5,
+    "title": "Topi berpindah",
+    "stage": 5,
+    "narration": "public/audio/narration_P5.mp3",
+    "timestamps": "public/audio/narration_P5.timestamps.json",
+    "measuredDuration": 5.0155
+   }
+  ],
+  "outro": {
+   "fromFrame": 1272
+  },
+  "cameraSolids": {
+   "ice_lake": [
+    [
+     -25.1,
+     -1,
+     -26.6,
+     -6.9,
+     15,
+     -17.4
+    ],
+    [
+     12.9,
+     -1,
+     -20.1,
+     19.1,
+     5,
+     -15.9
+    ],
+    [
+     -16.9,
+     -1,
+     -4.4,
+     -14.1,
+     0.5,
+     -1.6
+    ]
+   ],
+   "town_market": [
+    [
+     -21.0,
+     -1,
+     -15.0,
+     21.0,
+     13,
+     -8.9
+    ],
+    [
+     -21.0,
+     -1,
+     11.9,
+     21.0,
+     13,
+     18.0
+    ]
+   ],
+   "ice_house": [
+    [
+     -20,
+     -1,
+     -20,
+     -5.8,
+     20,
+     20
+    ],
+    [
+     5.8,
+     -1,
+     -20,
+     20,
+     20,
+     20
+    ],
+    [
+     -20,
+     -1,
+     -20,
+     20,
+     20,
+     -4.8
+    ],
+    [
+     -20,
+     -1,
+     4.8,
+     20,
+     20,
+     20
+    ],
+    [
+     -20,
+     5.4,
+     -20,
+     20,
+     20,
+     20
+    ],
+    [
+     -4.6,
+     -1,
+     -4.5,
+     2.6,
+     1.9,
+     -1.3
+    ]
+   ],
+   "harbor": [
+    [
+     -21.1,
+     -1,
+     -20.0,
+     25.1,
+     10,
+     -11.7
+    ]
+   ],
+   "kitchen": [
+    [
+     2.95,
+     -1,
+     -9,
+     9,
+     9,
+     9
+    ],
+    [
+     -9,
+     -1,
+     -9,
+     9,
+     9,
+     -2.95
+    ],
+    [
+     -9,
+     2.75,
+     -9,
+     9,
+     9,
+     9
+    ],
+    [
+     -9,
+     -1,
+     2.95,
+     9,
+     9,
+     9
+    ],
+    [
+     -0.8,
+     -1,
+     -3.0,
+     0.5,
+     0.95,
+     -2.4
+    ],
+    [
+     0.85,
+     -1,
+     -2.9,
+     1.75,
+     1.95,
+     -2.2
+    ]
+   ]
+  }
+ },
+ "characters": [
+  {
+   "id": "topi",
+   "name": "Si Topi (pemanen es danau)",
+   "outfitColor": "#5b4a3a",
+   "height": 1.7,
+   "proportions": "kepala bulat putih ~40% tinggi badan, wajah minimal (2 mata titik, alis garis, mulut garis), lengan dan kaki garis hitam tipis",
+   "hat": "knit_cap",
+   "hatColor": "#2f5a8a",
+   "accessories": [
+    "scarf"
+   ],
+   "notes": "kupluk wol biru berpompon (topi dari akhir episode knocker-up), syal merah; gergaji es, galah berkait, capit es"
+  },
+  {
+   "id": "pemanen",
+   "name": "Rombongan pemanen es",
+   "hat": "knit_cap",
+   "hatColor": "#6a4a3a",
+   "outfitColor": "#3a4a5a",
+   "height": 1.68,
+   "crowd": 4,
+   "crowdSpread": [
+    2.6,
+    1.0
+   ],
+   "crowdHats": [
+    "knit_cap",
+    "flat_cap",
+    "bowler",
+    "knit_cap"
+   ],
+   "accessories": [
+    "pike_pole"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "pekerja musiman: galah berkait (R4)"
+  },
+  {
+   "id": "pemanen_satu",
+   "name": "Rekan pemanen",
+   "hat": "flat_cap",
+   "hatColor": "#4a4036",
+   "outfitColor": "#4a3a2e",
+   "height": 1.66,
+   "accessories": [
+    "pike_pole"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "galah berkait / gergaji"
+  },
+  {
+   "id": "kusir",
+   "name": "Kusir kuda bajak",
+   "hat": "flat_cap",
+   "hatColor": "#5d5446",
+   "outfitColor": "#5a4a3a",
+   "height": 1.66,
+   "accessories": [
+    "scarf"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "mengikuti kuda dan bajak es (R3)"
+  },
+  {
+   "id": "pedagang",
+   "name": "Pedagang daging",
+   "hat": "bowler",
+   "hatColor": "#2a2420",
+   "outfitColor": "#6a3a2e",
+   "height": 1.7,
+   "accessories": [
+    "fan",
+    "apron"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "mengipas daging yang dikerubungi lalat (R1)"
+  },
+  {
+   "id": "pembeli",
+   "name": "Pembeli di pasar",
+   "hat": "top_hat",
+   "hatColor": "#1c1c1c",
+   "outfitColor": "#4a3b2c",
+   "height": 1.66,
+   "crowd": 5,
+   "crowdSpread": [
+    4.0,
+    1.6
+   ],
+   "crowdHats": [
+    "top_hat",
+    "bonnet",
+    "bowler",
+    "bonnet",
+    "cap"
+   ],
+   "accessories": [],
+   "proportions": "gaya kanal yang sama",
+   "notes": "keramaian pasar musim panas"
+  },
+  {
+   "id": "ibu_pasar",
+   "name": "Ibu pembeli susu",
+   "hat": "bonnet",
+   "hatColor": "#8a6a4a",
+   "outfitColor": "#5a3a4a",
+   "height": 1.6,
+   "accessories": [
+    "shawl"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "mencium susu yang menggumpal"
+  },
+  {
+   "id": "pekerja_es",
+   "name": "Pekerja rumah es",
+   "hat": "flat_cap",
+   "hatColor": "#3e3a34",
+   "outfitColor": "#6a5a3c",
+   "height": 1.66,
+   "accessories": [
+    "shovel"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "menyekop serbuk gergaji (R6)"
+  },
+  {
+   "id": "buruh_dermaga",
+   "name": "Buruh dermaga",
+   "hat": "cap",
+   "hatColor": "#2a3a4a",
+   "outfitColor": "#3b4a3a",
+   "height": 1.66,
+   "crowd": 3,
+   "crowdSpread": [
+    2.4,
+    1.2
+   ],
+   "crowdHats": [
+    "cap",
+    "flat_cap",
+    "knit_cap"
+   ],
+   "accessories": [
+    "ice_tongs",
+    "tongs_block"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "memuat balok berbalut serbuk ke kapal (R7)"
+  },
+  {
+   "id": "ibu_rumah",
+   "name": "Ibu rumah 1930-an",
+   "hat": "none",
+   "hatColor": "#000000",
+   "outfitColor": "#6a8a9a",
+   "height": 1.62,
+   "accessories": [
+    "apron"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "membuka kulkas listrik baru (R8)"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "part": 1,
+   "stage": 1,
+   "start": 0.0,
+   "duration": 1.5,
+   "narration": "Satu potongan salah,",
+   "purpose": "HOOK: gergaji menembus es, retakan menjalar ke sepatu bot Si Topi",
+   "action": "gigi gergaji naik-turun di alur (0-1.5 s), serpih es menyembur; retakan bercabang menjalar dari alur ke sepatu bot (0.55-1.35 s)",
+   "scale": "ECU",
+   "cameraPlan": "push-in rendah di permukaan es",
+   "environment": {
+    "kit": "ice_lake",
+    "seed": 53,
+    "props": {
+     "mode": "harvest"
+    }
+   },
+   "lighting": "winter_morning",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      3.0,
+      0,
+      -3.95
+     ],
+     "facing": 0,
+     "expression": "deadpan",
+     "accessories": [
+      "ice_saw",
+      "scarf"
+     ],
+     "state": "saw",
+     "expressionChanges": [
+      {
+       "t": 1.0,
+       "expression": "shocked"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 38,
+    "path": [
+     [
+      4.3,
+      0.42,
+      -1.75
+     ],
+     [
+      3.85,
+      0.36,
+      -2.3
+     ]
+    ],
+    "target": [
+     [
+      3.05,
+      0.3,
+      -4.1
+     ],
+     [
+      3.0,
+      0.25,
+      -4.1
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "chips",
+     "p": [
+      3.25,
+      0.03,
+      -4.25
+     ],
+     "span": [
+      0.0,
+      1.5
+     ]
+    },
+    {
+     "type": "crack",
+     "p": [
+      3.35,
+      0,
+      -4.45
+     ],
+     "to": [
+      2.95,
+      0,
+      -3.75
+     ],
+     "at": 0.55
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "ice_saw",
+     "volume": 0.6
+    },
+    {
+     "t": 0.55,
+     "name": "ice_crack",
+     "volume": 0.9
+    }
+   ],
+   "transition_out": "hard_cut",
+   "props": [
+    "gergaji es"
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:30",
+    "sun_direction": [
+     0.68,
+     0.2,
+     -0.68
+    ],
+    "weather": "danau beku, matahari rendah keemasan dari timur laut, bayangan biru di salju, salju tipis turun"
+   },
+   "ambience": "ice_wind"
+  },
+  {
+   "id": "S02",
+   "part": 1,
+   "stage": 1,
+   "start": 1.5,
+   "duration": 1.5,
+   "narration": "kamu tercebur.",
+   "purpose": "HOOK: lempeng es patah, Si Topi tercebur ke kanal, air beku memercik, rekan menyodorkan galah",
+   "action": "lempeng es patah (0.25 s), Si Topi jatuh sampai pinggang ke air kanal (0.25-0.55 s), percikan (0.5 s); rekan menyodorkan galah berkait",
+   "scale": "medium",
+   "cameraPlan": "handheld mundur sedikit",
+   "environment": {
+    "kit": "ice_lake",
+    "seed": 53,
+    "props": {
+     "mode": "harvest"
+    }
+   },
+   "lighting": "winter_morning",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      3.0,
+      0,
+      -3.95
+     ],
+     "facing": 0,
+     "expression": "shocked",
+     "accessories": [
+      "scarf"
+     ],
+     "pose": "reach",
+     "walk": {
+      "to": [
+       3.0,
+       -0.72,
+       -3.1
+      ],
+      "start": 0.25,
+      "end": 0.55
+     },
+     "offGround": "tercebur ke kanal: kaki di bawah permukaan es (y turun ke -0.72)",
+     "expressionChanges": [
+      {
+       "t": 0.55,
+       "expression": "scared"
+      }
+     ]
+    },
+    {
+     "id": "pemanen_satu",
+     "position": [
+      4.75,
+      0,
+      -4.35
+     ],
+     "facing": 0,
+     "expression": "shocked",
+     "accessories": [
+      "pike_pole"
+     ],
+     "state": "push",
+     "expressionChanges": [
+      {
+       "t": 0.9,
+       "expression": "scared"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      5.4,
+      1.25,
+      -0.4
+     ],
+     [
+      5.75,
+      1.35,
+      -0.1
+     ]
+    ],
+    "target": [
+     [
+      3.4,
+      0.55,
+      -3.5
+     ],
+     [
+      3.5,
+      0.5,
+      -3.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "splash",
+     "p": [
+      3.0,
+      -0.12,
+      -3.1
+     ],
+     "at": 0.5,
+     "size": 1.1
+    },
+    {
+     "type": "crack",
+     "p": [
+      3.35,
+      0,
+      -4.45
+     ],
+     "to": [
+      2.95,
+      0,
+      -3.75
+     ],
+     "at": -1.0
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "ice_crack",
+     "volume": 0.8
+    },
+    {
+     "t": 0.5,
+     "name": "splash",
+     "volume": 1.0
+    },
+    {
+     "t": 0.9,
+     "name": "water_slosh",
+     "volume": 0.6
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "cut"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:30",
+    "sun_direction": [
+     0.68,
+     0.2,
+     -0.68
+    ],
+    "weather": "danau beku, matahari rendah keemasan dari timur laut, bayangan biru di salju, salju tipis turun"
+   },
+   "ambience": "ice_wind"
+  },
+  {
+   "id": "S03",
+   "part": 2,
+   "stage": 2,
+   "start": 3.0,
+   "duration": 1.5,
+   "narration": "Dulu belum ada kulkas.",
+   "purpose": "kota abad ke-19 di musim panas: pasar daging di bawah matahari terik",
+   "action": "crane turun ke pasar; pembeli berjalan di antara lapak berkanopi garis; debu berkilau",
+   "scale": "high wide",
+   "cameraPlan": "crane turun + dolly maju",
+   "environment": {
+    "kit": "town_market",
+    "seed": 61,
+    "props": {}
+   },
+   "lighting": "summer_noon",
+   "characters": [
+    {
+     "id": "pembeli",
+     "position": [
+      -5.5,
+      0,
+      -0.8
+     ],
+     "facing": 0,
+     "expression": "tired",
+     "walk": {
+      "to": [
+       -3.5,
+       0,
+       -0.8
+      ],
+      "start": 0.0,
+      "end": 1.5
+     },
+     "state": "walk"
+    },
+    {
+     "id": "pedagang",
+     "position": [
+      3.0,
+      0,
+      -4.15
+     ],
+     "facing": 0,
+     "expression": "tired",
+     "accessories": [
+      "fan",
+      "apron"
+     ],
+     "state": "fan"
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "path": [
+     [
+      -3.5,
+      5.2,
+      8.0
+     ],
+     [
+      -2.2,
+      3.4,
+      6.2
+     ]
+    ],
+    "target": [
+     [
+      1.0,
+      1.6,
+      -4.0
+     ],
+     [
+      1.0,
+      1.5,
+      -4.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "fly_buzz",
+     "volume": 0.25
+    },
+    {
+     "t": 0.3,
+     "name": "fan_flap",
+     "volume": 0.35
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "pindah ke kota musim panas"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "12:30",
+    "sun_direction": [
+     0.53,
+     0.77,
+     0.41
+    ],
+    "weather": "siang musim panas yang terik, kabut panas keemasan, debu di udara"
+   },
+   "ambience": "market_summer"
+  },
+  {
+   "id": "S04",
+   "part": 2,
+   "stage": 2,
+   "start": 4.5,
+   "duration": 3.0,
+   "narration": "Tanpa es, daging dan susu cepat busuk.",
+   "purpose": "ECU daging dikerubungi lalat, lalu susu menggumpal; pedagang mengipas, pembeli mencium bau",
+   "action": "lalat berputar di daging gantung (0-1.6 s), pedagang mengipas lesu; kamera pan ke ember susu menggumpal, ibu pembeli mundur jijik (2.2 s)",
+   "scale": "CU pan",
+   "cameraPlan": "pan + dolly dari daging ke susu",
+   "environment": {
+    "kit": "town_market",
+    "seed": 61,
+    "props": {
+     "spoiled": true
+    }
+   },
+   "lighting": "summer_noon",
+   "characters": [
+    {
+     "id": "pedagang",
+     "position": [
+      3.0,
+      0,
+      -4.15
+     ],
+     "facing": 0,
+     "expression": "tired",
+     "accessories": [
+      "fan",
+      "apron"
+     ],
+     "state": "fan",
+     "expressionChanges": [
+      {
+       "t": 1.2,
+       "expression": "sad"
+      }
+     ]
+    },
+    {
+     "id": "ibu_pasar",
+     "position": [
+      -0.9,
+      0,
+      -1.7
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "expressionChanges": [
+      {
+       "t": 2.2,
+       "expression": "angry"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      2.9,
+      1.95,
+      -0.7
+     ],
+     [
+      -0.2,
+      1.25,
+      -0.4
+     ]
+    ],
+    "target": [
+     [
+      2.1,
+      1.85,
+      -3.25
+     ],
+     [
+      -1.6,
+      0.6,
+      -2.75
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "flies",
+     "p": [
+      2.0,
+      1.8,
+      -3.25
+     ],
+     "size": 16
+    },
+    {
+     "type": "flies",
+     "p": [
+      2.1,
+      1.05,
+      -3.45
+     ],
+     "size": 8
+    },
+    {
+     "type": "flies",
+     "p": [
+      -1.6,
+      0.45,
+      -2.75
+     ],
+     "size": 7
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "fly_buzz",
+     "volume": 0.55
+    },
+    {
+     "t": 1.4,
+     "name": "fly_buzz",
+     "volume": 0.45
+    },
+    {
+     "t": 0.5,
+     "name": "fan_flap",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "12:30",
+    "sun_direction": [
+     0.53,
+     0.77,
+     0.41
+    ],
+    "weather": "siang musim panas yang terik, kabut panas keemasan, debu di udara"
+   },
+   "ambience": "market_summer"
+  },
+  {
+   "id": "S05",
+   "part": 2,
+   "stage": 2,
+   "start": 7.5,
+   "duration": 2.5,
+   "narration": "Jadi es dipanen, seperti padi,",
+   "purpose": "danau beku luas, rumah es di tepi, langit pagi musim dingin",
+   "action": "crane tinggi melewati danau: garis kotak, kanal, landasan, elevator miring ke rumah es; Si Topi berjalan masuk frame membawa gergaji",
+   "scale": "high wide",
+   "cameraPlan": "crane turun pelan + pan",
+   "environment": {
+    "kit": "ice_lake",
+    "seed": 53,
+    "props": {
+     "mode": "harvest"
+    }
+   },
+   "lighting": "winter_morning",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      6.6,
+      0,
+      1.6
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "walk": {
+      "to": [
+       4.6,
+       0,
+       0.6
+      ],
+      "start": 0.0,
+      "end": 2.5
+     },
+     "accessories": [
+      "ice_saw",
+      "scarf"
+     ],
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "path": [
+     [
+      13.5,
+      7.5,
+      9.0
+     ],
+     [
+      10.5,
+      4.6,
+      6.8
+     ]
+    ],
+    "target": [
+     [
+      -6.0,
+      2.0,
+      -14.0
+     ],
+     [
+      -4.0,
+      1.4,
+      -10.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "horse_plow",
+     "p": [
+      2.0,
+      0,
+      -7.4
+     ],
+     "to": [
+      5.5,
+      0,
+      -7.4
+     ],
+     "span": [
+      20,
+      21
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "snow_step",
+     "volume": 0.4
+    },
+    {
+     "t": 0.65,
+     "name": "snow_step",
+     "volume": 0.4
+    },
+    {
+     "t": 1.2000000000000002,
+     "name": "snow_step",
+     "volume": 0.4
+    },
+    {
+     "t": 1.7500000000000002,
+     "name": "snow_step",
+     "volume": 0.4
+    },
+    {
+     "t": 0.3,
+     "name": "wind_gust",
+     "volume": 0.45
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "pindah ke danau beku, pagi musim dingin"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:30",
+    "sun_direction": [
+     0.68,
+     0.2,
+     -0.68
+    ],
+    "weather": "danau beku, matahari rendah keemasan dari timur laut, bayangan biru di salju, salju tipis turun"
+   },
+   "ambience": "ice_wind"
+  },
+  {
+   "id": "S06",
+   "part": 2,
+   "stage": 2,
+   "start": 10.0,
+   "duration": 2.0,
+   "narration": "tiap musim dingin.",
+   "purpose": "rombongan pemanen membawa gergaji dan galah berjalan ke atas es",
+   "action": "rombongan empat pemanen dengan galah berkait berjalan ke kiri di atas es, Si Topi memimpin dengan gergaji; napas beruap",
+   "scale": "medium tracking",
+   "cameraPlan": "tracking samping",
+   "environment": {
+    "kit": "ice_lake",
+    "seed": 53,
+    "props": {
+     "mode": "harvest"
+    }
+   },
+   "lighting": "winter_morning",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      4.6,
+      0,
+      0.6
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "walk": {
+      "to": [
+       2.4,
+       0,
+       0.6
+      ],
+      "start": 0.0,
+      "end": 2.0
+     },
+     "accessories": [
+      "ice_saw",
+      "scarf"
+     ],
+     "state": "walk"
+    },
+    {
+     "id": "pemanen",
+     "position": [
+      6.4,
+      0,
+      0.0
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       4.2,
+       0,
+       0.0
+      ],
+      "start": 0.0,
+      "end": 2.0
+     },
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      6.4,
+      1.45,
+      5.4
+     ],
+     [
+      4.2,
+      1.5,
+      5.2
+     ]
+    ],
+    "target": [
+     [
+      4.6,
+      1.3,
+      0.3
+     ],
+     [
+      2.6,
+      1.3,
+      0.3
+     ]
+    ],
+    "easing": "linear"
+   },
+   "extras": [
+    {
+     "type": "breath",
+     "p": [
+      4.7,
+      1.32,
+      0.7
+     ],
+     "size": 1.3,
+     "dir": -1
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.05,
+     "name": "snow_step",
+     "volume": 0.45
+    },
+    {
+     "t": 0.45,
+     "name": "snow_step",
+     "volume": 0.45
+    },
+    {
+     "t": 0.8500000000000001,
+     "name": "snow_step",
+     "volume": 0.45
+    },
+    {
+     "t": 1.2500000000000002,
+     "name": "snow_step",
+     "volume": 0.45
+    },
+    {
+     "t": 1.6500000000000001,
+     "name": "snow_step",
+     "volume": 0.45
+    },
+    {
+     "t": 0.6,
+     "name": "ice_creak",
+     "volume": 0.35
+    }
+   ],
+   "transition_out": "dissolve",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "rombongan bergabung, langkah berikutnya"
+    }
+   ],
+   "partEnd": {
+    "calm": true,
+    "type": "camera_rest"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:30",
+    "sun_direction": [
+     0.68,
+     0.2,
+     -0.68
+    ],
+    "weather": "danau beku, matahari rendah keemasan dari timur laut, bayangan biru di salju, salju tipis turun"
+   },
+   "ambience": "ice_wind"
+  },
+  {
+   "id": "S07",
+   "part": 3,
+   "stage": 3,
+   "start": 12.0,
+   "duration": 2.0,
+   "narration": "Kuda menarik bajak es,",
+   "purpose": "kuda menarik bajak es bergigi, serpih es beterbangan",
+   "action": "kuda berjalan ke kanan menarik bajak bergigi; gigi bajak menggores alur baru di baris ketiga, serpih es menyembur; kusir mengikuti",
+   "scale": "medium tracking",
+   "cameraPlan": "tracking samping",
+   "environment": {
+    "kit": "ice_lake",
+    "seed": 53,
+    "props": {
+     "mode": "harvest",
+     "gridRows": 2
+    }
+   },
+   "lighting": "winter_morning",
+   "characters": [
+    {
+     "id": "kusir",
+     "position": [
+      -3.0,
+      0,
+      -7.0
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       0.5,
+       0,
+       -7.0
+      ],
+      "start": 0.0,
+      "end": 2.0
+     },
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      -1.8,
+      1.6,
+      3.0
+     ],
+     [
+      1.7,
+      1.6,
+      3.0
+     ]
+    ],
+    "target": [
+     [
+      -1.2,
+      0.9,
+      -7.4
+     ],
+     [
+      2.3,
+      0.9,
+      -7.4
+     ]
+    ],
+    "easing": "linear"
+   },
+   "extras": [
+    {
+     "type": "horse_plow",
+     "p": [
+      0.0,
+      0,
+      -7.4
+     ],
+     "to": [
+      3.5,
+      0,
+      -7.4
+     ],
+     "span": [
+      0.0,
+      2.0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.05,
+     "name": "hoof_snow",
+     "volume": 0.5
+    },
+    {
+     "t": 0.33999999999999997,
+     "name": "hoof_snow",
+     "volume": 0.5
+    },
+    {
+     "t": 0.63,
+     "name": "hoof_snow",
+     "volume": 0.5
+    },
+    {
+     "t": 0.9199999999999999,
+     "name": "hoof_snow",
+     "volume": 0.5
+    },
+    {
+     "t": 1.21,
+     "name": "hoof_snow",
+     "volume": 0.5
+    },
+    {
+     "t": 1.5,
+     "name": "hoof_snow",
+     "volume": 0.5
+    },
+    {
+     "t": 1.7899999999999998,
+     "name": "hoof_snow",
+     "volume": 0.5
+    },
+    {
+     "t": 0.0,
+     "name": "plow_scrape",
+     "volume": 0.55
+    },
+    {
+     "t": 0.4,
+     "name": "harness_jingle",
+     "volume": 0.4
+    },
+    {
+     "t": 1.5,
+     "name": "horse_snort",
+     "volume": 0.45
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "rombongan sudah bekerja di petak bajak"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:30",
+    "sun_direction": [
+     0.68,
+     0.2,
+     -0.68
+    ],
+    "weather": "danau beku, matahari rendah keemasan dari timur laut, bayangan biru di salju, salju tipis turun"
+   },
+   "ambience": "ice_wind"
+  },
+  {
+   "id": "S08",
+   "part": 3,
+   "stage": 3,
+   "start": 14.0,
+   "duration": 1.5,
+   "narration": "menggaris danau jadi kotak-kotak.",
+   "purpose": "top-down: garis bajak membentuk papan catur di danau",
+   "action": "dari atas: lima baris dan garis silang sudah terbentuk; kuda menggores baris keenam, kusir mengikuti",
+   "scale": "top-down",
+   "cameraPlan": "turun pelan dari atas",
+   "environment": {
+    "kit": "ice_lake",
+    "seed": 53,
+    "props": {
+     "mode": "harvest",
+     "gridRows": 5,
+     "cross": true
+    }
+   },
+   "lighting": "winter_morning",
+   "characters": [
+    {
+     "id": "kusir",
+     "position": [
+      0.6,
+      0,
+      -10.3
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       2.6,
+       0,
+       -10.3
+      ],
+      "start": 0.0,
+      "end": 1.5
+     },
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "path": [
+     [
+      6.0,
+      21.0,
+      -4.6
+     ],
+     [
+      6.0,
+      18.5,
+      -5.6
+     ]
+    ],
+    "target": [
+     [
+      5.5,
+      0.0,
+      -9.6
+     ],
+     [
+      5.5,
+      0.0,
+      -9.8
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "horse_plow",
+     "p": [
+      4.0,
+      0,
+      -10.7
+     ],
+     "to": [
+      6.0,
+      0,
+      -10.7
+     ],
+     "span": [
+      0.0,
+      1.5
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "hoof_snow",
+     "volume": 0.4
+    },
+    {
+     "t": 0.4,
+     "name": "hoof_snow",
+     "volume": 0.4
+    },
+    {
+     "t": 0.7,
+     "name": "hoof_snow",
+     "volume": 0.4
+    },
+    {
+     "t": 0.9999999999999999,
+     "name": "hoof_snow",
+     "volume": 0.4
+    },
+    {
+     "t": 1.3,
+     "name": "hoof_snow",
+     "volume": 0.4
+    },
+    {
+     "t": 0.0,
+     "name": "plow_scrape",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "waktu lompat: beberapa baris kemudian"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:30",
+    "sun_direction": [
+     0.68,
+     0.2,
+     -0.68
+    ],
+    "weather": "danau beku, matahari rendah keemasan dari timur laut, bayangan biru di salju, salju tipis turun"
+   },
+   "ambience": "ice_wind"
+  },
+  {
+   "id": "S09",
+   "part": 3,
+   "stage": 3,
+   "start": 15.5,
+   "duration": 1.5,
+   "narration": "Lalu dia menggergaji,",
+   "purpose": "Si Topi menggergaji alur, gerak naik turun",
+   "action": "Si Topi menggergaji sepanjang alur bajak, gergaji naik-turun, serpih es; pemanen lain menggergaji di belakang",
+   "scale": "medium",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "ice_lake",
+    "seed": 53,
+    "props": {
+     "mode": "harvest",
+     "cross": true
+    }
+   },
+   "lighting": "winter_morning",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      5.5,
+      0,
+      -6.0
+     ],
+     "facing": 0,
+     "expression": "deadpan",
+     "accessories": [
+      "ice_saw",
+      "scarf"
+     ],
+     "state": "saw",
+     "expressionChanges": [
+      {
+       "t": 0.8,
+       "expression": "smug"
+      }
+     ]
+    },
+    {
+     "id": "pemanen_satu",
+     "position": [
+      8.2,
+      0,
+      -8.6
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "ice_saw"
+     ],
+     "state": "saw"
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      7.0,
+      1.45,
+      -2.9
+     ],
+     [
+      6.6,
+      1.35,
+      -3.5
+     ]
+    ],
+    "target": [
+     [
+      5.6,
+      1.0,
+      -6.0
+     ],
+     [
+      5.6,
+      1.0,
+      -6.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "chips",
+     "p": [
+      5.78,
+      0.03,
+      -5.85
+     ],
+     "span": [
+      0.0,
+      1.5
+     ]
+    },
+    {
+     "type": "breath",
+     "p": [
+      5.6,
+      1.33,
+      -5.9
+     ],
+     "size": 1.4,
+     "dir": 1
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "ice_saw",
+     "volume": 0.65
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "Si Topi mulai menggergaji di petak"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:30",
+    "sun_direction": [
+     0.68,
+     0.2,
+     -0.68
+    ],
+    "weather": "danau beku, matahari rendah keemasan dari timur laut, bayangan biru di salju, salju tipis turun"
+   },
+   "ambience": "ice_wind"
+  },
+  {
+   "id": "S10",
+   "part": 3,
+   "stage": 3,
+   "start": 17.0,
+   "duration": 1.6,
+   "narration": "balok demi balok.",
+   "purpose": "CU gigi gergaji di alur, balok terlepas dan mengapung",
+   "action": "gigi gergaji di tepi kanal; balok terakhir lepas (0.6 s) dan meluncur mengapung bersama deretan balok",
+   "scale": "ECU",
+   "cameraPlan": "drift rendah di tepi kanal",
+   "environment": {
+    "kit": "ice_lake",
+    "seed": 53,
+    "props": {
+     "mode": "harvest",
+     "channelBlocks": false
+    }
+   },
+   "lighting": "winter_morning",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      5.2,
+      0,
+      -4.3
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "accessories": [
+      "ice_saw",
+      "scarf"
+     ],
+     "state": "saw"
+    }
+   ],
+   "camera": {
+    "fov": 38,
+    "path": [
+     [
+      6.5,
+      0.62,
+      -1.85
+     ],
+     [
+      6.15,
+      0.55,
+      -2.2
+     ]
+    ],
+    "target": [
+     [
+      5.2,
+      0.35,
+      -3.3
+     ],
+     [
+      5.0,
+      0.3,
+      -3.2
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "block_float",
+     "p": [
+      5.4,
+      -0.02,
+      -3.0
+     ],
+     "to": [
+      3.9,
+      -0.02,
+      -3.0
+     ],
+     "span": [
+      0.6,
+      1.6
+     ],
+     "size": 3
+    },
+    {
+     "type": "chips",
+     "p": [
+      5.45,
+      0.03,
+      -4.0
+     ],
+     "span": [
+      0.0,
+      0.6
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "ice_saw",
+     "volume": 0.55
+    },
+    {
+     "t": 0.6,
+     "name": "ice_crack",
+     "volume": 0.5
+    },
+    {
+     "t": 0.8,
+     "name": "water_slosh",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "pindah ke tepi kanal, petak berikutnya"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:30",
+    "sun_direction": [
+     0.68,
+     0.2,
+     -0.68
+    ],
+    "weather": "danau beku, matahari rendah keemasan dari timur laut, bayangan biru di salju, salju tipis turun"
+   },
+   "ambience": "ice_wind"
+  },
+  {
+   "id": "S11",
+   "part": 3,
+   "stage": 3,
+   "start": 18.6,
+   "duration": 1.9,
+   "narration": "Balok didorong lewat kanal air,",
+   "purpose": "galah berkait mendorong deretan balok di kanal",
+   "action": "Si Topi dan rekan berjalan di kedua tepi kanal sambil mendorong deretan balok dengan galah berkait; air beriak",
+   "scale": "wide tracking",
+   "cameraPlan": "tracking ke kiri",
+   "environment": {
+    "kit": "ice_lake",
+    "seed": 53,
+    "props": {
+     "mode": "harvest",
+     "channelBlocks": false
+    }
+   },
+   "lighting": "winter_morning",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      1.2,
+      0,
+      -4.3
+     ],
+     "facing": 0,
+     "expression": "deadpan",
+     "walk": {
+      "to": [
+       -0.8,
+       0,
+       -4.3
+      ],
+      "start": 0.0,
+      "end": 1.9
+     },
+     "accessories": [
+      "pike_pole",
+      "scarf"
+     ],
+     "state": "push"
+    },
+    {
+     "id": "pemanen_satu",
+     "position": [
+      2.2,
+      0,
+      -1.7
+     ],
+     "facing": 1,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       0.2,
+       0,
+       -1.7
+      ],
+      "start": 0.0,
+      "end": 1.9
+     },
+     "accessories": [
+      "pike_pole"
+     ],
+     "state": "push"
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      4.0,
+      1.7,
+      1.2
+     ],
+     [
+      2.0,
+      1.65,
+      1.0
+     ]
+    ],
+    "target": [
+     [
+      1.0,
+      0.6,
+      -3.2
+     ],
+     [
+      -1.0,
+      0.6,
+      -3.2
+     ]
+    ],
+    "easing": "linear"
+   },
+   "extras": [
+    {
+     "type": "block_float",
+     "p": [
+      1.6,
+      -0.02,
+      -3.0
+     ],
+     "to": [
+      -0.6,
+      -0.02,
+      -3.0
+     ],
+     "span": [
+      0.0,
+      1.9
+     ],
+     "size": 6
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "water_slosh",
+     "volume": 0.6
+    },
+    {
+     "t": 0.9,
+     "name": "water_slosh",
+     "volume": 0.5
+    },
+    {
+     "t": 0.3,
+     "name": "snow_step",
+     "volume": 0.35
+    },
+    {
+     "t": 1.1,
+     "name": "snow_step",
+     "volume": 0.35
+    },
+    {
+     "t": 1.5,
+     "name": "ice_creak",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "pindah ke kanal: Si Topi kini membawa galah berkait"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:30",
+    "sun_direction": [
+     0.68,
+     0.2,
+     -0.68
+    ],
+    "weather": "danau beku, matahari rendah keemasan dari timur laut, bayangan biru di salju, salju tipis turun"
+   },
+   "ambience": "ice_wind"
+  },
+  {
+   "id": "S12",
+   "part": 3,
+   "stage": 3,
+   "start": 20.5,
+   "duration": 1.9,
+   "narration": "lalu diangkat dengan capit.",
+   "purpose": "capit es mengangkat balok ke landasan kayu",
+   "action": "Si Topi menarik tali capit; balok terangkat dari kanal (0.2-1.4 s), menetes, diletakkan di landasan (thud 1.4 s)",
+   "scale": "medium",
+   "cameraPlan": "tilt up mengikuti balok",
+   "environment": {
+    "kit": "ice_lake",
+    "seed": 53,
+    "props": {
+     "mode": "harvest",
+     "channelBlocks": true
+    }
+   },
+   "lighting": "winter_morning",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      -13.7,
+      0,
+      -4.15
+     ],
+     "facing": 0,
+     "expression": "deadpan",
+     "accessories": [
+      "scarf"
+     ],
+     "pose": "reach",
+     "expressionChanges": [
+      {
+       "t": 1.5,
+       "expression": "smug"
+      }
+     ],
+     "state": "lift"
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      -12.6,
+      1.15,
+      0.3
+     ],
+     [
+      -13.0,
+      1.35,
+      0.0
+     ]
+    ],
+    "target": [
+     [
+      -14.0,
+      0.6,
+      -3.5
+     ],
+     [
+      -14.3,
+      0.9,
+      -3.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "tong_lift",
+     "p": [
+      -13.3,
+      -0.02,
+      -3.0
+     ],
+     "to": [
+      -14.7,
+      0.65,
+      -3.0
+     ],
+     "span": [
+      0.2,
+      1.4
+     ],
+     "top": [
+      -13.62,
+      1.62,
+      -4.05
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.15,
+     "name": "tongs_clank",
+     "volume": 0.6
+    },
+    {
+     "t": 0.4,
+     "name": "water_slosh",
+     "volume": 0.45
+    },
+    {
+     "t": 1.4,
+     "name": "block_thud",
+     "volume": 0.85
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "ujung kanal di landasan"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:30",
+    "sun_direction": [
+     0.68,
+     0.2,
+     -0.68
+    ],
+    "weather": "danau beku, matahari rendah keemasan dari timur laut, bayangan biru di salju, salju tipis turun"
+   },
+   "ambience": "ice_wind"
+  },
+  {
+   "id": "S13",
+   "part": 3,
+   "stage": 3,
+   "start": 22.4,
+   "duration": 2.9,
+   "narration": "Di rumah es, balok ditimbun serbuk gergaji,",
+   "purpose": "interior rumah es: tumpukan balok, serbuk gergaji ditebar",
+   "action": "Si Topi masuk membawa balok dengan capit; pekerja menyekop serbuk gergaji ke celah tumpukan, serbuk melayang di berkas cahaya",
+   "scale": "wide interior",
+   "cameraPlan": "dolly masuk pelan",
+   "environment": {
+    "kit": "ice_house",
+    "seed": 67,
+    "props": {
+     "dustFrom": 999
+    }
+   },
+   "lighting": "icehouse_dim",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.5,
+      0,
+      0.8
+     ],
+     "facing": 0,
+     "expression": "deadpan",
+     "walk": {
+      "to": [
+       -0.3,
+       0,
+       0.5
+      ],
+      "start": 0.0,
+      "end": 2.2
+     },
+     "accessories": [
+      "ice_tongs",
+      "tongs_block",
+      "scarf"
+     ],
+     "state": "walk"
+    },
+    {
+     "id": "pekerja_es",
+     "position": [
+      1.6,
+      0,
+      -1.1
+     ],
+     "facing": 1,
+     "expression": "neutral",
+     "accessories": [
+      "shovel"
+     ],
+     "state": "shovel"
+    }
+   ],
+   "camera": {
+    "fov": 52,
+    "path": [
+     [
+      2.6,
+      1.9,
+      4.2
+     ],
+     [
+      2.0,
+      1.75,
+      3.7
+     ]
+    ],
+    "target": [
+     [
+      0.3,
+      1.0,
+      -1.2
+     ],
+     [
+      -0.3,
+      1.0,
+      -1.2
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "sawdust",
+     "p": [
+      1.0,
+      1.35,
+      -1.5
+     ],
+     "span": [
+      0.3,
+      2.8
+     ],
+     "dir": -1
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.4,
+     "name": "shovel_throw",
+     "volume": 0.55
+    },
+    {
+     "t": 1.45,
+     "name": "shovel_throw",
+     "volume": 0.55
+    },
+    {
+     "t": 2.5,
+     "name": "shovel_throw",
+     "volume": 0.5
+    },
+    {
+     "t": 0.2,
+     "name": "wood_step",
+     "volume": 0.4
+    },
+    {
+     "t": 0.9,
+     "name": "wood_step",
+     "volume": 0.4
+    },
+    {
+     "t": 1.6,
+     "name": "wood_step",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "pindah ke dalam rumah es"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "10:00",
+    "sun_direction": [
+     0.81,
+     0.58,
+     0.06
+    ],
+    "weather": "di dalam rumah es: gelap hangat, berkas matahari lewat celah papan, lentera"
+   },
+   "ambience": "ice_house"
+  },
+  {
+   "id": "S14",
+   "part": 3,
+   "stage": 3,
+   "start": 25.3,
+   "duration": 2.1,
+   "narration": "supaya awet sampai musim panas.",
+   "purpose": "serbuk gergaji jatuh menutup balok; berkas cahaya debu",
+   "action": "hujan serbuk gergaji jatuh ke lapisan atas balok (0-1.8 s) dan menutupnya sampai cokelat; debu berkilau di berkas cahaya",
+   "scale": "CU",
+   "cameraPlan": "crane turun pelan",
+   "environment": {
+    "kit": "ice_house",
+    "seed": 67,
+    "props": {
+     "dustFrom": 25.45
+    }
+   },
+   "lighting": "icehouse_dim",
+   "characters": [
+    {
+     "id": "pekerja_es",
+     "position": [
+      1.6,
+      0,
+      -1.1
+     ],
+     "facing": 1,
+     "expression": "neutral",
+     "accessories": [
+      "shovel"
+     ],
+     "state": "shovel"
+    }
+   ],
+   "subjectOffscreen": "CU lapisan balok tertutup serbuk; pekerja yang menyekop di luar frame, aksinya terbaca lewat serbuk yang jatuh",
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      1.2,
+      2.75,
+      0.5
+     ],
+     [
+      0.8,
+      2.45,
+      0.1
+     ]
+    ],
+    "target": [
+     [
+      -0.6,
+      1.7,
+      -2.3
+     ],
+     [
+      -0.7,
+      1.7,
+      -2.4
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "sawdust",
+     "p": [
+      1.8,
+      2.7,
+      -1.7
+     ],
+     "span": [
+      0.0,
+      1.8
+     ],
+     "dir": -1
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "sawdust_pour",
+     "volume": 0.55
+    },
+    {
+     "t": 0.9,
+     "name": "shovel_throw",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "dissolve",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "CU tumpukan, Si Topi sudah keluar"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "10:00",
+    "sun_direction": [
+     0.81,
+     0.58,
+     0.06
+    ],
+    "weather": "di dalam rumah es: gelap hangat, berkas matahari lewat celah papan, lentera"
+   },
+   "ambience": "ice_house"
+  },
+  {
+   "id": "S15",
+   "part": 3,
+   "stage": 3,
+   "start": 27.4,
+   "duration": 1.5,
+   "narration": "Es danau ini dikapalkan",
+   "purpose": "balok es berbalut serbuk dimuat ke kapal layar di dermaga",
+   "action": "buruh dermaga memikul balok bercapit ke papan titian kapal; kapal layar berayun pelan, camar terbang",
+   "scale": "wide",
+   "cameraPlan": "dolly samping",
+   "environment": {
+    "kit": "harbor",
+    "seed": 71,
+    "props": {}
+   },
+   "lighting": "harbor_morning",
+   "characters": [
+    {
+     "id": "buruh_dermaga",
+     "position": [
+      -4.6,
+      0,
+      -2.6
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       -2.4,
+       0,
+       -0.9
+      ],
+      "start": 0.0,
+      "end": 1.5
+     },
+     "accessories": [
+      "ice_tongs",
+      "tongs_block"
+     ],
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "path": [
+     [
+      3.0,
+      2.2,
+      -5.4
+     ],
+     [
+      2.0,
+      2.0,
+      -4.8
+     ]
+    ],
+    "target": [
+     [
+      -3.0,
+      1.5,
+      0.5
+     ],
+     [
+      -2.5,
+      1.5,
+      0.8
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "ship",
+     "p": [
+      0.0,
+      -1.3,
+      4.6
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "ship_creak",
+     "volume": 0.5
+    },
+    {
+     "t": 0.4,
+     "name": "gull",
+     "volume": 0.35
+    },
+    {
+     "t": 0.3,
+     "name": "wood_step",
+     "volume": 0.4
+    },
+    {
+     "t": 0.8,
+     "name": "wood_step",
+     "volume": 0.4
+    },
+    {
+     "t": 1.2,
+     "name": "block_thud",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "pindah ke dermaga Boston"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "06:30",
+    "sun_direction": [
+     0.39,
+     0.22,
+     0.89
+    ],
+    "weather": "matahari terbit di atas laut, horizon peach, camar"
+   },
+   "ambience": "harbor"
+  },
+  {
+   "id": "S16",
+   "part": 3,
+   "stage": 3,
+   "start": 28.9,
+   "duration": 1.7,
+   "narration": "sampai ke India.",
+   "purpose": "kapal layar berangkat ke laut lepas, matahari terbit",
+   "action": "dari belakang Si Topi di ujung dermaga, kapal layar menjauh ke laut, layar mengembang, lonceng kapal berdentang",
+   "scale": "OTS wide",
+   "cameraPlan": "crane naik pelan",
+   "environment": {
+    "kit": "harbor",
+    "seed": 71,
+    "props": {}
+   },
+   "lighting": "harbor_morning",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      -0.7,
+      0,
+      0.3
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "accessories": [
+      "scarf"
+     ],
+     "expressionChanges": [
+      {
+       "t": 1.0,
+       "expression": "laughing"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      -1.9,
+      2.2,
+      -1.6
+     ],
+     [
+      -1.9,
+      2.6,
+      -1.4
+     ]
+    ],
+    "target": [
+     [
+      2.0,
+      2.6,
+      40.0
+     ],
+     [
+      3.0,
+      3.0,
+      40.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "ship",
+     "p": [
+      2.0,
+      -1.3,
+      26.0
+     ],
+     "to": [
+      9.0,
+      -1.3,
+      46.0
+     ],
+     "span": [
+      0.0,
+      1.7
+     ],
+     "dir": -1.2
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "ship_bell",
+     "volume": 0.6
+    },
+    {
+     "t": 0.5,
+     "name": "sail_flap",
+     "volume": 0.45
+    },
+    {
+     "t": 0.9,
+     "name": "gull",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "Si Topi mengantar kapal di ujung dermaga"
+    }
+   ],
+   "partEnd": {
+    "calm": true,
+    "type": "camera_rest"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "06:30",
+    "sun_direction": [
+     0.39,
+     0.22,
+     0.89
+    ],
+    "weather": "matahari terbit di atas laut, horizon peach, camar"
+   },
+   "ambience": "harbor"
+  },
+  {
+   "id": "S17",
+   "part": 4,
+   "stage": 4,
+   "start": 30.6,
+   "duration": 1.5,
+   "narration": "Sampai suatu hari…",
+   "purpose": "dapur 1930-an: Si Topi masuk membawa balok dengan capit, berhenti",
+   "action": "Si Topi melangkah masuk dari pintu belakang membawa balok es bercapit, lalu berhenti mendadak (1.1 s)",
+   "scale": "medium interior",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "kitchen",
+    "seed": 73,
+    "props": {
+     "fridgeOpenAt": 99
+    }
+   },
+   "lighting": "kitchen_day",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      -3.6,
+      0,
+      0.55
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "walk": {
+      "to": [
+       -2.2,
+       0,
+       0.35
+      ],
+      "start": 0.0,
+      "end": 1.1
+     },
+     "accessories": [
+      "ice_tongs",
+      "tongs_block",
+      "scarf"
+     ],
+     "state": "walk",
+     "expressionChanges": [
+      {
+       "t": 1.15,
+       "expression": "shocked"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "path": [
+     [
+      1.9,
+      1.5,
+      2.5
+     ],
+     [
+      1.5,
+      1.45,
+      2.1
+     ]
+    ],
+    "target": [
+     [
+      -2.2,
+      1.05,
+      0.2
+     ],
+     [
+      -2.0,
+      1.05,
+      0.2
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "wood_step",
+     "volume": 0.5
+    },
+    {
+     "t": 0.5,
+     "name": "wood_step",
+     "volume": 0.5
+    },
+    {
+     "t": 0.9,
+     "name": "wood_step",
+     "volume": 0.5
+    },
+    {
+     "t": 0.0,
+     "name": "fridge_hum",
+     "volume": 0.35
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "lompatan waktu ke 1930-an"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "11:00",
+    "sun_direction": [
+     -0.11,
+     0.44,
+     -0.89
+    ],
+    "weather": "dapur 1930-an, cahaya musim dingin dari jendela, lampu gantung hangat"
+   },
+   "ambience": "kitchen"
+  },
+  {
+   "id": "S18",
+   "part": 4,
+   "stage": 4,
+   "start": 32.1,
+   "duration": 1.9,
+   "narration": "kulkas listrik masuk ke dapur.",
+   "purpose": "kulkas listrik putih berdengung, pintunya terbuka, lampunya menyala",
+   "action": "kompresor bulat di atas kulkas berdengung; ibu rumah membuka pintu (0.5 s), lampu dalam menyala, rak penuh; ibu tersenyum bangga",
+   "scale": "medium",
+   "cameraPlan": "dolly masuk ke kulkas",
+   "environment": {
+    "kit": "kitchen",
+    "seed": 73,
+    "props": {
+     "fridgeOpenAt": 32.6
+    }
+   },
+   "lighting": "kitchen_day",
+   "characters": [
+    {
+     "id": "ibu_rumah",
+     "position": [
+      1.85,
+      0,
+      -1.6
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "accessories": [
+      "apron"
+     ],
+     "expressionChanges": [
+      {
+       "t": 1.0,
+       "expression": "laughing"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      0.9,
+      1.45,
+      1.0
+     ],
+     [
+      1.15,
+      1.35,
+      0.35
+     ]
+    ],
+    "target": [
+     [
+      1.6,
+      1.15,
+      -2.3
+     ],
+     [
+      1.6,
+      1.1,
+      -2.3
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "fridge_hum",
+     "volume": 0.6
+    },
+    {
+     "t": 0.5,
+     "name": "fridge_door",
+     "volume": 0.7
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "11:00",
+    "sun_direction": [
+     -0.11,
+     0.44,
+     -0.89
+    ],
+    "weather": "dapur 1930-an, cahaya musim dingin dari jendela, lampu gantung hangat"
+   },
+   "ambience": "kitchen"
+  },
+  {
+   "id": "S19",
+   "part": 4,
+   "stage": 4,
+   "start": 34.0,
+   "duration": 2.0,
+   "narration": "Es tidak perlu lagi dipanen.",
+   "purpose": "balok di capit Si Topi menetes; wajahnya sedih",
+   "action": "CU Si Topi memegang capit; balok menetes tetes demi tetes ke lantai, dia menunduk sedih",
+   "scale": "CU",
+   "cameraPlan": "push-in sangat pelan",
+   "environment": {
+    "kit": "kitchen",
+    "seed": 73,
+    "props": {
+     "fridgeOpenAt": 32.6
+    }
+   },
+   "lighting": "kitchen_day",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      -2.2,
+      0,
+      0.35
+     ],
+     "facing": 0,
+     "expression": "shocked",
+     "accessories": [
+      "ice_tongs",
+      "tongs_block",
+      "scarf"
+     ],
+     "dripping": true,
+     "expressionChanges": [
+      {
+       "t": 0.6,
+       "expression": "sad"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      -1.05,
+      1.45,
+      1.75
+     ],
+     [
+      -1.2,
+      1.42,
+      1.5
+     ]
+    ],
+    "target": [
+     [
+      -2.2,
+      1.05,
+      0.35
+     ],
+     [
+      -2.2,
+      1.0,
+      0.35
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.3,
+     "name": "drip",
+     "volume": 0.5
+    },
+    {
+     "t": 0.9,
+     "name": "drip",
+     "volume": 0.45
+    },
+    {
+     "t": 1.5,
+     "name": "drip",
+     "volume": 0.45
+    },
+    {
+     "t": 0.0,
+     "name": "fridge_hum",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "dissolve",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "Si Topi masih berdiri di pintu dapur (S17)"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "11:00",
+    "sun_direction": [
+     -0.11,
+     0.44,
+     -0.89
+    ],
+    "weather": "dapur 1930-an, cahaya musim dingin dari jendela, lampu gantung hangat"
+   },
+   "ambience": "kitchen"
+  },
+  {
+   "id": "S20",
+   "part": 4,
+   "stage": 4,
+   "start": 36.0,
+   "duration": 3.0,
+   "narration": "Danau dibiarkan membeku sendiri.",
+   "purpose": "danau sepi, gergaji tertancap di salju, rumah es kosong",
+   "action": "senja: danau tanpa garis bajak baru, kanal membeku lagi, gergaji tertancap di salju; Si Topi berdiri sendiri, napas beruap",
+   "scale": "wide",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "ice_lake",
+    "seed": 53,
+    "props": {
+     "mode": "empty"
+    }
+   },
+   "lighting": "winter_dusk",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      2.2,
+      0,
+      -5.0
+     ],
+     "facing": 0,
+     "expression": "sad",
+     "accessories": [
+      "scarf"
+     ],
+     "expressionChanges": [
+      {
+       "t": 2.0,
+       "expression": "tired"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      7.6,
+      2.3,
+      3.6
+     ],
+     [
+      5.6,
+      1.9,
+      1.6
+     ]
+    ],
+    "target": [
+     [
+      0.6,
+      1.0,
+      -7.5
+     ],
+     [
+      1.2,
+      1.0,
+      -7.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "breath",
+     "p": [
+      2.3,
+      1.33,
+      -4.9
+     ],
+     "size": 1.6,
+     "dir": 1
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.3,
+     "name": "wind_gust",
+     "volume": 0.5
+    },
+    {
+     "t": 1.6,
+     "name": "ice_creak",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "kembali ke danau, puluhan tahun kemudian"
+    }
+   ],
+   "partEnd": {
+    "calm": true,
+    "type": "still_character"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "16:40",
+    "sun_direction": [
+     0.7,
+     0.12,
+     -0.7
+    ],
+    "weather": "senja di danau kosong, horizon jingga-mawar, bayangan biru panjang"
+   },
+   "ambience": "lake_dusk"
+  },
+  {
+   "id": "S21",
+   "part": 5,
+   "stage": 5,
+   "start": 39.0,
+   "duration": 3.0,
+   "narration": "Topi berikutnya: anak yang memasang pin bowling.",
+   "purpose": "TOPI BERPINDAH: kupluk wol pemanen es terangkat, berputar, menjadi topi pet merah anak pinboy",
+   "action": "kupluk terangkat 0.5 s, berputar 3 kali, menjadi topi pet merah, turun lagi (1.8 s); wajah lesu -> kaget -> senyum",
+   "scale": "MCU",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "ice_lake",
+    "seed": 53,
+    "props": {
+     "mode": "empty"
+    }
+   },
+   "lighting": "winter_dusk",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      2.2,
+      0,
+      -5.0
+     ],
+     "facing": 0,
+     "expression": "tired",
+     "accessories": [
+      "scarf"
+     ],
+     "hatSwap": {
+      "at": 0.5,
+      "dur": 1.3,
+      "to": "cap",
+      "toColor": "#b03a2e"
+     },
+     "expressionChanges": [
+      {
+       "t": 1.1,
+       "expression": "shocked"
+      },
+      {
+       "t": 1.9,
+       "expression": "smirk"
+      }
+     ],
+     "state": "hat_transfer"
+    }
+   ],
+   "camera": {
+    "fov": 36,
+    "path": [
+     [
+      2.65,
+      1.5,
+      -2.9
+     ],
+     [
+      2.55,
+      1.52,
+      -3.3
+     ]
+    ],
+    "target": [
+     [
+      2.2,
+      1.42,
+      -5.0
+     ],
+     [
+      2.2,
+      1.46,
+      -5.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "breath",
+     "p": [
+      2.3,
+      1.33,
+      -4.9
+     ],
+     "size": 1.7,
+     "dir": 1
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.5,
+     "name": "hat_whoosh",
+     "volume": 0.7
+    },
+    {
+     "t": 1.8,
+     "name": "hat_settle",
+     "volume": 0.6
+    }
+   ],
+   "transition_out": "dissolve",
+   "cutType": "new_angle",
+   "hatTransfer": {
+    "fromHat": "knit_cap (kupluk wol biru berpompon pemanen es)",
+    "toHat": "cap (topi pet merah anak pemasang pin bowling)",
+    "nextProfession": "pemasang pin bowling (pinboy)"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "16:40",
+    "sun_direction": [
+     0.7,
+     0.12,
+     -0.7
+    ],
+    "weather": "senja di danau kosong, horizon jingga-mawar, bayangan biru panjang"
+   },
+   "ambience": "lake_dusk"
+  },
+  {
+   "id": "S22",
+   "part": 5,
+   "stage": 5,
+   "start": 42.0,
+   "duration": 3.0,
+   "narration": "Satu topi lagi pensiun.",
+   "purpose": "tutup di topi baru, Si Topi mengedip; outro Topi Terakhir",
+   "action": "close di topi pet merah; Si Topi mengedip (0.8 s), salju turun pelan, kamera diam; watermark membesar jadi outro",
+   "scale": "CU hat",
+   "cameraPlan": "drift sangat pelan lalu diam",
+   "environment": {
+    "kit": "ice_lake",
+    "seed": 53,
+    "props": {
+     "mode": "empty"
+    }
+   },
+   "lighting": "winter_dusk",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      2.2,
+      0,
+      -5.0
+     ],
+     "facing": 0,
+     "expression": "smirk",
+     "hat": "cap",
+     "hatColor": "#b03a2e",
+     "accessories": [
+      "scarf"
+     ],
+     "expressionChanges": [
+      {
+       "t": 0.8,
+       "expression": "wink"
+      },
+      {
+       "t": 1.2,
+       "expression": "smirk"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 34,
+    "path": [
+     [
+      2.5,
+      1.5,
+      -3.6
+     ],
+     [
+      2.48,
+      1.51,
+      -3.7
+     ]
+    ],
+    "target": [
+     [
+      2.2,
+      1.42,
+      -5.0
+     ],
+     [
+      2.2,
+      1.43,
+      -5.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.8,
+     "name": "wink_ting",
+     "volume": 0.5
+    },
+    {
+     "t": 1.6,
+     "name": "wind_gust",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "camera_rest"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "16:40",
+    "sun_direction": [
+     0.7,
+     0.12,
+     -0.7
+    ],
+    "weather": "senja di danau kosong, horizon jingga-mawar, bayangan biru panjang"
+   },
+   "ambience": "lake_dusk"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Satu",
+   "from": 3,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "potongan",
+   "from": 9,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "salah",
+   "from": 18,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "kamu",
+   "from": 30,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "tercebur",
+   "from": 39,
+   "durationInFrames": 24,
+   "emphasis": true
+  },
+  {
+   "text": "Dulu",
+   "from": 93,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "belum",
+   "from": 99,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "ada",
+   "from": 105,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "kulkas",
+   "from": 108,
+   "durationInFrames": 27,
+   "emphasis": true
+  },
+  {
+   "text": "Tanpa",
+   "from": 135,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "es",
+   "from": 144,
+   "durationInFrames": 21,
+   "emphasis": true
+  },
+  {
+   "text": "daging",
+   "from": 165,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "dan",
+   "from": 177,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "susu",
+   "from": 183,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "cepat",
+   "from": 195,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "busuk",
+   "from": 204,
+   "durationInFrames": 17,
+   "emphasis": true
+  },
+  {
+   "text": "Jadi",
+   "from": 240,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "es",
+   "from": 246,
+   "durationInFrames": 6,
+   "emphasis": true
+  },
+  {
+   "text": "dipanen",
+   "from": 252,
+   "durationInFrames": 21,
+   "emphasis": false
+  },
+  {
+   "text": "seperti",
+   "from": 273,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "padi",
+   "from": 282,
+   "durationInFrames": 17,
+   "emphasis": true
+  },
+  {
+   "text": "tiap",
+   "from": 306,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "musim",
+   "from": 312,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "dingin",
+   "from": 324,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "Kuda",
+   "from": 363,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "menarik",
+   "from": 372,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "bajak",
+   "from": 384,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "es",
+   "from": 396,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "menggaris",
+   "from": 408,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "danau",
+   "from": 420,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "jadi",
+   "from": 429,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "kotak-kotak",
+   "from": 435,
+   "durationInFrames": 19,
+   "emphasis": true
+  },
+  {
+   "text": "Lalu",
+   "from": 468,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "dia",
+   "from": 471,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "menggergaji",
+   "from": 480,
+   "durationInFrames": 30,
+   "emphasis": true
+  },
+  {
+   "text": "balok",
+   "from": 510,
+   "durationInFrames": 15,
+   "emphasis": true
+  },
+  {
+   "text": "demi",
+   "from": 525,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "balok",
+   "from": 531,
+   "durationInFrames": 13,
+   "emphasis": true
+  },
+  {
+   "text": "Balok",
+   "from": 561,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "didorong",
+   "from": 567,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "lewat",
+   "from": 579,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "kanal",
+   "from": 588,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "air",
+   "from": 597,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "lalu",
+   "from": 615,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "diangkat",
+   "from": 621,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "dengan",
+   "from": 633,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "capit",
+   "from": 639,
+   "durationInFrames": 13,
+   "emphasis": true
+  },
+  {
+   "text": "Di",
+   "from": 675,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "rumah",
+   "from": 678,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "es",
+   "from": 690,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "balok",
+   "from": 702,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "ditimbun",
+   "from": 711,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "serbuk",
+   "from": 723,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "gergaji",
+   "from": 732,
+   "durationInFrames": 30,
+   "emphasis": false
+  },
+  {
+   "text": "supaya",
+   "from": 762,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "awet",
+   "from": 771,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "sampai",
+   "from": 780,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "musim",
+   "from": 789,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "panas",
+   "from": 798,
+   "durationInFrames": 13,
+   "emphasis": false
+  },
+  {
+   "text": "Es",
+   "from": 825,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "danau",
+   "from": 828,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "ini",
+   "from": 837,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "dikapalkan",
+   "from": 840,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "sampai",
+   "from": 858,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "ke",
+   "from": 870,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "India",
+   "from": 873,
+   "durationInFrames": 21,
+   "emphasis": true
+  },
+  {
+   "text": "Sampai",
+   "from": 921,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "suatu",
+   "from": 930,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "hari",
+   "from": 936,
+   "durationInFrames": 24,
+   "emphasis": false
+  },
+  {
+   "text": "kulkas",
+   "from": 960,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "listrik",
+   "from": 972,
+   "durationInFrames": 15,
+   "emphasis": true
+  },
+  {
+   "text": "masuk",
+   "from": 987,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "ke",
+   "from": 996,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "dapur",
+   "from": 999,
+   "durationInFrames": 17,
+   "emphasis": false
+  },
+  {
+   "text": "Es",
+   "from": 1026,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "tidak",
+   "from": 1029,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "perlu",
+   "from": 1038,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "lagi",
+   "from": 1044,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "dipanen",
+   "from": 1050,
+   "durationInFrames": 20,
+   "emphasis": false
+  },
+  {
+   "text": "Danau",
+   "from": 1083,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "dibiarkan",
+   "from": 1095,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "membeku",
+   "from": 1110,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "sendiri",
+   "from": 1119,
+   "durationInFrames": 18,
+   "emphasis": true
+  },
+  {
+   "text": "Topi",
+   "from": 1176,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "berikutnya",
+   "from": 1182,
+   "durationInFrames": 21,
+   "emphasis": true
+  },
+  {
+   "text": "anak",
+   "from": 1203,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "yang",
+   "from": 1215,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "memasang",
+   "from": 1218,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "pin",
+   "from": 1236,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "bowling",
+   "from": 1245,
+   "durationInFrames": 17,
+   "emphasis": true
+  },
+  {
+   "text": "Satu",
+   "from": 1272,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "topi",
+   "from": 1278,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "lagi",
+   "from": 1287,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "pensiun",
+   "from": 1296,
+   "durationInFrames": 27,
+   "emphasis": true
+  }
+ ],
+ "audio": {
+  "vo": [
+   "narration_P1.mp3",
+   "narration_P2.mp3",
+   "narration_P3.mp3",
+   "narration_P4.mp3",
+   "narration_P5.mp3"
+  ],
+  "music": "music.mp3",
+  "musicBase": 0.3,
+  "duckGain": 0.4,
+  "attackFrames": 6,
+  "releaseFrames": 12,
+  "speechSpans": [
+   [
+    3,
+    54
+   ],
+   [
+    93,
+    126
+   ],
+   [
+    135,
+    156
+   ],
+   [
+    165,
+    216
+   ],
+   [
+    240,
+    294
+   ],
+   [
+    306,
+    333
+   ],
+   [
+    363,
+    450
+   ],
+   [
+    468,
+    540
+   ],
+   [
+    561,
+    648
+   ],
+   [
+    675,
+    753
+   ],
+   [
+    762,
+    807
+   ],
+   [
+    825,
+    885
+   ],
+   [
+    921,
+    951
+   ],
+   [
+    960,
+    1011
+   ],
+   [
+    1026,
+    1065
+   ],
+   [
+    1083,
+    1128
+   ],
+   [
+    1176,
+    1257
+   ],
+   [
+    1272,
+    1314
+   ]
+  ],
+  "ambience": {
+   "file": "ambience.mp3",
+   "volume": 0.25,
+   "coverage": [
+    0,
+    1350
+   ]
+  },
+  "sfx": [
+   {
+    "name": "ice_saw",
+    "file": "ice_saw.mp3",
+    "from": 0,
+    "durationInFrames": 58,
+    "volume": 0.6,
+    "shot": "S01"
+   },
+   {
+    "name": "ice_crack",
+    "file": "ice_crack.mp3",
+    "from": 16,
+    "durationInFrames": 37,
+    "volume": 0.9,
+    "shot": "S01"
+   },
+   {
+    "name": "ice_crack",
+    "file": "ice_crack.mp3",
+    "from": 51,
+    "durationInFrames": 37,
+    "volume": 0.8,
+    "shot": "S02"
+   },
+   {
+    "name": "splash",
+    "file": "splash.mp3",
+    "from": 60,
+    "durationInFrames": 43,
+    "volume": 1.0,
+    "shot": "S02"
+   },
+   {
+    "name": "water_slosh",
+    "file": "water_slosh.mp3",
+    "from": 72,
+    "durationInFrames": 49,
+    "volume": 0.6,
+    "shot": "S02"
+   },
+   {
+    "name": "fly_buzz",
+    "file": "fly_buzz.mp3",
+    "from": 93,
+    "durationInFrames": 49,
+    "volume": 0.25,
+    "shot": "S03"
+   },
+   {
+    "name": "fan_flap",
+    "file": "fan_flap.mp3",
+    "from": 99,
+    "durationInFrames": 25,
+    "volume": 0.35,
+    "shot": "S03"
+   },
+   {
+    "name": "fly_buzz",
+    "file": "fly_buzz.mp3",
+    "from": 135,
+    "durationInFrames": 49,
+    "volume": 0.55,
+    "shot": "S04"
+   },
+   {
+    "name": "fan_flap",
+    "file": "fan_flap.mp3",
+    "from": 150,
+    "durationInFrames": 25,
+    "volume": 0.4,
+    "shot": "S04"
+   },
+   {
+    "name": "fly_buzz",
+    "file": "fly_buzz.mp3",
+    "from": 177,
+    "durationInFrames": 49,
+    "volume": 0.45,
+    "shot": "S04"
+   },
+   {
+    "name": "snow_step",
+    "file": "snow_step.mp3",
+    "from": 228,
+    "durationInFrames": 6,
+    "volume": 0.4,
+    "shot": "S05"
+   },
+   {
+    "name": "wind_gust",
+    "file": "wind_gust.mp3",
+    "from": 234,
+    "durationInFrames": 37,
+    "volume": 0.45,
+    "shot": "S05"
+   },
+   {
+    "name": "snow_step",
+    "file": "snow_step.mp3",
+    "from": 244,
+    "durationInFrames": 6,
+    "volume": 0.4,
+    "shot": "S05"
+   },
+   {
+    "name": "snow_step",
+    "file": "snow_step.mp3",
+    "from": 261,
+    "durationInFrames": 6,
+    "volume": 0.4,
+    "shot": "S05"
+   },
+   {
+    "name": "snow_step",
+    "file": "snow_step.mp3",
+    "from": 278,
+    "durationInFrames": 6,
+    "volume": 0.4,
+    "shot": "S05"
+   },
+   {
+    "name": "snow_step",
+    "file": "snow_step.mp3",
+    "from": 302,
+    "durationInFrames": 6,
+    "volume": 0.45,
+    "shot": "S06"
+   },
+   {
+    "name": "snow_step",
+    "file": "snow_step.mp3",
+    "from": 314,
+    "durationInFrames": 6,
+    "volume": 0.45,
+    "shot": "S06"
+   },
+   {
+    "name": "ice_creak",
+    "file": "ice_creak.mp3",
+    "from": 318,
+    "durationInFrames": 28,
+    "volume": 0.35,
+    "shot": "S06"
+   },
+   {
+    "name": "snow_step",
+    "file": "snow_step.mp3",
+    "from": 326,
+    "durationInFrames": 6,
+    "volume": 0.45,
+    "shot": "S06"
+   },
+   {
+    "name": "snow_step",
+    "file": "snow_step.mp3",
+    "from": 338,
+    "durationInFrames": 6,
+    "volume": 0.45,
+    "shot": "S06"
+   },
+   {
+    "name": "snow_step",
+    "file": "snow_step.mp3",
+    "from": 350,
+    "durationInFrames": 6,
+    "volume": 0.45,
+    "shot": "S06"
+   },
+   {
+    "name": "plow_scrape",
+    "file": "plow_scrape.mp3",
+    "from": 360,
+    "durationInFrames": 61,
+    "volume": 0.55,
+    "shot": "S07"
+   },
+   {
+    "name": "hoof_snow",
+    "file": "hoof_snow.mp3",
+    "from": 362,
+    "durationInFrames": 8,
+    "volume": 0.5,
+    "shot": "S07"
+   },
+   {
+    "name": "hoof_snow",
+    "file": "hoof_snow.mp3",
+    "from": 370,
+    "durationInFrames": 8,
+    "volume": 0.5,
+    "shot": "S07"
+   },
+   {
+    "name": "harness_jingle",
+    "file": "harness_jingle.mp3",
+    "from": 372,
+    "durationInFrames": 16,
+    "volume": 0.4,
+    "shot": "S07"
+   },
+   {
+    "name": "hoof_snow",
+    "file": "hoof_snow.mp3",
+    "from": 379,
+    "durationInFrames": 8,
+    "volume": 0.5,
+    "shot": "S07"
+   },
+   {
+    "name": "hoof_snow",
+    "file": "hoof_snow.mp3",
+    "from": 388,
+    "durationInFrames": 8,
+    "volume": 0.5,
+    "shot": "S07"
+   },
+   {
+    "name": "hoof_snow",
+    "file": "hoof_snow.mp3",
+    "from": 396,
+    "durationInFrames": 8,
+    "volume": 0.5,
+    "shot": "S07"
+   },
+   {
+    "name": "hoof_snow",
+    "file": "hoof_snow.mp3",
+    "from": 405,
+    "durationInFrames": 8,
+    "volume": 0.5,
+    "shot": "S07"
+   },
+   {
+    "name": "horse_snort",
+    "file": "horse_snort.mp3",
+    "from": 405,
+    "durationInFrames": 22,
+    "volume": 0.45,
+    "shot": "S07"
+   },
+   {
+    "name": "hoof_snow",
+    "file": "hoof_snow.mp3",
+    "from": 414,
+    "durationInFrames": 8,
+    "volume": 0.5,
+    "shot": "S07"
+   },
+   {
+    "name": "plow_scrape",
+    "file": "plow_scrape.mp3",
+    "from": 420,
+    "durationInFrames": 61,
+    "volume": 0.5,
+    "shot": "S08"
+   },
+   {
+    "name": "hoof_snow",
+    "file": "hoof_snow.mp3",
+    "from": 423,
+    "durationInFrames": 8,
+    "volume": 0.4,
+    "shot": "S08"
+   },
+   {
+    "name": "hoof_snow",
+    "file": "hoof_snow.mp3",
+    "from": 432,
+    "durationInFrames": 8,
+    "volume": 0.4,
+    "shot": "S08"
+   },
+   {
+    "name": "hoof_snow",
+    "file": "hoof_snow.mp3",
+    "from": 441,
+    "durationInFrames": 8,
+    "volume": 0.4,
+    "shot": "S08"
+   },
+   {
+    "name": "hoof_snow",
+    "file": "hoof_snow.mp3",
+    "from": 450,
+    "durationInFrames": 8,
+    "volume": 0.4,
+    "shot": "S08"
+   },
+   {
+    "name": "hoof_snow",
+    "file": "hoof_snow.mp3",
+    "from": 459,
+    "durationInFrames": 8,
+    "volume": 0.4,
+    "shot": "S08"
+   },
+   {
+    "name": "ice_saw",
+    "file": "ice_saw.mp3",
+    "from": 465,
+    "durationInFrames": 58,
+    "volume": 0.65,
+    "shot": "S09"
+   },
+   {
+    "name": "ice_saw",
+    "file": "ice_saw.mp3",
+    "from": 510,
+    "durationInFrames": 58,
+    "volume": 0.55,
+    "shot": "S10"
+   },
+   {
+    "name": "ice_crack",
+    "file": "ice_crack.mp3",
+    "from": 528,
+    "durationInFrames": 37,
+    "volume": 0.5,
+    "shot": "S10"
+   },
+   {
+    "name": "water_slosh",
+    "file": "water_slosh.mp3",
+    "from": 534,
+    "durationInFrames": 49,
+    "volume": 0.5,
+    "shot": "S10"
+   },
+   {
+    "name": "water_slosh",
+    "file": "water_slosh.mp3",
+    "from": 558,
+    "durationInFrames": 49,
+    "volume": 0.6,
+    "shot": "S11"
+   },
+   {
+    "name": "snow_step",
+    "file": "snow_step.mp3",
+    "from": 567,
+    "durationInFrames": 6,
+    "volume": 0.35,
+    "shot": "S11"
+   },
+   {
+    "name": "water_slosh",
+    "file": "water_slosh.mp3",
+    "from": 585,
+    "durationInFrames": 49,
+    "volume": 0.5,
+    "shot": "S11"
+   },
+   {
+    "name": "snow_step",
+    "file": "snow_step.mp3",
+    "from": 591,
+    "durationInFrames": 6,
+    "volume": 0.35,
+    "shot": "S11"
+   },
+   {
+    "name": "ice_creak",
+    "file": "ice_creak.mp3",
+    "from": 603,
+    "durationInFrames": 28,
+    "volume": 0.3,
+    "shot": "S11"
+   },
+   {
+    "name": "tongs_clank",
+    "file": "tongs_clank.mp3",
+    "from": 620,
+    "durationInFrames": 16,
+    "volume": 0.6,
+    "shot": "S12"
+   },
+   {
+    "name": "water_slosh",
+    "file": "water_slosh.mp3",
+    "from": 627,
+    "durationInFrames": 49,
+    "volume": 0.45,
+    "shot": "S12"
+   },
+   {
+    "name": "block_thud",
+    "file": "block_thud.mp3",
+    "from": 657,
+    "durationInFrames": 13,
+    "volume": 0.85,
+    "shot": "S12"
+   },
+   {
+    "name": "wood_step",
+    "file": "wood_step.mp3",
+    "from": 678,
+    "durationInFrames": 5,
+    "volume": 0.4,
+    "shot": "S13"
+   },
+   {
+    "name": "shovel_throw",
+    "file": "shovel_throw.mp3",
+    "from": 684,
+    "durationInFrames": 19,
+    "volume": 0.55,
+    "shot": "S13"
+   },
+   {
+    "name": "wood_step",
+    "file": "wood_step.mp3",
+    "from": 699,
+    "durationInFrames": 5,
+    "volume": 0.4,
+    "shot": "S13"
+   },
+   {
+    "name": "shovel_throw",
+    "file": "shovel_throw.mp3",
+    "from": 715,
+    "durationInFrames": 19,
+    "volume": 0.55,
+    "shot": "S13"
+   },
+   {
+    "name": "wood_step",
+    "file": "wood_step.mp3",
+    "from": 720,
+    "durationInFrames": 5,
+    "volume": 0.4,
+    "shot": "S13"
+   },
+   {
+    "name": "shovel_throw",
+    "file": "shovel_throw.mp3",
+    "from": 747,
+    "durationInFrames": 19,
+    "volume": 0.5,
+    "shot": "S13"
+   },
+   {
+    "name": "sawdust_pour",
+    "file": "sawdust_pour.mp3",
+    "from": 759,
+    "durationInFrames": 49,
+    "volume": 0.55,
+    "shot": "S14"
+   },
+   {
+    "name": "shovel_throw",
+    "file": "shovel_throw.mp3",
+    "from": 786,
+    "durationInFrames": 19,
+    "volume": 0.4,
+    "shot": "S14"
+   },
+   {
+    "name": "ship_creak",
+    "file": "ship_creak.mp3",
+    "from": 822,
+    "durationInFrames": 55,
+    "volume": 0.5,
+    "shot": "S15"
+   },
+   {
+    "name": "wood_step",
+    "file": "wood_step.mp3",
+    "from": 831,
+    "durationInFrames": 5,
+    "volume": 0.4,
+    "shot": "S15"
+   },
+   {
+    "name": "gull",
+    "file": "gull.mp3",
+    "from": 834,
+    "durationInFrames": 28,
+    "volume": 0.35,
+    "shot": "S15"
+   },
+   {
+    "name": "wood_step",
+    "file": "wood_step.mp3",
+    "from": 846,
+    "durationInFrames": 5,
+    "volume": 0.4,
+    "shot": "S15"
+   },
+   {
+    "name": "block_thud",
+    "file": "block_thud.mp3",
+    "from": 858,
+    "durationInFrames": 13,
+    "volume": 0.5,
+    "shot": "S15"
+   },
+   {
+    "name": "ship_bell",
+    "file": "ship_bell.mp3",
+    "from": 870,
+    "durationInFrames": 67,
+    "volume": 0.6,
+    "shot": "S16"
+   },
+   {
+    "name": "sail_flap",
+    "file": "sail_flap.mp3",
+    "from": 882,
+    "durationInFrames": 37,
+    "volume": 0.45,
+    "shot": "S16"
+   },
+   {
+    "name": "gull",
+    "file": "gull.mp3",
+    "from": 894,
+    "durationInFrames": 28,
+    "volume": 0.3,
+    "shot": "S16"
+   },
+   {
+    "name": "fridge_hum",
+    "file": "fridge_hum.mp3",
+    "from": 918,
+    "durationInFrames": 67,
+    "volume": 0.35,
+    "shot": "S17"
+   },
+   {
+    "name": "wood_step",
+    "file": "wood_step.mp3",
+    "from": 921,
+    "durationInFrames": 5,
+    "volume": 0.5,
+    "shot": "S17"
+   },
+   {
+    "name": "wood_step",
+    "file": "wood_step.mp3",
+    "from": 933,
+    "durationInFrames": 5,
+    "volume": 0.5,
+    "shot": "S17"
+   },
+   {
+    "name": "wood_step",
+    "file": "wood_step.mp3",
+    "from": 945,
+    "durationInFrames": 5,
+    "volume": 0.5,
+    "shot": "S17"
+   },
+   {
+    "name": "fridge_hum",
+    "file": "fridge_hum.mp3",
+    "from": 963,
+    "durationInFrames": 67,
+    "volume": 0.6,
+    "shot": "S18"
+   },
+   {
+    "name": "fridge_door",
+    "file": "fridge_door.mp3",
+    "from": 978,
+    "durationInFrames": 12,
+    "volume": 0.7,
+    "shot": "S18"
+   },
+   {
+    "name": "fridge_hum",
+    "file": "fridge_hum.mp3",
+    "from": 1020,
+    "durationInFrames": 67,
+    "volume": 0.3,
+    "shot": "S19"
+   },
+   {
+    "name": "drip",
+    "file": "drip.mp3",
+    "from": 1029,
+    "durationInFrames": 5,
+    "volume": 0.5,
+    "shot": "S19"
+   },
+   {
+    "name": "drip",
+    "file": "drip.mp3",
+    "from": 1047,
+    "durationInFrames": 5,
+    "volume": 0.45,
+    "shot": "S19"
+   },
+   {
+    "name": "drip",
+    "file": "drip.mp3",
+    "from": 1065,
+    "durationInFrames": 5,
+    "volume": 0.45,
+    "shot": "S19"
+   },
+   {
+    "name": "wind_gust",
+    "file": "wind_gust.mp3",
+    "from": 1089,
+    "durationInFrames": 37,
+    "volume": 0.5,
+    "shot": "S20"
+   },
+   {
+    "name": "ice_creak",
+    "file": "ice_creak.mp3",
+    "from": 1128,
+    "durationInFrames": 28,
+    "volume": 0.4,
+    "shot": "S20"
+   },
+   {
+    "name": "hat_whoosh",
+    "file": "hat_whoosh.mp3",
+    "from": 1185,
+    "durationInFrames": 22,
+    "volume": 0.7,
+    "shot": "S21"
+   },
+   {
+    "name": "hat_settle",
+    "file": "hat_settle.mp3",
+    "from": 1224,
+    "durationInFrames": 7,
+    "volume": 0.6,
+    "shot": "S21"
+   },
+   {
+    "name": "wink_ting",
+    "file": "wink_ting.mp3",
+    "from": 1284,
+    "durationInFrames": 19,
+    "volume": 0.5,
+    "shot": "S22"
+   },
+   {
+    "name": "wind_gust",
+    "file": "wind_gust.mp3",
+    "from": 1308,
+    "durationInFrames": 37,
+    "volume": 0.3,
+    "shot": "S22"
+   }
+  ]
+ }
+}
