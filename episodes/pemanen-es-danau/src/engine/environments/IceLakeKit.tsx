@@ -3,7 +3,7 @@ import * as THREE from "three";
 import { fbm2, mulberry32 } from "../random";
 import { Motes, Scatter } from "../props/props";
 import { IceBlock, useSignTexture } from "../props/ice";
-import { usePlanks } from "../props/textures";
+import { useIceSurfaceTexture, usePlanks } from "../props/textures";
 import type { KitProps } from "../../types";
 
 /**
@@ -41,9 +41,10 @@ export const IceLakeKit: React.FC<KitProps> = ({ seed, t, props }) => {
   const wall = usePlanks([0.06, 0.45, 0.33], seed + 4, 6, 3, true);
   const sign = useSignTexture("ICE CO.", "#2a1a10", "#f0e2b8");
   const grooveMat = <meshBasicMaterial color="#3f6380" />;
+  const surface = useIceSurfaceTexture(seed, 10, 5); // scratches, frozen bubbles, snow dust (F3, CHECK 2026-12-09)
   return (
     <group>
-      {ice.map((g, i) => <mesh key={i} geometry={g} receiveShadow><meshStandardMaterial vertexColors roughness={0.22} metalness={0.06} /></mesh>)}
+      {ice.map((g, i) => <mesh key={i} geometry={g} receiveShadow><meshStandardMaterial vertexColors map={surface} bumpMap={surface} bumpScale={0.004} roughness={0.22} metalness={0.06} /></mesh>)}
       <mesh position={[1, -0.66, CH_Z]}><boxGeometry args={[30, 1, CH_W - 0.02]} /><meshStandardMaterial color="#0a1a28" roughness={1} /></mesh>
       <mesh geometry={shore} position={[0, 0, 0]} receiveShadow><meshStandardMaterial vertexColors roughness={0.92} /></mesh>
       {/* ploughed grid (R3): lines along x every 1.1 m (rows ploughed so far) and the cross lines */}

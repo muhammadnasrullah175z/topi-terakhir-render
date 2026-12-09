@@ -36,3 +36,33 @@ export const useStripes = (a: string, b: string, n = 8) => useMemo(() => {
   for (let i = 0; i < n; i++) { g.fillStyle = i % 2 ? a : b; g.fillRect(i * 256 / n, 0, 256 / n, 64); }
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
 }, [a, b, n]);
+
+/** Lake-ice block face (CHECK 2026-12-09, F3): milky core, trapped bubble trails, frost streaks, bright chipped edges. */
+export const useIceBlockTexture = (seed = 7) => useMemo(() => {
+  const c = document.createElement("canvas"); c.width = 256; c.height = 256; const g = c.getContext("2d")!; const r = mulberry32(seed);
+  const bg = g.createLinearGradient(0, 0, 0, 256); bg.addColorStop(0, "#eaf6fd"); bg.addColorStop(0.5, "#b9dcef"); bg.addColorStop(1, "#d8eef9"); g.fillStyle = bg; g.fillRect(0, 0, 256, 256);
+  g.fillStyle = "rgba(255,255,255,0.35)"; g.beginPath(); g.ellipse(128, 128, 90, 60, 0, 0, Math.PI * 2); g.fill();
+  for (let k = 0; k < 14; k++) { const x = r() * 256; let y = 40 + r() * 180; g.fillStyle = "rgba(255,255,255,0.75)"; for (let j = 0; j < 7; j++) { g.beginPath(); g.arc(x + (r() - 0.5) * 4, y, 1 + r() * 2.2, 0, Math.PI * 2); g.fill(); y -= 5 + r() * 6; } }
+  g.strokeStyle = "rgba(255,255,255,0.55)"; g.lineWidth = 1.5; for (let k = 0; k < 9; k++) { g.beginPath(); const x = r() * 256, y = r() * 256; g.moveTo(x, y); g.lineTo(x + (r() - 0.5) * 70, y + (r() - 0.5) * 30); g.stroke(); }
+  g.strokeStyle = "rgba(70,120,155,0.35)"; g.lineWidth = 1; for (let k = 0; k < 5; k++) { g.beginPath(); const x = r() * 256, y = r() * 256; g.moveTo(x, y); for (let j = 0; j < 4; j++) g.lineTo(x + (r() - 0.5) * 90, y + (r() - 0.5) * 90); g.stroke(); }
+  g.strokeStyle = "rgba(255,255,255,0.9)"; g.lineWidth = 6; g.strokeRect(3, 3, 250, 250);
+  return tex(c, 1, 1);
+}, [seed]);
+
+/** Sawdust-packed block face: warm wood-flake speckle so the packed stack never reads as smooth brown crates. */
+export const useSawdustTexture = (seed = 9) => useMemo(() => {
+  const c = document.createElement("canvas"); c.width = 256; c.height = 256; const g = c.getContext("2d")!; const r = mulberry32(seed);
+  g.fillStyle = "#c39a62"; g.fillRect(0, 0, 256, 256);
+  for (let k = 0; k < 1400; k++) { const l = 35 + r() * 40; g.fillStyle = `hsl(${28 + r() * 12},${40 + r() * 20}%,${l}%)`; const s = 1 + r() * 3; g.fillRect(r() * 256, r() * 256, s, s * (0.4 + r())); }
+  return tex(c, 1, 1);
+}, [seed]);
+
+/** Lake surface overlay: skate/runner scratches, frozen bubbles, wind-blown snow dust (tiles; multiplies the vertex colours). */
+export const useIceSurfaceTexture = (seed = 53, rx = 12, ry = 8) => useMemo(() => {
+  const c = document.createElement("canvas"); c.width = 512; c.height = 512; const g = c.getContext("2d")!; const r = mulberry32(seed);
+  g.fillStyle = "#ffffff"; g.fillRect(0, 0, 512, 512);
+  for (let k = 0; k < 60; k++) { g.strokeStyle = `rgba(90,130,160,${0.12 + r() * 0.18})`; g.lineWidth = 0.8 + r() * 1.4; const x = r() * 512, y = r() * 512, a = r() * Math.PI; g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(x + Math.cos(a) * 60, y + Math.sin(a) * 60 + (r() - 0.5) * 30, x + Math.cos(a) * 140, y + Math.sin(a) * 140); g.stroke(); }
+  for (let k = 0; k < 220; k++) { g.fillStyle = `rgba(255,255,255,${0.4 + r() * 0.5})`; g.beginPath(); g.arc(r() * 512, r() * 512, 1 + r() * 3, 0, Math.PI * 2); g.fill(); }
+  for (let k = 0; k < 18; k++) { const x = r() * 512, y = r() * 512; const gr = g.createRadialGradient(x, y, 2, x, y, 30 + r() * 50); gr.addColorStop(0, "rgba(255,255,255,0.0)"); gr.addColorStop(1, "rgba(160,190,210,0.0)"); gr.addColorStop(0.5, "rgba(120,160,190,0.18)"); g.fillStyle = gr; g.fillRect(x - 80, y - 80, 160, 160); }
+  return tex(c, rx, ry);
+}, [seed, rx, ry]);

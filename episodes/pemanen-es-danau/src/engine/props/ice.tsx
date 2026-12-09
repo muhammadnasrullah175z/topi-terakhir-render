@@ -5,6 +5,7 @@ import { hash, mulberry32 } from "../random";
 import { ease } from "../easing";
 import { ramp } from "./props";
 import type { Vec3 } from "../../types";
+import { useIceBlockTexture, useSawdustTexture } from "./textures";
 
 /**
  * Props for pemanen-es-danau (docs/research.md R1–R9). Every motion is a pure function of t (shot-local unless noted).
@@ -23,15 +24,17 @@ export const useSignTexture = (text: string, bg = "#1d3b2a", fg = "#e8d9a8", w =
 }, [text, bg, fg, w, h]);
 
 /** Clear lake-ice block: transmission + inner air-bubble streaks + a frosty top so it never reads as glass or plastic (M-005). */
-export const IceBlock: React.FC<{ p: Vec3; s?: Vec3; r?: number; dusty?: number }> = ({ p, s = [1.0, 0.42, 0.62], r = 0, dusty = 0 }) => (
+export const IceBlock: React.FC<{ p: Vec3; s?: Vec3; r?: number; dusty?: number }> = ({ p, s = [1.0, 0.42, 0.62], r = 0, dusty = 0 }) => {
+  const ice = useIceBlockTexture(); const dust = useSawdustTexture(); const d = dusty > 0.5;
+  return (
   <group position={p} rotation-y={r}>
     <mesh castShadow receiveShadow><boxGeometry args={s} />
-      <meshPhysicalMaterial color={dusty > 0.5 ? "#c9a878" : "#bfe0f2"} roughness={0.12 + dusty * 0.7} transmission={0.55 * (1 - dusty)} thickness={0.5} ior={1.31} clearcoat={0.6} /></mesh>
+      <meshPhysicalMaterial map={d ? dust : ice} bumpMap={d ? dust : ice} bumpScale={d ? 0.02 : 0.006} color={d ? "#e0c08e" : "#ffffff"} roughness={0.12 + dusty * 0.75} transmission={0.35 * (1 - dusty)} thickness={0.5} ior={1.31} clearcoat={d ? 0 : 0.7} /></mesh>
     <mesh position={[0, s[1] / 2 + 0.003, 0]} rotation-x={-Math.PI / 2}><planeGeometry args={[s[0] * 0.96, s[2] * 0.96]} />
-      <meshStandardMaterial color={dusty > 0 ? "#b88c55" : "#eef7fc"} roughness={0.9} transparent opacity={dusty > 0 ? 0.9 : 0.55} /></mesh>
+      <meshStandardMaterial map={dusty > 0 ? dust : ice} color={dusty > 0 ? "#d8b47e" : "#f4fbff"} roughness={0.9} transparent opacity={dusty > 0 ? Math.min(1, 0.4 + dusty) : 0.6} /></mesh>
     {dusty < 0.5 && [-0.25, 0.1, 0.3].map((k, i) => <mesh key={i} position={[k * s[0], -0.02 * i, 0.02]}><boxGeometry args={[0.02, s[1] * 0.6, s[2] * 0.7]} /><meshBasicMaterial color="#ffffff" transparent opacity={0.35} /></mesh>)}
-  </group>
-);
+  </group>);
+};
 
 /** Side-view draft horse as a 2D cut-out (same ink style as the characters), walking gait from t. */
 const drawHorse = (ctx: CanvasRenderingContext2D, step: number) => {
