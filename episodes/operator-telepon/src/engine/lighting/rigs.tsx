@@ -31,6 +31,7 @@ export const LightingRig: React.FC<{ name: string; t: number }> = ({ name }) => 
     case "exchange_1878": // Boston exchange, autumn morning 1878: low warm sun through the left windows (key), gas pendants as warm fill, dusty air
       return (<>
         <SkyDome zenith="#5a7ab0" mid="#a8b8c8" horizon="#e8c890" />
+        <ambientLight color="#ffe2b8" intensity={0.35} />
         <hemisphereLight args={["#b8a888", "#2a1e14", 0.8]} />
         <directionalLight castShadow position={[-14, 6, 3]} intensity={2.4} color="#ffcf8a" {...shadow(2048, 10)} />
         <directionalLight position={[6, 4, 10]} intensity={0.55} color="#8aa0d0" />
@@ -47,6 +48,7 @@ export const LightingRig: React.FC<{ name: string; t: number }> = ({ name }) => 
     case "exchange_auto": // automatic exchange: no people, cold fluorescent top light, steel-blue fill, low haze
       return (<>
         <SkyDome zenith="#2a3a4a" mid="#4a5a6a" horizon="#7a8a96" />
+        <ambientLight color="#cfe0f0" intensity={0.6} />
         <hemisphereLight args={["#a8c0d8", "#1a1e22", 1.0]} />
         <directionalLight castShadow position={[2, 9, 4]} intensity={2.1} color="#e8f2ff" {...shadow(2048, 10)} />
         <directionalLight position={[-6, 3, -6]} intensity={0.6} color="#ffb070" />
@@ -55,6 +57,7 @@ export const LightingRig: React.FC<{ name: string; t: number }> = ({ name }) => 
     case "farm_1983": // Bryant Pond farmhouse office, winter night 1983: warm lamp + stove (practicals), blue snow-light from the window
       return (<>
         <SkyDome zenith="#0e1a34" mid="#1e2e4e" horizon="#3a4a6a" />
+        <ambientLight color="#d8c0a8" intensity={0.5} />
         <hemisphereLight args={["#4a5a8a", "#1a120c", 0.75]} />
         <directionalLight castShadow position={[-10, 5, 2]} intensity={0.9} color="#a8c0ff" {...shadow(2048, 10)} />
         <directionalLight position={[5, 4, 6]} intensity={1.3} color="#ffb070" />

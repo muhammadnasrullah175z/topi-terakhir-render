@@ -144,7 +144,7 @@ function drawCharacter(ctx: CanvasRenderingContext2D, o: DrawOpts) {
   if (o.st === "bowl") { const a = (o.act + 1) / 2; handR = [cx + 60 + Math.sin((a - 0.35) * Math.PI) * 170, torsoTop + 330 - Math.max(0, a - 0.5) * 260]; }
   if (o.st === "clap") { const k = (o.act + 1) / 2; handR = [cx + 30 + k * 90, torsoTop + 150]; handL = [cx - 30 - k * 90, torsoTop + 150]; }
   if (o.st === "count") { handR = [cx + 70, torsoTop + 200]; handL = [cx - 70, torsoTop + 200]; }
-  if (o.st === "plug") { const k = (o.act + 1) / 2; handR = [cx + 120 + k * 40, torsoTop + 210 - k * 380]; handL = [cx - 120, torsoTop + 230]; } // operator: reach up and plug a cord into a jack
+  if (o.st === "plug") { const k = (o.act + 1) / 2; handR = [cx + 175 + k * 50, torsoTop + 200 - k * 300]; handL = [cx - 120, torsoTop + 230]; } // operator: reach up and plug a cord into a jack
   if (o.st === "crank") { handR = [cx + 150 + Math.cos(o.act * 6.283) * 38, torsoTop + 190 + Math.sin(o.act * 6.283) * 38]; } // magneto crank turned in circles
   if (acc.has("magazine")) { handR = [cx + 120, torsoTop + 170]; handL = [cx - 120, torsoTop + 170]; }
   if (acc.has("flash_camera")) { handR = [cx + 90, torsoTop - 20]; handL = [cx - 90, torsoTop - 10]; }
@@ -253,6 +253,9 @@ function drawCharacter(ctx: CanvasRenderingContext2D, o: DrawOpts) {
   if (acc.has("fan")) { const [hx, hy] = handR; ctx.save(); ctx.translate(hx, hy - 20); ctx.rotate(-0.4 + o.act * 0.35);
     ctx.fillStyle = "#e8d9a8"; ctx.strokeStyle = INK; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(0, 0); ctx.arc(0, 0, 120, -Math.PI * 0.85, -Math.PI * 0.15); ctx.closePath(); ctx.fill(); ctx.stroke();
     ctx.lineWidth = 2; for (let k = 1; k < 7; k++) { const a = -Math.PI * 0.85 + k * Math.PI * 0.7 / 7; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(Math.cos(a) * 120, Math.sin(a) * 120); ctx.stroke(); } ctx.restore(); }
+  if (o.st === "plug" && !acc.has("plug_hand")) { const [hx, hy] = handR; // M-027: the reaching hand always shows the brass plug, drawn outside the head silhouette
+    ctx.fillStyle = "#f2f2f2"; ctx.strokeStyle = INK; ctx.lineWidth = 6; ctx.beginPath(); ctx.arc(hx, hy, 17, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = "#c9a14a"; ctx.lineWidth = 4; ctx.fillRect(hx - 9, hy - 58, 18, 44); ctx.strokeRect(hx - 9, hy - 58, 18, 44); ctx.fillStyle = "#e8d08a"; ctx.fillRect(hx - 4, hy - 80, 8, 24); }
   if (acc.has("plug_hand")) { const [hx, hy] = handR; ctx.strokeStyle = "#5a2a1e"; ctx.lineWidth = 9; ctx.beginPath(); ctx.moveTo(hx, hy + 20); ctx.quadraticCurveTo(hx - 40, hy + 260, hx - 120, torsoBot + 120); ctx.stroke();
     ctx.fillStyle = "#c9a14a"; ctx.strokeStyle = INK; ctx.lineWidth = 5; ctx.fillRect(hx - 12, hy - 50, 24, 70); ctx.strokeRect(hx - 12, hy - 50, 24, 70); ctx.fillStyle = "#e8d08a"; ctx.fillRect(hx - 5, hy - 82, 10, 34); }
   if (acc.has("pin_hand")) { const [hx, hy] = handR; ctx.save(); ctx.translate(hx, hy); ctx.rotate(o.st === "set" ? 0 : 0.5);

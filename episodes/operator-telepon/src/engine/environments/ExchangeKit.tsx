@@ -136,6 +136,6 @@ export const ExchangeKit: React.FC<KitProps> = ({ seed, t, props = {} }) => {
       <pointLight position={[0, 0.5, 0.45]} intensity={0.8} distance={2.5} color="#ff8a40" />
     </group>}
     <Scatter seed={seed + 4} n={30} area={[-4.6, 4.6, -2, 7.5]} color="#4a3a2a" size={[0.01, 0.025]} />
-    <Motes seed={seed} t={t} n={auto ? 60 : 140} box={[9, 3.5, 10]} center={[0, 2, 2]} color={auto ? "#f0f4ff" : "#ffe6b8"} size={0.016} rise={0.03} />
+    <Motes seed={seed} t={t} n={auto ? 60 : 140} box={[9, 3.5, 9]} center={[0, 2, 2.5]} color={auto ? "#f0f4ff" : "#ffe6b8"} size={0.016} rise={0.03} />
   </group>);
 };
