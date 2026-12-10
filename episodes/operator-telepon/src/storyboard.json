@@ -48,7 +48,7 @@
     "stage": 3,
     "narration": "public/audio/narration_P3.mp3",
     "timestamps": "public/audio/narration_P3.timestamps.json",
-    "measuredDuration": 24.842438
+    "measuredDuration": 24.842449
    },
    {
     "n": 4,
@@ -3041,7 +3041,7 @@
    "stage": 3,
    "start": 43.2,
    "duration": 2.2,
-   "narration": "Gajinya? Sepuluh dolar sebulan…",
+   "narration": "Gajinya? Cuma enam dolar…",
    "purpose": "CU telapak Si Topi menerima koin upah dari pengawas, wajah datar",
    "action": "koin jatuh satu per satu ke telapak (0.5-1.6 s); Si Topi melirik ke kamera dengan wajah datar",
    "scale": "CU",
@@ -3178,7 +3178,7 @@
    "stage": 3,
    "start": 45.4,
    "duration": 2.1,
-   "narration": "kerja lima puluh empat jam seminggu.",
+   "narration": "seminggu.",
    "purpose": "jam dinding berputar cepat di atas papan, Si Topi lelah di bangku",
    "action": "jarum menit berputar cepat (time-lapse), lampu-lampu berkedip makin cepat; Si Topi menguap dan bahunya turun",
    "scale": "medium",
@@ -5102,7 +5102,7 @@
   {
    "text": "nyala",
    "from": 693,
-   "durationInFrames": 17,
+   "durationInFrames": 13,
    "emphasis": false
   },
   {
@@ -5126,13 +5126,13 @@
   {
    "text": "Colok",
    "from": 780,
-   "durationInFrames": 6,
+   "durationInFrames": 9,
    "emphasis": false
   },
   {
    "text": "kabel",
-   "from": 786,
-   "durationInFrames": 24,
+   "from": 789,
+   "durationInFrames": 21,
    "emphasis": true
   },
   {
@@ -5192,13 +5192,13 @@
   {
    "text": "tujuan",
    "from": 939,
-   "durationInFrames": 16,
+   "durationInFrames": 19,
    "emphasis": false
   },
   {
    "text": "Kring",
-   "from": 969,
-   "durationInFrames": 22,
+   "from": 972,
+   "durationInFrames": 19,
    "emphasis": true
   },
   {
@@ -5317,62 +5317,32 @@
   },
   {
    "text": "Gajinya",
-   "from": 1272,
-   "durationInFrames": 20,
+   "from": 1275,
+   "durationInFrames": 22,
    "emphasis": false
   },
   {
-   "text": "Sepuluh",
-   "from": 1314,
+   "text": "Cuma",
+   "from": 1320,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "enam",
+   "from": 1326,
    "durationInFrames": 9,
    "emphasis": false
   },
   {
    "text": "dolar",
-   "from": 1323,
-   "durationInFrames": 9,
+   "from": 1335,
+   "durationInFrames": 27,
    "emphasis": true
   },
   {
-   "text": "sebulan",
-   "from": 1332,
-   "durationInFrames": 16,
-   "emphasis": false
-  },
-  {
-   "text": "kerja",
-   "from": 1365,
-   "durationInFrames": 12,
-   "emphasis": false
-  },
-  {
-   "text": "lima",
-   "from": 1377,
-   "durationInFrames": 7,
-   "emphasis": false
-  },
-  {
-   "text": "puluh",
-   "from": 1384,
-   "durationInFrames": 7,
-   "emphasis": false
-  },
-  {
-   "text": "empat",
-   "from": 1391,
-   "durationInFrames": 7,
-   "emphasis": false
-  },
-  {
-   "text": "jam",
-   "from": 1398,
-   "durationInFrames": 6,
-   "emphasis": false
-  },
-  {
    "text": "seminggu",
-   "from": 1404,
-   "durationInFrames": 21,
+   "from": 1362,
+   "durationInFrames": 30,
    "emphasis": false
   },
   {
@@ -5778,7 +5748,7 @@
    ],
    [
     675,
-    705
+    702
    ],
    [
     729,
@@ -5798,10 +5768,10 @@
    ],
    [
     900,
-    951
+    954
    ],
    [
-    969,
+    972,
     987
    ],
    [
@@ -5821,16 +5791,16 @@
     1242
    ],
    [
-    1272,
-    1287
+    1275,
+    1293
    ],
    [
-    1314,
-    1344
+    1320,
+    1353
    ],
    [
-    1365,
-    1416
+    1362,
+    1383
    ],
    [
     1428,
