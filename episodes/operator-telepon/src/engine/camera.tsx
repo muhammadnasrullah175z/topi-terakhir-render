@@ -19,6 +19,13 @@ const shakeAt = (t: number, hits: { t: number; strength: number }[] = []) => {
   return [x, y] as const;
 };
 
+/** Camera position for a shot at progress u / time t (same maths as ShotCamera; used to aim a 2D hand at a 3D prop). */
+export const cameraPosAt = (def: ShotCameraDef, u: number, t: number) => {
+  const e = ease(def.easing, u); const pc = curve(def.path);
+  const pos = pc ? pc.getPoint(e) : new THREE.Vector3(...def.path[0]); const [sx, sy] = shakeAt(t, def.shake);
+  return new THREE.Vector3(pos.x + sx, pos.y + sy, pos.z);
+};
+
 /** Drives the R3F default camera from a storyboard camera definition. u = shot progress 0..1. */
 export const ShotCamera: React.FC<{ def: ShotCameraDef; u: number; t: number }> = ({ def, u, t }) => {
   const { camera } = useThree();

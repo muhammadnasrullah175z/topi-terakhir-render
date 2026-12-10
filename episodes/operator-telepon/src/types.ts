@@ -34,6 +34,8 @@ export interface ShotCharacter {
   state?: string;
   /** state "lift": when the tongs lift starts (shot-local s); dripping: the block in the tongs drips */
   actFrom?: number; dripping?: boolean;
+  /** runtime only (StoryboardShot): canvas position of the right hand, aimed at the 3D plug tip (M-027) */
+  handCanvas?: [number, number];
 }
 export interface ShotCameraDef { fov: number; path: Vec3[]; target: Vec3[]; easing: EasingName; shake?: { t: number; strength: number }[]; }
 export interface ShotExtra {
@@ -56,6 +58,8 @@ export interface ShotExtra {
   color?: string; intensity?: number; size?: number;
   /** horse_plow / ship: travel end point + [start, end] shot-local; splash/crack/chips/sawdust: start time */
   to?: Vec3; span?: [number, number]; at?: number; dir?: number;
+  /** cord_plug: id of the character whose right hand carries this plug (hand follows the tip, M-027) */
+  hand?: string;
 }
 export interface Shot {
   id: string; stage: 1 | 2 | 3 | 4 | 5; part: number; status?: "TODO" | "DONE"; start: number; duration: number;
@@ -68,6 +72,8 @@ export interface Shot {
   continuityExceptions?: { field: string; reason: string }[];
   hatTransfer?: { fromHat: string; toHat: string; nextProfession: string };
   props?: string[];
+  /** shadow-lift grade (SVG gamma exponent < 1) for shots darker than the references (C-06c) */
+  grade?: number;
   /** caption centre as a fraction of frame height for this shot (default 0.7): lower it in CU so words never cover the face */
   captionY?: number;
 }

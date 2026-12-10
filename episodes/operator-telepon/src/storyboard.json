@@ -443,28 +443,8 @@
     }
    },
    "lighting": "exchange_1900",
-   "characters": [
-    {
-     "id": "topi",
-     "position": [
-      0.5,
-      0.17,
-      -2.45
-     ],
-     "facing": 0,
-     "expression": "neutral",
-     "accessories": [
-      "high_collar",
-      "long_skirt",
-      "hair_bun"
-     ],
-     "pose": "sit",
-     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)",
-     "state": "plug",
-     "actFrom": 0.45
-    }
-   ],
-   "subjectOffscreen": "ECU papan colok (aksi colok, R1); tangan Si Topi masuk dari kanan frame",
+   "characters": [],
+   "subjectOffscreen": "ECU papan colok (aksi colok, R1); Si Topi tidak di frame (kamera makro berada di posisi duduknya)",
    "camera": {
     "fov": 34,
     "path": [
@@ -544,7 +524,6 @@
     "colokan",
     "lampu papan"
    ],
-   "captionY": 0.86,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -642,20 +621,21 @@
       -3.12
      ],
      "to": [
-      0.62,
-      1.92,
-      -3.2800000000000002
+      0.568,
+      1.618,
+      -3.28
      ],
      "span": [
       0.1,
       0.7
-     ]
+     ],
+     "hand": "topi"
     },
     {
      "type": "jack_lamp",
      "p": [
-      0.62,
-      2.0,
+      0.568,
+      1.6980000000000002,
       -3.305
      ],
      "at": 0.0,
@@ -1012,19 +992,19 @@
      "actFrom": 0.2
     }
    ],
-   "subjectOffscreen": "detail meja colok dan kabel (R1); Si Topi di tepi kanan frame",
+   "subjectOffscreen": "detail meja colok dan kabel (R1); Si Topi di belakang kamera (C-11/M-015: jalur kamera di depan bidang karakter)",
    "camera": {
     "fov": 38,
     "path": [
      [
       1.3,
       1.35,
-      -2.35
+      -2.9
      ],
      [
       -0.2,
       1.35,
-      -2.35
+      -2.9
      ]
     ],
     "target": [
@@ -1234,6 +1214,7 @@
     }
    ],
    "captionY": 0.86,
+   "grade": 0.65,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -1597,6 +1578,7 @@
    ],
    "transition_out": "hard_cut",
    "cutType": "new_angle",
+   "grade": 0.7,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -1798,14 +1780,15 @@
       -3.12
      ],
      "to": [
-      1.05,
-      1.5,
-      -3.2800000000000002
+      0.989,
+      1.139,
+      -3.28
      ],
      "span": [
       0.3,
       0.9
-     ]
+     ],
+     "hand": "emma"
     }
    ],
    "sfx": [
@@ -1855,26 +1838,8 @@
     }
    },
    "lighting": "exchange_1900",
-   "characters": [
-    {
-     "id": "topi",
-     "position": [
-      0.5,
-      0.17,
-      -2.45
-     ],
-     "facing": 0,
-     "expression": "neutral",
-     "accessories": [
-      "high_collar",
-      "long_skirt",
-      "hair_bun"
-     ],
-     "pose": "sit",
-     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)"
-    }
-   ],
-   "subjectOffscreen": "ECU lampu panggilan (R4); Si Topi di depan papan, di luar frame",
+   "characters": [],
+   "subjectOffscreen": "ECU lampu panggilan (R4); Si Topi tidak di frame (C-07c/M-015: kepala 0.17 m dari lensa)",
    "camera": {
     "fov": 30,
     "path": [
@@ -1923,7 +1888,7 @@
    ],
    "transition_out": "hard_cut",
    "cutType": "new_angle",
-   "captionY": 0.86,
+   "captionY": 0.8,
    "continuityExceptions": [
     {
      "field": "characters",
@@ -2074,28 +2039,8 @@
     }
    },
    "lighting": "exchange_1900",
-   "characters": [
-    {
-     "id": "topi",
-     "position": [
-      0.5,
-      0.17,
-      -2.45
-     ],
-     "facing": 0,
-     "expression": "smirk",
-     "accessories": [
-      "high_collar",
-      "long_skirt",
-      "hair_bun"
-     ],
-     "pose": "sit",
-     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)",
-     "state": "plug",
-     "actFrom": 0.3
-    }
-   ],
-   "subjectOffscreen": "CU aksi colok (R4); tangan Si Topi masuk frame",
+   "characters": [],
+   "subjectOffscreen": "CU aksi colok (R4); Si Topi tidak di frame (M-015: kepala 0.13 m dari lensa)",
    "camera": {
     "fov": 36,
     "path": [
@@ -2167,7 +2112,7 @@
    ],
    "transition_out": "hard_cut",
    "cutType": "new_angle",
-   "captionY": 0.86,
+   "grade": 0.7,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -2318,7 +2263,7 @@
      "pose": "sit",
      "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)",
      "state": "plug",
-     "actFrom": 0.3,
+     "actFrom": 0.4,
      "expressionChanges": [
       {
        "t": 1.3,
@@ -2381,21 +2326,22 @@
       -3.12
      ],
      "to": [
-      0.7,
-      2.02,
-      -3.2800000000000002
+      0.804,
+      1.847,
+      -3.28
      ],
      "span": [
       0.4,
       1.3
      ],
-     "color": "#1e1e22"
+     "color": "#1e1e22",
+     "hand": "topi"
     },
     {
      "type": "jack_lamp",
      "p": [
-      0.7,
-      2.1,
+      0.804,
+      1.927,
       -3.305
      ],
      "at": 1.3
@@ -2534,6 +2480,7 @@
    "transition_out": "hard_cut",
    "cutType": "new_angle",
    "captionY": 0.86,
+   "grade": 0.7,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -2994,7 +2941,7 @@
      "facing": 0,
      "expression": "thinking",
      "state": "plug",
-     "actFrom": 0.2,
+     "actFrom": 0.3,
      "accessories": [
       "high_collar",
       "long_skirt",
@@ -3045,14 +2992,15 @@
       -3.12
      ],
      "to": [
-      0.62,
-      2.18,
-      -3.2800000000000002
+      0.777,
+      1.892,
+      -3.28
      ],
      "span": [
       0.3,
       1.0
-     ]
+     ],
+     "hand": "topi"
     }
    ],
    "sfx": [
@@ -3706,14 +3654,15 @@
       -3.12
      ],
      "to": [
-      -1.3,
-      1.7,
-      -3.2800000000000002
+      -1.439,
+      1.078,
+      -3.28
      ],
      "span": [
       0.8,
       1.5
-     ]
+     ],
+     "hand": "operator_b"
     }
    ],
    "sfx": [
@@ -3941,6 +3890,7 @@
      "reason": "sentral otomatis, tanpa orang"
     }
    ],
+   "grade": 0.65,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -4141,6 +4091,7 @@
    ],
    "transition_out": "hard_cut",
    "cutType": "new_angle",
+   "grade": 0.65,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -4237,6 +4188,7 @@
      "reason": "lompat ke Bryant Pond, Maine, Oktober 1983 (R9)"
     }
    ],
+   "grade": 0.65,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -4845,6 +4797,7 @@
     "calm": true,
     "type": "camera_rest"
    },
+   "grade": 0.68,
    "status": "DONE",
    "ground_y": 0,
    "world": {

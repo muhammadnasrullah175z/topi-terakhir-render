@@ -50,7 +50,7 @@ const Position: React.FC<{ x: number; seed: number; t: number; busy: number; jac
     <mesh position={[0, 2.33, BOARD_Z - 0.02]}><boxGeometry args={[0.9, 0.08, 0.02]} /><meshStandardMaterial color="#d8c9a0" roughness={0.6} /></mesh>
     {/* jack lamps blinking (calls coming in) */}
     {lamps.map((l, k) => { const on = ((t + l.ph) % l.per) / l.per < busy * (0.4 + l.duty * 0.6);
-      return <mesh key={k} position={[l.x, l.y, BOARD_Z - 0.01]} rotation-x={Math.PI / 2}><cylinderGeometry args={[0.014, 0.014, 0.012, 10]} /><meshStandardMaterial color={on ? "#ffd27a" : "#5a4528"} emissive="#ffc85a" emissiveIntensity={on ? 3.5 : 0} /></mesh>; })}
+      return <mesh key={k} position={[l.x, l.y, BOARD_Z - 0.01]} rotation-x={Math.PI / 2}><cylinderGeometry args={[0.014, 0.014, 0.012, 10]} /><meshStandardMaterial color={on ? "#e8a43a" : "#5a4528"} emissive="#ff9a2a" emissiveIntensity={on ? 1.2 : 0} roughness={0.3} /></mesh>; })}
     {/* keyshelf: two rows of brass plugs, key switches */}
     {plugs.map((p, k) => <group key={k} position={[p.x, SHELF_Y + 0.025, SHELF_Z - 0.18]}>
       <mesh position={[0, p.up ? 0.04 : 0.01, 0]}><cylinderGeometry args={[0.012, 0.012, p.up ? 0.08 : 0.02, 8]} /><meshStandardMaterial color="#c9a14a" metalness={0.85} roughness={0.25} /></mesh>

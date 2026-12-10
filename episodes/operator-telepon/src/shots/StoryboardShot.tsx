@@ -2,16 +2,39 @@ import React from "react";
 import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
 import * as THREE from "three";
-import { ShotCamera } from "../engine/camera";
+import { ShotCamera, cameraPosAt } from "../engine/camera";
 import { ShotDOF } from "../engine/dof";
 import { LightingRig } from "../engine/lighting/rigs";
 import { KITS } from "../engine/environments/registry";
-import { Character2D } from "../engine/characters/Character2D";
+import { Character2D, TEX_H, TEX_W } from "../engine/characters/Character2D";
 import { CloseFlame } from "./StoryProps";
 import { BlockFloat, Breath, Chips, Crack, Flies, HorsePlow, SailShip, Sawdust, Splash, TongLift } from "../engine/props/ice";
 import { AlleySign, Ball, Coins, FlashBulbs, FlyingPin, Magazine, PinSet, SpotterDeck, WallClock } from "../engine/props/bowling";
-import { Candlestick, CordPlug, DocumentSheet, JackLamp, Snow, Strowger } from "../engine/props/exchange";
-import type { Shot, Storyboard } from "../types";
+import { Candlestick, CordPlug, DocumentSheet, JackLamp, Snow, Strowger, cordTip } from "../engine/props/exchange";
+import type { CharacterDef, Shot, ShotCharacter, Storyboard } from "../types";
+
+const smooth = (x: number) => { const u = Math.min(1, Math.max(0, x)); return u * u * (3 - 2 * u); };
+/**
+ * M-027: the operator's right hand carries the 3D plug. The tip of the linked cord_plug is projected along the camera ray onto the
+ * character's billboard plane and turned into canvas pixels, so the drawn hand sits exactly over the plug from the shelf to the jack.
+ * Before the move the hand blends in from its rest pose (0.2 s); after the plug-in it holds 0.25 s and returns over 0.35 s.
+ */
+const handFor = (shot: Shot, c: ShotCharacter, def: CharacterDef, t: number, u: number, groundY?: (x: number, z: number) => number): [number, number] | undefined => {
+  const x = (shot.extras ?? []).find((e) => e.type === "cord_plug" && e.hand === c.id);
+  if (!x || !x.span || !x.to) return undefined;
+  const [a, b] = x.span; const w = Math.min(smooth((t - (a - 0.2)) / 0.2), 1 - smooth((t - (b + 0.25)) / 0.35));
+  if (w <= 0) return undefined;
+  const cam = cameraPosAt(shot.camera, u, t); const tip = cordTip(x.p, x.to, t, [a, b]);
+  const y0 = c.offGround ? c.position[1] : (groundY ? groundY(c.position[0], c.position[2]) : c.position[1]);
+  const pos = new THREE.Vector3(c.position[0], y0, c.position[2]);
+  const n = new THREE.Vector3(cam.x - pos.x, 0, cam.z - pos.z).normalize(); const right = new THREE.Vector3(n.z, 0, -n.x);
+  const ray = tip.clone().sub(cam); const s = pos.clone().sub(cam).dot(n) / ray.dot(n);
+  const P = cam.clone().add(ray.multiplyScalar(s)); const ppm = TEX_H / def.height;
+  const hx = TEX_W / 2 + P.clone().sub(pos).dot(right) * ppm, hy = TEX_H - (P.y - y0) * ppm;
+  const rest: [number, number] = [TEX_W / 2 + 150, 420 + 240];
+  const cl = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));
+  return [rest[0] + (cl(hx, 24, TEX_W - 24) - rest[0]) * w, rest[1] + (cl(hy, 24, TEX_H - 24) - rest[1]) * w];
+};
 
 /** Generic shot: everything comes from the storyboard entry. Kit time = episode time, extras = shot time. */
 export const StoryboardShot: React.FC<{ shot: Shot; board: Storyboard; lead?: number }> = ({ shot, board, lead = 0 }) => {
@@ -65,7 +88,8 @@ export const StoryboardShot: React.FC<{ shot: Shot; board: Storyboard; lead?: nu
           const def = board.characters.find((d) => d.id === c.id);
           if (!def) throw new Error(`Character "${c.id}" not defined`);
           const talking = Boolean(c.talking) && (c.talkUntil === undefined || t < c.talkUntil) && (c.talkFrom === undefined || t >= c.talkFrom);
-          return <Character2D key={c.id} def={def} shot={{ ...c, talking }} t={t} groundY={kit.groundY} />;
+          const handCanvas = handFor(shot, c, def, t, u, kit.groundY);
+          return <Character2D key={c.id} def={def} shot={{ ...c, talking, handCanvas }} t={t} groundY={kit.groundY} />;
         })}
       </ThreeCanvas>
     </AbsoluteFill>

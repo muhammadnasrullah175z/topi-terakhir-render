@@ -13,9 +13,14 @@ import type { Vec3 } from "../../types";
  * DocumentSheet: canvas paper (patent, calendar, newspaper).
  */
 const BRASS = "#c9a14a";
+/** Plug tip position at shot time t (shared by CordPlug and the operator's reaching hand, M-027). */
+export const cordTip = (p: Vec3, to: Vec3, t: number, span: [number, number]) => {
+  const k = ramp(t, span[0], span[1]);
+  return new THREE.Vector3(p[0] + (to[0] - p[0]) * k, p[1] + (to[1] - p[1]) * k + Math.sin(k * Math.PI) * 0.12, p[2] + (to[2] - p[2]) * k);
+};
 export const CordPlug: React.FC<{ p: Vec3; to: Vec3; t: number; span: [number, number]; color?: string }> = ({ p, to, t, span, color = "#5a2a1e" }) => {
   const k = ramp(t, span[0], span[1]);
-  const tip = new THREE.Vector3(p[0] + (to[0] - p[0]) * k, p[1] + (to[1] - p[1]) * k + Math.sin(k * Math.PI) * 0.12, p[2] + (to[2] - p[2]) * k);
+  const tip = cordTip(p, to, t, span);
   const geo = useMemo(() => {
     const a = new THREE.Vector3(p[0], p[1] - 0.02, p[2] + 0.05); const sag = 0.35 * (1 - k * 0.5);
     const mid = a.clone().lerp(tip, 0.5); mid.y -= sag; mid.z += 0.08;
@@ -30,8 +35,10 @@ export const CordPlug: React.FC<{ p: Vec3; to: Vec3; t: number; span: [number, n
 export const JackLamp: React.FC<{ p: Vec3; t: number; at: number; off?: number; color?: string }> = ({ p, t, at, off, color = "#ffcf5a" }) => {
   const on = t >= at && (off === undefined || t < off); const pulse = on ? 0.75 + 0.25 * Math.sin((t - at) * 18) : 0;
   return (<group position={p}>
-    <mesh rotation-x={Math.PI / 2}><cylinderGeometry args={[0.02, 0.02, 0.015, 12]} /><meshStandardMaterial color={on ? color : "#4a3a22"} emissive={color} emissiveIntensity={on ? 2.2 * pulse : 0} /></mesh>
-    {on && <pointLight position={[0, 0, 0.08]} intensity={0.35 * pulse} distance={0.9} decay={2} color={color} />}
+    {/* C-07c/M-027: a recessed amber glass dome in a brass bezel, never a flat white disc in macro shots */}
+    <mesh rotation-x={Math.PI / 2}><torusGeometry args={[0.017, 0.004, 8, 24]} /><meshStandardMaterial color={BRASS} metalness={0.85} roughness={0.3} /></mesh>
+    <mesh rotation-x={Math.PI / 2} scale={[1, 1, 0.45]}><sphereGeometry args={[0.014, 20, 12, 0, Math.PI * 2, 0, Math.PI / 2]} /><meshStandardMaterial color={on ? "#e8a43a" : "#4a3a22"} emissive="#ff9a2a" emissiveIntensity={on ? 0.9 * pulse : 0} roughness={0.25} /></mesh>
+    {on && <pointLight position={[0, 0, 0.08]} intensity={0.3 * pulse} distance={0.9} decay={2} color={color} />}
   </group>);
 };
 export const Candlestick: React.FC<{ p: Vec3; t: number; ring?: [number, number]; rotY?: number }> = ({ p, t, ring, rotY = 0 }) => {

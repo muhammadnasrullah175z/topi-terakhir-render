@@ -15,6 +15,29 @@ const Dissolve: React.FC<{ frames: number; children: React.ReactNode }> = ({ fra
 };
 
 /**
+ * C-06c: shadow-lift grade for shots darker than the references. An SVG gamma transfer in sRGB space raises mids and shadows
+ * while 0 stays black and 1 stays white (no clipped highlights). Captions and brand sit outside the grade.
+ */
+const Graded: React.FC<{ gamma?: number; children: React.ReactNode }> = ({ gamma, children }) => {
+  if (!gamma || gamma >= 0.999) return <>{children}</>;
+  const id = `grade-${Math.round(gamma * 1000)}`;
+  return (
+    <AbsoluteFill>
+      <svg width={0} height={0} style={{ position: "absolute" }}>
+        <filter id={id} colorInterpolationFilters="sRGB">
+          <feComponentTransfer>
+            <feFuncR type="gamma" amplitude={1} exponent={gamma} offset={0} />
+            <feFuncG type="gamma" amplitude={1} exponent={gamma} offset={0} />
+            <feFuncB type="gamma" amplitude={1} exponent={gamma} offset={0} />
+          </feComponentTransfer>
+        </filter>
+      </svg>
+      <AbsoluteFill style={{ filter: `url(#${id})` }}>{children}</AbsoluteFill>
+    </AbsoluteFill>
+  );
+};
+
+/**
  * Narration-driven music ducking: the music sits at musicBase in pauses and drops by duckGain while anyone speaks,
  * ramping down over attackFrames before a speech span and back up over releaseFrames after it. Never a fixed volume.
  */
@@ -42,7 +65,7 @@ export const Video: React.FC = () => {
         const dur = Math.round(s.duration * fps) + overlap;
         return (
           <Sequence key={s.id} from={from} durationInFrames={dur} name={`${s.id} ${s.purpose}`}>
-            <Dissolve frames={overlap}><StoryboardShot shot={s} board={board} lead={overlap} /></Dissolve>
+            <Dissolve frames={overlap}><Graded gamma={s.grade}><StoryboardShot shot={s} board={board} lead={overlap} /></Graded></Dissolve>
           </Sequence>
         );
       })}

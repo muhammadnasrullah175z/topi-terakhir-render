@@ -15,7 +15,7 @@ import type { Accessory, CharacterDef, Expression, HatKind, ShotCharacter, Vec3 
  * pemasang-pin-bowling: sit pose (ledge, dangling legs), hop arc, states sweep/set/bowl/clap/count, pin in hand, bowling ball,
  *   suspenders, magazine, flash camera, coins in the palm; hats headset (switchboard operator) and fedora.
  */
-const TEX_W = 512, TEX_H = 1024;
+export const TEX_W = 512, TEX_H = 1024;
 
 /**
  * Upright (Y-axis) billboard that turns to the camera POSITION. Replaces the drei Billboard with lockX/lockZ: that one keeps the
@@ -86,7 +86,7 @@ function drawHat(ctx: CanvasRenderingContext2D, kind: HatKind, color: string, cx
 const CROUCH_DROP = 170;
 /** Texture headroom for the hat transfer: hat top sits at y = 100 - lift - ~120 px, lift peaks at 230. */
 export const HAT_PAD = 300;
-type DrawOpts = { face: Face; blink: boolean; mouthOpen: number; step: number; crouch: boolean; reach: boolean; hat: HatKind; hatColor: string; acc: Set<Accessory>; poleFlame: number; flick: number; hatLift: number; hatSpin: number; outfit: string; trim?: string; pad?: number; act: number; drip: number; sit?: boolean; st?: string; dangle?: number };
+type DrawOpts = { face: Face; blink: boolean; mouthOpen: number; step: number; crouch: boolean; reach: boolean; hat: HatKind; hatColor: string; acc: Set<Accessory>; poleFlame: number; flick: number; hatLift: number; hatSpin: number; outfit: string; trim?: string; pad?: number; act: number; drip: number; sit?: boolean; st?: string; dangle?: number; hand?: [number, number] };
 
 function drawCharacter(ctx: CanvasRenderingContext2D, o: DrawOpts) {
   const pad = o.pad ?? 0; // headroom above the head so a lifted hat stays inside the texture (M-016)
@@ -144,7 +144,8 @@ function drawCharacter(ctx: CanvasRenderingContext2D, o: DrawOpts) {
   if (o.st === "bowl") { const a = (o.act + 1) / 2; handR = [cx + 60 + Math.sin((a - 0.35) * Math.PI) * 170, torsoTop + 330 - Math.max(0, a - 0.5) * 260]; }
   if (o.st === "clap") { const k = (o.act + 1) / 2; handR = [cx + 30 + k * 90, torsoTop + 150]; handL = [cx - 30 - k * 90, torsoTop + 150]; }
   if (o.st === "count") { handR = [cx + 70, torsoTop + 200]; handL = [cx - 70, torsoTop + 200]; }
-  if (o.st === "plug") { const k = (o.act + 1) / 2; handR = [cx + 175 + k * 50, torsoTop + 200 - k * 300]; handL = [cx - 120, torsoTop + 230]; } // operator: reach up and plug a cord into a jack
+  if (o.st === "plug") { const k = (o.act + 1) / 2; handR = [cx + 175 + k * 50, torsoTop + 200 - k * 300]; handL = [cx - 120, torsoTop + 230]; }
+  if (o.hand) { handR = o.hand; handL = [cx - 120, torsoTop + 230]; } // M-027: hand aimed at the 3D plug tip // operator: reach up and plug a cord into a jack
   if (o.st === "crank") { handR = [cx + 150 + Math.cos(o.act * 6.283) * 38, torsoTop + 190 + Math.sin(o.act * 6.283) * 38]; } // magneto crank turned in circles
   if (acc.has("magazine")) { handR = [cx + 120, torsoTop + 170]; handL = [cx - 120, torsoTop + 170]; }
   if (acc.has("flash_camera")) { handR = [cx + 90, torsoTop - 20]; handL = [cx - 90, torsoTop - 10]; }
@@ -253,7 +254,7 @@ function drawCharacter(ctx: CanvasRenderingContext2D, o: DrawOpts) {
   if (acc.has("fan")) { const [hx, hy] = handR; ctx.save(); ctx.translate(hx, hy - 20); ctx.rotate(-0.4 + o.act * 0.35);
     ctx.fillStyle = "#e8d9a8"; ctx.strokeStyle = INK; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(0, 0); ctx.arc(0, 0, 120, -Math.PI * 0.85, -Math.PI * 0.15); ctx.closePath(); ctx.fill(); ctx.stroke();
     ctx.lineWidth = 2; for (let k = 1; k < 7; k++) { const a = -Math.PI * 0.85 + k * Math.PI * 0.7 / 7; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(Math.cos(a) * 120, Math.sin(a) * 120); ctx.stroke(); } ctx.restore(); }
-  if (o.st === "plug" && !acc.has("plug_hand")) { const [hx, hy] = handR; // M-027: the reaching hand always shows the brass plug, drawn outside the head silhouette
+  if (o.st === "plug" && !acc.has("plug_hand") && !o.hand) { const [hx, hy] = handR; // M-027: the reaching hand always shows the brass plug, drawn outside the head silhouette
     ctx.fillStyle = "#f2f2f2"; ctx.strokeStyle = INK; ctx.lineWidth = 6; ctx.beginPath(); ctx.arc(hx, hy, 17, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
     ctx.fillStyle = "#c9a14a"; ctx.lineWidth = 4; ctx.fillRect(hx - 9, hy - 58, 18, 44); ctx.strokeRect(hx - 9, hy - 58, 18, 44); ctx.fillStyle = "#e8d08a"; ctx.fillRect(hx - 4, hy - 80, 8, 24); }
   if (acc.has("plug_hand")) { const [hx, hy] = handR; ctx.strokeStyle = "#5a2a1e"; ctx.lineWidth = 9; ctx.beginPath(); ctx.moveTo(hx, hy + 20); ctx.quadraticCurveTo(hx - 40, hy + 260, hx - 120, torsoBot + 120); ctx.stroke();
@@ -273,6 +274,9 @@ function drawCharacter(ctx: CanvasRenderingContext2D, o: DrawOpts) {
     const fh = 70 * (0.9 + 0.2 * o.flick); const fg = ctx.createRadialGradient(hx + 22, hy - 150, 4, hx + 22, hy - 150, fh);
     fg.addColorStop(0, "rgba(255,245,200,1)"); fg.addColorStop(0.45, "rgba(255,160,50,0.95)"); fg.addColorStop(1, "rgba(220,70,10,0)");
     ctx.fillStyle = fg; ctx.beginPath(); ctx.ellipse(hx + 22, hy - 150, 32, fh, 0, 0, Math.PI * 2); ctx.fill(); }
+  if (o.hand) { const [hx, hy] = o.hand; // drawn after the head so the gripping hand can never hide behind it
+    ctx.strokeStyle = INK; ctx.lineWidth = 12; ctx.beginPath(); ctx.moveTo(cx + 95, torsoTop + 40); ctx.lineTo(hx, hy); ctx.stroke();
+    ctx.fillStyle = "#f2f2f2"; ctx.lineWidth = 6; ctx.beginPath(); ctx.arc(hx, hy, 19, 0, Math.PI * 2); ctx.fill(); ctx.stroke(); }
 }
 
 type Props = { def: CharacterDef; shot: ShotCharacter; t: number; groundY?: (x: number, z: number) => number };
@@ -310,10 +314,10 @@ const Character2DSingle: React.FC<Props> = ({ def, shot, t, groundY }) => {
     : st === "bowl" ? Math.min(1, Math.max(0, (t - (shot.actFrom ?? 0)) / 0.7)) * 2 - 1 : st === "clap" ? Math.sin(t * 13) : 0;
   const drip = acc.has("tongs_block") && shot.dripping ? t : 0;
   const pad = shot.hatSwap ? HAT_PAD : 0;
-  const key = `${Math.round(act * 12)}|${Math.round(drip * 20)}|${pad}|${expr}|${blink}|${Math.round(mouthOpen * 6)}|${Math.round(step * 4)}|${pose}|${dangle}|${st}|${hat}|${Math.round(hatLift)}|${Math.round(hatSpin * 20)}|${Math.round(poleFlame * 10)}|${flick}|${[...acc].join(",")}`;
+  const key = `${Math.round(act * 12)}|${Math.round(drip * 20)}|${pad}|${expr}|${blink}|${Math.round(mouthOpen * 6)}|${Math.round(step * 4)}|${pose}|${dangle}|${st}|${hat}|${Math.round(hatLift)}|${Math.round(hatSpin * 20)}|${Math.round(poleFlame * 10)}|${flick}|${[...acc].join(",")}|${shot.handCanvas ? shot.handCanvas.map(Math.round).join(",") : ""}`;
   const tex = useMemo(() => {
     const c = document.createElement("canvas"); c.width = TEX_W; c.height = TEX_H + pad;
-    drawCharacter(c.getContext("2d")!, { pad, face: FACES[expr], blink, mouthOpen, step, crouch, reach, hat, hatColor, acc, poleFlame, flick, hatLift, hatSpin, outfit: def.outfitColor, trim: def.trimColor, act, drip, sit, st, dangle });
+    drawCharacter(c.getContext("2d")!, { hand: shot.handCanvas, pad, face: FACES[expr], blink, mouthOpen, step, crouch, reach, hat, hatColor, acc, poleFlame, flick, hatLift, hatSpin, outfit: def.outfitColor, trim: def.trimColor, act, drip, sit, st, dangle });
     const tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace; tx.anisotropy = 8; return tx;
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [key, def]);
