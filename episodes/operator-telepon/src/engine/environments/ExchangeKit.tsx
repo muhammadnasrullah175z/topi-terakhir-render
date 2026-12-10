@@ -84,7 +84,7 @@ const Window: React.FC<{ p: [number, number, number]; rotY: number; snow?: boole
  * Direction follows the key light of rigs exchange_1878/1900 (sun from -x, high), so beams land on the floor in front of the board. */
 const useShaftAlpha = () => useMemo(() => {
   const c = document.createElement("canvas"); c.width = 256; c.height = 32; const g = c.getContext("2d")!;
-  const h = g.createLinearGradient(0, 0, 256, 0); h.addColorStop(0, "#fff"); h.addColorStop(0.55, "#777"); h.addColorStop(1, "#000");
+  const h = g.createLinearGradient(0, 0, 256, 0); h.addColorStop(0, "#fff"); h.addColorStop(0.6, "#aaa"); h.addColorStop(1, "#000");
   g.fillStyle = h; g.fillRect(0, 0, 256, 32); const v = g.createLinearGradient(0, 0, 0, 32); v.addColorStop(0, "rgba(0,0,0,0.85)"); v.addColorStop(0.2, "rgba(0,0,0,0)"); v.addColorStop(0.8, "rgba(0,0,0,0)"); v.addColorStop(1, "rgba(0,0,0,0.85)");
   g.fillStyle = v; g.fillRect(0, 0, 256, 32); const t = new THREE.CanvasTexture(c); return t; }, []);
 const LightShafts: React.FC<{ zs: number[]; t: number; color: string; strength: number; tilt: number }> = ({ zs, t, color, strength, tilt }) => {
@@ -98,7 +98,7 @@ const LightShafts: React.FC<{ zs: number[]; t: number; color: string; strength: 
       {/* sun patch on the floor where the beam lands */}
     </group>); })}
     {zs.map((z) => <mesh key={`p${z}`} rotation-x={-Math.PI / 2} position={[-1.2, 0.006, z + 0.4]} renderOrder={4}>
-      <planeGeometry args={[2.6, 1.0]} /><meshBasicMaterial color={color} alphaMap={alpha} transparent opacity={strength * 1.6} blending={THREE.AdditiveBlending} depthWrite={false} toneMapped={false} />
+      <planeGeometry args={[3.2, 1.6]} /><meshBasicMaterial color={color} alphaMap={alpha} transparent opacity={strength * 0.9} blending={THREE.AdditiveBlending} depthWrite={false} toneMapped={false} />
     </mesh>)}
   </group>);
 };
@@ -125,7 +125,7 @@ export const ExchangeKit: React.FC<KitProps> = ({ seed, t, props = {} }) => {
     {Array.from({ length: 6 }, (_, k) => <mesh key={k} position={[0, 4.08, -3.2 + k * 2.1]} castShadow><boxGeometry args={[10, 0.2, 0.16]} /><meshStandardMaterial map={wood} /></mesh>)}
     {/* windows on the left wall */}
     {[-1.8, 1.5, 4.8].map((z) => <Window key={z} p={[-4.93, 2.0, z]} rotY={Math.PI / 2} t={t} snow={farm} />)}
-    {(small || era === "1900") && <LightShafts zs={[-1.8, 1.5, 4.8]} t={t} color={small ? "#ffc070" : "#ffd89a"} strength={small ? 0.16 : 0.12} tilt={small ? 0.42 : 0.55} />}
+    {(small || era === "1900") && <LightShafts zs={[-1.8, 1.5, 4.8]} t={t} color={small ? "#ffc070" : "#ffd89a"} strength={small ? 0.42 : 0.34} tilt={small ? 0.42 : 0.55} />}
     {/* the board */}
     {xs.map((x, i) => <Position key={x} x={x} seed={seed + i * 13} t={t} busy={busy} jacks={jacks} wood={wood} />)}
     {xs.map((x) => <Stool key={x} p={[x, 0, -2.45]} />)}
