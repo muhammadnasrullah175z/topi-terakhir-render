@@ -32,7 +32,7 @@ export const LightingRig: React.FC<{ name: string; t: number }> = ({ name }) => 
       return (<>
         <SkyDome zenith="#5a7ab0" mid="#a8b8c8" horizon="#e8c890" />
         <ambientLight color="#ffe2b8" intensity={0.35} />
-        <hemisphereLight args={["#b8a888", "#2a1e14", 0.6]} />
+        <hemisphereLight args={["#b8a888", "#2a1e14", 0.78]} />
         <directionalLight castShadow position={[-14, 6, 3]} intensity={3.1} color="#ffcf8a" {...shadow(2048, 10)} />
         <directionalLight position={[6, 4, 10]} intensity={0.55} color="#8aa0d0" />
         <directionalLight position={[2, 5, -9]} intensity={0.9} color="#ffd2a0" />{/* F1: warm rim from behind the board separates heads from the dark jack field */}
@@ -41,7 +41,7 @@ export const LightingRig: React.FC<{ name: string; t: number }> = ({ name }) => 
     case "exchange_1900": // big operating room ~15:00, 1900: hard warm window key from the left, cool sky fill from the right, lamp glow on the board
       return (<>
         <SkyDome zenith="#4a6aa0" mid="#9ab0c8" horizon="#e8d0a0" />
-        <hemisphereLight args={["#c0b49a", "#2a2018", 0.58]} />
+        <hemisphereLight args={["#c0b49a", "#2a2018", 0.75]} />
         <directionalLight castShadow position={[-12, 7.5, 1.5]} intensity={3.0} color="#ffd8a0" {...shadow(2048, 10)} />
         <directionalLight position={[8, 5, 9]} intensity={0.5} color="#9ab4ff" />
         <directionalLight position={[2, 5, -9]} intensity={0.85} color="#ffd8a8" />{/* F1: warm rim */}

@@ -71,11 +71,18 @@ const Pendant: React.FC<{ p: [number, number, number]; gas?: boolean }> = ({ p, 
   <mesh position={[0, -0.05, 0]}><sphereGeometry args={[0.05, 10, 8]} /><meshStandardMaterial color="#fff4d0" emissive={gas ? "#ffb860" : "#ffe0a0"} emissiveIntensity={4} /></mesh>
   <pointLight position={[0, -0.15, 0]} intensity={gas ? 1.6 : 2.2} distance={6} decay={2} color={gas ? "#ffbf70" : "#ffe2b0"} />
 </group>);
+/** left wall x = -5 split around windows (z centres -1.8, 1.5, 4.8; opening 1.1 wide, y 1.05–2.95): [zCentre, yCentre, width, height] */
+const WIN_Z = [-1.8, 1.5, 4.8], WIN_HALF = 0.55, WIN_Y: [number, number] = [1.05, 2.95];
+const WALL_L: [number, number, number, number][] = (() => {
+  const out: [number, number, number, number][] = [[2, WIN_Y[0] / 2, 12, WIN_Y[0]], [2, (WIN_Y[1] + 4.2) / 2, 12, 4.2 - WIN_Y[1]]];
+  const edges = [-4, ...WIN_Z.flatMap((z) => [z - WIN_HALF, z + WIN_HALF]), 8];
+  for (let i = 0; i < edges.length; i += 2) { const a = edges[i], b = edges[i + 1]; out.push([(a + b) / 2, (WIN_Y[0] + WIN_Y[1]) / 2, b - a, WIN_Y[1] - WIN_Y[0]]); }
+  return out; })();
 const Window: React.FC<{ p: [number, number, number]; rotY: number; snow?: boolean; t: number; night?: boolean }> = ({ p, rotY, snow, t, night }) => (<group position={p} rotation-y={rotY}>
   <mesh position={[0, 0, -0.04]}><planeGeometry args={[1.1, 1.9]} /><meshBasicMaterial color={night ? "#2a3550" : snow ? "#dfe6ee" : "#f6e6c0"} toneMapped={false} /></mesh>
-  {[-0.56, 0.56].map((x) => <mesh key={x} position={[x, 0, 0]}><boxGeometry args={[0.07, 2.0, 0.1]} /><meshStandardMaterial color="#e8e0cc" /></mesh>)}
+  {[-0.56, 0.56].map((x) => <mesh key={x} position={[x, 0, 0]} castShadow><boxGeometry args={[0.07, 2.0, 0.1]} /><meshStandardMaterial color="#e8e0cc" /></mesh>)}
   {[-0.98, 0, 0.98].map((y) => <mesh key={y} position={[0, y, 0]}><boxGeometry args={[1.2, 0.07, 0.1]} /><meshStandardMaterial color="#e8e0cc" /></mesh>)}
-  <mesh position={[0, 0, 0]}><boxGeometry args={[0.03, 1.9, 0.04]} /><meshStandardMaterial color="#e8e0cc" /></mesh>
+  <mesh position={[0, 0, 0]} castShadow><boxGeometry args={[0.03, 1.9, 0.04]} /><meshStandardMaterial color="#e8e0cc" /></mesh>
   {snow && <Snow p={[0, -0.95, -0.4]} t={t} n={90} box={[1.1, 1.9, 0.4]} />}
   <mesh position={[0, -1.05, 0.1]} castShadow><boxGeometry args={[1.3, 0.06, 0.25]} /><meshStandardMaterial color="#e8e0cc" /></mesh>
 </group>);
@@ -97,9 +104,6 @@ const LightShafts: React.FC<{ zs: number[]; t: number; color: string; strength: 
       </mesh>)}
       {/* sun patch on the floor where the beam lands */}
     </group>); })}
-    {zs.map((z) => <mesh key={`p${z}`} rotation-x={-Math.PI / 2} position={[-1.2, 0.006, z + 0.4]} renderOrder={4}>
-      <planeGeometry args={[3.2, 1.6]} /><meshBasicMaterial color={color} alphaMap={alpha} transparent opacity={strength * 0.9} blending={THREE.AdditiveBlending} depthWrite={false} toneMapped={false} />
-    </mesh>)}
   </group>);
 };
 
@@ -109,23 +113,26 @@ export const ExchangeKit: React.FC<KitProps> = ({ seed, t, props = {} }) => {
   const xs = (props.positions as number[] | undefined)?.map((i) => BOARD_X[i]) ?? (small ? [-1.0, 0.0, 1.0] : farm ? [-0.5, 0.5] : auto ? [] : BOARD_X);
   const wood = usePlanks([0.07, 0.48, 0.24], seed, 1, 2, true); const floor = usePlanks([0.08, 0.38, 0.32], seed + 1, 6, 8);
   const jacks = useJackField(seed); const paper = useWallpaper(seed, farm ? "#6a4a32" : small ? "#7a5a3e" : "#a39a7c", farm ? "#5a3e28" : small ? "#8a3a2a" : "#7a6e52");
-  const wallC = auto ? "#9aa3a8" : "#ffffff";
+  const wallC = auto ? "#9aa3a8" : "#ffffff"; const day = small || era === "1900";
   return (<group>
     <mesh rotation-x={-Math.PI / 2} position={[0, 0, 2]} receiveShadow><planeGeometry args={[10, 12]} /><meshStandardMaterial map={floor} roughness={0.55} color={auto ? "#9a9a9a" : "#ffffff"} /></mesh>
     {/* runner carpet behind the operators */}
     {!auto && !farm && <mesh rotation-x={-Math.PI / 2} position={[0, 0.003, -1.7]} receiveShadow><planeGeometry args={[8, 0.9]} /><meshStandardMaterial color="#5a1f22" roughness={0.9} /></mesh>}
     <mesh position={[0, 2.1, -4.0]} receiveShadow><boxGeometry args={[10, 4.2, 0.1]} /><meshStandardMaterial map={paper} color={wallC} roughness={0.85} /></mesh>
-    {[-5, 5].map((x) => <mesh key={x} position={[x, 2.1, 2]} receiveShadow><boxGeometry args={[0.1, 4.2, 12]} /><meshStandardMaterial map={paper} color={wallC} roughness={0.85} /></mesh>)}
-    <mesh position={[0, 2.1, 8]} receiveShadow><boxGeometry args={[10, 4.2, 0.1]} /><meshStandardMaterial map={paper} color={wallC} roughness={0.85} /></mesh>
+    {/* right wall solid; left wall built around the window openings and shadow-casting in daylight eras, so the sun key
+        enters ONLY through the windows: window-shaped light pools on floor/people, the rest of the room in shade (F1 level-up) */}
+    <mesh position={[5, 2.1, 2]} receiveShadow><boxGeometry args={[0.1, 4.2, 12]} /><meshStandardMaterial map={paper} color={wallC} roughness={0.85} /></mesh>
+    {(day ? WALL_L : [[2, 2.1, 12, 4.2]]).map(([z, y, w, h], k) => <mesh key={`wl${k}`} position={[-5, y, z]} castShadow={day} receiveShadow><boxGeometry args={[0.1, h, w]} /><meshStandardMaterial map={paper} color={wallC} roughness={0.85} /></mesh>)}
+    <mesh position={[0, 2.1, 8]} castShadow={day} receiveShadow><boxGeometry args={[10, 4.2, 0.1]} /><meshStandardMaterial map={paper} color={wallC} roughness={0.85} /></mesh>
     {/* wainscot all round */}
     {[[0, -3.94, 10, 0], [-4.94, 2, 12, 1], [4.94, 2, 12, 1], [0, 7.94, 10, 0]].map(([x, z, w, side], k) => <group key={k}>
       <mesh position={[x, 0.5, z]} rotation-y={side ? Math.PI / 2 : 0}><boxGeometry args={[w, 1.0, 0.04]} /><meshStandardMaterial map={wood} color={auto ? "#8a8f94" : "#ffffff"} roughness={0.6} /></mesh>
       <mesh position={[x, 1.02, z]} rotation-y={side ? Math.PI / 2 : 0}><boxGeometry args={[w, 0.05, 0.07]} /><meshStandardMaterial color="#2a1a10" /></mesh></group>)}
-    <mesh position={[0, 4.2, 2]} rotation-x={Math.PI / 2}><planeGeometry args={[10, 12]} /><meshStandardMaterial color={auto ? "#b8bcbf" : "#d8ccb0"} side={THREE.DoubleSide} roughness={0.8} /></mesh>
+    <mesh position={[0, 4.2, 2]} rotation-x={Math.PI / 2} castShadow={day}><planeGeometry args={[10, 12]} /><meshStandardMaterial color={auto ? "#b8bcbf" : "#d8ccb0"} side={THREE.DoubleSide} roughness={0.8} /></mesh>
     {Array.from({ length: 6 }, (_, k) => <mesh key={k} position={[0, 4.08, -3.2 + k * 2.1]} castShadow><boxGeometry args={[10, 0.2, 0.16]} /><meshStandardMaterial map={wood} /></mesh>)}
     {/* windows on the left wall */}
     {[-1.8, 1.5, 4.8].map((z) => <Window key={z} p={[-4.93, 2.0, z]} rotY={Math.PI / 2} t={t} snow={farm} />)}
-    {(small || era === "1900") && <LightShafts zs={[-1.8, 1.5, 4.8]} t={t} color={small ? "#ffc070" : "#ffd89a"} strength={small ? 0.42 : 0.34} tilt={small ? 0.42 : 0.55} />}
+    {(small || era === "1900") && <LightShafts zs={[-1.8, 1.5, 4.8]} t={t} color={small ? "#ffc070" : "#ffd89a"} strength={small ? 0.24 : 0.2} tilt={small ? 0.42 : 0.55} />}
     {/* the board */}
     {xs.map((x, i) => <Position key={x} x={x} seed={seed + i * 13} t={t} busy={busy} jacks={jacks} wood={wood} />)}
     {xs.map((x) => <Stool key={x} p={[x, 0, -2.45]} />)}
