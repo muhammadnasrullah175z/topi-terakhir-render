@@ -80,6 +80,29 @@ const Window: React.FC<{ p: [number, number, number]; rotY: number; snow?: boole
   <mesh position={[0, -1.05, 0.1]} castShadow><boxGeometry args={[1.3, 0.06, 0.25]} /><meshStandardMaterial color="#e8e0cc" /></mesh>
 </group>);
 
+/** F1 level-up: visible sun shafts from the left windows (additive, fading with distance), daylight eras only.
+ * Direction follows the key light of rigs exchange_1878/1900 (sun from -x, high), so beams land on the floor in front of the board. */
+const useShaftAlpha = () => useMemo(() => {
+  const c = document.createElement("canvas"); c.width = 256; c.height = 32; const g = c.getContext("2d")!;
+  const h = g.createLinearGradient(0, 0, 256, 0); h.addColorStop(0, "#fff"); h.addColorStop(0.55, "#777"); h.addColorStop(1, "#000");
+  g.fillStyle = h; g.fillRect(0, 0, 256, 32); const v = g.createLinearGradient(0, 0, 0, 32); v.addColorStop(0, "rgba(0,0,0,0.85)"); v.addColorStop(0.2, "rgba(0,0,0,0)"); v.addColorStop(0.8, "rgba(0,0,0,0)"); v.addColorStop(1, "rgba(0,0,0,0.85)");
+  g.fillStyle = v; g.fillRect(0, 0, 256, 32); const t = new THREE.CanvasTexture(c); return t; }, []);
+const LightShafts: React.FC<{ zs: number[]; t: number; color: string; strength: number; tilt: number }> = ({ zs, t, color, strength, tilt }) => {
+  const alpha = useShaftAlpha(); const L = 6.5;
+  return (<group>{zs.map((z, k) => { const flick = 1 + 0.08 * Math.sin(t * 0.7 + k * 1.9);
+    return (<group key={z} position={[-4.9, 2.0, z]} rotation={[0, 0.12, -tilt]}>
+      {[0, Math.PI / 2].map((rx) => <mesh key={rx} position={[L / 2, 0, 0]} rotation-x={rx} renderOrder={5}>
+        <planeGeometry args={[L, rx ? 1.1 : 1.9]} />
+        <meshBasicMaterial color={color} alphaMap={alpha} transparent opacity={strength * flick} blending={THREE.AdditiveBlending} depthWrite={false} side={THREE.DoubleSide} toneMapped={false} fog={false} />
+      </mesh>)}
+      {/* sun patch on the floor where the beam lands */}
+    </group>); })}
+    {zs.map((z) => <mesh key={`p${z}`} rotation-x={-Math.PI / 2} position={[-1.2, 0.006, z + 0.4]} renderOrder={4}>
+      <planeGeometry args={[2.6, 1.0]} /><meshBasicMaterial color={color} alphaMap={alpha} transparent opacity={strength * 1.6} blending={THREE.AdditiveBlending} depthWrite={false} toneMapped={false} />
+    </mesh>)}
+  </group>);
+};
+
 export const ExchangeKit: React.FC<KitProps> = ({ seed, t, props = {} }) => {
   const era = (props.era as string) ?? "1900"; const busy = (props.busy as number | undefined) ?? (era === "1900" ? 0.7 : 0.35);
   const small = era === "1878"; const farm = era === "1983"; const auto = era === "auto";
@@ -102,6 +125,7 @@ export const ExchangeKit: React.FC<KitProps> = ({ seed, t, props = {} }) => {
     {Array.from({ length: 6 }, (_, k) => <mesh key={k} position={[0, 4.08, -3.2 + k * 2.1]} castShadow><boxGeometry args={[10, 0.2, 0.16]} /><meshStandardMaterial map={wood} /></mesh>)}
     {/* windows on the left wall */}
     {[-1.8, 1.5, 4.8].map((z) => <Window key={z} p={[-4.93, 2.0, z]} rotY={Math.PI / 2} t={t} snow={farm} />)}
+    {(small || era === "1900") && <LightShafts zs={[-1.8, 1.5, 4.8]} t={t} color={small ? "#ffc070" : "#ffd89a"} strength={small ? 0.16 : 0.12} tilt={small ? 0.42 : 0.55} />}
     {/* the board */}
     {xs.map((x, i) => <Position key={x} x={x} seed={seed + i * 13} t={t} busy={busy} jacks={jacks} wood={wood} />)}
     {xs.map((x) => <Stool key={x} p={[x, 0, -2.45]} />)}
