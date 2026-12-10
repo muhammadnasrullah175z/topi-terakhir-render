@@ -544,6 +544,7 @@
     "colokan",
     "lampu papan"
    ],
+   "captionY": 0.86,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -679,6 +680,7 @@
     "calm": true,
     "type": "cut"
    },
+   "captionY": 0.86,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -949,7 +951,7 @@
    ],
    "transition_out": "hard_cut",
    "cutType": "new_angle",
-   "captionY": 0.78,
+   "captionY": 0.86,
    "continuityExceptions": [
     {
      "field": "characters",
@@ -1110,6 +1112,7 @@
    ],
    "transition_out": "hard_cut",
    "cutType": "new_angle",
+   "captionY": 0.86,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -1230,6 +1233,7 @@
      "reason": "lompat ke 1878, ruang sentral Boston (R2)"
     }
    ],
+   "captionY": 0.86,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -1315,7 +1319,7 @@
    ],
    "transition_out": "hard_cut",
    "cutType": "new_angle",
-   "captionY": 0.8,
+   "captionY": 0.86,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -1438,6 +1442,7 @@
    ],
    "transition_out": "hard_cut",
    "cutType": "new_angle",
+   "captionY": 0.86,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -1474,9 +1479,9 @@
     {
      "id": "emma",
      "position": [
-      2.8,
+      1.8,
       0,
-      0.6
+      1.4
      ],
      "facing": 0,
      "expression": "neutral",
@@ -1523,29 +1528,29 @@
     }
    ],
    "camera": {
-    "fov": 44,
+    "fov": 50,
     "path": [
      [
-      -1.3,
-      1.7,
-      2.6
+      1.2,
+      1.8,
+      4.6
      ],
      [
-      -1.6,
-      1.75,
-      3.2
+      1.15,
+      1.85,
+      5.0
      ]
     ],
     "target": [
      [
-      0.8,
-      1.3,
-      -1.2
+      0.9,
+      1.25,
+      -2.0
      ],
      [
-      0.6,
-      1.3,
-      -1.4
+      0.85,
+      1.25,
+      -2.2
      ]
     ],
     "easing": "easeInOutCubic"
@@ -1686,7 +1691,7 @@
    ],
    "transition_out": "hard_cut",
    "cutType": "new_angle",
-   "captionY": 0.8,
+   "captionY": 0.86,
    "continuityExceptions": [
     {
      "field": "characters",
@@ -1816,6 +1821,7 @@
     "calm": true,
     "type": "camera_rest"
    },
+   "captionY": 0.86,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -1917,7 +1923,7 @@
    ],
    "transition_out": "hard_cut",
    "cutType": "new_angle",
-   "captionY": 0.8,
+   "captionY": 0.86,
    "continuityExceptions": [
     {
      "field": "characters",
@@ -2034,7 +2040,7 @@
    ],
    "transition_out": "hard_cut",
    "cutType": "new_angle",
-   "captionY": 0.8,
+   "captionY": 0.86,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -2161,6 +2167,7 @@
    ],
    "transition_out": "hard_cut",
    "cutType": "new_angle",
+   "captionY": 0.86,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -2259,7 +2266,7 @@
    ],
    "transition_out": "hard_cut",
    "cutType": "new_angle",
-   "captionY": 0.82,
+   "captionY": 0.86,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -2321,28 +2328,28 @@
     }
    ],
    "camera": {
-    "fov": 40,
+    "fov": 44,
     "path": [
      [
-      1.6,
       1.25,
-      -1.0
+      1.35,
+      0.7
      ],
      [
-      1.45,
-      1.75,
-      -1.15
+      1.15,
+      1.6,
+      0.55
      ]
     ],
     "target": [
      [
-      0.5,
-      1.2,
+      0.55,
+      1.35,
       -2.9
      ],
      [
-      0.5,
-      1.75,
+      0.55,
+      1.65,
       -3.0
      ]
     ],
@@ -2408,6 +2415,7 @@
    ],
    "transition_out": "hard_cut",
    "cutType": "new_angle",
+   "captionY": 0.86,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -2525,7 +2533,7 @@
    ],
    "transition_out": "hard_cut",
    "cutType": "new_angle",
-   "captionY": 0.78,
+   "captionY": 0.86,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -2668,6 +2676,7 @@
    ],
    "transition_out": "hard_cut",
    "cutType": "new_angle",
+   "captionY": 0.86,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -2934,7 +2943,7 @@
    ],
    "transition_out": "hard_cut",
    "cutType": "new_angle",
-   "captionY": 0.8,
+   "captionY": 0.86,
    "continuityExceptions": [
     {
      "field": "characters",
@@ -3000,28 +3009,28 @@
     }
    ],
    "camera": {
-    "fov": 46,
+    "fov": 50,
     "path": [
      [
-      1.45,
-      0.55,
-      -0.75
+      1.3,
+      0.5,
+      0.45
      ],
      [
-      1.35,
-      0.6,
-      -0.9
+      1.2,
+      0.55,
+      0.25
      ]
     ],
     "target": [
      [
       0.5,
-      1.2,
+      1.45,
       -2.8
      ],
      [
       0.5,
-      2.0,
+      1.9,
       -3.0
      ]
     ],
@@ -3060,6 +3069,7 @@
    ],
    "transition_out": "hard_cut",
    "cutType": "new_angle",
+   "captionY": 0.86,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -3190,7 +3200,7 @@
    ],
    "transition_out": "hard_cut",
    "cutType": "new_angle",
-   "captionY": 0.8,
+   "captionY": 0.86,
    "continuityExceptions": [
     {
      "field": "characters",
@@ -3257,28 +3267,28 @@
    ],
    "subjectOffscreen": "jam dinding time-lapse (R6: 54 jam/minggu); Si Topi lelah di bawah frame",
    "camera": {
-    "fov": 40,
+    "fov": 46,
     "path": [
      [
       0.9,
-      2.3,
-      -0.5
+      2.1,
+      0.6
      ],
      [
       0.8,
-      2.3,
-      -0.7
+      2.1,
+      0.3
      ]
     ],
     "target": [
      [
       0.3,
-      2.3,
+      2.35,
       -3.9
      ],
      [
       0.3,
-      2.3,
+      2.35,
       -3.9
      ]
     ],
@@ -3351,6 +3361,7 @@
     "calm": true,
     "type": "camera_rest"
    },
+   "captionY": 0.86,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -3602,7 +3613,7 @@
    ],
    "transition_out": "hard_cut",
    "cutType": "new_angle",
-   "captionY": 0.8,
+   "captionY": 0.86,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -3725,6 +3736,7 @@
      "reason": "tuduhan Strowger digambarkan di sentral (R7, 'katanya')"
     }
    ],
+   "captionY": 0.86,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -3812,7 +3824,7 @@
    ],
    "transition_out": "hard_cut",
    "cutType": "new_angle",
-   "captionY": 0.82,
+   "captionY": 0.86,
    "continuityExceptions": [
     {
      "field": "characters",
@@ -4350,7 +4362,7 @@
    ],
    "transition_out": "hard_cut",
    "cutType": "new_angle",
-   "captionY": 0.8,
+   "captionY": 0.86,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -4580,7 +4592,7 @@
    ],
    "transition_out": "hard_cut",
    "cutType": "new_angle",
-   "captionY": 0.82,
+   "captionY": 0.86,
    "continuityExceptions": [
     {
      "field": "characters",
@@ -4714,6 +4726,7 @@
    ],
    "transition_out": "hard_cut",
    "cutType": "new_angle",
+   "captionY": 0.86,
    "status": "DONE",
    "ground_y": 0,
    "world": {

@@ -31,15 +31,15 @@ export const LightingRig: React.FC<{ name: string; t: number }> = ({ name }) => 
     case "exchange_1878": // Boston exchange, autumn morning 1878: low warm sun through the left windows (key), gas pendants as warm fill, dusty air
       return (<>
         <SkyDome zenith="#5a7ab0" mid="#a8b8c8" horizon="#e8c890" />
-        <hemisphereLight args={["#b8a888", "#2a1e14", 0.45]} />
+        <hemisphereLight args={["#b8a888", "#2a1e14", 0.8]} />
         <directionalLight castShadow position={[-14, 6, 3]} intensity={2.4} color="#ffcf8a" {...shadow(2048, 10)} />
-        <directionalLight position={[6, 4, 10]} intensity={0.25} color="#8aa0d0" />
+        <directionalLight position={[6, 4, 10]} intensity={0.55} color="#8aa0d0" />
         <fog attach="fog" args={["#5a4632", 9, 26]} />
       </>);
     case "exchange_1900": // big operating room ~15:00, 1900: hard warm window key from the left, cool sky fill from the right, lamp glow on the board
       return (<>
         <SkyDome zenith="#4a6aa0" mid="#9ab0c8" horizon="#e8d0a0" />
-        <hemisphereLight args={["#c0b49a", "#2a2018", 0.5]} />
+        <hemisphereLight args={["#c0b49a", "#2a2018", 0.75]} />
         <directionalLight castShadow position={[-12, 7.5, 1.5]} intensity={2.2} color="#ffd8a0" {...shadow(2048, 10)} />
         <directionalLight position={[8, 5, 9]} intensity={0.45} color="#9ab4ff" />
         <fog attach="fog" args={["#6a5a46", 10, 30]} />
@@ -47,17 +47,17 @@ export const LightingRig: React.FC<{ name: string; t: number }> = ({ name }) => 
     case "exchange_auto": // automatic exchange: no people, cold fluorescent top light, steel-blue fill, low haze
       return (<>
         <SkyDome zenith="#2a3a4a" mid="#4a5a6a" horizon="#7a8a96" />
-        <hemisphereLight args={["#a8c0d8", "#1a1e22", 0.55]} />
-        <directionalLight castShadow position={[2, 9, 4]} intensity={1.4} color="#e8f2ff" {...shadow(2048, 10)} />
-        <directionalLight position={[-6, 3, -6]} intensity={0.3} color="#ffb070" />
+        <hemisphereLight args={["#a8c0d8", "#1a1e22", 1.0]} />
+        <directionalLight castShadow position={[2, 9, 4]} intensity={2.1} color="#e8f2ff" {...shadow(2048, 10)} />
+        <directionalLight position={[-6, 3, -6]} intensity={0.6} color="#ffb070" />
         <fog attach="fog" args={["#2e3a46", 8, 26]} />
       </>);
     case "farm_1983": // Bryant Pond farmhouse office, winter night 1983: warm lamp + stove (practicals), blue snow-light from the window
       return (<>
         <SkyDome zenith="#0e1a34" mid="#1e2e4e" horizon="#3a4a6a" />
-        <hemisphereLight args={["#4a5a8a", "#1a120c", 0.4]} />
+        <hemisphereLight args={["#4a5a8a", "#1a120c", 0.75]} />
         <directionalLight castShadow position={[-10, 5, 2]} intensity={0.9} color="#a8c0ff" {...shadow(2048, 10)} />
-        <directionalLight position={[5, 4, 6]} intensity={0.7} color="#ffb070" />
+        <directionalLight position={[5, 4, 6]} intensity={1.3} color="#ffb070" />
         <fog attach="fog" args={["#2a2230", 8, 24]} />
       </>);
     case "street_dusk_1889": // Kansas City street at dusk, 1889: violet-blue dome with an orange west glow, gas lamps warm

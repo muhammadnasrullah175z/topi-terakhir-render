@@ -30,8 +30,8 @@ export const CordPlug: React.FC<{ p: Vec3; to: Vec3; t: number; span: [number, n
 export const JackLamp: React.FC<{ p: Vec3; t: number; at: number; off?: number; color?: string }> = ({ p, t, at, off, color = "#ffcf5a" }) => {
   const on = t >= at && (off === undefined || t < off); const pulse = on ? 0.75 + 0.25 * Math.sin((t - at) * 18) : 0;
   return (<group position={p}>
-    <mesh rotation-x={Math.PI / 2}><cylinderGeometry args={[0.02, 0.02, 0.015, 12]} /><meshStandardMaterial color={on ? color : "#4a3a22"} emissive={color} emissiveIntensity={on ? 5 * pulse : 0} /></mesh>
-    {on && <pointLight position={[0, 0, 0.08]} intensity={0.6 * pulse} distance={0.9} decay={2} color={color} />}
+    <mesh rotation-x={Math.PI / 2}><cylinderGeometry args={[0.02, 0.02, 0.015, 12]} /><meshStandardMaterial color={on ? color : "#4a3a22"} emissive={color} emissiveIntensity={on ? 2.2 * pulse : 0} /></mesh>
+    {on && <pointLight position={[0, 0, 0.08]} intensity={0.35 * pulse} distance={0.9} decay={2} color={color} />}
   </group>);
 };
 export const Candlestick: React.FC<{ p: Vec3; t: number; ring?: [number, number]; rotY?: number }> = ({ p, t, ring, rotY = 0 }) => {
