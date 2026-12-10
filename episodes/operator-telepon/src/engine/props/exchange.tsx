@@ -29,15 +29,15 @@ export const CordPlug: React.FC<{ p: Vec3; to: Vec3; t: number; span: [number, n
   }, [p.join(), tip.x, tip.y, tip.z, k]);
   return (<group>
     <mesh geometry={geo} castShadow><meshStandardMaterial color={color} roughness={0.7} /></mesh>
-    <group position={tip}><mesh rotation-x={Math.PI / 2 * k}><cylinderGeometry args={[0.012, 0.012, 0.07, 10]} /><meshStandardMaterial color={BRASS} metalness={0.85} roughness={0.25} /></mesh></group>
+    <group position={tip}><mesh rotation-x={Math.PI / 2 * k}><cylinderGeometry args={[0.012, 0.012, 0.07, 24]} /><meshStandardMaterial color={BRASS} metalness={0.85} roughness={0.25} /></mesh></group>
   </group>);
 };
 export const JackLamp: React.FC<{ p: Vec3; t: number; at: number; off?: number; color?: string }> = ({ p, t, at, off, color = "#ffcf5a" }) => {
   const on = t >= at && (off === undefined || t < off); const pulse = on ? 0.75 + 0.25 * Math.sin((t - at) * 18) : 0;
   return (<group position={p}>
-    {/* C-07c/M-027: a recessed amber glass dome in a brass bezel, never a flat white disc in macro shots */}
-    <mesh rotation-x={Math.PI / 2}><torusGeometry args={[0.017, 0.004, 8, 24]} /><meshStandardMaterial color={BRASS} metalness={0.85} roughness={0.3} /></mesh>
-    <mesh rotation-x={Math.PI / 2} scale={[1, 1, 0.45]}><sphereGeometry args={[0.014, 20, 12, 0, Math.PI * 2, 0, Math.PI / 2]} /><meshStandardMaterial color={on ? "#e8a43a" : "#4a3a22"} emissive="#ff9a2a" emissiveIntensity={on ? 0.9 * pulse : 0} roughness={0.25} /></mesh>
+    {/* C-13: torus already faces +z (board normal), never rotate it; dome flattened along its own axis (local y). C-07c/M-027: a recessed amber glass dome in a brass bezel, never a flat white disc in macro shots */}
+    <mesh><torusGeometry args={[0.017, 0.004, 12, 32]} /><meshStandardMaterial color={BRASS} metalness={0.85} roughness={0.3} /></mesh>
+    <mesh rotation-x={Math.PI / 2} scale={[1, 0.45, 1]}><sphereGeometry args={[0.014, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2]} /><meshStandardMaterial color={on ? "#e8a43a" : "#4a3a22"} emissive="#ff9a2a" emissiveIntensity={on ? 0.9 * pulse : 0} roughness={0.25} /></mesh>
     {on && <pointLight position={[0, 0, 0.08]} intensity={0.3 * pulse} distance={0.9} decay={2} color={color} />}
   </group>);
 };

@@ -814,6 +814,7 @@
      "reason": "establishing seluruh ruang operator"
     }
    ],
+   "grade": 0.75,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -938,6 +939,7 @@
      "reason": "pindah ke meja pengawas"
     }
    ],
+   "grade": 0.72,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -1093,6 +1095,7 @@
    "transition_out": "hard_cut",
    "cutType": "new_angle",
    "captionY": 0.86,
+   "grade": 0.65,
    "status": "DONE",
    "ground_y": 0,
    "world": {
@@ -2779,6 +2782,7 @@
    ],
    "transition_out": "hard_cut",
    "cutType": "new_angle",
+   "grade": 0.75,
    "status": "DONE",
    "ground_y": 0,
    "world": {
