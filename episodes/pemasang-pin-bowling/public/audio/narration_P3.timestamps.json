@@ -1,0 +1,270 @@
+{
+ "source": "google/gemini-3.5-transcribe word timestamps on tr3.json; text = locked script words (tools/align_timestamps.py)",
+ "words": [
+  {
+   "text": "Dia",
+   "start": 0.1,
+   "end": 0.4
+  },
+  {
+   "text": "duduk",
+   "start": 0.4,
+   "end": 0.7
+  },
+  {
+   "text": "di",
+   "start": 0.7,
+   "end": 0.8
+  },
+  {
+   "text": "papan",
+   "start": 0.8,
+   "end": 1
+  },
+  {
+   "text": "sempit,",
+   "start": 1,
+   "end": 1.6
+  },
+  {
+   "text": "di",
+   "start": 1.6,
+   "end": 1.7
+  },
+  {
+   "text": "belakang",
+   "start": 1.7,
+   "end": 2.1
+  },
+  {
+   "text": "pin.",
+   "start": 2.1,
+   "end": 2.3
+  },
+  {
+   "text": "Bola",
+   "start": 4,
+   "end": 4.3
+  },
+  {
+   "text": "datang…",
+   "start": 4.3,
+   "end": 4.6
+  },
+  {
+   "text": "brak!",
+   "start": 5.3,
+   "end": 5.7
+  },
+  {
+   "text": "Langsung",
+   "start": 6.7,
+   "end": 7
+  },
+  {
+   "text": "lompat",
+   "start": 7,
+   "end": 7.4
+  },
+  {
+   "text": "turun.",
+   "start": 7.4,
+   "end": 7.8
+  },
+  {
+   "text": "Pin",
+   "start": 8.3,
+   "end": 8.5
+  },
+  {
+   "text": "yang",
+   "start": 8.5,
+   "end": 8.6
+  },
+  {
+   "text": "roboh",
+   "start": 8.6,
+   "end": 8.9
+  },
+  {
+   "text": "disingkirkan,",
+   "start": 8.9,
+   "end": 9.6
+  },
+  {
+   "text": "bolanya",
+   "start": 9.9,
+   "end": 10.3
+  },
+  {
+   "text": "didorong",
+   "start": 10.3,
+   "end": 10.7
+  },
+  {
+   "text": "balik",
+   "start": 10.7,
+   "end": 11
+  },
+  {
+   "text": "lewat",
+   "start": 11,
+   "end": 11.3
+  },
+  {
+   "text": "rel.",
+   "start": 11.3,
+   "end": 11.6
+  },
+  {
+   "text": "Sepuluh",
+   "start": 12.3,
+   "end": 12.7
+  },
+  {
+   "text": "pin",
+   "start": 12.7,
+   "end": 12.9
+  },
+  {
+   "text": "disusun",
+   "start": 12.9,
+   "end": 13.3
+  },
+  {
+   "text": "lagi,",
+   "start": 13.3,
+   "end": 13.7
+  },
+  {
+   "text": "jadi",
+   "start": 13.9,
+   "end": 14.2
+  },
+  {
+   "text": "segitiga.",
+   "start": 14.2,
+   "end": 14.7
+  },
+  {
+   "text": "Terus",
+   "start": 15.6,
+   "end": 15.8
+  },
+  {
+   "text": "naik",
+   "start": 15.8,
+   "end": 16
+  },
+  {
+   "text": "lagi",
+   "start": 16,
+   "end": 16.3
+  },
+  {
+   "text": "ke",
+   "start": 16.3,
+   "end": 16.4
+  },
+  {
+   "text": "papan,",
+   "start": 16.4,
+   "end": 16.9
+  },
+  {
+   "text": "sebelum",
+   "start": 17.1,
+   "end": 17.4
+  },
+  {
+   "text": "bola",
+   "start": 17.4,
+   "end": 17.7
+  },
+  {
+   "text": "berikutnya",
+   "start": 17.7,
+   "end": 18.1
+  },
+  {
+   "text": "datang.",
+   "start": 18.1,
+   "end": 18.5
+  },
+  {
+   "text": "Kadang",
+   "start": 19.3,
+   "end": 19.5
+  },
+  {
+   "text": "dia",
+   "start": 19.5,
+   "end": 19.6
+  },
+  {
+   "text": "jaga",
+   "start": 19.6,
+   "end": 19.9
+  },
+  {
+   "text": "dua",
+   "start": 19.9,
+   "end": 20.1
+  },
+  {
+   "text": "jalur",
+   "start": 20.1,
+   "end": 20.4
+  },
+  {
+   "text": "sekaligus.",
+   "start": 20.4,
+   "end": 21
+  },
+  {
+   "text": "Kerjanya",
+   "start": 21.9,
+   "end": 22.4
+  },
+  {
+   "text": "sampai",
+   "start": 22.4,
+   "end": 22.9
+  },
+  {
+   "text": "larut",
+   "start": 22.9,
+   "end": 23.2
+  },
+  {
+   "text": "malam…",
+   "start": 23.2,
+   "end": 23.6
+  },
+  {
+   "text": "bayarannya",
+   "start": 24.3,
+   "end": 24.7
+  },
+  {
+   "text": "cuma",
+   "start": 24.7,
+   "end": 24.9
+  },
+  {
+   "text": "beberapa",
+   "start": 24.9,
+   "end": 25.3
+  },
+  {
+   "text": "dolar",
+   "start": 25.3,
+   "end": 25.7
+  },
+  {
+   "text": "seminggu.",
+   "start": 25.7,
+   "end": 26.1
+  }
+ ]
+}

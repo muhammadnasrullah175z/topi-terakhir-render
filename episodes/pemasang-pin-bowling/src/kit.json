@@ -1,0 +1,304 @@
+{
+ "version": "1.0",
+ "changelog": [
+  {
+   "version": "1.0",
+   "reason": "kunci awal episode pemasang-pin-bowling: Si Topi (topi pet merah), 10 karakter pendukung, 2 lokasi + seed (gang bowling 1910/1952 baru, jalan malam dipakai ulang dari penyala-lampu-gas), 4 rig cahaya kubah gradien, narasi eleven_v3, ambience + SFX + ducking"
+  }
+ ],
+ "channel": {
+  "name": "Topi Terakhir",
+  "watermark": true,
+  "outro": true,
+  "outroFromFrame": 1875
+ },
+ "characters": [
+  {
+   "id": "topi",
+   "name": "Si Topi (anak pemasang pin bowling)",
+   "outfitColor": "#5b4a3a",
+   "height": 1.7,
+   "proportions": "kepala bulat putih ~40% tinggi badan, wajah minimal (2 mata titik, alis garis, mulut garis), lengan dan kaki garis hitam tipis",
+   "hat": "cap",
+   "hatColor": "#b03a2e",
+   "accessories": [
+    "suspenders"
+   ],
+   "notes": "topi pet merah (topi dari akhir episode pemanen-es-danau), suspender; pin di tangan, koin upah"
+  },
+  {
+   "id": "anak_a",
+   "name": "Anak pemasang pin (jalur 1)",
+   "hat": "flat_cap",
+   "hatColor": "#4a4036",
+   "outfitColor": "#5a4a3a",
+   "height": 1.58,
+   "accessories": [
+    "suspenders"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "pin boy (R2, foto Hine)"
+  },
+  {
+   "id": "anak_b",
+   "name": "Anak pemasang pin (jalur 2)",
+   "hat": "cap",
+   "hatColor": "#2a3a4a",
+   "outfitColor": "#6a5a3c",
+   "height": 1.55,
+   "accessories": [
+    "suspenders"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "pin boy"
+  },
+  {
+   "id": "anak_c",
+   "name": "Anak pemasang pin (jalur 4)",
+   "hat": "flat_cap",
+   "hatColor": "#3e3a34",
+   "outfitColor": "#4a3a2e",
+   "height": 1.52,
+   "accessories": [
+    "suspenders"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "pin boy, tertidur"
+  },
+  {
+   "id": "pemain",
+   "name": "Pemain bowling berkumis",
+   "hat": "bowler",
+   "hatColor": "#2a2420",
+   "outfitColor": "#3a3a4a",
+   "height": 1.74,
+   "accessories": [
+    "bowling_ball",
+    "mustache"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "melempar bola"
+  },
+  {
+   "id": "penonton",
+   "name": "Penonton 1910",
+   "hat": "bowler",
+   "hatColor": "#1c1c1c",
+   "outfitColor": "#4a3b2c",
+   "height": 1.68,
+   "crowd": 5,
+   "crowdSpread": [
+    3.6,
+    0.8
+   ],
+   "crowdHats": [
+    "bowler",
+    "top_hat",
+    "flat_cap",
+    "bowler",
+    "bonnet"
+   ],
+   "accessories": [],
+   "proportions": "gaya kanal yang sama",
+   "notes": "duduk/berdiri di area pelempar"
+  },
+  {
+   "id": "warga",
+   "name": "Pejalan kaki 1910",
+   "hat": "bowler",
+   "hatColor": "#1c1c1c",
+   "outfitColor": "#3b3540",
+   "height": 1.7,
+   "crowd": 2,
+   "crowdSpread": [
+    1.4,
+    0.6
+   ],
+   "crowdHats": [
+    "bowler",
+    "flat_cap"
+   ],
+   "accessories": [],
+   "proportions": "gaya kanal yang sama",
+   "notes": "lewat di trotoar"
+  },
+  {
+   "id": "pengelola",
+   "name": "Pengelola gang bowling",
+   "hat": "bowler",
+   "hatColor": "#2a2420",
+   "outfitColor": "#5a3a2e",
+   "height": 1.72,
+   "accessories": [
+    "mustache",
+    "apron"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "membayar upah (R3)"
+  },
+  {
+   "id": "penonton_52",
+   "name": "Pengunjung 1952",
+   "hat": "fedora",
+   "hatColor": "#4a4a52",
+   "outfitColor": "#6a4a3a",
+   "height": 1.7,
+   "crowd": 4,
+   "crowdSpread": [
+    2.4,
+    0.8
+   ],
+   "crowdHats": [
+    "fedora",
+    "none",
+    "fedora",
+    "cap"
+   ],
+   "accessories": [],
+   "proportions": "gaya kanal yang sama",
+   "notes": "pengunjung 1952"
+  },
+  {
+   "id": "wartawan",
+   "name": "Wartawan foto 1952",
+   "hat": "fedora",
+   "hatColor": "#2f2a26",
+   "outfitColor": "#5a5248",
+   "height": 1.72,
+   "accessories": [
+    "flash_camera"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "lampu kilat (R7: liputan peresmian)"
+  },
+  {
+   "id": "teknisi",
+   "name": "Teknisi mesin pinspotter",
+   "hat": "peaked_cap",
+   "hatColor": "#2d4a6a",
+   "outfitColor": "#3a5a7a",
+   "height": 1.72,
+   "accessories": [],
+   "proportions": "gaya kanal yang sama",
+   "notes": "memasang mesin otomatis (R7)"
+  }
+ ],
+ "locations": [
+  {
+   "kit": "bowling_alley",
+   "seed": 79,
+   "notes": "gang bowling basement: 4 jalur maple mengkilap, selokan, pin deck, pit gelap y -0.4, dinding pemisah, papan duduk anak (y 0.75), bantalan kulit, rel balik bola, rak bola, lampu kap hijau, dinding bata, plafon balok, papan skor kapur, bangku, tempolong, gantungan topi; era 1952 = perisai krem + mesin abu-abu + lampu neon"
+  },
+  {
+   "kit": "street",
+   "seed": 83,
+   "notes": "jalan rumah deret malam (dipakai ulang dari library/penyala-lampu-gas StreetKit): batu bulat, trotoar, lampu gas; 1952 = lampu listrik (arc); papan BOWLING = extra sign"
+  }
+ ],
+ "palette": [
+  "#b03a2e",
+  "#e7c48e",
+  "#2f5a3a",
+  "#5a1f1c",
+  "#6b5a4c",
+  "#f6f2e8",
+  "#6e7378",
+  "#2e2e33"
+ ],
+ "lighting": {
+  "alley_1910": {
+   "time_of_day": "22:00",
+   "sun_direction": [
+    0.15,
+    0.55,
+    -0.82
+   ],
+   "weather": "gang bowling basement 1910: lampu kap hijau di atas pin deck, asap cerutu, dinding bata hangat"
+  },
+  "alley_1952": {
+   "time_of_day": "20:00",
+   "sun_direction": [
+    0.1,
+    0.91,
+    -0.4
+   ],
+   "weather": "gang bowling 1952: lampu neon tabung, terang dan bersih, kilat lampu wartawan"
+  },
+  "street_night_1910": {
+   "time_of_day": "21:30",
+   "sun_direction": [
+    0.5,
+    0.8,
+    0.36
+   ],
+   "weather": "jalan Brooklyn malam 1910: langit biru tua, lampu gas, papan nama BOWLING menyala hangat"
+  },
+  "street_night_1952": {
+   "time_of_day": "19:45",
+   "sun_direction": [
+    -0.4,
+    0.8,
+    0.3
+   ],
+   "weather": "jalan yang sama 1952: lampu listrik putih dingin, papan neon merah"
+  }
+ },
+ "camera": {
+  "defaultFov": 42,
+  "style": "ECU rendah di permukaan jalur untuk bola dan pin, MCU di papan belakang, top-down untuk segitiga, tracking samping di sepanjang papan/mesin, shot baru tiap 1.5-3 s"
+ },
+ "music": {
+  "bpm": 100,
+  "key": "G minor",
+  "file": "public/audio/music.mp3",
+  "planFrames": 1980,
+  "measuredSeconds": 66.0,
+  "model": "elevenlabs/music_v2",
+  "job": "audio_2hvvfr8j9n96cskfdekfsrfsd6",
+  "note": "composition plan 5 chunk = 5 tahap (3.0/12.6/26.6/15.4/8.4 s), ragtime 1910 -> swing 1950-an; dipotong 66.0 s, fade-out 1.6 s"
+ },
+ "voice": {
+  "provider": "elevenlabs",
+  "voice_id": "ktkP7Nsj67dw2zcplQYt",
+  "voice_name": "Lawrence",
+  "model_id": "eleven_v3",
+  "language": "id",
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0.0,
+  "speed": 1.0,
+  "output_format": "mp3_44100_128",
+  "seed": 7,
+  "jobs": {
+   "P1": "aud_e2fec69e72694613ad4f32ace4ff46f3",
+   "P2": "aud_5a46491d7a5e4842b0cb793c2d317076",
+   "P3": "aud_f6f741ae70954d8697a10619fbbec6a8",
+   "P4": "aud_ea97948fcac341d6bcc1b30575a98a62",
+   "P5": "aud_9bd5aa2fce934262a3f1b018edd39693",
+   "P2_rejected": "eleven_v3 membaca '1910-an' sebagai '19 desanan'; diganti, lihat script-lock Riwayat"
+  },
+  "note": "voice_id & setelan dari channel/voice.json tidak diubah; model eleven_v3 sesuai rule 17 (tag emosi inline)",
+  "timestamps": "google/gemini-3.5-transcribe, granularity word; teks = kata naskah terkunci (tools/align_timestamps.py)"
+ },
+ "sound": {
+  "ambience": "tools/make_audio.py: satu bed kontinu per lokasi (alley_1910, alley_late, street_1910, street_1952, alley_1952), crossfade 0.3 s",
+  "sfx": "sintesis prosedural deterministik (numpy, seed tetap) di tools/make_audio.py",
+  "ducking": "musik base di jeda, x0.4 saat narasi, attack 6 / release 12 frame"
+ },
+ "library": {
+  "reused": [
+   "StreetKit (penyala-lampu-gas)",
+   "props.tsx GasLamp/ArcLamp/TerraceHouse/Motes/Scatter (penyala-lampu-gas)",
+   "Character2D + hat swap (pemanen-es-danau)",
+   "camera/dof/captions/brand/audio pipeline (pemanen-es-danau)",
+   "build_storyboard.py + make_audio.py (pemanen-es-danau)"
+  ],
+  "new": [
+   "BowlingAlleyKit",
+   "props/bowling.tsx",
+   "Character2D sit/hop/sweep/set/bowl/clap",
+   "hats headset + fedora",
+   "tools/align_timestamps.py"
+  ]
+ }
+}

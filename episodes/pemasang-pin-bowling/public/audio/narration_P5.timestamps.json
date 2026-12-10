@@ -1,0 +1,70 @@
+{
+ "source": "google/gemini-3.5-transcribe word timestamps on tr5.json; text = locked script words (tools/align_timestamps.py)",
+ "words": [
+  {
+   "text": "Topi",
+   "start": 0.1,
+   "end": 0.4
+  },
+  {
+   "text": "berikutnya:",
+   "start": 0.4,
+   "end": 0.9
+  },
+  {
+   "text": "operator",
+   "start": 1.3,
+   "end": 1.8
+  },
+  {
+   "text": "telepon,",
+   "start": 1.8,
+   "end": 2.3
+  },
+  {
+   "text": "yang",
+   "start": 2.7,
+   "end": 2.8
+  },
+  {
+   "text": "nyambungin",
+   "start": 2.8,
+   "end": 3.4
+  },
+  {
+   "text": "kabel",
+   "start": 3.4,
+   "end": 3.7
+  },
+  {
+   "text": "pakai",
+   "start": 3.7,
+   "end": 4
+  },
+  {
+   "text": "tangan.",
+   "start": 4,
+   "end": 4.4
+  },
+  {
+   "text": "Satu",
+   "start": 5,
+   "end": 5.3
+  },
+  {
+   "text": "topi",
+   "start": 5.3,
+   "end": 5.5
+  },
+  {
+   "text": "lagi",
+   "start": 5.5,
+   "end": 5.8
+  },
+  {
+   "text": "pensiun.",
+   "start": 5.8,
+   "end": 6.4
+  }
+ ]
+}

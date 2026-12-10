@@ -1,0 +1,6157 @@
+{
+ "title": "Pemasang Pin Bowling: Anak di Balik Pin",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "dissolveFrames": 8,
+ "episode": {
+  "slug": "pemasang-pin-bowling",
+  "title": "Pemasang Pin Bowling: Anak di Balik Pin",
+  "kitVersion": "1.0",
+  "durationInFrames": 1980,
+  "profession": "pemasang pin bowling (pinboy)",
+  "aliases": [
+   "pinboy",
+   "pin boy",
+   "pinsetter",
+   "pin setter",
+   "pin spotter",
+   "pemasang pin bowling",
+   "penyusun pin bowling"
+  ],
+  "next_profession": "operator telepon (switchboard operator)",
+  "music": {
+   "bpm": 100,
+   "key": "G minor",
+   "file": "public/audio/music.mp3",
+   "planFrames": 1980
+  },
+  "parts": [
+   {
+    "n": 1,
+    "title": "HOOK: pin terbang",
+    "stage": 1,
+    "narration": "public/audio/narration_P1.mp3",
+    "timestamps": "public/audio/narration_P1.timestamps.json",
+    "measuredDuration": 2.115875
+   },
+   {
+    "n": 2,
+    "title": "Kenapa ini ada: pin dipasang tangan, oleh anak-anak",
+    "stage": 2,
+    "narration": "public/audio/narration_P2.mp3",
+    "timestamps": "public/audio/narration_P2.timestamps.json",
+    "measuredDuration": 12.2775
+   },
+   {
+    "n": 3,
+    "title": "Prosesnya: papan, lompat, sapu, rel, segitiga, dua jalur, upah",
+    "stage": 3,
+    "narration": "public/audio/narration_P3.mp3",
+    "timestamps": "public/audio/narration_P3.timestamps.json",
+    "measuredDuration": 26.200813
+   },
+   {
+    "n": 4,
+    "title": "Twist: mesin pemasang pin otomatis 1952",
+    "stage": 4,
+    "narration": "public/audio/narration_P4.mp3",
+    "timestamps": "public/audio/narration_P4.timestamps.json",
+    "measuredDuration": 15.151
+   },
+   {
+    "n": 5,
+    "title": "Topi berpindah",
+    "stage": 5,
+    "narration": "public/audio/narration_P5.mp3",
+    "timestamps": "public/audio/narration_P5.timestamps.json",
+    "measuredDuration": 6.608938
+   }
+  ],
+  "outro": {
+   "fromFrame": 1875
+  },
+  "cameraSolids": {
+   "bowling_alley": [
+    [
+     -9,
+     -1,
+     -12,
+     -4.35,
+     6,
+     20
+    ],
+    [
+     4.35,
+     -1,
+     -12,
+     9,
+     6,
+     20
+    ],
+    [
+     -9,
+     -1,
+     -12,
+     9,
+     6,
+     -8.3
+    ],
+    [
+     -9,
+     3.45,
+     -12,
+     9,
+     6,
+     20
+    ],
+    [
+     -9,
+     -1,
+     -12,
+     9,
+     0.0,
+     -6.6
+    ],
+    [
+     -9,
+     -1,
+     -6.6,
+     9,
+     0.02,
+     20
+    ],
+    [
+     -1.8800000000000001,
+     -1,
+     -7.8,
+     -1.72,
+     1.12,
+     -5.2
+    ],
+    [
+     -0.08,
+     -1,
+     -7.8,
+     0.08,
+     1.12,
+     -5.2
+    ],
+    [
+     1.72,
+     -1,
+     -7.8,
+     1.8800000000000001,
+     1.12,
+     -5.2
+    ]
+   ],
+   "street": [
+    [
+     -44.5,
+     -1,
+     -11.6,
+     44.5,
+     11.6,
+     -5.4
+    ],
+    [
+     -44.5,
+     -1,
+     5.4,
+     44.5,
+     11.6,
+     11.6
+    ]
+   ]
+  }
+ },
+ "characters": [
+  {
+   "id": "topi",
+   "name": "Si Topi (anak pemasang pin bowling)",
+   "outfitColor": "#5b4a3a",
+   "height": 1.7,
+   "proportions": "kepala bulat putih ~40% tinggi badan, wajah minimal (2 mata titik, alis garis, mulut garis), lengan dan kaki garis hitam tipis",
+   "hat": "cap",
+   "hatColor": "#b03a2e",
+   "accessories": [
+    "suspenders"
+   ],
+   "notes": "topi pet merah (topi dari akhir episode pemanen-es-danau), suspender; pin di tangan, koin upah"
+  },
+  {
+   "id": "anak_a",
+   "name": "Anak pemasang pin (jalur 1)",
+   "hat": "flat_cap",
+   "hatColor": "#4a4036",
+   "outfitColor": "#5a4a3a",
+   "height": 1.58,
+   "accessories": [
+    "suspenders"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "pin boy (R2, foto Hine)"
+  },
+  {
+   "id": "anak_b",
+   "name": "Anak pemasang pin (jalur 2)",
+   "hat": "cap",
+   "hatColor": "#2a3a4a",
+   "outfitColor": "#6a5a3c",
+   "height": 1.55,
+   "accessories": [
+    "suspenders"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "pin boy"
+  },
+  {
+   "id": "anak_c",
+   "name": "Anak pemasang pin (jalur 4)",
+   "hat": "flat_cap",
+   "hatColor": "#3e3a34",
+   "outfitColor": "#4a3a2e",
+   "height": 1.52,
+   "accessories": [
+    "suspenders"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "pin boy, tertidur"
+  },
+  {
+   "id": "pemain",
+   "name": "Pemain bowling berkumis",
+   "hat": "bowler",
+   "hatColor": "#2a2420",
+   "outfitColor": "#3a3a4a",
+   "height": 1.74,
+   "accessories": [
+    "bowling_ball",
+    "mustache"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "melempar bola"
+  },
+  {
+   "id": "penonton",
+   "name": "Penonton 1910",
+   "hat": "bowler",
+   "hatColor": "#1c1c1c",
+   "outfitColor": "#4a3b2c",
+   "height": 1.68,
+   "crowd": 5,
+   "crowdSpread": [
+    3.6,
+    0.8
+   ],
+   "crowdHats": [
+    "bowler",
+    "top_hat",
+    "flat_cap",
+    "bowler",
+    "bonnet"
+   ],
+   "accessories": [],
+   "proportions": "gaya kanal yang sama",
+   "notes": "duduk/berdiri di area pelempar"
+  },
+  {
+   "id": "warga",
+   "name": "Pejalan kaki 1910",
+   "hat": "bowler",
+   "hatColor": "#1c1c1c",
+   "outfitColor": "#3b3540",
+   "height": 1.7,
+   "crowd": 2,
+   "crowdSpread": [
+    1.4,
+    0.6
+   ],
+   "crowdHats": [
+    "bowler",
+    "flat_cap"
+   ],
+   "accessories": [],
+   "proportions": "gaya kanal yang sama",
+   "notes": "lewat di trotoar"
+  },
+  {
+   "id": "pengelola",
+   "name": "Pengelola gang bowling",
+   "hat": "bowler",
+   "hatColor": "#2a2420",
+   "outfitColor": "#5a3a2e",
+   "height": 1.72,
+   "accessories": [
+    "mustache",
+    "apron"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "membayar upah (R3)"
+  },
+  {
+   "id": "penonton_52",
+   "name": "Pengunjung 1952",
+   "hat": "fedora",
+   "hatColor": "#4a4a52",
+   "outfitColor": "#6a4a3a",
+   "height": 1.7,
+   "crowd": 4,
+   "crowdSpread": [
+    2.4,
+    0.8
+   ],
+   "crowdHats": [
+    "fedora",
+    "none",
+    "fedora",
+    "cap"
+   ],
+   "accessories": [],
+   "proportions": "gaya kanal yang sama",
+   "notes": "pengunjung 1952"
+  },
+  {
+   "id": "wartawan",
+   "name": "Wartawan foto 1952",
+   "hat": "fedora",
+   "hatColor": "#2f2a26",
+   "outfitColor": "#5a5248",
+   "height": 1.72,
+   "accessories": [
+    "flash_camera"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "lampu kilat (R7: liputan peresmian)"
+  },
+  {
+   "id": "teknisi",
+   "name": "Teknisi mesin pinspotter",
+   "hat": "peaked_cap",
+   "hatColor": "#2d4a6a",
+   "outfitColor": "#3a5a7a",
+   "height": 1.72,
+   "accessories": [],
+   "proportions": "gaya kanal yang sama",
+   "notes": "memasang mesin otomatis (R7)"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "part": 1,
+   "stage": 1,
+   "start": 0.0,
+   "duration": 1.5,
+   "narration": "Awas…",
+   "purpose": "HOOK: bola menghantam pin, satu pin terlempar ke arah anak di papan belakang",
+   "action": "bola meluncur masuk frame dan menghantam pin (0.38 s), pin berhamburan; satu pin terpental melengkung ke Si Topi yang duduk di papan (0.4-1.5 s)",
+   "scale": "ECU",
+   "cameraPlan": "push-in rendah di permukaan jalur",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1910",
+     "noPins": [
+      2
+     ]
+    }
+   },
+   "lighting": "alley_1910",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.9,
+      0.23,
+      -7.95
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "expressionChanges": [
+      {
+       "t": 0.7,
+       "expression": "shocked"
+      }
+     ],
+     "pose": "sit",
+     "offGround": "duduk di papan (ledge) di atas pit, kaki menggantung",
+     "accessories": [
+      "suspenders"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 36,
+    "path": [
+     [
+      1.08,
+      0.24,
+      -3.1
+     ],
+     [
+      0.98,
+      0.22,
+      -3.8
+     ]
+    ],
+    "target": [
+     [
+      0.9,
+      0.22,
+      -5.6
+     ],
+     [
+      0.9,
+      0.3,
+      -6.2
+     ]
+    ],
+    "easing": "easeInOutCubic",
+    "shake": [
+     {
+      "t": 0.38,
+      "strength": 0.05
+     }
+    ]
+   },
+   "extras": [
+    {
+     "type": "ball",
+     "p": [
+      0.92,
+      0,
+      -2.4
+     ],
+     "to": [
+      0.9,
+      0,
+      -5.5
+     ],
+     "span": [
+      0.0,
+      0.4
+     ]
+    },
+    {
+     "type": "pins",
+     "p": [
+      0.9,
+      0,
+      -5.2
+     ],
+     "mode": "strike",
+     "at": 0.38,
+     "omit": [
+      4
+     ]
+    },
+    {
+     "type": "flying_pin",
+     "p": [
+      0.9,
+      0,
+      -5.728
+     ],
+     "to": [
+      0.8,
+      1.2,
+      -7.8
+     ],
+     "span": [
+      0.4,
+      1.5
+     ],
+     "size": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "ball_roll",
+     "volume": 0.5
+    },
+    {
+     "t": 0.38,
+     "name": "pin_crash",
+     "volume": 1.0
+    },
+    {
+     "t": 0.5,
+     "name": "pin_whoosh",
+     "volume": 0.7
+    }
+   ],
+   "transition_out": "hard_cut",
+   "props": [
+    "bola",
+    "pin"
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "22:00",
+    "sun_direction": [
+     0.15,
+     0.55,
+     -0.82
+    ],
+    "weather": "gang bowling basement 1910: lampu kap hijau di atas pin deck, asap cerutu, dinding bata hangat"
+   },
+   "ambience": "alley_1910"
+  },
+  {
+   "id": "S02",
+   "part": 1,
+   "stage": 1,
+   "start": 1.5,
+   "duration": 1.5,
+   "narration": "pinnya terbang ke arahmu!",
+   "purpose": "HOOK: pin melesat lewat di atas kepala Si Topi, dia merunduk; pin menghantam bantalan",
+   "action": "pin berputar mendekat (0.1-0.55 s), Si Topi merunduk (0.15-0.4 s), pin menghantam bantalan kulit di belakangnya (0.55 s), dia menghela lega",
+   "scale": "MCU",
+   "cameraPlan": "handheld mundur sedikit",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1910",
+     "standing": [
+      0,
+      1,
+      3
+     ]
+    }
+   },
+   "lighting": "alley_1910",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.9,
+      0.23,
+      -7.95
+     ],
+     "facing": 0,
+     "expression": "scared",
+     "walk": {
+      "to": [
+       0.9,
+       0.09,
+       -7.95
+      ],
+      "start": 0.15,
+      "end": 0.4
+     },
+     "expressionChanges": [
+      {
+       "t": 0.9,
+       "expression": "tired"
+      }
+     ],
+     "pose": "sit",
+     "offGround": "duduk di papan (ledge) di atas pit, kaki menggantung",
+     "accessories": [
+      "suspenders"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      1.35,
+      1.15,
+      -5.3
+     ],
+     [
+      1.28,
+      1.12,
+      -5.55
+     ]
+    ],
+    "target": [
+     [
+      0.9,
+      1.2,
+      -7.95
+     ],
+     [
+      0.9,
+      1.15,
+      -7.95
+     ]
+    ],
+    "easing": "easeInOutCubic",
+    "shake": [
+     {
+      "t": 0.55,
+      "strength": 0.03
+     }
+    ]
+   },
+   "extras": [
+    {
+     "type": "flying_pin",
+     "p": [
+      1.2,
+      0.55,
+      -5.7
+     ],
+     "to": [
+      0.78,
+      1.0,
+      -7.72
+     ],
+     "span": [
+      0.1,
+      0.55
+     ],
+     "size": 0.6
+    },
+    {
+     "type": "pins",
+     "p": [
+      0.9,
+      0,
+      -5.2
+     ],
+     "mode": "fallen"
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.05,
+     "name": "pin_whoosh",
+     "volume": 0.8
+    },
+    {
+     "t": 0.55,
+     "name": "cushion_thud",
+     "volume": 0.9
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "cut"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "22:00",
+    "sun_direction": [
+     0.15,
+     0.55,
+     -0.82
+    ],
+    "weather": "gang bowling basement 1910: lampu kap hijau di atas pin deck, asap cerutu, dinding bata hangat"
+   },
+   "ambience": "alley_1910"
+  },
+  {
+   "id": "S03",
+   "part": 2,
+   "stage": 2,
+   "start": 3.0,
+   "duration": 2.0,
+   "narration": "Sekitar tahun seribu sembilan ratus sepuluh,",
+   "purpose": "jalan Brooklyn malam 1910: papan BOWLING menyala, Si Topi berjalan masuk ke pintu gang bowling",
+   "action": "Si Topi berjalan di trotoar ke pintu di bawah papan BOWLING yang berayun pelan; dua pejalan kaki bertopi bowler lewat; lampu gas berkedip",
+   "scale": "wide",
+   "cameraPlan": "dolly maju + crane turun sedikit",
+   "environment": {
+    "kit": "street",
+    "seed": 83,
+    "props": {
+     "era": "victorian",
+     "lampsLitFrom": 0,
+     "windows": 0.6,
+     "focusX": 0
+    }
+   },
+   "lighting": "street_night_1910",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      3.6,
+      0,
+      -3.9
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       1.3,
+       0,
+       -4.4
+      ],
+      "start": 0.0,
+      "end": 2.0
+     },
+     "state": "walk",
+     "accessories": [
+      "suspenders"
+     ]
+    },
+    {
+     "id": "warga",
+     "position": [
+      -3.0,
+      0,
+      1.2
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       -0.6,
+       0,
+       1.5
+      ],
+      "start": 0.0,
+      "end": 2.0
+     },
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "path": [
+     [
+      6.6,
+      1.9,
+      2.2
+     ],
+     [
+      5.2,
+      1.6,
+      1.4
+     ]
+    ],
+    "target": [
+     [
+      0.5,
+      2.3,
+      -4.2
+     ],
+     [
+      0.6,
+      2.0,
+      -4.2
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "sign",
+     "p": [
+      0.8,
+      3.1,
+      -4.75
+     ],
+     "text": "BOWLING",
+     "dir": 0
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 0.52,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 0.94,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 1.36,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 1.78,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 0.6,
+     "name": "sign_creak",
+     "volume": 0.35
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "pindah ke jalan di luar gang bowling, 1910"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "21:30",
+    "sun_direction": [
+     0.5,
+     0.8,
+     0.36
+    ],
+    "weather": "jalan Brooklyn malam 1910: langit biru tua, lampu gas, papan nama BOWLING menyala hangat"
+   },
+   "ambience": "street_1910"
+  },
+  {
+   "id": "S04",
+   "part": 2,
+   "stage": 2,
+   "start": 5.0,
+   "duration": 2.0,
+   "narration": "pin bowling masih dipasang pakai tangan.",
+   "purpose": "interior gang bowling 1910 dari ujung pelempar: pemain melempar, penonton di bangku, anak-anak di ujung jalur",
+   "action": "crane turun di atas penonton; pemain berkumis mengayun dan melepas bola (0.6-1.3 s), penonton menoleh; jauh di ujung jalur anak-anak duduk di papan di belakang pin",
+   "scale": "high wide",
+   "cameraPlan": "crane turun + dolly maju",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1910"
+    }
+   },
+   "lighting": "alley_1910",
+   "characters": [
+    {
+     "id": "pemain",
+     "position": [
+      -0.75,
+      0,
+      12.6
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "state": "bowl",
+     "actFrom": 0.6,
+     "accessories": [
+      "bowling_ball",
+      "mustache"
+     ]
+    },
+    {
+     "id": "penonton",
+     "position": [
+      2.0,
+      0,
+      15.9
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "expressionChanges": [
+      {
+       "t": 1.2,
+       "expression": "smug"
+      }
+     ]
+    },
+    {
+     "id": "topi",
+     "position": [
+      0.9,
+      0.23,
+      -7.95
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "pose": "sit",
+     "offGround": "duduk di papan (ledge) di atas pit, kaki menggantung",
+     "accessories": [
+      "suspenders"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "path": [
+     [
+      -1.6,
+      2.9,
+      17.0
+     ],
+     [
+      -0.9,
+      2.3,
+      15.4
+     ]
+    ],
+    "target": [
+     [
+      0.2,
+      0.9,
+      -5.0
+     ],
+     [
+      0.3,
+      0.8,
+      -5.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "ball",
+     "p": [
+      -0.8,
+      0,
+      12.2
+     ],
+     "to": [
+      -0.85,
+      0,
+      9.0
+     ],
+     "span": [
+      1.25,
+      2.0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.3,
+     "name": "crowd_murmur",
+     "volume": 0.4
+    },
+    {
+     "t": 1.3,
+     "name": "ball_drop",
+     "volume": 0.6
+    },
+    {
+     "t": 1.4,
+     "name": "ball_roll",
+     "volume": 0.45
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "masuk ke dalam gang bowling"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "22:00",
+    "sun_direction": [
+     0.15,
+     0.55,
+     -0.82
+    ],
+    "weather": "gang bowling basement 1910: lampu kap hijau di atas pin deck, asap cerutu, dinding bata hangat"
+   },
+   "ambience": "alley_1910"
+  },
+  {
+   "id": "S05",
+   "part": 2,
+   "stage": 2,
+   "start": 7.0,
+   "duration": 2.5,
+   "narration": "Tiap pin yang roboh… harus diberdirikan lagi.",
+   "purpose": "CU tangan Si Topi memberdirikan pin satu per satu di pin deck",
+   "action": "Si Topi berdiri di pit, membungkuk ke deck dan menaruh pin satu per satu (0.2-2.3 s), tiap pin memantul pelan saat berdiri",
+   "scale": "CU",
+   "cameraPlan": "dolly rendah di atas deck",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1910",
+     "noPins": [
+      2
+     ]
+    }
+   },
+   "lighting": "alley_1910",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.9,
+      -0.4,
+      -6.95
+     ],
+     "facing": 0,
+     "expression": "deadpan",
+     "state": "set",
+     "accessories": [
+      "suspenders",
+      "pin_hand"
+     ],
+     "offGround": "berdiri di dalam pit (lantai pit y = -0.4, lebih rendah dari jalur)"
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      1.4,
+      0.75,
+      -4.0
+     ],
+     [
+      1.22,
+      0.62,
+      -4.4
+     ]
+    ],
+    "target": [
+     [
+      0.9,
+      0.35,
+      -6.0
+     ],
+     [
+      0.9,
+      0.3,
+      -6.1
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "pins",
+     "p": [
+      0.9,
+      0,
+      -5.2
+     ],
+     "mode": "rise",
+     "span": [
+      0.2,
+      2.3
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "pin_set",
+     "volume": 0.45
+    },
+    {
+     "t": 0.41000000000000003,
+     "name": "pin_set",
+     "volume": 0.45
+    },
+    {
+     "t": 0.62,
+     "name": "pin_set",
+     "volume": 0.45
+    },
+    {
+     "t": 0.8300000000000001,
+     "name": "pin_set",
+     "volume": 0.45
+    },
+    {
+     "t": 1.04,
+     "name": "pin_set",
+     "volume": 0.45
+    },
+    {
+     "t": 1.25,
+     "name": "pin_set",
+     "volume": 0.45
+    },
+    {
+     "t": 1.46,
+     "name": "pin_set",
+     "volume": 0.45
+    },
+    {
+     "t": 1.67,
+     "name": "pin_set",
+     "volume": 0.45
+    },
+    {
+     "t": 1.88,
+     "name": "pin_set",
+     "volume": 0.45
+    },
+    {
+     "t": 2.09,
+     "name": "pin_set",
+     "volume": 0.45
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.78,
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "Si Topi turun ke pit memasang pin"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "22:00",
+    "sun_direction": [
+     0.15,
+     0.55,
+     -0.82
+    ],
+    "weather": "gang bowling basement 1910: lampu kap hijau di atas pin deck, asap cerutu, dinding bata hangat"
+   },
+   "ambience": "alley_1910"
+  },
+  {
+   "id": "S06",
+   "part": 2,
+   "stage": 2,
+   "start": 9.5,
+   "duration": 2.5,
+   "narration": "Yang kerja? Anak-anak.",
+   "purpose": "tracking menyamping di sepanjang papan belakang: empat anak duduk di atas pit, satu per jalur",
+   "action": "kamera bergeser ke kanan melewati empat anak pemasang pin yang duduk di papan, kaki menggantung; satu menguap, satu memukul-mukul papan",
+   "scale": "medium tracking",
+   "cameraPlan": "tracking samping",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1910"
+    }
+   },
+   "lighting": "alley_1910",
+   "characters": [
+    {
+     "id": "anak_a",
+     "position": [
+      -2.7,
+      0.23,
+      -7.95
+     ],
+     "facing": 0,
+     "expression": "tired",
+     "pose": "sit",
+     "offGround": "duduk di papan (ledge) di atas pit, kaki menggantung",
+     "accessories": [
+      "suspenders"
+     ]
+    },
+    {
+     "id": "anak_b",
+     "position": [
+      -0.9,
+      0.23,
+      -7.95
+     ],
+     "facing": 0,
+     "expression": "smirk",
+     "pose": "sit",
+     "offGround": "duduk di papan (ledge) di atas pit, kaki menggantung",
+     "accessories": [
+      "suspenders"
+     ]
+    },
+    {
+     "id": "topi",
+     "position": [
+      0.9,
+      0.23,
+      -7.95
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "expressionChanges": [
+      {
+       "t": 1.6,
+       "expression": "smirk"
+      }
+     ],
+     "pose": "sit",
+     "offGround": "duduk di papan (ledge) di atas pit, kaki menggantung",
+     "accessories": [
+      "suspenders"
+     ]
+    },
+    {
+     "id": "anak_c",
+     "position": [
+      2.7,
+      0.23,
+      -7.95
+     ],
+     "facing": 0,
+     "expression": "asleep",
+     "expressionChanges": [
+      {
+       "t": 2.0,
+       "expression": "shocked"
+      }
+     ],
+     "pose": "sit",
+     "offGround": "duduk di papan (ledge) di atas pit, kaki menggantung",
+     "accessories": [
+      "suspenders"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      -2.3,
+      1.35,
+      -4.5
+     ],
+     [
+      2.1,
+      1.35,
+      -4.5
+     ]
+    ],
+    "target": [
+     [
+      -2.5,
+      1.0,
+      -7.9
+     ],
+     [
+      2.3,
+      1.0,
+      -7.9
+     ]
+    ],
+    "easing": "linear"
+   },
+   "sfx": [
+    {
+     "t": 0.4,
+     "name": "ledge_tap",
+     "volume": 0.4
+    },
+    {
+     "t": 1.1,
+     "name": "ledge_tap",
+     "volume": 0.35
+    },
+    {
+     "t": 1.8,
+     "name": "ball_roll",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "anak-anak lain di jalur sebelah"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "22:00",
+    "sun_direction": [
+     0.15,
+     0.55,
+     -0.82
+    ],
+    "weather": "gang bowling basement 1910: lampu kap hijau di atas pin deck, asap cerutu, dinding bata hangat"
+   },
+   "ambience": "alley_1910"
+  },
+  {
+   "id": "S07",
+   "part": 2,
+   "stage": 2,
+   "start": 12.0,
+   "duration": 2.0,
+   "narration": "Ada yang baru",
+   "purpose": "CU Si Topi menguap, mata berat di bawah lampu kap hijau",
+   "action": "Si Topi menguap lebar (0.3-1.0 s), menggosok mata, lalu tersenyum kecil ke kamera",
+   "scale": "CU",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1910"
+    }
+   },
+   "lighting": "alley_1910",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.9,
+      0.23,
+      -7.95
+     ],
+     "facing": 0,
+     "expression": "tired",
+     "expressionChanges": [
+      {
+       "t": 0.3,
+       "expression": "asleep"
+      },
+      {
+       "t": 1.1,
+       "expression": "tired"
+      },
+      {
+       "t": 1.6,
+       "expression": "smirk"
+      }
+     ],
+     "pose": "sit",
+     "offGround": "duduk di papan (ledge) di atas pit, kaki menggantung",
+     "accessories": [
+      "suspenders"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 38,
+    "path": [
+     [
+      1.12,
+      1.4,
+      -6.2
+     ],
+     [
+      1.04,
+      1.36,
+      -6.55
+     ]
+    ],
+    "target": [
+     [
+      0.9,
+      1.35,
+      -7.95
+     ],
+     [
+      0.9,
+      1.33,
+      -7.95
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.3,
+     "name": "yawn",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.8,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "22:00",
+    "sun_direction": [
+     0.15,
+     0.55,
+     -0.82
+    ],
+    "weather": "gang bowling basement 1910: lampu kap hijau di atas pin deck, asap cerutu, dinding bata hangat"
+   },
+   "ambience": "alley_1910"
+  },
+  {
+   "id": "S08",
+   "part": 2,
+   "stage": 2,
+   "start": 14.0,
+   "duration": 1.6,
+   "narration": "sebelas tahun.",
+   "purpose": "CU jam dinding di atas pit: jarum menit lewat jam 22",
+   "action": "jarum menit bergerak dari 22.40 ke 23.04; asap tipis melayang di depan jam",
+   "scale": "ECU",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1910"
+    }
+   },
+   "lighting": "alley_1910",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.9,
+      0.23,
+      -7.95
+     ],
+     "facing": 0,
+     "expression": "tired",
+     "pose": "sit",
+     "offGround": "duduk di papan (ledge) di atas pit, kaki menggantung",
+     "accessories": [
+      "suspenders"
+     ]
+    }
+   ],
+   "subjectOffscreen": "ECU jam dinding (fakta jam kerja, R3); Si Topi duduk tepat di bawah frame",
+   "camera": {
+    "fov": 38,
+    "path": [
+     [
+      1.05,
+      2.25,
+      -7.1
+     ],
+     [
+      0.98,
+      2.28,
+      -7.4
+     ]
+    ],
+    "target": [
+     [
+      0.9,
+      2.3,
+      -8.3
+     ],
+     [
+      0.9,
+      2.3,
+      -8.3
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "wall_clock",
+     "p": [
+      0.9,
+      2.3,
+      -8.28
+     ],
+     "hour": 10,
+     "at": 40,
+     "size": 15
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.05,
+     "name": "clock_tick",
+     "volume": 0.5
+    },
+    {
+     "t": 0.55,
+     "name": "clock_tick",
+     "volume": 0.5
+    },
+    {
+     "t": 1.05,
+     "name": "clock_tick",
+     "volume": 0.5
+    },
+    {
+     "t": 1.55,
+     "name": "clock_tick",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "dissolve",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "camera_rest"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "22:00",
+    "sun_direction": [
+     0.15,
+     0.55,
+     -0.82
+    ],
+    "weather": "gang bowling basement 1910: lampu kap hijau di atas pin deck, asap cerutu, dinding bata hangat"
+   },
+   "ambience": "alley_1910"
+  },
+  {
+   "id": "S09",
+   "part": 3,
+   "stage": 3,
+   "start": 15.6,
+   "duration": 2.0,
+   "narration": "Dia duduk di papan sempit, di belakang pin.",
+   "purpose": "crane naik di atas pin yang berdiri: Si Topi duduk di papan sempit di belakangnya",
+   "action": "kamera naik dari tinggi pin ke atas; sepuluh pin berdiri rapi di depan, Si Topi duduk mengayun kaki di papan sempit di atas pit gelap",
+   "scale": "medium",
+   "cameraPlan": "crane naik",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1910"
+    }
+   },
+   "lighting": "alley_1910",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.9,
+      0.23,
+      -7.95
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "pose": "sit",
+     "offGround": "duduk di papan (ledge) di atas pit, kaki menggantung",
+     "accessories": [
+      "suspenders"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      0.95,
+      0.5,
+      -4.4
+     ],
+     [
+      0.92,
+      0.95,
+      -4.8
+     ]
+    ],
+    "target": [
+     [
+      0.9,
+      0.45,
+      -6.5
+     ],
+     [
+      0.9,
+      0.85,
+      -7.6
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.5,
+     "name": "ledge_tap",
+     "volume": 0.35
+    },
+    {
+     "t": 1.3,
+     "name": "ledge_tap",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "22:00",
+    "sun_direction": [
+     0.15,
+     0.55,
+     -0.82
+    ],
+    "weather": "gang bowling basement 1910: lampu kap hijau di atas pin deck, asap cerutu, dinding bata hangat"
+   },
+   "ambience": "alley_1910"
+  },
+  {
+   "id": "S10",
+   "part": 3,
+   "stage": 3,
+   "start": 17.6,
+   "duration": 1.8,
+   "narration": "(jeda)",
+   "purpose": "pemain di garis lempar mengayun dan melepas bola",
+   "action": "dari belakang pemain: langkah, ayunan ke belakang, lepas (0.75 s), bola menggelinding menjauh di jalur mengkilap",
+   "scale": "medium low",
+   "cameraPlan": "dolly rendah mengikuti bola",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1910"
+    }
+   },
+   "lighting": "alley_1910",
+   "characters": [
+    {
+     "id": "pemain",
+     "position": [
+      0.72,
+      0,
+      12.7
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "state": "bowl",
+     "actFrom": 0.2,
+     "accessories": [
+      "bowling_ball",
+      "mustache"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      1.1,
+      1.6,
+      15.6
+     ],
+     [
+      0.95,
+      1.25,
+      14.4
+     ]
+    ],
+    "target": [
+     [
+      0.6,
+      1.0,
+      9.5
+     ],
+     [
+      0.75,
+      0.6,
+      7.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "ball",
+     "p": [
+      0.95,
+      0,
+      12.3
+     ],
+     "to": [
+      0.92,
+      0,
+      6.5
+     ],
+     "span": [
+      0.75,
+      1.8
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.75,
+     "name": "ball_drop",
+     "volume": 0.7
+    },
+    {
+     "t": 0.8,
+     "name": "ball_roll",
+     "volume": 0.6
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "pindah ke ujung pelempar"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "22:00",
+    "sun_direction": [
+     0.15,
+     0.55,
+     -0.82
+    ],
+    "weather": "gang bowling basement 1910: lampu kap hijau di atas pin deck, asap cerutu, dinding bata hangat"
+   },
+   "ambience": "alley_1910"
+  },
+  {
+   "id": "S11",
+   "part": 3,
+   "stage": 3,
+   "start": 19.4,
+   "duration": 2.2,
+   "narration": "Bola datang… brak!",
+   "purpose": "ECU bola tiba dan menghantam pin tepat pada kata brak",
+   "action": "bola meluncur masuk dari belakang kamera dan menghantam pin (1.5 s); pin berhamburan ke pit, Si Topi mengangkat kaki",
+   "scale": "ECU",
+   "cameraPlan": "drift rendah di jalur",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1910",
+     "noPins": [
+      2
+     ]
+    }
+   },
+   "lighting": "alley_1910",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.9,
+      0.23,
+      -7.95
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "expressionChanges": [
+      {
+       "t": 1.55,
+       "expression": "laughing"
+      }
+     ],
+     "pose": "sit",
+     "offGround": "duduk di papan (ledge) di atas pit, kaki menggantung",
+     "accessories": [
+      "suspenders"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 38,
+    "path": [
+     [
+      1.22,
+      0.3,
+      -2.6
+     ],
+     [
+      1.08,
+      0.26,
+      -3.5
+     ]
+    ],
+    "target": [
+     [
+      0.9,
+      0.25,
+      -5.6
+     ],
+     [
+      0.9,
+      0.3,
+      -6.0
+     ]
+    ],
+    "easing": "easeInOutCubic",
+    "shake": [
+     {
+      "t": 1.5,
+      "strength": 0.06
+     }
+    ]
+   },
+   "extras": [
+    {
+     "type": "ball",
+     "p": [
+      0.95,
+      0,
+      1.5
+     ],
+     "to": [
+      0.9,
+      0,
+      -5.4
+     ],
+     "span": [
+      0.0,
+      1.5
+     ]
+    },
+    {
+     "type": "pins",
+     "p": [
+      0.9,
+      0,
+      -5.2
+     ],
+     "mode": "strike",
+     "at": 1.5
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "ball_roll",
+     "volume": 0.6
+    },
+    {
+     "t": 1.5,
+     "name": "pin_crash",
+     "volume": 1.0
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "22:00",
+    "sun_direction": [
+     0.15,
+     0.55,
+     -0.82
+    ],
+    "weather": "gang bowling basement 1910: lampu kap hijau di atas pin deck, asap cerutu, dinding bata hangat"
+   },
+   "ambience": "alley_1910"
+  },
+  {
+   "id": "S12",
+   "part": 3,
+   "stage": 3,
+   "start": 21.6,
+   "duration": 2.0,
+   "narration": "Langsung lompat turun.",
+   "purpose": "Si Topi melompat dari papan ke pit",
+   "action": "Si Topi bertumpu tangan, melompat turun dari papan ke lantai pit (0.6-1.1 s), mendarat jongkok lalu berdiri",
+   "scale": "medium",
+   "cameraPlan": "tilt turun mengikuti lompatan",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1910",
+     "noPins": [
+      2
+     ]
+    }
+   },
+   "lighting": "alley_1910",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.9,
+      0.23,
+      -7.95
+     ],
+     "facing": 0,
+     "expression": "laughing",
+     "pose": "sit",
+     "poseChanges": [
+      {
+       "t": 0.6,
+       "pose": "stand"
+      },
+      {
+       "t": 1.1,
+       "pose": "crouch"
+      },
+      {
+       "t": 1.35,
+       "pose": "stand"
+      }
+     ],
+     "walk": {
+      "to": [
+       0.9,
+       -0.4,
+       -7.05
+      ],
+      "start": 0.6,
+      "end": 1.1
+     },
+     "hop": 0.25,
+     "offGround": "melompat dari papan ke lantai pit (y -0.4)",
+     "accessories": [
+      "suspenders"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      1.6,
+      1.05,
+      -5.0
+     ],
+     [
+      1.42,
+      0.9,
+      -5.35
+     ]
+    ],
+    "target": [
+     [
+      0.9,
+      1.2,
+      -7.6
+     ],
+     [
+      0.9,
+      0.85,
+      -7.3
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "pins",
+     "p": [
+      0.9,
+      0,
+      -5.2
+     ],
+     "mode": "fallen"
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.6,
+     "name": "cloth_whoosh",
+     "volume": 0.4
+    },
+    {
+     "t": 1.1,
+     "name": "hop_land",
+     "volume": 0.8
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "22:00",
+    "sun_direction": [
+     0.15,
+     0.55,
+     -0.82
+    ],
+    "weather": "gang bowling basement 1910: lampu kap hijau di atas pin deck, asap cerutu, dinding bata hangat"
+   },
+   "ambience": "alley_1910"
+  },
+  {
+   "id": "S13",
+   "part": 3,
+   "stage": 3,
+   "start": 23.6,
+   "duration": 2.2,
+   "narration": "Pin yang roboh disingkirkan,",
+   "purpose": "Si Topi menyapu pin roboh dari deck ke pit",
+   "action": "kedua tangan menyapu pin yang tergeletak dari deck ke pit, pin berguling dan berkelotak",
+   "scale": "medium high",
+   "cameraPlan": "dolly pelan dari atas deck",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1910",
+     "noPins": [
+      2
+     ]
+    }
+   },
+   "lighting": "alley_1910",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.9,
+      -0.4,
+      -6.85
+     ],
+     "facing": 0,
+     "expression": "deadpan",
+     "state": "sweep",
+     "offGround": "berdiri di dalam pit (lantai pit y = -0.4, lebih rendah dari jalur)",
+     "accessories": [
+      "suspenders"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      0.3,
+      1.35,
+      -4.9
+     ],
+     [
+      0.48,
+      1.25,
+      -5.2
+     ]
+    ],
+    "target": [
+     [
+      0.95,
+      0.5,
+      -6.7
+     ],
+     [
+      0.95,
+      0.45,
+      -6.75
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "pins",
+     "p": [
+      0.9,
+      0,
+      -5.2
+     ],
+     "mode": "strike",
+     "at": 0.0
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "pin_clatter",
+     "volume": 0.55
+    },
+    {
+     "t": 0.65,
+     "name": "pin_clatter",
+     "volume": 0.55
+    },
+    {
+     "t": 1.1,
+     "name": "pin_clatter",
+     "volume": 0.55
+    },
+    {
+     "t": 1.55,
+     "name": "pin_clatter",
+     "volume": 0.55
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "Si Topi bergeser ke depan pit"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "22:00",
+    "sun_direction": [
+     0.15,
+     0.55,
+     -0.82
+    ],
+    "weather": "gang bowling basement 1910: lampu kap hijau di atas pin deck, asap cerutu, dinding bata hangat"
+   },
+   "ambience": "alley_1910"
+  },
+  {
+   "id": "S14",
+   "part": 3,
+   "stage": 3,
+   "start": 25.8,
+   "duration": 2.1,
+   "narration": "bolanya didorong balik lewat rel.",
+   "purpose": "dari belakang Si Topi: bola didorong ke rel balik dan menggelinding ke ujung pelempar",
+   "action": "Si Topi mengangkat bola ke rel di dinding pemisah dan mendorongnya (0.4 s); bola menggelinding menjauh di rel, makin cepat",
+   "scale": "OTS medium",
+   "cameraPlan": "OTS, kamera diam lalu tilt ikut bola",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1910",
+     "noPins": [
+      2
+     ]
+    }
+   },
+   "lighting": "alley_1910",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.9,
+      -0.4,
+      -6.85
+     ],
+     "facing": 0,
+     "expression": "deadpan",
+     "walk": {
+      "to": [
+       1.45,
+       -0.4,
+       -7.0
+      ],
+      "start": 0.0,
+      "end": 0.35
+     },
+     "pose": "reach",
+     "poseChanges": [
+      {
+       "t": 0.6,
+       "pose": "stand"
+      }
+     ],
+     "offGround": "berdiri di dalam pit (lantai pit y = -0.4, lebih rendah dari jalur)",
+     "accessories": [
+      "suspenders"
+     ],
+     "expressionChanges": [
+      {
+       "t": 0.8,
+       "expression": "smug"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      1.1,
+      1.25,
+      -7.55
+     ],
+     [
+      1.15,
+      1.3,
+      -7.5
+     ]
+    ],
+    "target": [
+     [
+      1.8,
+      0.45,
+      -4.5
+     ],
+     [
+      1.8,
+      0.45,
+      -1.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "ball",
+     "p": [
+      1.8,
+      0.42,
+      -6.8
+     ],
+     "to": [
+      1.8,
+      0.38,
+      -0.5
+     ],
+     "span": [
+      0.45,
+      2.1
+     ],
+     "dir": -1
+    },
+    {
+     "type": "pins",
+     "p": [
+      0.9,
+      0,
+      -5.2
+     ],
+     "mode": "fallen"
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.35,
+     "name": "ball_lift",
+     "volume": 0.5
+    },
+    {
+     "t": 0.5,
+     "name": "rail_rumble",
+     "volume": 0.6
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "22:00",
+    "sun_direction": [
+     0.15,
+     0.55,
+     -0.82
+    ],
+    "weather": "gang bowling basement 1910: lampu kap hijau di atas pin deck, asap cerutu, dinding bata hangat"
+   },
+   "ambience": "alley_1910"
+  },
+  {
+   "id": "S15",
+   "part": 3,
+   "stage": 3,
+   "start": 27.9,
+   "duration": 2.7,
+   "narration": "Sepuluh pin disusun lagi, jadi segitiga.",
+   "purpose": "top-down: sepuluh pin muncul satu per satu membentuk segitiga",
+   "action": "dari atas: baris belakang dulu, lalu ke depan, tiap pin ditaruh tangan Si Topi dan memantul pelan sampai segitiga lengkap (0.2-2.4 s)",
+   "scale": "top-down",
+   "cameraPlan": "turun pelan dari atas",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1910",
+     "noPins": [
+      2
+     ]
+    }
+   },
+   "lighting": "alley_1910",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      1.45,
+      -0.4,
+      -7.0
+     ],
+     "facing": 0,
+     "expression": "deadpan",
+     "walk": {
+      "to": [
+       0.9,
+       -0.4,
+       -6.85
+      ],
+      "start": 0.0,
+      "end": 0.25
+     },
+     "state": "set",
+     "accessories": [
+      "suspenders",
+      "pin_hand"
+     ],
+     "offGround": "berdiri di dalam pit (lantai pit y = -0.4, lebih rendah dari jalur)",
+     "expressionChanges": [
+      {
+       "t": 2.4,
+       "expression": "smug"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "path": [
+     [
+      0.9,
+      3.0,
+      -5.3
+     ],
+     [
+      0.9,
+      2.6,
+      -5.45
+     ]
+    ],
+    "target": [
+     [
+      0.9,
+      0.0,
+      -6.15
+     ],
+     [
+      0.9,
+      0.0,
+      -6.2
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "pins",
+     "p": [
+      0.9,
+      0,
+      -5.2
+     ],
+     "mode": "rise",
+     "span": [
+      0.2,
+      2.4
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "pin_set",
+     "volume": 0.45
+    },
+    {
+     "t": 0.42000000000000004,
+     "name": "pin_set",
+     "volume": 0.45
+    },
+    {
+     "t": 0.64,
+     "name": "pin_set",
+     "volume": 0.45
+    },
+    {
+     "t": 0.8600000000000001,
+     "name": "pin_set",
+     "volume": 0.45
+    },
+    {
+     "t": 1.08,
+     "name": "pin_set",
+     "volume": 0.45
+    },
+    {
+     "t": 1.3,
+     "name": "pin_set",
+     "volume": 0.45
+    },
+    {
+     "t": 1.52,
+     "name": "pin_set",
+     "volume": 0.45
+    },
+    {
+     "t": 1.74,
+     "name": "pin_set",
+     "volume": 0.45
+    },
+    {
+     "t": 1.96,
+     "name": "pin_set",
+     "volume": 0.45
+    },
+    {
+     "t": 2.18,
+     "name": "pin_set",
+     "volume": 0.45
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "22:00",
+    "sun_direction": [
+     0.15,
+     0.55,
+     -0.82
+    ],
+    "weather": "gang bowling basement 1910: lampu kap hijau di atas pin deck, asap cerutu, dinding bata hangat"
+   },
+   "ambience": "alley_1910"
+  },
+  {
+   "id": "S16",
+   "part": 3,
+   "stage": 3,
+   "start": 30.6,
+   "duration": 2.0,
+   "narration": "Terus naik lagi ke papan,",
+   "purpose": "Si Topi memanjat cepat kembali ke papan",
+   "action": "Si Topi melompat naik dari pit ke papan (0.4-1.0 s), langsung duduk dan mengangkat kaki",
+   "scale": "medium",
+   "cameraPlan": "tilt naik mengikuti",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1910"
+    }
+   },
+   "lighting": "alley_1910",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.9,
+      -0.4,
+      -6.85
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "pose": "stand",
+     "poseChanges": [
+      {
+       "t": 1.0,
+       "pose": "sit"
+      }
+     ],
+     "walk": {
+      "to": [
+       0.9,
+       0.23,
+       -7.95
+      ],
+      "start": 0.4,
+      "end": 1.0
+     },
+     "hop": 0.35,
+     "offGround": "melompat dari pit naik ke papan",
+     "accessories": [
+      "suspenders"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      1.5,
+      0.85,
+      -4.6
+     ],
+     [
+      1.32,
+      1.0,
+      -4.9
+     ]
+    ],
+    "target": [
+     [
+      0.9,
+      0.5,
+      -7.2
+     ],
+     [
+      0.9,
+      0.85,
+      -7.7
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.4,
+     "name": "cloth_whoosh",
+     "volume": 0.4
+    },
+    {
+     "t": 1.0,
+     "name": "ledge_thump",
+     "volume": 0.7
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "22:00",
+    "sun_direction": [
+     0.15,
+     0.55,
+     -0.82
+    ],
+    "weather": "gang bowling basement 1910: lampu kap hijau di atas pin deck, asap cerutu, dinding bata hangat"
+   },
+   "ambience": "alley_1910"
+  },
+  {
+   "id": "S17",
+   "part": 3,
+   "stage": 3,
+   "start": 32.6,
+   "duration": 2.2,
+   "narration": "sebelum bola berikutnya datang.",
+   "purpose": "POV dari pin: bola berikutnya sudah menggelinding mendekat",
+   "action": "dari tinggi pin: pemain jauh di ujung baru melepas bola, bola membesar mendekat di jalur mengkilap",
+   "scale": "low wide",
+   "cameraPlan": "push-in rendah",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1910"
+    }
+   },
+   "lighting": "alley_1910",
+   "characters": [
+    {
+     "id": "pemain",
+     "position": [
+      0.72,
+      0,
+      12.7
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "state": "bowl",
+     "actFrom": -1.0,
+     "accessories": [
+      "mustache"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      0.9,
+      0.42,
+      -4.3
+     ],
+     [
+      0.9,
+      0.36,
+      -4.6
+     ]
+    ],
+    "target": [
+     [
+      0.9,
+      0.35,
+      6.0
+     ],
+     [
+      0.9,
+      0.3,
+      5.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "ball",
+     "p": [
+      0.92,
+      0,
+      11.5
+     ],
+     "to": [
+      0.9,
+      0,
+      -2.8
+     ],
+     "span": [
+      0.0,
+      2.2
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "ball_roll",
+     "volume": 0.6
+    },
+    {
+     "t": 1.2,
+     "name": "ball_roll",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "POV balik dari pin deck"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "22:00",
+    "sun_direction": [
+     0.15,
+     0.55,
+     -0.82
+    ],
+    "weather": "gang bowling basement 1910: lampu kap hijau di atas pin deck, asap cerutu, dinding bata hangat"
+   },
+   "ambience": "alley_1910"
+  },
+  {
+   "id": "S18",
+   "part": 3,
+   "stage": 3,
+   "start": 34.8,
+   "duration": 2.6,
+   "narration": "Kadang dia jaga dua jalur sekaligus.",
+   "purpose": "wide dari atas: Si Topi melompati dinding pemisah ke jalur sebelah dan memasang pin di sana",
+   "action": "pin jalur 3 roboh; Si Topi melompati dinding pemisah (0.4-1.2 s) dari pit jalur 3 ke pit jalur 4, lalu langsung memasang pin di sana (1.4-2.5 s)",
+   "scale": "high wide",
+   "cameraPlan": "crane turun pelan",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1910",
+     "noPins": [
+      2,
+      3
+     ]
+    }
+   },
+   "lighting": "alley_1910",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.9,
+      -0.4,
+      -7.1
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "walk": {
+      "to": [
+       2.7,
+       -0.4,
+       -7.1
+      ],
+      "start": 0.4,
+      "end": 1.2
+     },
+     "hop": 1.6,
+     "offGround": "melompati dinding pemisah antarpit (puncak ~1.2 m)",
+     "accessories": [
+      "suspenders"
+     ],
+     "poseChanges": [
+      {
+       "t": 1.3,
+       "pose": "crouch"
+      },
+      {
+       "t": 1.45,
+       "pose": "stand"
+      }
+     ],
+     "state": "set",
+     "expressionChanges": [
+      {
+       "t": 1.3,
+       "expression": "laughing"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "path": [
+     [
+      1.9,
+      2.7,
+      -3.3
+     ],
+     [
+      1.95,
+      2.45,
+      -3.7
+     ]
+    ],
+    "target": [
+     [
+      2.15,
+      0.3,
+      -7.0
+     ],
+     [
+      2.2,
+      0.3,
+      -7.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "pins",
+     "p": [
+      0.9,
+      0,
+      -5.2
+     ],
+     "mode": "fallen"
+    },
+    {
+     "type": "pins",
+     "p": [
+      2.7,
+      0,
+      -5.2
+     ],
+     "mode": "rise",
+     "span": [
+      1.4,
+      2.5
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.4,
+     "name": "cloth_whoosh",
+     "volume": 0.5
+    },
+    {
+     "t": 1.2,
+     "name": "hop_land",
+     "volume": 0.8
+    },
+    {
+     "t": 1.4,
+     "name": "pin_set",
+     "volume": 0.35
+    },
+    {
+     "t": 1.51,
+     "name": "pin_set",
+     "volume": 0.35
+    },
+    {
+     "t": 1.6199999999999999,
+     "name": "pin_set",
+     "volume": 0.35
+    },
+    {
+     "t": 1.73,
+     "name": "pin_set",
+     "volume": 0.35
+    },
+    {
+     "t": 1.8399999999999999,
+     "name": "pin_set",
+     "volume": 0.35
+    },
+    {
+     "t": 1.95,
+     "name": "pin_set",
+     "volume": 0.35
+    },
+    {
+     "t": 2.06,
+     "name": "pin_set",
+     "volume": 0.35
+    },
+    {
+     "t": 2.17,
+     "name": "pin_set",
+     "volume": 0.35
+    },
+    {
+     "t": 2.28,
+     "name": "pin_set",
+     "volume": 0.35
+    },
+    {
+     "t": 2.3899999999999997,
+     "name": "pin_set",
+     "volume": 0.35
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "22:00",
+    "sun_direction": [
+     0.15,
+     0.55,
+     -0.82
+    ],
+    "weather": "gang bowling basement 1910: lampu kap hijau di atas pin deck, asap cerutu, dinding bata hangat"
+   },
+   "ambience": "alley_1910"
+  },
+  {
+   "id": "S19",
+   "part": 3,
+   "stage": 3,
+   "start": 37.4,
+   "duration": 2.5,
+   "narration": "Kerjanya sampai larut malam…",
+   "purpose": "larut malam: gang hampir kosong, Si Topi terkantuk-kantuk di papan, jam lewat 23",
+   "action": "push-in pelan; lampu jauh sudah padam, asap menipis; Si Topi tertidur sebentar lalu tersentak bangun (1.6 s)",
+   "scale": "medium",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1910",
+     "smoke": 0.35
+    }
+   },
+   "lighting": "alley_1910",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.9,
+      0.23,
+      -7.95
+     ],
+     "facing": 0,
+     "expression": "tired",
+     "expressionChanges": [
+      {
+       "t": 0.6,
+       "expression": "asleep"
+      },
+      {
+       "t": 1.6,
+       "expression": "shocked"
+      },
+      {
+       "t": 2.0,
+       "expression": "tired"
+      }
+     ],
+     "pose": "sit",
+     "offGround": "duduk di papan (ledge) di atas pit, kaki menggantung",
+     "accessories": [
+      "suspenders"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      0.95,
+      1.45,
+      -4.3
+     ],
+     [
+      0.92,
+      1.4,
+      -5.1
+     ]
+    ],
+    "target": [
+     [
+      0.9,
+      1.3,
+      -7.9
+     ],
+     [
+      0.9,
+      1.35,
+      -7.9
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "wall_clock",
+     "p": [
+      0.9,
+      2.3,
+      -8.28
+     ],
+     "hour": 11,
+     "at": 40,
+     "size": 5
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "clock_tick",
+     "volume": 0.4
+    },
+    {
+     "t": 0.6,
+     "name": "clock_tick",
+     "volume": 0.4
+    },
+    {
+     "t": 1.1,
+     "name": "clock_tick",
+     "volume": 0.4
+    },
+    {
+     "t": 1.6,
+     "name": "clock_tick",
+     "volume": 0.4
+    },
+    {
+     "t": 2.1,
+     "name": "clock_tick",
+     "volume": 0.4
+    },
+    {
+     "t": 1.6,
+     "name": "ledge_thump",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "lompatan waktu ke larut malam"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "22:00",
+    "sun_direction": [
+     0.15,
+     0.55,
+     -0.82
+    ],
+    "weather": "gang bowling basement 1910: lampu kap hijau di atas pin deck, asap cerutu, dinding bata hangat"
+   },
+   "ambience": "alley_late"
+  },
+  {
+   "id": "S20",
+   "part": 3,
+   "stage": 3,
+   "start": 39.9,
+   "duration": 2.3,
+   "narration": "bayarannya cuma beberapa dolar seminggu.",
+   "purpose": "CU upah: pengelola menjatuhkan beberapa koin ke telapak Si Topi",
+   "action": "pengelola berkumis menjatuhkan tiga koin satu per satu (0.4/0.8/1.2 s) ke telapak Si Topi; Si Topi menatap koin lalu menghela",
+   "scale": "CU",
+   "cameraPlan": "push-in pelan ke telapak",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1910",
+     "smoke": 0.35
+    }
+   },
+   "lighting": "alley_1910",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.9,
+      -0.4,
+      -6.9
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "suspenders",
+      "coins_hand"
+     ],
+     "offGround": "berdiri di dalam pit (lantai pit y = -0.4, lebih rendah dari jalur)",
+     "expressionChanges": [
+      {
+       "t": 1.4,
+       "expression": "sad"
+      }
+     ]
+    },
+    {
+     "id": "pengelola",
+     "position": [
+      0.25,
+      0,
+      -5.7
+     ],
+     "facing": 0,
+     "expression": "deadpan"
+    }
+   ],
+   "subjectOffscreen": "CU telapak tangan Si Topi dan koin upah (R3); wajahnya tepat di atas frame, pengelola di belakang kamera",
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      0.95,
+      0.95,
+      -5.3
+     ],
+     [
+      0.85,
+      0.8,
+      -5.6
+     ]
+    ],
+    "target": [
+     [
+      0.65,
+      0.35,
+      -6.9
+     ],
+     [
+      0.65,
+      0.3,
+      -6.9
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "coins",
+     "p": [
+      0.62,
+      0.95,
+      -6.85
+     ],
+     "to": [
+      0.64,
+      0.21,
+      -6.88
+     ],
+     "times": [
+      0.4,
+      0.8,
+      1.2
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.7,
+     "name": "coin_clink",
+     "volume": 0.6
+    },
+    {
+     "t": 1.1,
+     "name": "coin_clink",
+     "volume": 0.55
+    },
+    {
+     "t": 1.5,
+     "name": "coin_clink",
+     "volume": 0.55
+    },
+    {
+     "t": 1.7,
+     "name": "sigh_breath",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "dissolve",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "Si Topi turun mengambil upah"
+    }
+   ],
+   "partEnd": {
+    "calm": true,
+    "type": "still_character"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "22:00",
+    "sun_direction": [
+     0.15,
+     0.55,
+     -0.82
+    ],
+    "weather": "gang bowling basement 1910: lampu kap hijau di atas pin deck, asap cerutu, dinding bata hangat"
+   },
+   "ambience": "alley_late"
+  },
+  {
+   "id": "S21",
+   "part": 4,
+   "stage": 4,
+   "start": 42.2,
+   "duration": 2.0,
+   "narration": "Sampai suatu hari…",
+   "purpose": "gang yang sama, tapi terang: Si Topi masuk dan berhenti, ada yang berbeda",
+   "action": "Si Topi berjalan masuk di area pelempar yang kini terang lampu neon, lalu berhenti mendadak (1.4 s) melihat ujung jalur",
+   "scale": "wide",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1952"
+    }
+   },
+   "lighting": "alley_1952",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      1.9,
+      0,
+      15.8
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       1.2,
+       0,
+       14.4
+      ],
+      "start": 0.0,
+      "end": 1.4
+     },
+     "state": "walk",
+     "accessories": [
+      "suspenders"
+     ],
+     "expressionChanges": [
+      {
+       "t": 1.45,
+       "expression": "shocked"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "path": [
+     [
+      0.4,
+      1.7,
+      17.4
+     ],
+     [
+      0.7,
+      1.6,
+      16.9
+     ]
+    ],
+    "target": [
+     [
+      1.4,
+      1.0,
+      12.0
+     ],
+     [
+      1.2,
+      0.9,
+      11.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "foot_step",
+     "volume": 0.4
+    },
+    {
+     "t": 0.5,
+     "name": "foot_step",
+     "volume": 0.4
+    },
+    {
+     "t": 0.9,
+     "name": "foot_step",
+     "volume": 0.4
+    },
+    {
+     "t": 1.3000000000000003,
+     "name": "foot_step",
+     "volume": 0.4
+    },
+    {
+     "t": 0.0,
+     "name": "machine_hum",
+     "volume": 0.35
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "lompatan waktu ke 1952"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "20:00",
+    "sun_direction": [
+     0.1,
+     0.91,
+     -0.4
+    ],
+    "weather": "gang bowling 1952: lampu neon tabung, terang dan bersih, kilat lampu wartawan"
+   },
+   "ambience": "alley_1952"
+  },
+  {
+   "id": "S22",
+   "part": 4,
+   "stage": 4,
+   "start": 44.2,
+   "duration": 2.4,
+   "narration": "tahun 1952, di Brooklyn,",
+   "purpose": "jalan Brooklyn 1952 malam: lampu listrik, papan neon BOWLING, orang antre, wartawan memotret",
+   "action": "crane turun ke pintu; papan neon BOWLING menyala merah, pengunjung masuk, wartawan menyalakan lampu kilat (0.9 s, 1.8 s)",
+   "scale": "wide",
+   "cameraPlan": "crane turun",
+   "environment": {
+    "kit": "street",
+    "seed": 83,
+    "props": {
+     "era": "victorian",
+     "windows": 0.75,
+     "arc": [
+      {
+       "x": -7.0,
+       "z": -3.6,
+       "on": -1
+      },
+      {
+       "x": 7.0,
+       "z": -3.6,
+       "on": -1
+      },
+      {
+       "x": 0.0,
+       "z": 3.6,
+       "on": -1
+      }
+     ],
+     "focusX": 0
+    }
+   },
+   "lighting": "street_night_1952",
+   "characters": [
+    {
+     "id": "penonton_52",
+     "position": [
+      3.4,
+      0,
+      -2.6
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "walk": {
+      "to": [
+       1.4,
+       0,
+       -4.2
+      ],
+      "start": 0.0,
+      "end": 2.4
+     },
+     "state": "walk"
+    },
+    {
+     "id": "wartawan",
+     "position": [
+      -1.4,
+      0,
+      -2.4
+     ],
+     "facing": 1,
+     "expression": "neutral",
+     "accessories": [
+      "flash_camera"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "path": [
+     [
+      5.6,
+      4.2,
+      3.4
+     ],
+     [
+      4.6,
+      2.0,
+      2.2
+     ]
+    ],
+    "target": [
+     [
+      0.2,
+      2.6,
+      -4.4
+     ],
+     [
+      0.4,
+      2.0,
+      -4.4
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "sign",
+     "p": [
+      0.8,
+      3.1,
+      -4.75
+     ],
+     "text": "BOWLING",
+     "dir": 0,
+     "mode": "neon"
+    },
+    {
+     "type": "flash",
+     "p": [
+      -1.15,
+      2.0,
+      -2.2
+     ],
+     "times": [
+      0.9,
+      1.8
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.3,
+     "name": "street_car",
+     "volume": 0.4
+    },
+    {
+     "t": 0.9,
+     "name": "flash_pop",
+     "volume": 0.6
+    },
+    {
+     "t": 1.8,
+     "name": "flash_pop",
+     "volume": 0.55
+    },
+    {
+     "t": 0.2,
+     "name": "crowd_murmur",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "pindah ke jalan di luar, 1952"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "19:45",
+    "sun_direction": [
+     -0.4,
+     0.8,
+     0.3
+    ],
+    "weather": "jalan yang sama 1952: lampu listrik putih dingin, papan neon merah"
+   },
+   "ambience": "street_1952"
+  },
+  {
+   "id": "S23",
+   "part": 4,
+   "stage": 4,
+   "start": 46.6,
+   "duration": 2.4,
+   "narration": "dipasang mesin pemasang pin otomatis.",
+   "purpose": "dolly menyamping di ujung jalur: mesin abu-abu besar dengan perisai krem berdiri di tempat papan anak-anak dulu",
+   "action": "kamera bergeser ke kanan melewati empat mesin; teknisi menepuk mesin, wartawan memotret (0.6 s, 1.6 s), roda gigi berputar",
+   "scale": "medium tracking",
+   "cameraPlan": "tracking samping",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1952"
+    }
+   },
+   "lighting": "alley_1952",
+   "characters": [
+    {
+     "id": "teknisi",
+     "position": [
+      -0.45,
+      0,
+      -6.2
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "expressionChanges": [
+      {
+       "t": 1.2,
+       "expression": "laughing"
+      }
+     ]
+    },
+    {
+     "id": "wartawan",
+     "position": [
+      1.45,
+      0,
+      -4.4
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "flash_camera"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      -2.7,
+      1.45,
+      -3.0
+     ],
+     [
+      2.0,
+      1.35,
+      -3.2
+     ]
+    ],
+    "target": [
+     [
+      -2.6,
+      1.15,
+      -7.4
+     ],
+     [
+      2.2,
+      1.1,
+      -7.4
+     ]
+    ],
+    "easing": "linear"
+   },
+   "extras": [
+    {
+     "type": "flash",
+     "p": [
+      1.6,
+      1.85,
+      -4.3
+     ],
+     "times": [
+      0.6,
+      1.6
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "machine_hum",
+     "volume": 0.5
+    },
+    {
+     "t": 0.6,
+     "name": "flash_pop",
+     "volume": 0.55
+    },
+    {
+     "t": 1.6,
+     "name": "flash_pop",
+     "volume": 0.5
+    },
+    {
+     "t": 1.0,
+     "name": "machine_clunk",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "masuk ke ujung jalur 1952"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "20:00",
+    "sun_direction": [
+     0.1,
+     0.91,
+     -0.4
+    ],
+    "weather": "gang bowling 1952: lampu neon tabung, terang dan bersih, kilat lampu wartawan"
+   },
+   "ambience": "alley_1952"
+  },
+  {
+   "id": "S24",
+   "part": 4,
+   "stage": 4,
+   "start": 49.0,
+   "duration": 2.5,
+   "narration": "Mesin itu nyusun pin,",
+   "purpose": "CU: rangka mesin turun dan menaruh sepuluh pin sekaligus",
+   "action": "rangka logam turun (0.2-1.4 s) membawa sepuluh pin dan meletakkannya serentak dalam segitiga, lalu naik lagi (1.8-2.5 s)",
+   "scale": "CU",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1952",
+     "noPins": [
+      2
+     ]
+    }
+   },
+   "lighting": "alley_1952",
+   "characters": [
+    {
+     "id": "teknisi",
+     "position": [
+      -0.45,
+      0,
+      -6.2
+     ],
+     "facing": 0,
+     "expression": "smug"
+    }
+   ],
+   "subjectOffscreen": "CU mesin menyusun pin; mesinnya adalah subjek, teknisi di tepi kiri frame",
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      1.45,
+      0.85,
+      -3.9
+     ],
+     [
+      1.3,
+      0.72,
+      -4.3
+     ]
+    ],
+    "target": [
+     [
+      0.9,
+      0.45,
+      -5.7
+     ],
+     [
+      0.9,
+      0.4,
+      -5.8
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "spotter",
+     "p": [
+      0.9,
+      0,
+      -5.2
+     ],
+     "at": 0.2
+    },
+    {
+     "type": "pins",
+     "p": [
+      0.9,
+      0,
+      -5.2
+     ],
+     "mode": "spot",
+     "at": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "machine_whir",
+     "volume": 0.6
+    },
+    {
+     "t": 1.4,
+     "name": "machine_clunk",
+     "volume": 0.7
+    },
+    {
+     "t": 1.8,
+     "name": "machine_whir",
+     "volume": 0.45
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "20:00",
+    "sun_direction": [
+     0.1,
+     0.91,
+     -0.4
+    ],
+    "weather": "gang bowling 1952: lampu neon tabung, terang dan bersih, kilat lampu wartawan"
+   },
+   "ambience": "alley_1952"
+  },
+  {
+   "id": "S25",
+   "part": 4,
+   "stage": 4,
+   "start": 51.5,
+   "duration": 2.3,
+   "narration": "dan ngembaliin bola, sendiri.",
+   "purpose": "bola kembali sendiri lewat rel ke rak; penonton bertepuk, Si Topi terpaku",
+   "action": "bola meluncur sendiri di rel dan berhenti di rak (1.8 s); penonton bertepuk tangan, Si Topi menatap kosong",
+   "scale": "medium wide",
+   "cameraPlan": "dolly pelan",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1952"
+    }
+   },
+   "lighting": "alley_1952",
+   "characters": [
+    {
+     "id": "penonton_52",
+     "position": [
+      -1.9,
+      0,
+      15.0
+     ],
+     "facing": 0,
+     "expression": "laughing",
+     "state": "clap"
+    },
+    {
+     "id": "topi",
+     "position": [
+      1.0,
+      0,
+      14.3
+     ],
+     "facing": 0,
+     "expression": "shocked",
+     "accessories": [
+      "suspenders"
+     ],
+     "expressionChanges": [
+      {
+       "t": 1.6,
+       "expression": "sad"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      -0.5,
+      1.35,
+      16.8
+     ],
+     [
+      -0.2,
+      1.25,
+      16.1
+     ]
+    ],
+    "target": [
+     [
+      1.6,
+      0.8,
+      11.0
+     ],
+     [
+      1.7,
+      0.7,
+      11.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "ball",
+     "p": [
+      1.8,
+      0.42,
+      4.5
+     ],
+     "to": [
+      1.8,
+      0.4,
+      12.4
+     ],
+     "span": [
+      0.0,
+      1.8
+     ],
+     "dir": 1
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "rail_rumble",
+     "volume": 0.6
+    },
+    {
+     "t": 1.8,
+     "name": "ball_knock",
+     "volume": 0.6
+    },
+    {
+     "t": 1.0,
+     "name": "clap",
+     "volume": 0.55
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "kembali ke area pelempar"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "20:00",
+    "sun_direction": [
+     0.1,
+     0.91,
+     -0.4
+    ],
+    "weather": "gang bowling 1952: lampu neon tabung, terang dan bersih, kilat lampu wartawan"
+   },
+   "ambience": "alley_1952"
+  },
+  {
+   "id": "S26",
+   "part": 4,
+   "stage": 4,
+   "start": 53.8,
+   "duration": 2.0,
+   "narration": "Majalah menulis:",
+   "purpose": "CU halaman majalah 1952 di tangan Si Topi: judul tentang mesin pemasang pin",
+   "action": "Si Topi membuka majalah; halaman bergoyang pelan, matanya membaca dari atas halaman lalu melebar",
+   "scale": "CU",
+   "cameraPlan": "push-in pelan ke halaman",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1952"
+    }
+   },
+   "lighting": "alley_1952",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      1.0,
+      0,
+      14.3
+     ],
+     "facing": 0,
+     "expression": "thinking",
+     "accessories": [
+      "suspenders"
+     ],
+     "expressionChanges": [
+      {
+       "t": 1.2,
+       "expression": "shocked"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      0.95,
+      1.3,
+      15.6
+     ],
+     [
+      0.95,
+      1.25,
+      15.3
+     ]
+    ],
+    "target": [
+     [
+      0.95,
+      1.12,
+      14.65
+     ],
+     [
+      0.95,
+      1.15,
+      14.65
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "magazine",
+     "p": [
+      0.95,
+      0.92,
+      14.7
+     ],
+     "rot": [
+      -0.15,
+      0,
+      0
+     ],
+     "text": "AUTOMATIC|PINSPOTTER"
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "page_flip",
+     "volume": 0.6
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.82,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "20:00",
+    "sun_direction": [
+     0.1,
+     0.91,
+     -0.4
+    ],
+    "weather": "gang bowling 1952: lampu neon tabung, terang dan bersih, kilat lampu wartawan"
+   },
+   "ambience": "alley_1952"
+  },
+  {
+   "id": "S27",
+   "part": 4,
+   "stage": 4,
+   "start": 55.8,
+   "duration": 1.8,
+   "narration": "anak pin akhirnya tergantikan.",
+   "purpose": "Si Topi duduk sendiri di bangku, mesin berdengung di kejauhan",
+   "action": "kamera mundur pelan; Si Topi duduk di bangku penonton, menunduk, menaruh majalah; mesin di ujung jalur bekerja tanpa anak",
+   "scale": "wide",
+   "cameraPlan": "pull-back pelan",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1952"
+    }
+   },
+   "lighting": "alley_1952",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      2.2,
+      -0.07,
+      16.2
+     ],
+     "facing": 0,
+     "expression": "sad",
+     "pose": "sit",
+     "offGround": "duduk di bangku penonton (dudukan y 0.45)",
+     "accessories": [
+      "suspenders"
+     ],
+     "expressionChanges": [
+      {
+       "t": 1.2,
+       "expression": "tired"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      2.3,
+      1.35,
+      14.0
+     ],
+     [
+      2.4,
+      1.55,
+      13.2
+     ]
+    ],
+    "target": [
+     [
+      2.2,
+      0.9,
+      16.2
+     ],
+     [
+      2.2,
+      0.95,
+      16.2
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "machine_hum",
+     "volume": 0.4
+    },
+    {
+     "t": 0.8,
+     "name": "sigh_breath",
+     "volume": 0.35
+    }
+   ],
+   "transition_out": "dissolve",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "still_character"
+   },
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "Si Topi pindah ke bangku"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "20:00",
+    "sun_direction": [
+     0.1,
+     0.91,
+     -0.4
+    ],
+    "weather": "gang bowling 1952: lampu neon tabung, terang dan bersih, kilat lampu wartawan"
+   },
+   "ambience": "alley_1952"
+  },
+  {
+   "id": "S28",
+   "part": 5,
+   "stage": 5,
+   "start": 57.6,
+   "duration": 3.0,
+   "narration": "Topi berikutnya: operator telepon, yang nyambungin kabel pakai tangan.",
+   "purpose": "TOPI BERPINDAH: topi pet merah pemasang pin terangkat, berputar, menjadi headset operator telepon",
+   "action": "topi pet terangkat 0.5 s, berputar 3 kali, menjadi headset hitam dengan corong bicara, turun lagi (1.8 s); wajah lesu -> kaget -> senyum",
+   "scale": "MCU",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1952"
+    }
+   },
+   "lighting": "alley_1952",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      2.2,
+      -0.07,
+      16.2
+     ],
+     "facing": 0,
+     "expression": "tired",
+     "pose": "sit",
+     "offGround": "duduk di bangku penonton",
+     "accessories": [
+      "suspenders"
+     ],
+     "hatSwap": {
+      "at": 0.5,
+      "dur": 1.3,
+      "to": "headset",
+      "toColor": "#2e2e33"
+     },
+     "expressionChanges": [
+      {
+       "t": 1.1,
+       "expression": "shocked"
+      },
+      {
+       "t": 1.9,
+       "expression": "smirk"
+      }
+     ],
+     "state": "hat_transfer"
+    }
+   ],
+   "camera": {
+    "fov": 36,
+    "path": [
+     [
+      2.26,
+      1.3,
+      14.45
+     ],
+     [
+      2.24,
+      1.27,
+      14.85
+     ]
+    ],
+    "target": [
+     [
+      2.2,
+      1.12,
+      16.2
+     ],
+     [
+      2.2,
+      1.14,
+      16.2
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.5,
+     "name": "hat_whoosh",
+     "volume": 0.7
+    },
+    {
+     "t": 1.8,
+     "name": "hat_settle",
+     "volume": 0.6
+    },
+    {
+     "t": 2.2,
+     "name": "switchboard_buzz",
+     "volume": 0.35
+    }
+   ],
+   "transition_out": "dissolve",
+   "cutType": "new_angle",
+   "hatTransfer": {
+    "fromHat": "cap (topi pet merah anak pemasang pin bowling)",
+    "toHat": "headset (headset dan corong bicara operator telepon)",
+    "nextProfession": "operator telepon (switchboard operator)"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "20:00",
+    "sun_direction": [
+     0.1,
+     0.91,
+     -0.4
+    ],
+    "weather": "gang bowling 1952: lampu neon tabung, terang dan bersih, kilat lampu wartawan"
+   },
+   "ambience": "alley_1952"
+  },
+  {
+   "id": "S29",
+   "part": 5,
+   "stage": 5,
+   "start": 60.6,
+   "duration": 3.0,
+   "narration": "Satu topi lagi",
+   "purpose": "tutup di headset baru, Si Topi mengedip",
+   "action": "close di headset; Si Topi mengedip (0.9 s), mesin berdengung jauh; watermark mulai membesar jadi outro",
+   "scale": "CU hat",
+   "cameraPlan": "drift sangat pelan",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1952"
+    }
+   },
+   "lighting": "alley_1952",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      2.2,
+      -0.07,
+      16.2
+     ],
+     "facing": 0,
+     "expression": "smirk",
+     "pose": "sit",
+     "offGround": "duduk di bangku penonton",
+     "hat": "headset",
+     "hatColor": "#2e2e33",
+     "accessories": [
+      "suspenders"
+     ],
+     "expressionChanges": [
+      {
+       "t": 0.9,
+       "expression": "wink"
+      },
+      {
+       "t": 1.3,
+       "expression": "smirk"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 34,
+    "path": [
+     [
+      2.3,
+      1.25,
+      15.05
+     ],
+     [
+      2.29,
+      1.25,
+      15.15
+     ]
+    ],
+    "target": [
+     [
+      2.2,
+      1.15,
+      16.2
+     ],
+     [
+      2.2,
+      1.15,
+      16.2
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.9,
+     "name": "wink_ting",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "20:00",
+    "sun_direction": [
+     0.1,
+     0.91,
+     -0.4
+    ],
+    "weather": "gang bowling 1952: lampu neon tabung, terang dan bersih, kilat lampu wartawan"
+   },
+   "ambience": "alley_1952"
+  },
+  {
+   "id": "S30",
+   "part": 5,
+   "stage": 5,
+   "start": 63.6,
+   "duration": 2.4,
+   "narration": "pensiun.",
+   "purpose": "outro: wide gang 1952, Si Topi ber-headset berjalan pergi, kamera diam",
+   "action": "Si Topi berdiri dan berjalan keluar ke kanan (0.2-2.2 s); mesin terus bekerja; kamera diam untuk outro",
+   "scale": "wide",
+   "cameraPlan": "kamera diam",
+   "environment": {
+    "kit": "bowling_alley",
+    "seed": 79,
+    "props": {
+     "era": "1952"
+    }
+   },
+   "lighting": "alley_1952",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      2.2,
+      -0.07,
+      16.2
+     ],
+     "facing": 0,
+     "expression": "smirk",
+     "hat": "headset",
+     "hatColor": "#2e2e33",
+     "pose": "sit",
+     "poseChanges": [
+      {
+       "t": 0.2,
+       "pose": "stand"
+      }
+     ],
+     "walk": {
+      "to": [
+       3.6,
+       0,
+       16.9
+      ],
+      "start": 0.2,
+      "end": 2.2
+     },
+     "state": "walk",
+     "offGround": "bangkit dari bangku lalu berjalan pergi",
+     "accessories": [
+      "suspenders"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "path": [
+     [
+      -0.4,
+      1.7,
+      13.2
+     ],
+     [
+      -0.38,
+      1.7,
+      13.18
+     ]
+    ],
+    "target": [
+     [
+      2.4,
+      1.0,
+      16.5
+     ],
+     [
+      2.4,
+      1.0,
+      16.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.25,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 0.6699999999999999,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 1.0899999999999999,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 1.51,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 1.93,
+     "name": "foot_step",
+     "volume": 0.35
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "camera_rest"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "20:00",
+    "sun_direction": [
+     0.1,
+     0.91,
+     -0.4
+    ],
+    "weather": "gang bowling 1952: lampu neon tabung, terang dan bersih, kilat lampu wartawan"
+   },
+   "ambience": "alley_1952"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Awas",
+   "from": 3,
+   "durationInFrames": 19,
+   "emphasis": true
+  },
+  {
+   "text": "pinnya",
+   "from": 30,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "terbang",
+   "from": 36,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "ke",
+   "from": 48,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "arahmu",
+   "from": 51,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "Sekitar",
+   "from": 93,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "tahun",
+   "from": 105,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "seribu",
+   "from": 114,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "sembilan",
+   "from": 126,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "ratus",
+   "from": 138,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "sepuluh",
+   "from": 150,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "pin",
+   "from": 168,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "bowling",
+   "from": 174,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "masih",
+   "from": 183,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "dipasang",
+   "from": 189,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "pakai",
+   "from": 201,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "tangan",
+   "from": 207,
+   "durationInFrames": 17,
+   "emphasis": true
+  },
+  {
+   "text": "Tiap",
+   "from": 243,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "pin",
+   "from": 249,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "yang",
+   "from": 252,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "roboh",
+   "from": 258,
+   "durationInFrames": 27,
+   "emphasis": false
+  },
+  {
+   "text": "harus",
+   "from": 285,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "diberdirikan",
+   "from": 294,
+   "durationInFrames": 21,
+   "emphasis": false
+  },
+  {
+   "text": "lagi",
+   "from": 315,
+   "durationInFrames": 17,
+   "emphasis": false
+  },
+  {
+   "text": "Yang",
+   "from": 351,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "kerja",
+   "from": 354,
+   "durationInFrames": 20,
+   "emphasis": false
+  },
+  {
+   "text": "Anak-anak",
+   "from": 384,
+   "durationInFrames": 22,
+   "emphasis": true
+  },
+  {
+   "text": "Ada",
+   "from": 420,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "yang",
+   "from": 426,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "baru",
+   "from": 429,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "sebelas",
+   "from": 435,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "tahun",
+   "from": 444,
+   "durationInFrames": 21,
+   "emphasis": false
+  },
+  {
+   "text": "Dia",
+   "from": 471,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "duduk",
+   "from": 480,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "di",
+   "from": 489,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "papan",
+   "from": 492,
+   "durationInFrames": 6,
+   "emphasis": true
+  },
+  {
+   "text": "sempit",
+   "from": 498,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "di",
+   "from": 516,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "belakang",
+   "from": 519,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "pin",
+   "from": 531,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "Bola",
+   "from": 588,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "datang",
+   "from": 597,
+   "durationInFrames": 13,
+   "emphasis": false
+  },
+  {
+   "text": "brak",
+   "from": 627,
+   "durationInFrames": 17,
+   "emphasis": true
+  },
+  {
+   "text": "Langsung",
+   "from": 669,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "lompat",
+   "from": 678,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "turun",
+   "from": 690,
+   "durationInFrames": 16,
+   "emphasis": false
+  },
+  {
+   "text": "Pin",
+   "from": 717,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "yang",
+   "from": 723,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "roboh",
+   "from": 726,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "disingkirkan",
+   "from": 735,
+   "durationInFrames": 30,
+   "emphasis": false
+  },
+  {
+   "text": "bolanya",
+   "from": 765,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "didorong",
+   "from": 777,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "balik",
+   "from": 789,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "lewat",
+   "from": 798,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "rel",
+   "from": 807,
+   "durationInFrames": 13,
+   "emphasis": true
+  },
+  {
+   "text": "Sepuluh",
+   "from": 837,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "pin",
+   "from": 849,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "disusun",
+   "from": 855,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "lagi",
+   "from": 867,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "jadi",
+   "from": 885,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "segitiga",
+   "from": 894,
+   "durationInFrames": 19,
+   "emphasis": true
+  },
+  {
+   "text": "Terus",
+   "from": 936,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "naik",
+   "from": 942,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "lagi",
+   "from": 948,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "ke",
+   "from": 957,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "papan",
+   "from": 960,
+   "durationInFrames": 21,
+   "emphasis": true
+  },
+  {
+   "text": "sebelum",
+   "from": 981,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "bola",
+   "from": 990,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "berikutnya",
+   "from": 999,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "datang",
+   "from": 1011,
+   "durationInFrames": 17,
+   "emphasis": false
+  },
+  {
+   "text": "Kadang",
+   "from": 1047,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "dia",
+   "from": 1053,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "jaga",
+   "from": 1056,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "dua",
+   "from": 1065,
+   "durationInFrames": 6,
+   "emphasis": true
+  },
+  {
+   "text": "jalur",
+   "from": 1071,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "sekaligus",
+   "from": 1080,
+   "durationInFrames": 22,
+   "emphasis": false
+  },
+  {
+   "text": "Kerjanya",
+   "from": 1125,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "sampai",
+   "from": 1140,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "larut",
+   "from": 1155,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "malam",
+   "from": 1164,
+   "durationInFrames": 16,
+   "emphasis": true
+  },
+  {
+   "text": "bayarannya",
+   "from": 1197,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "cuma",
+   "from": 1209,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "beberapa",
+   "from": 1215,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "dolar",
+   "from": 1227,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "seminggu",
+   "from": 1239,
+   "durationInFrames": 21,
+   "emphasis": false
+  },
+  {
+   "text": "Sampai",
+   "from": 1269,
+   "durationInFrames": 15,
+   "emphasis": true
+  },
+  {
+   "text": "suatu",
+   "from": 1284,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "hari",
+   "from": 1290,
+   "durationInFrames": 17,
+   "emphasis": false
+  },
+  {
+   "text": "tahun",
+   "from": 1320,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "1952",
+   "from": 1323,
+   "durationInFrames": 51,
+   "emphasis": true
+  },
+  {
+   "text": "di",
+   "from": 1374,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "Brooklyn",
+   "from": 1377,
+   "durationInFrames": 20,
+   "emphasis": false
+  },
+  {
+   "text": "dipasang",
+   "from": 1404,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "mesin",
+   "from": 1419,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "pemasang",
+   "from": 1428,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "pin",
+   "from": 1446,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "otomatis",
+   "from": 1455,
+   "durationInFrames": 25,
+   "emphasis": true
+  },
+  {
+   "text": "Mesin",
+   "from": 1500,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "itu",
+   "from": 1506,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "nyusun",
+   "from": 1512,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "pin",
+   "from": 1524,
+   "durationInFrames": 16,
+   "emphasis": false
+  },
+  {
+   "text": "dan",
+   "from": 1548,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "ngembaliin",
+   "from": 1554,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "bola",
+   "from": 1566,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "sendiri",
+   "from": 1584,
+   "durationInFrames": 23,
+   "emphasis": true
+  },
+  {
+   "text": "Majalah",
+   "from": 1632,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "menulis",
+   "from": 1641,
+   "durationInFrames": 19,
+   "emphasis": false
+  },
+  {
+   "text": "anak",
+   "from": 1674,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "pin",
+   "from": 1683,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "akhirnya",
+   "from": 1689,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "tergantikan",
+   "from": 1698,
+   "durationInFrames": 30,
+   "emphasis": true
+  },
+  {
+   "text": "Topi",
+   "from": 1731,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "berikutnya",
+   "from": 1740,
+   "durationInFrames": 20,
+   "emphasis": true
+  },
+  {
+   "text": "operator",
+   "from": 1767,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "telepon",
+   "from": 1782,
+   "durationInFrames": 20,
+   "emphasis": true
+  },
+  {
+   "text": "yang",
+   "from": 1809,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "nyambungin",
+   "from": 1812,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "kabel",
+   "from": 1830,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "pakai",
+   "from": 1839,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "tangan",
+   "from": 1848,
+   "durationInFrames": 16,
+   "emphasis": true
+  },
+  {
+   "text": "Satu",
+   "from": 1878,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "topi",
+   "from": 1887,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "lagi",
+   "from": 1893,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "pensiun",
+   "from": 1902,
+   "durationInFrames": 27,
+   "emphasis": true
+  }
+ ],
+ "audio": {
+  "vo": [
+   "narration_P1.mp3",
+   "narration_P2.mp3",
+   "narration_P3.mp3",
+   "narration_P4.mp3",
+   "narration_P5.mp3"
+  ],
+  "music": "music.mp3",
+  "musicBase": 0.45,
+  "duckGain": 0.4,
+  "attackFrames": 6,
+  "releaseFrames": 12,
+  "speechSpans": [
+   [
+    3,
+    18
+   ],
+   [
+    30,
+    60
+   ],
+   [
+    93,
+    219
+   ],
+   [
+    243,
+    276
+   ],
+   [
+    285,
+    327
+   ],
+   [
+    351,
+    369
+   ],
+   [
+    384,
+    402
+   ],
+   [
+    420,
+    456
+   ],
+   [
+    471,
+    537
+   ],
+   [
+    588,
+    606
+   ],
+   [
+    627,
+    639
+   ],
+   [
+    669,
+    702
+   ],
+   [
+    717,
+    756
+   ],
+   [
+    765,
+    816
+   ],
+   [
+    837,
+    909
+   ],
+   [
+    936,
+    1023
+   ],
+   [
+    1047,
+    1098
+   ],
+   [
+    1125,
+    1176
+   ],
+   [
+    1197,
+    1251
+   ],
+   [
+    1269,
+    1302
+   ],
+   [
+    1320,
+    1392
+   ],
+   [
+    1404,
+    1476
+   ],
+   [
+    1500,
+    1536
+   ],
+   [
+    1548,
+    1602
+   ],
+   [
+    1632,
+    1656
+   ],
+   [
+    1674,
+    1719
+   ],
+   [
+    1731,
+    1755
+   ],
+   [
+    1767,
+    1797
+   ],
+   [
+    1809,
+    1860
+   ],
+   [
+    1878,
+    1920
+   ]
+  ],
+  "ambience": {
+   "file": "ambience.mp3",
+   "volume": 0.25,
+   "coverage": [
+    0,
+    1980
+   ]
+  },
+  "sfx": [
+   {
+    "name": "ball_roll",
+    "file": "ball_roll.mp3",
+    "from": 0,
+    "durationInFrames": 67,
+    "volume": 0.5,
+    "shot": "S01"
+   },
+   {
+    "name": "pin_crash",
+    "file": "pin_crash.mp3",
+    "from": 11,
+    "durationInFrames": 43,
+    "volume": 1.0,
+    "shot": "S01"
+   },
+   {
+    "name": "pin_whoosh",
+    "file": "pin_whoosh.mp3",
+    "from": 15,
+    "durationInFrames": 19,
+    "volume": 0.7,
+    "shot": "S01"
+   },
+   {
+    "name": "pin_whoosh",
+    "file": "pin_whoosh.mp3",
+    "from": 46,
+    "durationInFrames": 19,
+    "volume": 0.8,
+    "shot": "S02"
+   },
+   {
+    "name": "cushion_thud",
+    "file": "cushion_thud.mp3",
+    "from": 61,
+    "durationInFrames": 11,
+    "volume": 0.9,
+    "shot": "S02"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 93,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S03"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 106,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S03"
+   },
+   {
+    "name": "sign_creak",
+    "file": "sign_creak.mp3",
+    "from": 108,
+    "durationInFrames": 28,
+    "volume": 0.35,
+    "shot": "S03"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 118,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S03"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 131,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S03"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 143,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S03"
+   },
+   {
+    "name": "crowd_murmur",
+    "file": "crowd_murmur.mp3",
+    "from": 159,
+    "durationInFrames": 61,
+    "volume": 0.4,
+    "shot": "S04"
+   },
+   {
+    "name": "ball_drop",
+    "file": "ball_drop.mp3",
+    "from": 189,
+    "durationInFrames": 13,
+    "volume": 0.6,
+    "shot": "S04"
+   },
+   {
+    "name": "ball_roll",
+    "file": "ball_roll.mp3",
+    "from": 192,
+    "durationInFrames": 67,
+    "volume": 0.45,
+    "shot": "S04"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 216,
+    "durationInFrames": 6,
+    "volume": 0.45,
+    "shot": "S05"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 222,
+    "durationInFrames": 6,
+    "volume": 0.45,
+    "shot": "S05"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 229,
+    "durationInFrames": 6,
+    "volume": 0.45,
+    "shot": "S05"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 235,
+    "durationInFrames": 6,
+    "volume": 0.45,
+    "shot": "S05"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 241,
+    "durationInFrames": 6,
+    "volume": 0.45,
+    "shot": "S05"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 248,
+    "durationInFrames": 6,
+    "volume": 0.45,
+    "shot": "S05"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 254,
+    "durationInFrames": 6,
+    "volume": 0.45,
+    "shot": "S05"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 260,
+    "durationInFrames": 6,
+    "volume": 0.45,
+    "shot": "S05"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 266,
+    "durationInFrames": 6,
+    "volume": 0.45,
+    "shot": "S05"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 273,
+    "durationInFrames": 6,
+    "volume": 0.45,
+    "shot": "S05"
+   },
+   {
+    "name": "ledge_tap",
+    "file": "ledge_tap.mp3",
+    "from": 297,
+    "durationInFrames": 7,
+    "volume": 0.4,
+    "shot": "S06"
+   },
+   {
+    "name": "ledge_tap",
+    "file": "ledge_tap.mp3",
+    "from": 318,
+    "durationInFrames": 7,
+    "volume": 0.35,
+    "shot": "S06"
+   },
+   {
+    "name": "ball_roll",
+    "file": "ball_roll.mp3",
+    "from": 339,
+    "durationInFrames": 67,
+    "volume": 0.3,
+    "shot": "S06"
+   },
+   {
+    "name": "yawn",
+    "file": "yawn.mp3",
+    "from": 369,
+    "durationInFrames": 31,
+    "volume": 0.5,
+    "shot": "S07"
+   },
+   {
+    "name": "clock_tick",
+    "file": "clock_tick.mp3",
+    "from": 422,
+    "durationInFrames": 3,
+    "volume": 0.5,
+    "shot": "S08"
+   },
+   {
+    "name": "clock_tick",
+    "file": "clock_tick.mp3",
+    "from": 436,
+    "durationInFrames": 3,
+    "volume": 0.5,
+    "shot": "S08"
+   },
+   {
+    "name": "clock_tick",
+    "file": "clock_tick.mp3",
+    "from": 452,
+    "durationInFrames": 3,
+    "volume": 0.5,
+    "shot": "S08"
+   },
+   {
+    "name": "clock_tick",
+    "file": "clock_tick.mp3",
+    "from": 466,
+    "durationInFrames": 3,
+    "volume": 0.5,
+    "shot": "S08"
+   },
+   {
+    "name": "ledge_tap",
+    "file": "ledge_tap.mp3",
+    "from": 483,
+    "durationInFrames": 7,
+    "volume": 0.35,
+    "shot": "S09"
+   },
+   {
+    "name": "ledge_tap",
+    "file": "ledge_tap.mp3",
+    "from": 507,
+    "durationInFrames": 7,
+    "volume": 0.3,
+    "shot": "S09"
+   },
+   {
+    "name": "ball_drop",
+    "file": "ball_drop.mp3",
+    "from": 550,
+    "durationInFrames": 13,
+    "volume": 0.7,
+    "shot": "S10"
+   },
+   {
+    "name": "ball_roll",
+    "file": "ball_roll.mp3",
+    "from": 552,
+    "durationInFrames": 67,
+    "volume": 0.6,
+    "shot": "S10"
+   },
+   {
+    "name": "ball_roll",
+    "file": "ball_roll.mp3",
+    "from": 582,
+    "durationInFrames": 67,
+    "volume": 0.6,
+    "shot": "S11"
+   },
+   {
+    "name": "pin_crash",
+    "file": "pin_crash.mp3",
+    "from": 627,
+    "durationInFrames": 43,
+    "volume": 1.0,
+    "shot": "S11"
+   },
+   {
+    "name": "cloth_whoosh",
+    "file": "cloth_whoosh.mp3",
+    "from": 666,
+    "durationInFrames": 15,
+    "volume": 0.4,
+    "shot": "S12"
+   },
+   {
+    "name": "hop_land",
+    "file": "hop_land.mp3",
+    "from": 681,
+    "durationInFrames": 10,
+    "volume": 0.8,
+    "shot": "S12"
+   },
+   {
+    "name": "pin_clatter",
+    "file": "pin_clatter.mp3",
+    "from": 714,
+    "durationInFrames": 31,
+    "volume": 0.55,
+    "shot": "S13"
+   },
+   {
+    "name": "pin_clatter",
+    "file": "pin_clatter.mp3",
+    "from": 728,
+    "durationInFrames": 31,
+    "volume": 0.55,
+    "shot": "S13"
+   },
+   {
+    "name": "pin_clatter",
+    "file": "pin_clatter.mp3",
+    "from": 741,
+    "durationInFrames": 31,
+    "volume": 0.55,
+    "shot": "S13"
+   },
+   {
+    "name": "pin_clatter",
+    "file": "pin_clatter.mp3",
+    "from": 755,
+    "durationInFrames": 31,
+    "volume": 0.55,
+    "shot": "S13"
+   },
+   {
+    "name": "ball_lift",
+    "file": "ball_lift.mp3",
+    "from": 785,
+    "durationInFrames": 10,
+    "volume": 0.5,
+    "shot": "S14"
+   },
+   {
+    "name": "rail_rumble",
+    "file": "rail_rumble.mp3",
+    "from": 789,
+    "durationInFrames": 61,
+    "volume": 0.6,
+    "shot": "S14"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 843,
+    "durationInFrames": 6,
+    "volume": 0.45,
+    "shot": "S15"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 850,
+    "durationInFrames": 6,
+    "volume": 0.45,
+    "shot": "S15"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 856,
+    "durationInFrames": 6,
+    "volume": 0.45,
+    "shot": "S15"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 863,
+    "durationInFrames": 6,
+    "volume": 0.45,
+    "shot": "S15"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 869,
+    "durationInFrames": 6,
+    "volume": 0.45,
+    "shot": "S15"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 876,
+    "durationInFrames": 6,
+    "volume": 0.45,
+    "shot": "S15"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 883,
+    "durationInFrames": 6,
+    "volume": 0.45,
+    "shot": "S15"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 889,
+    "durationInFrames": 6,
+    "volume": 0.45,
+    "shot": "S15"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 896,
+    "durationInFrames": 6,
+    "volume": 0.45,
+    "shot": "S15"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 902,
+    "durationInFrames": 6,
+    "volume": 0.45,
+    "shot": "S15"
+   },
+   {
+    "name": "cloth_whoosh",
+    "file": "cloth_whoosh.mp3",
+    "from": 930,
+    "durationInFrames": 15,
+    "volume": 0.4,
+    "shot": "S16"
+   },
+   {
+    "name": "ledge_thump",
+    "file": "ledge_thump.mp3",
+    "from": 948,
+    "durationInFrames": 10,
+    "volume": 0.7,
+    "shot": "S16"
+   },
+   {
+    "name": "ball_roll",
+    "file": "ball_roll.mp3",
+    "from": 978,
+    "durationInFrames": 67,
+    "volume": 0.6,
+    "shot": "S17"
+   },
+   {
+    "name": "ball_roll",
+    "file": "ball_roll.mp3",
+    "from": 1014,
+    "durationInFrames": 67,
+    "volume": 0.5,
+    "shot": "S17"
+   },
+   {
+    "name": "cloth_whoosh",
+    "file": "cloth_whoosh.mp3",
+    "from": 1056,
+    "durationInFrames": 15,
+    "volume": 0.5,
+    "shot": "S18"
+   },
+   {
+    "name": "hop_land",
+    "file": "hop_land.mp3",
+    "from": 1080,
+    "durationInFrames": 10,
+    "volume": 0.8,
+    "shot": "S18"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 1086,
+    "durationInFrames": 6,
+    "volume": 0.35,
+    "shot": "S18"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 1089,
+    "durationInFrames": 6,
+    "volume": 0.35,
+    "shot": "S18"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 1093,
+    "durationInFrames": 6,
+    "volume": 0.35,
+    "shot": "S18"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 1096,
+    "durationInFrames": 6,
+    "volume": 0.35,
+    "shot": "S18"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 1099,
+    "durationInFrames": 6,
+    "volume": 0.35,
+    "shot": "S18"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 1102,
+    "durationInFrames": 6,
+    "volume": 0.35,
+    "shot": "S18"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 1106,
+    "durationInFrames": 6,
+    "volume": 0.35,
+    "shot": "S18"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 1109,
+    "durationInFrames": 6,
+    "volume": 0.35,
+    "shot": "S18"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 1112,
+    "durationInFrames": 6,
+    "volume": 0.35,
+    "shot": "S18"
+   },
+   {
+    "name": "pin_set",
+    "file": "pin_set.mp3",
+    "from": 1116,
+    "durationInFrames": 6,
+    "volume": 0.35,
+    "shot": "S18"
+   },
+   {
+    "name": "clock_tick",
+    "file": "clock_tick.mp3",
+    "from": 1125,
+    "durationInFrames": 3,
+    "volume": 0.4,
+    "shot": "S19"
+   },
+   {
+    "name": "clock_tick",
+    "file": "clock_tick.mp3",
+    "from": 1140,
+    "durationInFrames": 3,
+    "volume": 0.4,
+    "shot": "S19"
+   },
+   {
+    "name": "clock_tick",
+    "file": "clock_tick.mp3",
+    "from": 1155,
+    "durationInFrames": 3,
+    "volume": 0.4,
+    "shot": "S19"
+   },
+   {
+    "name": "clock_tick",
+    "file": "clock_tick.mp3",
+    "from": 1170,
+    "durationInFrames": 3,
+    "volume": 0.4,
+    "shot": "S19"
+   },
+   {
+    "name": "ledge_thump",
+    "file": "ledge_thump.mp3",
+    "from": 1170,
+    "durationInFrames": 10,
+    "volume": 0.4,
+    "shot": "S19"
+   },
+   {
+    "name": "clock_tick",
+    "file": "clock_tick.mp3",
+    "from": 1185,
+    "durationInFrames": 3,
+    "volume": 0.4,
+    "shot": "S19"
+   },
+   {
+    "name": "coin_clink",
+    "file": "coin_clink.mp3",
+    "from": 1218,
+    "durationInFrames": 19,
+    "volume": 0.6,
+    "shot": "S20"
+   },
+   {
+    "name": "coin_clink",
+    "file": "coin_clink.mp3",
+    "from": 1230,
+    "durationInFrames": 19,
+    "volume": 0.55,
+    "shot": "S20"
+   },
+   {
+    "name": "coin_clink",
+    "file": "coin_clink.mp3",
+    "from": 1242,
+    "durationInFrames": 19,
+    "volume": 0.55,
+    "shot": "S20"
+   },
+   {
+    "name": "sigh_breath",
+    "file": "sigh_breath.mp3",
+    "from": 1248,
+    "durationInFrames": 28,
+    "volume": 0.3,
+    "shot": "S20"
+   },
+   {
+    "name": "machine_hum",
+    "file": "machine_hum.mp3",
+    "from": 1266,
+    "durationInFrames": 73,
+    "volume": 0.35,
+    "shot": "S21"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1269,
+    "durationInFrames": 5,
+    "volume": 0.4,
+    "shot": "S21"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1281,
+    "durationInFrames": 5,
+    "volume": 0.4,
+    "shot": "S21"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1293,
+    "durationInFrames": 5,
+    "volume": 0.4,
+    "shot": "S21"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1305,
+    "durationInFrames": 5,
+    "volume": 0.4,
+    "shot": "S21"
+   },
+   {
+    "name": "crowd_murmur",
+    "file": "crowd_murmur.mp3",
+    "from": 1332,
+    "durationInFrames": 61,
+    "volume": 0.4,
+    "shot": "S22"
+   },
+   {
+    "name": "street_car",
+    "file": "street_car.mp3",
+    "from": 1335,
+    "durationInFrames": 61,
+    "volume": 0.4,
+    "shot": "S22"
+   },
+   {
+    "name": "flash_pop",
+    "file": "flash_pop.mp3",
+    "from": 1353,
+    "durationInFrames": 9,
+    "volume": 0.6,
+    "shot": "S22"
+   },
+   {
+    "name": "flash_pop",
+    "file": "flash_pop.mp3",
+    "from": 1380,
+    "durationInFrames": 9,
+    "volume": 0.55,
+    "shot": "S22"
+   },
+   {
+    "name": "machine_hum",
+    "file": "machine_hum.mp3",
+    "from": 1398,
+    "durationInFrames": 73,
+    "volume": 0.5,
+    "shot": "S23"
+   },
+   {
+    "name": "flash_pop",
+    "file": "flash_pop.mp3",
+    "from": 1416,
+    "durationInFrames": 9,
+    "volume": 0.55,
+    "shot": "S23"
+   },
+   {
+    "name": "machine_clunk",
+    "file": "machine_clunk.mp3",
+    "from": 1428,
+    "durationInFrames": 16,
+    "volume": 0.5,
+    "shot": "S23"
+   },
+   {
+    "name": "flash_pop",
+    "file": "flash_pop.mp3",
+    "from": 1446,
+    "durationInFrames": 9,
+    "volume": 0.5,
+    "shot": "S23"
+   },
+   {
+    "name": "machine_whir",
+    "file": "machine_whir.mp3",
+    "from": 1476,
+    "durationInFrames": 37,
+    "volume": 0.6,
+    "shot": "S24"
+   },
+   {
+    "name": "machine_clunk",
+    "file": "machine_clunk.mp3",
+    "from": 1512,
+    "durationInFrames": 16,
+    "volume": 0.7,
+    "shot": "S24"
+   },
+   {
+    "name": "machine_whir",
+    "file": "machine_whir.mp3",
+    "from": 1524,
+    "durationInFrames": 37,
+    "volume": 0.45,
+    "shot": "S24"
+   },
+   {
+    "name": "rail_rumble",
+    "file": "rail_rumble.mp3",
+    "from": 1545,
+    "durationInFrames": 61,
+    "volume": 0.6,
+    "shot": "S25"
+   },
+   {
+    "name": "clap",
+    "file": "clap.mp3",
+    "from": 1575,
+    "durationInFrames": 55,
+    "volume": 0.55,
+    "shot": "S25"
+   },
+   {
+    "name": "ball_knock",
+    "file": "ball_knock.mp3",
+    "from": 1599,
+    "durationInFrames": 13,
+    "volume": 0.6,
+    "shot": "S25"
+   },
+   {
+    "name": "page_flip",
+    "file": "page_flip.mp3",
+    "from": 1617,
+    "durationInFrames": 16,
+    "volume": 0.6,
+    "shot": "S26"
+   },
+   {
+    "name": "machine_hum",
+    "file": "machine_hum.mp3",
+    "from": 1674,
+    "durationInFrames": 73,
+    "volume": 0.4,
+    "shot": "S27"
+   },
+   {
+    "name": "sigh_breath",
+    "file": "sigh_breath.mp3",
+    "from": 1698,
+    "durationInFrames": 28,
+    "volume": 0.35,
+    "shot": "S27"
+   },
+   {
+    "name": "hat_whoosh",
+    "file": "hat_whoosh.mp3",
+    "from": 1743,
+    "durationInFrames": 22,
+    "volume": 0.7,
+    "shot": "S28"
+   },
+   {
+    "name": "hat_settle",
+    "file": "hat_settle.mp3",
+    "from": 1782,
+    "durationInFrames": 7,
+    "volume": 0.6,
+    "shot": "S28"
+   },
+   {
+    "name": "switchboard_buzz",
+    "file": "switchboard_buzz.mp3",
+    "from": 1794,
+    "durationInFrames": 25,
+    "volume": 0.35,
+    "shot": "S28"
+   },
+   {
+    "name": "wink_ting",
+    "file": "wink_ting.mp3",
+    "from": 1845,
+    "durationInFrames": 19,
+    "volume": 0.5,
+    "shot": "S29"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1916,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S30"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1928,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S30"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1941,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S30"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1953,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S30"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1966,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S30"
+   }
+  ]
+ }
+}

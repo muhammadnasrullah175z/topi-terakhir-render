@@ -1,0 +1,135 @@
+{
+ "source": "google/gemini-3.5-transcribe word timestamps on tr4.json; text = locked script words (tools/align_timestamps.py)",
+ "words": [
+  {
+   "text": "Sampai",
+   "start": 0.1,
+   "end": 0.6
+  },
+  {
+   "text": "suatu",
+   "start": 0.6,
+   "end": 0.8
+  },
+  {
+   "text": "hari…",
+   "start": 0.8,
+   "end": 1.2
+  },
+  {
+   "text": "tahun",
+   "start": 1.8,
+   "end": 1.9
+  },
+  {
+   "text": "1952,",
+   "start": 1.9,
+   "end": 3.4
+  },
+  {
+   "text": "di",
+   "start": 3.6,
+   "end": 3.7
+  },
+  {
+   "text": "Brooklyn,",
+   "start": 3.7,
+   "end": 4.2
+  },
+  {
+   "text": "dipasang",
+   "start": 4.6,
+   "end": 5.1
+  },
+  {
+   "text": "mesin",
+   "start": 5.1,
+   "end": 5.4
+  },
+  {
+   "text": "pemasang",
+   "start": 5.4,
+   "end": 6
+  },
+  {
+   "text": "pin",
+   "start": 6,
+   "end": 6.3
+  },
+  {
+   "text": "otomatis.",
+   "start": 6.3,
+   "end": 7
+  },
+  {
+   "text": "Mesin",
+   "start": 7.8,
+   "end": 8
+  },
+  {
+   "text": "itu",
+   "start": 8,
+   "end": 8.2
+  },
+  {
+   "text": "nyusun",
+   "start": 8.2,
+   "end": 8.6
+  },
+  {
+   "text": "pin,",
+   "start": 8.6,
+   "end": 9
+  },
+  {
+   "text": "dan",
+   "start": 9.4,
+   "end": 9.6
+  },
+  {
+   "text": "ngembaliin",
+   "start": 9.6,
+   "end": 10
+  },
+  {
+   "text": "bola,",
+   "start": 10,
+   "end": 10.5
+  },
+  {
+   "text": "sendiri.",
+   "start": 10.6,
+   "end": 11.2
+  },
+  {
+   "text": "Majalah",
+   "start": 12.2,
+   "end": 12.5
+  },
+  {
+   "text": "menulis:",
+   "start": 12.5,
+   "end": 13
+  },
+  {
+   "text": "anak",
+   "start": 13.6,
+   "end": 13.9
+  },
+  {
+   "text": "pin",
+   "start": 13.9,
+   "end": 14.1
+  },
+  {
+   "text": "akhirnya",
+   "start": 14.1,
+   "end": 14.4
+  },
+  {
+   "text": "tergantikan.",
+   "start": 14.4,
+   "end": 15.1
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "source": "google/gemini-3.5-transcribe word timestamps on tr2.json; text = locked script words (tools/align_timestamps.py)",
+ "words": [
+  {
+   "text": "Sekitar",
+   "start": 0.1,
+   "end": 0.5
+  },
+  {
+   "text": "tahun",
+   "start": 0.5,
+   "end": 0.8
+  },
+  {
+   "text": "seribu",
+   "start": 0.8,
+   "end": 1.2
+  },
+  {
+   "text": "sembilan",
+   "start": 1.2,
+   "end": 1.6
+  },
+  {
+   "text": "ratus",
+   "start": 1.6,
+   "end": 2.0
+  },
+  {
+   "text": "sepuluh,",
+   "start": 2.0,
+   "end": 2.4
+  },
+  {
+   "text": "pin",
+   "start": 2.6,
+   "end": 2.8
+  },
+  {
+   "text": "bowling",
+   "start": 2.8,
+   "end": 3.1
+  },
+  {
+   "text": "masih",
+   "start": 3.1,
+   "end": 3.3
+  },
+  {
+   "text": "dipasang",
+   "start": 3.3,
+   "end": 3.7
+  },
+  {
+   "text": "pakai",
+   "start": 3.7,
+   "end": 3.9
+  },
+  {
+   "text": "tangan.",
+   "start": 3.9,
+   "end": 4.3
+  },
+  {
+   "text": "Tiap",
+   "start": 5.1,
+   "end": 5.3
+  },
+  {
+   "text": "pin",
+   "start": 5.3,
+   "end": 5.4
+  },
+  {
+   "text": "yang",
+   "start": 5.4,
+   "end": 5.6
+  },
+  {
+   "text": "roboh…",
+   "start": 5.6,
+   "end": 6.2
+  },
+  {
+   "text": "harus",
+   "start": 6.5,
+   "end": 6.8
+  },
+  {
+   "text": "diberdirikan",
+   "start": 6.8,
+   "end": 7.5
+  },
+  {
+   "text": "lagi.",
+   "start": 7.5,
+   "end": 7.9
+  },
+  {
+   "text": "Yang",
+   "start": 8.7,
+   "end": 8.8
+  },
+  {
+   "text": "kerja?",
+   "start": 8.8,
+   "end": 9.3
+  },
+  {
+   "text": "Anak-anak.",
+   "start": 9.8,
+   "end": 10.4
+  },
+  {
+   "text": "Ada",
+   "start": 11,
+   "end": 11.2
+  },
+  {
+   "text": "yang",
+   "start": 11.2,
+   "end": 11.3
+  },
+  {
+   "text": "baru",
+   "start": 11.3,
+   "end": 11.5
+  },
+  {
+   "text": "sebelas",
+   "start": 11.5,
+   "end": 11.8
+  },
+  {
+   "text": "tahun.",
+   "start": 11.8,
+   "end": 12.2
+  }
+ ]
+}
