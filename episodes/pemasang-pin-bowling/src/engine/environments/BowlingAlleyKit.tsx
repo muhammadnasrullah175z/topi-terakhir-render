@@ -37,18 +37,63 @@ const useMaskTexture = () => useMemo(() => {
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
 }, []);
 
-const ShadeLamp: React.FC<{ p: [number, number, number]; on: boolean; light?: boolean }> = ({ p, on, light = true }) => (
+const ShadeLamp: React.FC<{ p: [number, number, number]; on: boolean; light?: boolean; hidden?: boolean }> = ({ p, on, light = true, hidden = false }) => (
   <group position={p}>
+    {!hidden && <>
     <mesh position={[0, 0.6, 0]}><cylinderGeometry args={[0.006, 0.006, 1.2, 4]} /><meshStandardMaterial color="#111" /></mesh>
     <mesh castShadow><coneGeometry args={[0.26, 0.18, 20, 1, true]} /><meshStandardMaterial color="#2f5a3a" roughness={0.4} metalness={0.3} side={THREE.DoubleSide} /></mesh>
     <mesh position={[0, -0.06, 0]}><sphereGeometry args={[0.06, 12, 8]} /><meshStandardMaterial color="#fff2c8" emissive="#ffd890" emissiveIntensity={on ? 4 : 0.2} /></mesh>
+    </>}
     {on && light && <pointLight position={[0, -0.15, 0]} intensity={2.6} distance={7} decay={2} color="#ffd59a" />}
   </group>
 );
 
+const usePosterTexture = (lines: string[], bg: string, fg: string, accent: string) => useMemo(() => {
+  const c = document.createElement("canvas"); c.width = 256; c.height = 384; const g = c.getContext("2d")!;
+  g.fillStyle = bg; g.fillRect(0, 0, 256, 384); g.strokeStyle = accent; g.lineWidth = 10; g.strokeRect(12, 12, 232, 360);
+  g.fillStyle = fg; g.textAlign = "center"; g.textBaseline = "middle";
+  lines.forEach((l, k) => { g.font = `bold ${k === 0 ? 46 : 30}px Georgia, serif`; g.fillText(l, 128, 90 + k * 70); });
+  g.fillStyle = accent; [0, 1, 2].forEach((k) => { g.beginPath(); g.ellipse(88 + k * 40, 318, 9, 24, 0, 0, Math.PI * 2); g.fill(); });
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t;
+}, [lines.join("|"), bg, fg, accent]);
+
+const FrontWall: React.FC<{ brick: THREE.Texture; dark: THREE.Texture; modern: boolean; t: number }> = ({ brick, dark, modern }) => {
+  const posterA = usePosterTexture(modern ? ["LEAGUE", "NIGHT", "TUES 8 PM"] : ["BOWLING", "5¢ A GAME", "PIN BOYS", "WANTED"], modern ? "#e9e1cc" : "#d8c49a", modern ? "#8a2a24" : "#3a2414", modern ? "#2d4a6a" : "#8a3a2a");
+  const posterB = usePosterTexture(modern ? ["NEW!", "AUTOMATIC", "PINSPOTTER"] : ["NO", "SPITTING", "ON FLOOR"], modern ? "#2d4a6a" : "#cdb88c", modern ? "#f4ecd8" : "#2a1c12", modern ? "#b8322a" : "#5a1f1c");
+  return (
+    <group position={[0, 0, 17.55]}>
+      <mesh position={[0, 1.6, 0]} receiveShadow><boxGeometry args={[8.8, 4.2, 0.1]} /><meshStandardMaterial map={brick} color={modern ? "#d9cfc0" : "#ffffff"} roughness={0.9} /></mesh>
+      <mesh position={[0, 0.55, -0.06]} receiveShadow><boxGeometry args={[8.8, 1.1, 0.04]} /><meshStandardMaterial map={dark} roughness={0.7} /></mesh>
+      <mesh position={[0, 1.12, -0.09]}><boxGeometry args={[8.8, 0.05, 0.06]} /><meshStandardMaterial color="#2a1c12" roughness={0.6} /></mesh>
+      {/* entrance door with frame and small window */}
+      <group position={[-1.0, 0, -0.07]}>
+        <mesh position={[0, 1.1, 0]}><boxGeometry args={[1.05, 2.2, 0.05]} /><meshStandardMaterial color="#3a1f14" roughness={0.6} /></mesh>
+        <mesh position={[0, 1.6, -0.03]}><boxGeometry args={[0.55, 0.5, 0.01]} /><meshStandardMaterial color="#e8c88a" emissive="#ffcf80" emissiveIntensity={modern ? 0.4 : 0.8} /></mesh>
+        <mesh position={[0.38, 1.0, -0.04]}><sphereGeometry args={[0.04, 10, 8]} /><meshStandardMaterial color="#c8a050" metalness={0.8} roughness={0.3} /></mesh>
+        {[-0.56, 0.56].map((dx) => <mesh key={dx} position={[dx, 1.12, 0]}><boxGeometry args={[0.07, 2.3, 0.08]} /><meshStandardMaterial color="#20140c" /></mesh>)}
+        <mesh position={[0, 2.28, 0]}><boxGeometry args={[1.2, 0.08, 0.08]} /><meshStandardMaterial color="#20140c" /></mesh>
+      </group>
+      {/* posters behind the benches */}
+      <mesh position={[2.2, 1.95, -0.08]} rotation-y={Math.PI}><planeGeometry args={[0.62, 0.93]} /><meshStandardMaterial map={posterA} roughness={0.8} /></mesh>
+      <mesh position={[3.4, 1.85, -0.08]} rotation-y={Math.PI}><planeGeometry args={[0.5, 0.75]} /><meshStandardMaterial map={posterB} roughness={0.8} /></mesh>
+      <mesh position={[-2.6, 1.9, -0.08]} rotation-y={Math.PI}><planeGeometry args={[0.62, 0.93]} /><meshStandardMaterial map={posterB} roughness={0.8} /></mesh>
+      {/* wall sconces: warm practicals so the wall reads when the camera faces +z */}
+      {[0.6, 3.0, -3.0].map((x) => <group key={x} position={[x, 2.35, -0.1]}>
+        <mesh><cylinderGeometry args={[0.07, 0.11, 0.16, 12, 1, true]} /><meshStandardMaterial color={modern ? "#f2f2ee" : "#e8c070"} emissive={modern ? "#ffffff" : "#ffcf80"} emissiveIntensity={1.6} side={THREE.DoubleSide} /></mesh>
+        <pointLight position={[0, -0.05, -0.25]} intensity={modern ? 0.9 : 1.4} distance={3.2} decay={2} color={modern ? "#f4f8ff" : "#ffcf90"} />
+      </group>)}
+      {/* hat shelf + umbrella stand by the door */}
+      <mesh position={[-2.0, 1.75, -0.18]} castShadow><boxGeometry args={[0.7, 0.04, 0.22]} /><meshStandardMaterial map={dark} /></mesh>
+      {[-2.2, -1.85].map((x, k) => <mesh key={x} position={[x, 1.84, -0.18]} castShadow><sphereGeometry args={[0.12, 12, 8, 0, Math.PI * 2, 0, Math.PI / 2]} /><meshStandardMaterial color={["#2a2420", "#4d4436"][k]} roughness={0.8} /></mesh>)}
+      <mesh position={[-1.85, 0.3, -0.25]} castShadow><cylinderGeometry args={[0.13, 0.11, 0.6, 14, 1, true]} /><meshStandardMaterial color="#5a4632" metalness={0.4} roughness={0.5} side={THREE.DoubleSide} /></mesh>
+    </group>
+  );
+};
+
 export const BowlingAlleyKit: React.FC<KitProps> = ({ seed, t, props = {} }) => {
   const era = (props.era as string) ?? "1910"; const modern = era === "1952";
   const standing = (props.standing as number[] | undefined) ?? [0, 1, 2, 3]; const noPins = new Set((props.noPins ?? []) as number[]);
+  const hideLamps = new Set((props.hideLamps ?? []) as number[]);
   const racks = (props.racks as boolean | undefined) ?? true; const smoke = (props.smoke as number | undefined) ?? (modern ? 0.2 : 0.8);
   const maple = usePlanks([0.09, 0.5, 0.62], seed, 1, 6, true); const boards = usePlanks([0.07, 0.35, 0.3], seed + 1, 4, 4);
   const dark = usePlanks([0.06, 0.4, 0.2], seed + 2, 2, 1, true); const brick = useBrickTexture(seed, 6, 2); const mask = useMaskTexture();
@@ -76,7 +121,7 @@ export const BowlingAlleyKit: React.FC<KitProps> = ({ seed, t, props = {} }) => 
             {Array.from({ length: 12 }, (_, k) => <mesh key={k} position={[-0.6 + (k % 4) * 0.4, -0.1 + Math.floor(k / 4) * 0.35, PIT_Z[0] + 0.05]}><sphereGeometry args={[0.025, 8, 6]} /><meshStandardMaterial color="#2a0d0b" /></mesh>)}
             <mesh position={[0, LEDGE_Y - 0.03, LEDGE_Z]} castShadow receiveShadow><boxGeometry args={[1.62, 0.06, 0.32]} /><meshStandardMaterial map={dark} roughness={0.7} /></mesh>
             {[-0.7, 0.7].map((s) => <mesh key={s} position={[s, LEDGE_Y / 2 + 0.1, LEDGE_Z - 0.1]} castShadow><boxGeometry args={[0.06, LEDGE_Y + 0.2, 0.06]} /><meshStandardMaterial color="#2a1c12" /></mesh>)}
-            <ShadeLamp p={[0, 2.1, -5.8]} on light={Math.abs(x) < 2} />
+            <ShadeLamp p={[0, 2.1, -5.8]} on light={Math.abs(x) < 2} hidden={hideLamps.has(i)} />
           </>}
           {modern && <>
             {/* masking unit + machine (1952) */}
@@ -113,17 +158,18 @@ export const BowlingAlleyKit: React.FC<KitProps> = ({ seed, t, props = {} }) => 
         <mesh position={[0, 0.42, 0]} castShadow receiveShadow><boxGeometry args={[2.6, 0.06, 0.45]} /><meshStandardMaterial map={dark} /></mesh>
         {[-1.1, 1.1].map((s) => <mesh key={s} position={[s, 0.21, 0]} castShadow><boxGeometry args={[0.06, 0.42, 0.4]} /><meshStandardMaterial color="#2a1c12" /></mesh>)}
       </group>)}
-      <group position={[0, 0, 14.2]}>
+      <group position={[4.32, 0, 13.6]} rotation-y={-Math.PI / 2}>
         <mesh position={[0, 1.55, 0]} castShadow><boxGeometry args={[1.5, 0.9, 0.05]} /><meshStandardMaterial color={modern ? "#1f3a2c" : "#1c2420"} roughness={0.9} /></mesh>
         {Array.from({ length: 10 }, (_, k) => <mesh key={k} position={[-0.68 + k * 0.15, 1.55, -0.03]}><boxGeometry args={[0.006, 0.8, 0.002]} /><meshBasicMaterial color="#cfcabb" /></mesh>)}
         {[0, 1, 2].map((k) => <mesh key={k} position={[0, 1.3 + k * 0.25, -0.03]}><boxGeometry args={[1.4, 0.006, 0.002]} /><meshBasicMaterial color="#cfcabb" /></mesh>)}
-        <mesh position={[0, 0.55, 0]}><boxGeometry args={[0.06, 1.1, 0.06]} /><meshStandardMaterial color="#2a1c12" /></mesh>
       </group>
       {!modern && [[-3.9, 13.4], [3.9, 15.0], [1.0, 16.8]].map(([x, z], k) => <mesh key={k} position={[x, 0.14, z]} castShadow><cylinderGeometry args={[0.12, 0.09, 0.28, 16]} /><meshStandardMaterial color="#b08a3e" metalness={0.8} roughness={0.3} /></mesh>)}
       <group position={[-4.25, 0, 15.5]}>
         <mesh position={[0, 1.7, 0]}><boxGeometry args={[0.06, 0.06, 1.6]} /><meshStandardMaterial color="#2a1c12" /></mesh>
         {[-0.5, 0, 0.5].map((z, k) => <mesh key={k} position={[0.1, 1.82, z]} castShadow><sphereGeometry args={[0.13, 12, 8, 0, Math.PI * 2, 0, Math.PI / 2]} /><meshStandardMaterial color={["#2a2420", "#5d5446", "#1c1c1c"][k]} roughness={0.8} /></mesh>)}
       </group>
+      {/* front wall behind the bowlers' benches (closes the room when the camera looks toward +z) */}
+      <FrontWall brick={brick} dark={dark} modern={modern} t={t} />
       <Scatter seed={seed + 4} n={40} area={[-4.2, 4.2, 12.2, 17.3]} color="#4a3a2a" size={[0.01, 0.03]} />
       {smoke > 0 && <Motes seed={seed} t={t} n={Math.round(220 * smoke)} box={[8, 3, 20]} center={[0, 1.6, 4]} color={modern ? "#f0f4ff" : "#ffe2b0"} size={0.02} rise={0.04} />}
     </group>

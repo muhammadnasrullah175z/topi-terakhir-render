@@ -1,9 +1,13 @@
 {
- "version": "1.0",
+ "version": "1.1",
  "changelog": [
   {
    "version": "1.0",
    "reason": "kunci awal episode pemasang-pin-bowling: Si Topi (topi pet merah), 10 karakter pendukung, 2 lokasi + seed (gang bowling 1910/1952 baru, jalan malam dipakai ulang dari penyala-lampu-gas), 4 rig cahaya kubah gradien, narasi eleven_v3, ambience + SFX + ducking"
+  },
+  {
+   "version": "1.1",
+   "reason": "CHECK 2026-12-10: papan skor kapur dipindah ke dinding kanan (menutupi lensa di S04/S21/S25/S30), dinding depan gang + pintu, poster, lampu dinding (latar kosong krem di S27-S30), opsi props.hideLamps (kap lampu menutupi top-down S15)"
   }
  ],
  "channel": {
