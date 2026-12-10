@@ -1,0 +1,343 @@
+{
+ "version": "1.0",
+ "changelog": [
+  {
+   "version": "1.0",
+   "reason": "kunci awal episode operator-telepon: Si Topi (headset + kostum operator), 11 karakter pendukung, 2 lokasi + seed (sentral telepon 4 era baru, jalan dipakai ulang dari StreetKit), 5 rig cahaya baru, narasi eleven_v3, ambience + SFX + ducking"
+  }
+ ],
+ "channel": {
+  "name": "Topi Terakhir",
+  "watermark": true,
+  "outro": true,
+  "outroFromFrame": 2286
+ },
+ "characters": [
+  {
+   "id": "topi",
+   "name": "Si Topi (operator telepon)",
+   "outfitColor": "#5b4a3a",
+   "height": 1.7,
+   "proportions": "kepala bulat putih ~40% tinggi badan, wajah minimal (2 mata titik, alis garis, mulut garis), lengan dan kaki garis hitam tipis",
+   "hat": "headset",
+   "hatColor": "#2e2e33",
+   "accessories": [
+    "high_collar",
+    "long_skirt",
+    "hair_bun"
+   ],
+   "notes": "headset operator (topi dari akhir episode pemasang-pin-bowling), kerah tinggi + dasi, rok panjang gelap, sanggul (kostum baru: high_collar, long_skirt, hair_bun)"
+  },
+  {
+   "id": "operator_row",
+   "name": "Deretan operator 1900",
+   "hat": "headset",
+   "hatColor": "#2e2e33",
+   "outfitColor": "#e8e2d4",
+   "height": 1.66,
+   "crowd": 4,
+   "crowdSpread": [
+    3.0,
+    0.05
+   ],
+   "crowdHats": [
+    "headset",
+    "headset",
+    "headset",
+    "headset"
+   ],
+   "accessories": [
+    "high_collar",
+    "long_skirt",
+    "hair_bun"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "operator duduk berjajar di papan (R4)"
+  },
+  {
+   "id": "matron",
+   "name": "Pengawas operator",
+   "hat": "none",
+   "hatColor": "#2a2420",
+   "outfitColor": "#2a2a36",
+   "height": 1.72,
+   "accessories": [
+    "high_collar",
+    "long_skirt",
+    "hair_bun"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "pengawas di lorong belakang, memeriksa syarat (R5)"
+  },
+  {
+   "id": "anak_a",
+   "name": "Operator anak laki-laki 1878 (A)",
+   "hat": "flat_cap",
+   "hatColor": "#4a4036",
+   "outfitColor": "#5a4a3a",
+   "height": 1.55,
+   "accessories": [
+    "sleeve_garters"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R2: anak laki-laki, kasar ke penelepon"
+  },
+  {
+   "id": "anak_b",
+   "name": "Operator anak laki-laki 1878 (B)",
+   "hat": "cap",
+   "hatColor": "#2a3a4a",
+   "outfitColor": "#6a5a3c",
+   "height": 1.52,
+   "accessories": [
+    "sleeve_garters"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "iseng, tertawa"
+  },
+  {
+   "id": "anak_c",
+   "name": "Operator anak laki-laki 1878 (C)",
+   "hat": "flat_cap",
+   "hatColor": "#3e3a34",
+   "outfitColor": "#4a3a2e",
+   "height": 1.5,
+   "accessories": [
+    "sleeve_garters"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "cemberut saat Emma datang"
+  },
+  {
+   "id": "mandor",
+   "name": "Mandor sentral 1878",
+   "hat": "bowler",
+   "hatColor": "#2a2420",
+   "outfitColor": "#3a3a4a",
+   "height": 1.74,
+   "accessories": [
+    "mustache"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "kaget mendengar anak-anak mengomel"
+  },
+  {
+   "id": "emma",
+   "name": "Emma Nutt (1878)",
+   "hat": "headset",
+   "hatColor": "#3a3a3a",
+   "outfitColor": "#3a4a6a",
+   "height": 1.64,
+   "accessories": [
+    "high_collar",
+    "long_skirt",
+    "hair_bun"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "operator telepon perempuan pertama, 1 Sept 1878, Boston (R3)"
+  },
+  {
+   "id": "operator_b",
+   "name": "Operator 'tuduhan Strowger'",
+   "hat": "headset",
+   "hatColor": "#2e2e33",
+   "outfitColor": "#6a2a32",
+   "height": 1.64,
+   "accessories": [
+    "high_collar",
+    "long_skirt",
+    "hair_bun"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R7: digambarkan sebagai tuduhan ('katanya')"
+  },
+  {
+   "id": "strowger",
+   "name": "Almon B. Strowger",
+   "hat": "top_hat",
+   "hatColor": "#141414",
+   "outfitColor": "#1c1c22",
+   "height": 1.78,
+   "accessories": [
+    "frock_coat",
+    "mustache",
+    "high_collar"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "pengurus jenazah Kansas City, penemu sentral otomatis (R7–R8)"
+  },
+  {
+   "id": "warga_kc",
+   "name": "Pejalan kaki Kansas City 1889",
+   "hat": "bowler",
+   "hatColor": "#1c1c1c",
+   "outfitColor": "#3b3540",
+   "height": 1.7,
+   "crowd": 2,
+   "crowdSpread": [
+    1.4,
+    0.6
+   ],
+   "crowdHats": [
+    "bowler",
+    "flat_cap"
+   ],
+   "accessories": [],
+   "proportions": "gaya kanal yang sama",
+   "notes": "lewat di trotoar"
+  },
+  {
+   "id": "op_1983",
+   "name": "Operator terakhir Bryant Pond (1983)",
+   "hat": "none",
+   "hatColor": "#2a2420",
+   "outfitColor": "#7a5a6a",
+   "height": 1.6,
+   "accessories": [
+    "hair_bun",
+    "shawl_knit"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R9: papan engkol manual terakhir di AS, dioperasikan dari ruang tamu"
+  }
+ ],
+ "locations": [
+  {
+   "kit": "exchange",
+   "seed": 61,
+   "notes": "ExchangeKit: papan colok kayu (8 posisi 1900 / 3 posisi 1878 / 2 posisi 1983), bidang lubang kuningan bernomor, lampu panggilan berkedip, meja colok dengan colokan + sakelar, kabel menggantung, bangku tinggi, karpet lorong, wallpaper + wainscot, jendela, lampu gantung (gas 1878 / listrik 1900), meja pengawas, gantungan topi, jam dinding; era auto = rak selektor Strowger; era 1983 = ruang tamu kayu, tungku, salju di jendela"
+  },
+  {
+   "kit": "street",
+   "seed": 83,
+   "notes": "jalan rumah deret (StreetKit dari library/penyala-lampu-gas), senja Kansas City 1889; papan UNDERTAKER = extra sign"
+  }
+ ],
+ "palette": [
+  "#3a2316",
+  "#c9a14a",
+  "#ffd27a",
+  "#5a1f22",
+  "#a39a7c",
+  "#2e2e33",
+  "#9aa3a8",
+  "#f2efe6"
+ ],
+ "lighting": {
+  "exchange_1878": {
+   "time_of_day": "09:00",
+   "sun_direction": [
+    -0.88,
+    0.38,
+    0.19
+   ],
+   "weather": "ruang sentral Boston, pagi musim gugur 1878: matahari rendah hangat lewat jendela kiri, lampu gas, debu melayang"
+  },
+  "exchange_1900": {
+   "time_of_day": "15:00",
+   "sun_direction": [
+    -0.84,
+    0.53,
+    0.1
+   ],
+   "weather": "ruang operator besar 1900: sinar jendela hangat dari kiri, isi biru dari kanan, lampu-lampu kecil papan berkedip"
+  },
+  "exchange_auto": {
+   "time_of_day": "13:00",
+   "sun_direction": [
+    0.2,
+    0.9,
+    0.4
+   ],
+   "weather": "sentral otomatis: tanpa orang, lampu neon dingin, rak selektor Strowger berdetak"
+  },
+  "farm_1983": {
+   "time_of_day": "23:30",
+   "sun_direction": [
+    -0.89,
+    0.45,
+    0.18
+   ],
+   "weather": "ruang tamu rumah pertanian Bryant Pond, malam salju Oktober 1983: lampu & tungku hangat, cahaya salju biru dari jendela"
+  },
+  "street_dusk_1889": {
+   "time_of_day": "18:30",
+   "sun_direction": [
+    -0.9,
+    0.36,
+    0.3
+   ],
+   "weather": "jalan Kansas City senja 1889: langit ungu-biru, cahaya barat jingga, lampu gas"
+  }
+ },
+ "camera": {
+  "defaultFov": 42,
+  "style": "ECU makro di bidang lubang untuk lampu dan colokan, MCU Si Topi di bangku, tracking samping sepanjang meja colok, crane establishing, shot baru tiap 1.5-3 s"
+ },
+ "music": {
+  "bpm": 96,
+  "key": "D major",
+  "file": "public/audio/music.mp3",
+  "planFrames": 2370,
+  "measuredSeconds": 79.0,
+  "model": "elevenlabs/music_v2",
+  "job": "",
+  "note": "composition plan 5 chunk = 5 tahap (3.0/19.4/25.1/23.2/8.3 s): pizzicato hook, music box, ragtime colok, suspense mekanis, piano hangat; dipotong 79.0 s, fade-out 1.6 s"
+ },
+ "voice": {
+  "provider": "elevenlabs",
+  "voice_id": "ktkP7Nsj67dw2zcplQYt",
+  "voice_name": "Lawrence",
+  "model_id": "eleven_v3",
+  "language": "id",
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0.0,
+  "speed": 1.0,
+  "output_format": "mp3_44100_128",
+  "seed": 7,
+  "jobs": {
+   "model": "elevenlabs/eleven_v3",
+   "voice_id": "ktkP7Nsj67dw2zcplQYt",
+   "seed": 7,
+   "jobs": {
+    "P1": "aud_808440a13a374f5ab294a50458302dad",
+    "P2": "aud_88c99732ef4b4d5ba9c0eb6e551ca551",
+    "P3": "aud_1ffec11d4e794dbeb485020a88fe80f7",
+    "P4": "aud_2519b580091a4696b5f7c5831cb22938",
+    "P5": "aud_f5e4c52dc6314732990f7985abb693e2"
+   }
+  },
+  "note": "voice_id & setelan dari channel/voice.json tidak diubah; model eleven_v3 sesuai rule 17 (tag emosi inline)",
+  "timestamps": "google/gemini-3.5-transcribe, granularity word; teks = kata naskah terkunci (tools/align_timestamps.py)"
+ },
+ "sound": {
+  "ambience": "tools/make_audio.py: satu bed kontinu per lokasi (exchange_1878, exchange_1900, exchange_auto, farm_1983, street_kc), crossfade 0.3 s",
+  "sfx": "sintesis prosedural deterministik (numpy, seed tetap) di tools/make_audio.py",
+  "ducking": "musik base di jeda, x0.4 saat narasi, attack 6 / release 12 frame"
+ },
+ "library": [
+  {
+   "id": "kit/bowling-alley",
+   "from": "1.0",
+   "upgrade": "struktur ruangan BowlingAlleyKit (dinding wainscot + plafon balok + lampu gantung + dressing gantungan topi, Motes/Scatter) dipakai sebagai dasar ExchangeKit; ditingkatkan: wallpaper bermotif canvas, jendela dengan sinar matahari sebagai key (target F1), papan colok detail dengan lampu animasi + colokan (target F7 terbaca di skala shot), 4 era dalam satu kit"
+  }
+ ],
+ "assets": {
+  "reused": [
+   "StreetKit (penyala-lampu-gas)",
+   "props.tsx Motes/Scatter",
+   "WallClock/Coins/AlleySign (pemasang-pin-bowling)",
+   "Character2D + hat swap + headset (pemasang-pin-bowling)",
+   "camera/dof/captions/brand/audio pipeline",
+   "build_storyboard.py + make_audio.py + align_timestamps.py (pemasang-pin-bowling)"
+  ],
+  "new": [
+   "ExchangeKit (4 era)",
+   "props/exchange.tsx CordPlug/JackLamp/Candlestick/Strowger/DocumentSheet/Snow",
+   "Character2D state plug/crank",
+   "kostum long_skirt/hair_bun/high_collar/frock_coat/sleeve_garters/shawl_knit/plug_hand",
+   "5 rig cahaya"
+  ]
+ }
+}

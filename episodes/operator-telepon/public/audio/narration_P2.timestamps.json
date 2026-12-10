@@ -1,0 +1,205 @@
+{
+ "source": "google/gemini-3.5-transcribe word timestamps on tr2.json; text = locked script words (tools/align_timestamps.py)",
+ "words": [
+  {
+   "text": "Telepon",
+   "start": 0.1,
+   "end": 0.5
+  },
+  {
+   "text": "zaman",
+   "start": 0.5,
+   "end": 0.8
+  },
+  {
+   "text": "dulu",
+   "start": 0.8,
+   "end": 1.2
+  },
+  {
+   "text": "belum",
+   "start": 1.2,
+   "end": 1.4
+  },
+  {
+   "text": "bisa",
+   "start": 1.4,
+   "end": 1.6
+  },
+  {
+   "text": "nyambung",
+   "start": 1.6,
+   "end": 2
+  },
+  {
+   "text": "sendiri.",
+   "start": 2,
+   "end": 2.4
+  },
+  {
+   "text": "Tiap",
+   "start": 3.1,
+   "end": 3.3
+  },
+  {
+   "text": "panggilan",
+   "start": 3.3,
+   "end": 3.7
+  },
+  {
+   "text": "dicolok",
+   "start": 3.7,
+   "end": 4.1
+  },
+  {
+   "text": "pakai",
+   "start": 4.1,
+   "end": 4.3
+  },
+  {
+   "text": "kabel,",
+   "start": 4.3,
+   "end": 4.9
+  },
+  {
+   "text": "di",
+   "start": 5,
+   "end": 5.1
+  },
+  {
+   "text": "papan",
+   "start": 5.1,
+   "end": 5.4
+  },
+  {
+   "text": "sentral.",
+   "start": 5.4,
+   "end": 5.9
+  },
+  {
+   "text": "Awalnya",
+   "start": 6.8,
+   "end": 7.3
+  },
+  {
+   "text": "yang",
+   "start": 7.3,
+   "end": 7.4
+  },
+  {
+   "text": "jaga",
+   "start": 7.4,
+   "end": 7.7
+  },
+  {
+   "text": "anak-anak",
+   "start": 7.7,
+   "end": 8.2
+  },
+  {
+   "text": "cowok…",
+   "start": 8.2,
+   "end": 8.6
+  },
+  {
+   "text": "tapi",
+   "start": 9.3,
+   "end": 9.4
+  },
+  {
+   "text": "mereka",
+   "start": 9.4,
+   "end": 9.8
+  },
+  {
+   "text": "iseng,",
+   "start": 9.8,
+   "end": 10.4
+  },
+  {
+   "text": "malah",
+   "start": 10.6,
+   "end": 10.8
+  },
+  {
+   "text": "ngomel",
+   "start": 10.8,
+   "end": 11.3
+  },
+  {
+   "text": "ke",
+   "start": 11.3,
+   "end": 11.4
+  },
+  {
+   "text": "penelepon.",
+   "start": 11.4,
+   "end": 11.9
+  },
+  {
+   "text": "Tahun",
+   "start": 13.1,
+   "end": 13.5
+  },
+  {
+   "text": "seribu",
+   "start": 13.5,
+   "end": 13.85
+  },
+  {
+   "text": "delapan",
+   "start": 13.85,
+   "end": 14.2
+  },
+  {
+   "text": "ratus",
+   "start": 14.2,
+   "end": 14.55
+  },
+  {
+   "text": "tujuh",
+   "start": 14.55,
+   "end": 14.9
+  },
+  {
+   "text": "puluh",
+   "start": 14.9,
+   "end": 15.25
+  },
+  {
+   "text": "delapan,",
+   "start": 15.25,
+   "end": 15.6
+  },
+  {
+   "text": "datang",
+   "start": 15.9,
+   "end": 16.3
+  },
+  {
+   "text": "Emma",
+   "start": 16.4,
+   "end": 16.7
+  },
+  {
+   "text": "Nutt.",
+   "start": 16.7,
+   "end": 17.0
+  },
+  {
+   "text": "Operator",
+   "start": 17.6,
+   "end": 18.2
+  },
+  {
+   "text": "perempuan",
+   "start": 18.2,
+   "end": 18.7
+  },
+  {
+   "text": "pertama.",
+   "start": 18.7,
+   "end": 19.1
+  }
+ ]
+}

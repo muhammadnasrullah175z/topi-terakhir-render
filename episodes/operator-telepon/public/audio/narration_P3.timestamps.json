@@ -1,0 +1,245 @@
+{
+ "source": "google/gemini-3.5-transcribe word timestamps on tr3.json; text = locked script words (tools/align_timestamps.py)",
+ "words": [
+  {
+   "text": "Lampu",
+   "start": 0.1,
+   "end": 0.4
+  },
+  {
+   "text": "kecil",
+   "start": 0.4,
+   "end": 0.7
+  },
+  {
+   "text": "nyala…",
+   "start": 0.7,
+   "end": 1.1
+  },
+  {
+   "text": "ada",
+   "start": 1.9,
+   "end": 2
+  },
+  {
+   "text": "yang",
+   "start": 2,
+   "end": 2.1
+  },
+  {
+   "text": "nelpon.",
+   "start": 2.1,
+   "end": 2.5
+  },
+  {
+   "text": "Colok",
+   "start": 3.6,
+   "end": 3.8
+  },
+  {
+   "text": "kabel,",
+   "start": 3.8,
+   "end": 4.3
+  },
+  {
+   "text": "terus",
+   "start": 4.6,
+   "end": 4.8
+  },
+  {
+   "text": "bilang:",
+   "start": 4.8,
+   "end": 5.2
+  },
+  {
+   "text": "Nomor",
+   "start": 5.9,
+   "end": 6.1
+  },
+  {
+   "text": "berapa?",
+   "start": 6.1,
+   "end": 6.5
+  },
+  {
+   "text": "Kabel",
+   "start": 7.6,
+   "end": 7.8
+  },
+  {
+   "text": "kedua",
+   "start": 7.8,
+   "end": 8.2
+  },
+  {
+   "text": "dicolok",
+   "start": 8.2,
+   "end": 8.6
+  },
+  {
+   "text": "ke",
+   "start": 8.6,
+   "end": 8.6
+  },
+  {
+   "text": "nomor",
+   "start": 8.6,
+   "end": 8.9
+  },
+  {
+   "text": "tujuan.",
+   "start": 8.9,
+   "end": 9.3
+  },
+  {
+   "text": "Kring…",
+   "start": 9.9,
+   "end": 10.5
+  },
+  {
+   "text": "tersambung!",
+   "start": 11,
+   "end": 11.6
+  },
+  {
+   "text": "Syaratnya",
+   "start": 12.5,
+   "end": 12.8
+  },
+  {
+   "text": "ketat:",
+   "start": 12.8,
+   "end": 13.1
+  },
+  {
+   "text": "belum",
+   "start": 13.7,
+   "end": 13.9
+  },
+  {
+   "text": "menikah,",
+   "start": 13.9,
+   "end": 14.4
+  },
+  {
+   "text": "umur",
+   "start": 14.7,
+   "end": 14.9
+  },
+  {
+   "text": "tujuh",
+   "start": 14.9,
+   "end": 15.15
+  },
+  {
+   "text": "belas",
+   "start": 15.15,
+   "end": 15.4
+  },
+  {
+   "text": "sampai",
+   "start": 15.4,
+   "end": 15.7
+  },
+  {
+   "text": "dua",
+   "start": 15.7,
+   "end": 15.967
+  },
+  {
+   "text": "puluh",
+   "start": 15.967,
+   "end": 16.233
+  },
+  {
+   "text": "enam,",
+   "start": 16.233,
+   "end": 16.5
+  },
+  {
+   "text": "dan",
+   "start": 16.7,
+   "end": 16.9
+  },
+  {
+   "text": "tangannya",
+   "start": 16.9,
+   "end": 17.6
+  },
+  {
+   "text": "harus",
+   "start": 17.6,
+   "end": 17.9
+  },
+  {
+   "text": "nyampe",
+   "start": 17.9,
+   "end": 18.3
+  },
+  {
+   "text": "ke",
+   "start": 18.3,
+   "end": 18.4
+  },
+  {
+   "text": "atas",
+   "start": 18.4,
+   "end": 18.6
+  },
+  {
+   "text": "papan.",
+   "start": 18.6,
+   "end": 19
+  },
+  {
+   "text": "Gajinya?",
+   "start": 20,
+   "end": 20.5
+  },
+  {
+   "text": "Sepuluh",
+   "start": 21.4,
+   "end": 21.7
+  },
+  {
+   "text": "dolar",
+   "start": 21.7,
+   "end": 22
+  },
+  {
+   "text": "sebulan…",
+   "start": 22,
+   "end": 22.4
+  },
+  {
+   "text": "kerja",
+   "start": 23.1,
+   "end": 23.5
+  },
+  {
+   "text": "lima",
+   "start": 23.5,
+   "end": 23.733
+  },
+  {
+   "text": "puluh",
+   "start": 23.733,
+   "end": 23.967
+  },
+  {
+   "text": "empat",
+   "start": 23.967,
+   "end": 24.2
+  },
+  {
+   "text": "jam",
+   "start": 24.2,
+   "end": 24.4
+  },
+  {
+   "text": "seminggu.",
+   "start": 24.4,
+   "end": 24.8
+  }
+ ]
+}

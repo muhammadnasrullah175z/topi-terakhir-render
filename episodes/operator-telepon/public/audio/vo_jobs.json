@@ -1,0 +1,12 @@
+{
+ "model": "elevenlabs/eleven_v3",
+ "voice_id": "ktkP7Nsj67dw2zcplQYt",
+ "seed": 7,
+ "jobs": {
+  "P1": "aud_808440a13a374f5ab294a50458302dad",
+  "P2": "aud_88c99732ef4b4d5ba9c0eb6e551ca551",
+  "P3": "aud_1ffec11d4e794dbeb485020a88fe80f7",
+  "P4": "aud_2519b580091a4696b5f7c5831cb22938",
+  "P5": "aud_f5e4c52dc6314732990f7985abb693e2"
+ }
+}

@@ -1,0 +1,6749 @@
+{
+ "title": "Operator Telepon: Tangan di Balik Setiap Halo",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "dissolveFrames": 8,
+ "episode": {
+  "slug": "operator-telepon",
+  "title": "Operator Telepon: Tangan di Balik Setiap Halo",
+  "kitVersion": "1.0",
+  "durationInFrames": 2370,
+  "profession": "operator telepon (switchboard operator)",
+  "aliases": [
+   "switchboard operator",
+   "telephone operator",
+   "hello girl",
+   "operator sentral",
+   "operator telepon",
+   "telephone exchange operator"
+  ],
+  "next_profession": "pengantar susu (milkman)",
+  "music": {
+   "bpm": 96,
+   "key": "D major",
+   "file": "public/audio/music.mp3",
+   "planFrames": 2370
+  },
+  "parts": [
+   {
+    "n": 1,
+    "title": "HOOK: tiap telepon lewat tangan",
+    "stage": 1,
+    "narration": "public/audio/narration_P1.mp3",
+    "timestamps": "public/audio/narration_P1.timestamps.json",
+    "measuredDuration": 2.847313
+   },
+   {
+    "n": 2,
+    "title": "Kenapa ini ada: disambung tangan, anak cowok iseng, Emma Nutt 1878",
+    "stage": 2,
+    "narration": "public/audio/narration_P2.mp3",
+    "timestamps": "public/audio/narration_P2.timestamps.json",
+    "measuredDuration": 19.14775
+   },
+   {
+    "n": 3,
+    "title": "Prosesnya: lampu, colok, nomor berapa, kabel kedua, syarat, gaji",
+    "stage": 3,
+    "narration": "public/audio/narration_P3.mp3",
+    "timestamps": "public/audio/narration_P3.timestamps.json",
+    "measuredDuration": 24.842438
+   },
+   {
+    "n": 4,
+    "title": "Twist: Strowger dan sentral otomatis; papan manual terakhir 1983",
+    "stage": 4,
+    "narration": "public/audio/narration_P4.mp3",
+    "timestamps": "public/audio/narration_P4.timestamps.json",
+    "measuredDuration": 22.909375
+   },
+   {
+    "n": 5,
+    "title": "Topi berpindah",
+    "stage": 5,
+    "narration": "public/audio/narration_P5.mp3",
+    "timestamps": "public/audio/narration_P5.timestamps.json",
+    "measuredDuration": 7.079125
+   }
+  ],
+  "outro": {
+   "fromFrame": 2286
+  },
+  "cameraSolids": {
+   "exchange": [
+    [
+     -9,
+     -1,
+     -12,
+     -4.95,
+     6,
+     20
+    ],
+    [
+     4.95,
+     -1,
+     -12,
+     9,
+     6,
+     20
+    ],
+    [
+     -9,
+     -1,
+     -12,
+     9,
+     6,
+     -3.95
+    ],
+    [
+     -9,
+     4.15,
+     -12,
+     9,
+     6,
+     20
+    ],
+    [
+     -9,
+     -1,
+     7.95,
+     9,
+     6,
+     20
+    ],
+    [
+     -4.0,
+     -1,
+     -3.95,
+     4.0,
+     0.81,
+     -2.7
+    ],
+    [
+     -4.0,
+     0.81,
+     -3.95,
+     4.0,
+     2.58,
+     -3.3
+    ]
+   ],
+   "street": [
+    [
+     -44.5,
+     -1,
+     -11.6,
+     44.5,
+     11.6,
+     -5.4
+    ],
+    [
+     -44.5,
+     -1,
+     5.4,
+     44.5,
+     11.6,
+     11.6
+    ]
+   ]
+  },
+  "lensBlockers": {
+   "exchange": [
+    {
+     "box": [
+      -3.24,
+      2.86,
+      -1.74,
+      -2.76,
+      3.02,
+      -1.26
+     ],
+     "name": "lampu gantung (-3,-1.5)"
+    },
+    {
+     "box": [
+      -0.24,
+      2.86,
+      -1.74,
+      0.24,
+      3.02,
+      -1.26
+     ],
+     "name": "lampu gantung (0,-1.5)"
+    },
+    {
+     "box": [
+      2.76,
+      2.86,
+      -1.74,
+      3.24,
+      3.02,
+      -1.26
+     ],
+     "name": "lampu gantung (3,-1.5)"
+    },
+    {
+     "box": [
+      -2.24,
+      2.86,
+      2.26,
+      -1.76,
+      3.02,
+      2.74
+     ],
+     "name": "lampu gantung (-2,2.5)"
+    },
+    {
+     "box": [
+      1.76,
+      2.86,
+      2.26,
+      2.24,
+      3.02,
+      2.74
+     ],
+     "name": "lampu gantung (2,2.5)"
+    },
+    {
+     "box": [
+      2.9,
+      0,
+      3.25,
+      4.3,
+      0.8,
+      3.95
+     ],
+     "name": "meja pengawas"
+    },
+    {
+     "box": [
+      -4.8,
+      0,
+      6.3,
+      -4.6,
+      1.85,
+      6.7
+     ],
+     "name": "gantungan topi"
+    }
+   ]
+  },
+  "interiorKits": [
+   "exchange"
+  ]
+ },
+ "characters": [
+  {
+   "id": "topi",
+   "name": "Si Topi (operator telepon)",
+   "outfitColor": "#5b4a3a",
+   "height": 1.7,
+   "proportions": "kepala bulat putih ~40% tinggi badan, wajah minimal (2 mata titik, alis garis, mulut garis), lengan dan kaki garis hitam tipis",
+   "hat": "headset",
+   "hatColor": "#2e2e33",
+   "accessories": [
+    "high_collar",
+    "long_skirt",
+    "hair_bun"
+   ],
+   "notes": "headset operator (topi dari akhir episode pemasang-pin-bowling), kerah tinggi + dasi, rok panjang gelap, sanggul (kostum baru: high_collar, long_skirt, hair_bun)"
+  },
+  {
+   "id": "operator_row",
+   "name": "Deretan operator 1900",
+   "hat": "headset",
+   "hatColor": "#2e2e33",
+   "outfitColor": "#e8e2d4",
+   "height": 1.66,
+   "crowd": 4,
+   "crowdSpread": [
+    3.0,
+    0.05
+   ],
+   "crowdHats": [
+    "headset",
+    "headset",
+    "headset",
+    "headset"
+   ],
+   "accessories": [
+    "high_collar",
+    "long_skirt",
+    "hair_bun"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "operator duduk berjajar di papan (R4)"
+  },
+  {
+   "id": "matron",
+   "name": "Pengawas operator",
+   "hat": "none",
+   "hatColor": "#2a2420",
+   "outfitColor": "#2a2a36",
+   "height": 1.72,
+   "accessories": [
+    "high_collar",
+    "long_skirt",
+    "hair_bun"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "pengawas di lorong belakang, memeriksa syarat (R5)"
+  },
+  {
+   "id": "anak_a",
+   "name": "Operator anak laki-laki 1878 (A)",
+   "hat": "flat_cap",
+   "hatColor": "#4a4036",
+   "outfitColor": "#5a4a3a",
+   "height": 1.55,
+   "accessories": [
+    "sleeve_garters"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R2: anak laki-laki, kasar ke penelepon"
+  },
+  {
+   "id": "anak_b",
+   "name": "Operator anak laki-laki 1878 (B)",
+   "hat": "cap",
+   "hatColor": "#2a3a4a",
+   "outfitColor": "#6a5a3c",
+   "height": 1.52,
+   "accessories": [
+    "sleeve_garters"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "iseng, tertawa"
+  },
+  {
+   "id": "anak_c",
+   "name": "Operator anak laki-laki 1878 (C)",
+   "hat": "flat_cap",
+   "hatColor": "#3e3a34",
+   "outfitColor": "#4a3a2e",
+   "height": 1.5,
+   "accessories": [
+    "sleeve_garters"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "cemberut saat Emma datang"
+  },
+  {
+   "id": "mandor",
+   "name": "Mandor sentral 1878",
+   "hat": "bowler",
+   "hatColor": "#2a2420",
+   "outfitColor": "#3a3a4a",
+   "height": 1.74,
+   "accessories": [
+    "mustache"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "kaget mendengar anak-anak mengomel"
+  },
+  {
+   "id": "emma",
+   "name": "Emma Nutt (1878)",
+   "hat": "headset",
+   "hatColor": "#3a3a3a",
+   "outfitColor": "#3a4a6a",
+   "height": 1.64,
+   "accessories": [
+    "high_collar",
+    "long_skirt",
+    "hair_bun"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "operator telepon perempuan pertama, 1 Sept 1878, Boston (R3)"
+  },
+  {
+   "id": "operator_b",
+   "name": "Operator 'tuduhan Strowger'",
+   "hat": "headset",
+   "hatColor": "#2e2e33",
+   "outfitColor": "#6a2a32",
+   "height": 1.64,
+   "accessories": [
+    "high_collar",
+    "long_skirt",
+    "hair_bun"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R7: digambarkan sebagai tuduhan ('katanya')"
+  },
+  {
+   "id": "strowger",
+   "name": "Almon B. Strowger",
+   "hat": "top_hat",
+   "hatColor": "#141414",
+   "outfitColor": "#1c1c22",
+   "height": 1.78,
+   "accessories": [
+    "frock_coat",
+    "mustache",
+    "high_collar"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "pengurus jenazah Kansas City, penemu sentral otomatis (R7–R8)"
+  },
+  {
+   "id": "warga_kc",
+   "name": "Pejalan kaki Kansas City 1889",
+   "hat": "bowler",
+   "hatColor": "#1c1c1c",
+   "outfitColor": "#3b3540",
+   "height": 1.7,
+   "crowd": 2,
+   "crowdSpread": [
+    1.4,
+    0.6
+   ],
+   "crowdHats": [
+    "bowler",
+    "flat_cap"
+   ],
+   "accessories": [],
+   "proportions": "gaya kanal yang sama",
+   "notes": "lewat di trotoar"
+  },
+  {
+   "id": "op_1983",
+   "name": "Operator terakhir Bryant Pond (1983)",
+   "hat": "none",
+   "hatColor": "#2a2420",
+   "outfitColor": "#7a5a6a",
+   "height": 1.6,
+   "accessories": [
+    "hair_bun",
+    "shawl_knit"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R9: papan engkol manual terakhir di AS, dioperasikan dari ruang tamu"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "part": 1,
+   "stage": 1,
+   "start": 0.0,
+   "duration": 1.5,
+   "narration": "Dulu, tiap telepon…",
+   "purpose": "HOOK: lampu kecil di papan menyala, colokan kuningan melesat masuk ke lubang",
+   "action": "ECU papan colok: lampu kecil menyala (0.1 s) dan berkedip; colokan dengan kabel melengkung naik dari meja dan masuk ke lubang tepat di bawahnya (0.45-1.15 s)",
+   "scale": "ECU",
+   "cameraPlan": "push-in makro di depan papan",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1900",
+     "busy": 0.8
+    }
+   },
+   "lighting": "exchange_1900",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.5,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "high_collar",
+      "long_skirt",
+      "hair_bun"
+     ],
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)",
+     "state": "plug",
+     "actFrom": 0.45
+    }
+   ],
+   "subjectOffscreen": "ECU papan colok (aksi colok, R1); tangan Si Topi masuk dari kanan frame",
+   "camera": {
+    "fov": 34,
+    "path": [
+     [
+      0.62,
+      1.52,
+      -2.55
+     ],
+     [
+      0.56,
+      1.5,
+      -2.85
+     ]
+    ],
+    "target": [
+     [
+      0.5,
+      1.45,
+      -3.31
+     ],
+     [
+      0.5,
+      1.44,
+      -3.31
+     ]
+    ],
+    "easing": "easeInOutCubic",
+    "shake": [
+     {
+      "t": 1.15,
+      "strength": 0.02
+     }
+    ]
+   },
+   "extras": [
+    {
+     "type": "jack_lamp",
+     "p": [
+      0.5,
+      1.56,
+      -3.305
+     ],
+     "at": 0.1
+    },
+    {
+     "type": "cord_plug",
+     "p": [
+      0.38,
+      0.81,
+      -3.12
+     ],
+     "to": [
+      0.5,
+      1.46,
+      -3.2800000000000002
+     ],
+     "span": [
+      0.45,
+      1.15
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "lamp_buzz",
+     "volume": 0.5
+    },
+    {
+     "t": 1.15,
+     "name": "plug_in",
+     "volume": 0.9
+    }
+   ],
+   "transition_out": "hard_cut",
+   "props": [
+    "colokan",
+    "lampu papan"
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.84,
+     0.53,
+     0.1
+    ],
+    "weather": "ruang operator besar 1900: sinar jendela hangat dari kiri, isi biru dari kanan, lampu-lampu kecil papan berkedip"
+   },
+   "ambience": "exchange_1900"
+  },
+  {
+   "id": "S02",
+   "part": 1,
+   "stage": 1,
+   "start": 1.5,
+   "duration": 1.5,
+   "narration": "lewat tangannya!",
+   "purpose": "HOOK: Si Topi ber-headset di papan, mencolok kabel kedua dengan cepat, menoleh ke kamera",
+   "action": "Si Topi meraih ke atas dan mencolok kabel kedua (0.1-0.7 s), lalu menoleh ke kamera dengan senyum bangga (0.9 s); lampu-lampu papan berkedip",
+   "scale": "MCU",
+   "cameraPlan": "orbit pendek kiri ke kanan",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1900",
+     "busy": 0.8
+    }
+   },
+   "lighting": "exchange_1900",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.5,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "high_collar",
+      "long_skirt",
+      "hair_bun"
+     ],
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)",
+     "state": "plug",
+     "actFrom": 0.1,
+     "expressionChanges": [
+      {
+       "t": 0.9,
+       "expression": "smug"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      1.6,
+      1.55,
+      -1.25
+     ],
+     [
+      1.1,
+      1.6,
+      -1.05
+     ]
+    ],
+    "target": [
+     [
+      0.45,
+      1.45,
+      -2.6
+     ],
+     [
+      0.45,
+      1.45,
+      -2.6
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "cord_plug",
+     "p": [
+      0.38,
+      0.81,
+      -3.12
+     ],
+     "to": [
+      0.62,
+      1.92,
+      -3.2800000000000002
+     ],
+     "span": [
+      0.1,
+      0.7
+     ]
+    },
+    {
+     "type": "jack_lamp",
+     "p": [
+      0.62,
+      2.0,
+      -3.305
+     ],
+     "at": 0.0,
+     "stopAt": 0.7
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.7,
+     "name": "plug_in",
+     "volume": 0.8
+    },
+    {
+     "t": 0.9,
+     "name": "wink_ting",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "cut"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.84,
+     0.53,
+     0.1
+    ],
+    "weather": "ruang operator besar 1900: sinar jendela hangat dari kiri, isi biru dari kanan, lampu-lampu kecil papan berkedip"
+   },
+   "ambience": "exchange_1900"
+  },
+  {
+   "id": "S03",
+   "part": 2,
+   "stage": 2,
+   "start": 3.0,
+   "duration": 2.4,
+   "narration": "Telepon zaman dulu belum bisa nyambung sendiri.",
+   "purpose": "establishing: crane turun di atas ruang operator besar, deretan operator di papan panjang",
+   "action": "kamera turun dari dekat plafon; delapan posisi papan dengan lampu berkedip, operator duduk berjajar, pengawas berjalan di lorong belakang",
+   "scale": "high wide",
+   "cameraPlan": "crane turun + dolly maju",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1900",
+     "busy": 0.8
+    }
+   },
+   "lighting": "exchange_1900",
+   "characters": [
+    {
+     "id": "operator_row",
+     "position": [
+      -1.5,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "state": "plug",
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)",
+     "accessories": [
+      "high_collar",
+      "long_skirt",
+      "hair_bun"
+     ]
+    },
+    {
+     "id": "topi",
+     "position": [
+      0.5,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "high_collar",
+      "long_skirt",
+      "hair_bun"
+     ],
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)"
+    },
+    {
+     "id": "matron",
+     "position": [
+      -2.8,
+      0,
+      -1.5
+     ],
+     "facing": 0,
+     "expression": "deadpan",
+     "walk": {
+      "to": [
+       -0.8,
+       0,
+       -1.5
+      ],
+      "start": 0.0,
+      "end": 2.4
+     },
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "path": [
+     [
+      2.6,
+      3.5,
+      5.6
+     ],
+     [
+      2.0,
+      2.6,
+      4.2
+     ]
+    ],
+    "target": [
+     [
+      -0.4,
+      1.2,
+      -2.8
+     ],
+     [
+      -0.2,
+      1.1,
+      -2.8
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "board_buzz",
+     "volume": 0.4
+    },
+    {
+     "t": 0.4,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 0.9,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 1.4,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 1.9,
+     "name": "foot_step",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "establishing seluruh ruang operator"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.84,
+     0.53,
+     0.1
+    ],
+    "weather": "ruang operator besar 1900: sinar jendela hangat dari kiri, isi biru dari kanan, lampu-lampu kecil papan berkedip"
+   },
+   "ambience": "exchange_1900"
+  },
+  {
+   "id": "S04",
+   "part": 2,
+   "stage": 2,
+   "start": 5.4,
+   "duration": 2.2,
+   "narration": "Tiap panggilan",
+   "purpose": "CU telepon lilin di meja pengawas berdering dan bergetar",
+   "action": "telepon lilin hitam bergetar berdering (0.1-1.4 s), lalu gagang diangkat (1.4 s)",
+   "scale": "CU",
+   "cameraPlan": "push-in rendah di meja",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1900",
+     "busy": 0.7
+    }
+   },
+   "lighting": "exchange_1900",
+   "characters": [
+    {
+     "id": "matron",
+     "position": [
+      3.2,
+      0,
+      4.6
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "expressionChanges": [
+      {
+       "t": 1.4,
+       "expression": "smug"
+      }
+     ],
+     "accessories": [
+      "high_collar",
+      "long_skirt",
+      "hair_bun"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 36,
+    "path": [
+     [
+      3.95,
+      1.15,
+      4.75
+     ],
+     [
+      3.85,
+      1.08,
+      4.45
+     ]
+    ],
+    "target": [
+     [
+      3.9,
+      0.95,
+      3.6
+     ],
+     [
+      3.9,
+      0.92,
+      3.6
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "candlestick",
+     "p": [
+      3.9,
+      0.77,
+      3.65
+     ],
+     "ring": [
+      0.1,
+      1.4
+     ],
+     "dir": 0.3
+    }
+   ],
+   "foregroundProps": [
+    5
+   ],
+   "subjectOffscreen": "CU telepon lilin (panggilan masuk, R1); pengawas di belakang kamera",
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "bell_ring",
+     "volume": 0.8
+    },
+    {
+     "t": 1.4,
+     "name": "receiver_lift",
+     "volume": 0.6
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.78,
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "pindah ke meja pengawas"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.84,
+     0.53,
+     0.1
+    ],
+    "weather": "ruang operator besar 1900: sinar jendela hangat dari kiri, isi biru dari kanan, lampu-lampu kecil papan berkedip"
+   },
+   "ambience": "exchange_1900"
+  },
+  {
+   "id": "S05",
+   "part": 2,
+   "stage": 2,
+   "start": 7.6,
+   "duration": 2.2,
+   "narration": "dicolok pakai kabel, di papan sentral.",
+   "purpose": "tracking menyamping di sepanjang meja colok: kabel-kabel naik ke papan",
+   "action": "kamera bergeser ke kiri sepanjang meja; dua colokan naik bergantian ke lubang (0.2-0.8 s dan 1.0-1.6 s), lampu-lampu padam saat tersambung",
+   "scale": "CU tracking",
+   "cameraPlan": "tracking samping",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1900",
+     "busy": 0.6
+    }
+   },
+   "lighting": "exchange_1900",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.5,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "high_collar",
+      "long_skirt",
+      "hair_bun"
+     ],
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)",
+     "state": "plug",
+     "actFrom": 0.2
+    }
+   ],
+   "subjectOffscreen": "detail meja colok dan kabel (R1); Si Topi di tepi kanan frame",
+   "camera": {
+    "fov": 38,
+    "path": [
+     [
+      1.3,
+      1.35,
+      -2.35
+     ],
+     [
+      -0.2,
+      1.35,
+      -2.35
+     ]
+    ],
+    "target": [
+     [
+      0.9,
+      1.25,
+      -3.31
+     ],
+     [
+      -0.6,
+      1.25,
+      -3.31
+     ]
+    ],
+    "easing": "linear"
+   },
+   "extras": [
+    {
+     "type": "cord_plug",
+     "p": [
+      0.7,
+      0.81,
+      -3.12
+     ],
+     "to": [
+      0.7,
+      1.3,
+      -3.2800000000000002
+     ],
+     "span": [
+      0.2,
+      0.8
+     ]
+    },
+    {
+     "type": "jack_lamp",
+     "p": [
+      0.7,
+      1.38,
+      -3.305
+     ],
+     "at": 0.0,
+     "stopAt": 0.8
+    },
+    {
+     "type": "cord_plug",
+     "p": [
+      -0.35,
+      0.81,
+      -3.12
+     ],
+     "to": [
+      -0.3,
+      1.6,
+      -3.2800000000000002
+     ],
+     "span": [
+      1.0,
+      1.6
+     ],
+     "color": "#1e1e22"
+    },
+    {
+     "type": "jack_lamp",
+     "p": [
+      -0.3,
+      1.68,
+      -3.305
+     ],
+     "at": 0.0,
+     "stopAt": 1.6
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.8,
+     "name": "plug_in",
+     "volume": 0.7
+    },
+    {
+     "t": 1.6,
+     "name": "plug_in",
+     "volume": 0.7
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.84,
+     0.53,
+     0.1
+    ],
+    "weather": "ruang operator besar 1900: sinar jendela hangat dari kiri, isi biru dari kanan, lampu-lampu kecil papan berkedip"
+   },
+   "ambience": "exchange_1900"
+  },
+  {
+   "id": "S06",
+   "part": 2,
+   "stage": 2,
+   "start": 9.8,
+   "duration": 2.0,
+   "narration": "Awalnya yang jaga anak-anak cowok…",
+   "purpose": "ruang sentral kecil Boston 1878: tiga anak laki-laki berpet di papan kayu kecil",
+   "action": "tiga anak duduk di bangku tinggi; satu menyikut temannya, satu tertawa, satu bersiul; kamera dolly maju di antara jendela bercahaya",
+   "scale": "medium wide",
+   "cameraPlan": "dolly maju",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1878"
+    }
+   },
+   "lighting": "exchange_1878",
+   "characters": [
+    {
+     "id": "anak_a",
+     "position": [
+      -1.0,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "smirk",
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)"
+    },
+    {
+     "id": "anak_b",
+     "position": [
+      0.0,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "laughing",
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)"
+    },
+    {
+     "id": "anak_c",
+     "position": [
+      1.0,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "state": "plug",
+     "actFrom": 0.8,
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)"
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      0.6,
+      1.8,
+      2.2
+     ],
+     [
+      0.4,
+      1.65,
+      1.2
+     ]
+    ],
+    "target": [
+     [
+      0.0,
+      1.3,
+      -2.6
+     ],
+     [
+      0.0,
+      1.3,
+      -2.6
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.3,
+     "name": "laugh_kid",
+     "volume": 0.5
+    },
+    {
+     "t": 1.2,
+     "name": "plug_in",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "lompat ke 1878, ruang sentral Boston (R2)"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "09:00",
+    "sun_direction": [
+     -0.88,
+     0.38,
+     0.19
+    ],
+    "weather": "ruang sentral Boston, pagi musim gugur 1878: matahari rendah hangat lewat jendela kiri, lampu gas, debu melayang"
+   },
+   "ambience": "exchange_1878"
+  },
+  {
+   "id": "S07",
+   "part": 2,
+   "stage": 2,
+   "start": 11.8,
+   "duration": 1.8,
+   "narration": "tapi mereka iseng,",
+   "purpose": "CU anak tengah tertawa iseng, kakinya mengayun di bangku",
+   "action": "anak_b tertawa terbahak, menepuk lutut (0.2-1.2 s), menyikut ke kanan",
+   "scale": "CU",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1878"
+    }
+   },
+   "lighting": "exchange_1878",
+   "characters": [
+    {
+     "id": "anak_b",
+     "position": [
+      0.0,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "laughing",
+     "talking": true,
+     "talkUntil": 1.2,
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)"
+    }
+   ],
+   "camera": {
+    "fov": 38,
+    "path": [
+     [
+      0.4,
+      1.55,
+      -1.0
+     ],
+     [
+      0.3,
+      1.52,
+      -1.15
+     ]
+    ],
+    "target": [
+     [
+      0.0,
+      1.45,
+      -2.45
+     ],
+     [
+      0.0,
+      1.45,
+      -2.45
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "laugh_kid",
+     "volume": 0.6
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.8,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "09:00",
+    "sun_direction": [
+     -0.88,
+     0.38,
+     0.19
+    ],
+    "weather": "ruang sentral Boston, pagi musim gugur 1878: matahari rendah hangat lewat jendela kiri, lampu gas, debu melayang"
+   },
+   "ambience": "exchange_1878"
+  },
+  {
+   "id": "S08",
+   "part": 2,
+   "stage": 2,
+   "start": 13.6,
+   "duration": 1.8,
+   "narration": "malah ngomel ke penelepon.",
+   "purpose": "CU anak_a marah-marah ke corong telepon, mandor masuk kaget di belakang",
+   "action": "anak_a berteriak ke corong (0.0-1.2 s, mulut bergerak), mandor berkumis masuk dari kanan dan terkejut (0.9 s)",
+   "scale": "MCU",
+   "cameraPlan": "handheld pelan",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1878"
+    }
+   },
+   "lighting": "exchange_1878",
+   "characters": [
+    {
+     "id": "anak_a",
+     "position": [
+      -1.0,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "angry",
+     "talking": true,
+     "talkUntil": 1.3,
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)"
+    },
+    {
+     "id": "mandor",
+     "position": [
+      0.6,
+      0,
+      -1.3
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       -0.1,
+       0,
+       -1.5
+      ],
+      "start": 0.3,
+      "end": 1.2
+     },
+     "state": "walk",
+     "expressionChanges": [
+      {
+       "t": 0.9,
+       "expression": "shocked"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      -0.15,
+      1.6,
+      0.1
+     ],
+     [
+      -0.25,
+      1.58,
+      -0.1
+     ]
+    ],
+    "target": [
+     [
+      -0.75,
+      1.4,
+      -2.2
+     ],
+     [
+      -0.7,
+      1.4,
+      -2.2
+     ]
+    ],
+    "easing": "easeInOutCubic",
+    "shake": [
+     {
+      "t": 0.4,
+      "strength": 0.012
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "angry_mutter",
+     "volume": 0.55
+    },
+    {
+     "t": 0.9,
+     "name": "gasp",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "09:00",
+    "sun_direction": [
+     -0.88,
+     0.38,
+     0.19
+    ],
+    "weather": "ruang sentral Boston, pagi musim gugur 1878: matahari rendah hangat lewat jendela kiri, lampu gas, debu melayang"
+   },
+   "ambience": "exchange_1878"
+  },
+  {
+   "id": "S09",
+   "part": 2,
+   "stage": 2,
+   "start": 15.4,
+   "duration": 2.2,
+   "narration": "Tahun seribu delapan ratus tujuh puluh delapan, datang",
+   "purpose": "wide 1878: pintu terbuka, sinar pagi, Emma Nutt berjalan masuk; kalender September 1878 di dinding",
+   "action": "Emma berjalan dari kanan menuju papan (0.0-2.2 s), anak-anak menoleh; debu melayang di sinar jendela",
+   "scale": "wide",
+   "cameraPlan": "dolly mundur pelan",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1878"
+    }
+   },
+   "lighting": "exchange_1878",
+   "characters": [
+    {
+     "id": "emma",
+     "position": [
+      2.8,
+      0,
+      0.6
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       1.0,
+       0,
+       -1.7
+      ],
+      "start": 0.0,
+      "end": 2.2
+     },
+     "state": "walk",
+     "expressionChanges": [
+      {
+       "t": 1.4,
+       "expression": "smirk"
+      }
+     ]
+    },
+    {
+     "id": "anak_a",
+     "position": [
+      -1.0,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "shocked",
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)"
+    },
+    {
+     "id": "anak_b",
+     "position": [
+      0.0,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "shocked",
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)"
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "path": [
+     [
+      -1.3,
+      1.7,
+      2.6
+     ],
+     [
+      -1.6,
+      1.75,
+      3.2
+     ]
+    ],
+    "target": [
+     [
+      0.8,
+      1.3,
+      -1.2
+     ],
+     [
+      0.6,
+      1.3,
+      -1.4
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "document",
+     "p": [
+      -2.3,
+      2.1,
+      -3.93
+     ],
+     "text": "SEPTEMBER|1878|BOSTON",
+     "mode": "calendar",
+     "size": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "door_creak",
+     "volume": 0.5
+    },
+    {
+     "t": 0.3,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 0.75,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 1.2,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 1.6500000000000001,
+     "name": "foot_step",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "09:00",
+    "sun_direction": [
+     -0.88,
+     0.38,
+     0.19
+    ],
+    "weather": "ruang sentral Boston, pagi musim gugur 1878: matahari rendah hangat lewat jendela kiri, lampu gas, debu melayang"
+   },
+   "ambience": "exchange_1878"
+  },
+  {
+   "id": "S10",
+   "part": 2,
+   "stage": 2,
+   "start": 17.6,
+   "duration": 2.2,
+   "narration": "Emma Nutt.",
+   "purpose": "MCU Emma duduk di bangku dan memasang headset, tersenyum",
+   "action": "Emma duduk (0.0 s), menyesuaikan headset, menoleh ke kamera tersenyum (1.0 s)",
+   "scale": "MCU",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1878"
+    }
+   },
+   "lighting": "exchange_1878",
+   "characters": [
+    {
+     "id": "emma",
+     "position": [
+      1.0,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "expressionChanges": [
+      {
+       "t": 1.0,
+       "expression": "smug"
+      }
+     ],
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)"
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      1.7,
+      1.6,
+      -0.9
+     ],
+     [
+      1.5,
+      1.56,
+      -1.25
+     ]
+    ],
+    "target": [
+     [
+      1.0,
+      1.45,
+      -2.45
+     ],
+     [
+      1.0,
+      1.45,
+      -2.45
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "stool_creak",
+     "volume": 0.4
+    },
+    {
+     "t": 0.8,
+     "name": "headset_click",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.8,
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "lompatan waktu singkat: Emma sudah sampai dan duduk di bangku"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "09:00",
+    "sun_direction": [
+     -0.88,
+     0.38,
+     0.19
+    ],
+    "weather": "ruang sentral Boston, pagi musim gugur 1878: matahari rendah hangat lewat jendela kiri, lampu gas, debu melayang"
+   },
+   "ambience": "exchange_1878"
+  },
+  {
+   "id": "S11",
+   "part": 2,
+   "stage": 2,
+   "start": 19.8,
+   "duration": 2.6,
+   "narration": "Operator perempuan pertama.",
+   "purpose": "Emma berbicara sopan ke corong, mencolok kabel; anak-anak di belakangnya cemberut",
+   "action": "Emma mencolok kabel (0.3-0.9 s) dan berbicara sopan (talking), anak_c cemberut; kamera diam di akhir (titik lanjut aman)",
+   "scale": "medium",
+   "cameraPlan": "dolly samping pelan lalu diam",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1878"
+    }
+   },
+   "lighting": "exchange_1878",
+   "characters": [
+    {
+     "id": "emma",
+     "position": [
+      1.0,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "talking": true,
+     "talkFrom": 0.9,
+     "talkUntil": 2.0,
+     "state": "plug",
+     "actFrom": 0.3,
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)"
+    },
+    {
+     "id": "anak_c",
+     "position": [
+      0.0,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "sad",
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)"
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      2.3,
+      1.55,
+      -0.4
+     ],
+     [
+      2.0,
+      1.55,
+      -0.55
+     ]
+    ],
+    "target": [
+     [
+      0.6,
+      1.4,
+      -2.5
+     ],
+     [
+      0.6,
+      1.4,
+      -2.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "cord_plug",
+     "p": [
+      0.9,
+      0.81,
+      -3.12
+     ],
+     "to": [
+      1.05,
+      1.5,
+      -3.2800000000000002
+     ],
+     "span": [
+      0.3,
+      0.9
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.9,
+     "name": "plug_in",
+     "volume": 0.6
+    }
+   ],
+   "transition_out": "dissolve",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "camera_rest"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "09:00",
+    "sun_direction": [
+     -0.88,
+     0.38,
+     0.19
+    ],
+    "weather": "ruang sentral Boston, pagi musim gugur 1878: matahari rendah hangat lewat jendela kiri, lampu gas, debu melayang"
+   },
+   "ambience": "exchange_1878"
+  },
+  {
+   "id": "S12",
+   "part": 3,
+   "stage": 3,
+   "start": 22.4,
+   "duration": 2.0,
+   "narration": "Lampu kecil nyala…",
+   "purpose": "ECU satu lampu kecil di papan menyala dan berkedip",
+   "action": "lampu menyala (0.4 s), cahayanya memantul di cincin kuningan; kamera makro mendekat",
+   "scale": "ECU",
+   "cameraPlan": "push-in makro",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1900",
+     "busy": 0.25
+    }
+   },
+   "lighting": "exchange_1900",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.5,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "high_collar",
+      "long_skirt",
+      "hair_bun"
+     ],
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)"
+    }
+   ],
+   "subjectOffscreen": "ECU lampu panggilan (R4); Si Topi di depan papan, di luar frame",
+   "camera": {
+    "fov": 30,
+    "path": [
+     [
+      0.42,
+      1.3,
+      -2.6
+     ],
+     [
+      0.4,
+      1.3,
+      -2.9
+     ]
+    ],
+    "target": [
+     [
+      0.38,
+      1.28,
+      -3.31
+     ],
+     [
+      0.38,
+      1.28,
+      -3.31
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "jack_lamp",
+     "p": [
+      0.38,
+      1.3,
+      -3.305
+     ],
+     "at": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.4,
+     "name": "lamp_buzz",
+     "volume": 0.7
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.8,
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "kembali ke ruang operator 1900, Si Topi bekerja"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.84,
+     0.53,
+     0.1
+    ],
+    "weather": "ruang operator besar 1900: sinar jendela hangat dari kiri, isi biru dari kanan, lampu-lampu kecil papan berkedip"
+   },
+   "ambience": "exchange_1900"
+  },
+  {
+   "id": "S13",
+   "part": 3,
+   "stage": 3,
+   "start": 24.4,
+   "duration": 1.8,
+   "narration": "ada yang nelpon.",
+   "purpose": "MCU Si Topi menoleh ke lampu, alis naik",
+   "action": "Si Topi menoleh (0.2 s), kaget kecil lalu tersenyum siap (0.9 s)",
+   "scale": "MCU",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1900",
+     "busy": 0.25
+    }
+   },
+   "lighting": "exchange_1900",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.5,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "high_collar",
+      "long_skirt",
+      "hair_bun"
+     ],
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)",
+     "expressionChanges": [
+      {
+       "t": 0.2,
+       "expression": "shocked"
+      },
+      {
+       "t": 0.9,
+       "expression": "smirk"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      1.25,
+      1.62,
+      -1.1
+     ],
+     [
+      1.1,
+      1.58,
+      -1.4
+     ]
+    ],
+    "target": [
+     [
+      0.5,
+      1.45,
+      -2.45
+     ],
+     [
+      0.5,
+      1.45,
+      -2.45
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "jack_lamp",
+     "p": [
+      0.38,
+      1.3,
+      -3.305
+     ],
+     "at": 0.0
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "cloth_rustle",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.8,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.84,
+     0.53,
+     0.1
+    ],
+    "weather": "ruang operator besar 1900: sinar jendela hangat dari kiri, isi biru dari kanan, lampu-lampu kecil papan berkedip"
+   },
+   "ambience": "exchange_1900"
+  },
+  {
+   "id": "S14",
+   "part": 3,
+   "stage": 3,
+   "start": 26.2,
+   "duration": 2.0,
+   "narration": "Colok kabel, terus bilang:",
+   "purpose": "CU tangan mencolok kabel penjawab ke lubang yang menyala",
+   "action": "colokan naik dari meja (0.3-0.9 s) masuk ke lubang di bawah lampu; lampu padam (0.9 s)",
+   "scale": "CU",
+   "cameraPlan": "tilt naik mengikuti colokan",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1900",
+     "busy": 0.25
+    }
+   },
+   "lighting": "exchange_1900",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.5,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "smirk",
+     "accessories": [
+      "high_collar",
+      "long_skirt",
+      "hair_bun"
+     ],
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)",
+     "state": "plug",
+     "actFrom": 0.3
+    }
+   ],
+   "subjectOffscreen": "CU aksi colok (R4); tangan Si Topi masuk frame",
+   "camera": {
+    "fov": 36,
+    "path": [
+     [
+      0.62,
+      1.0,
+      -2.5
+     ],
+     [
+      0.6,
+      1.25,
+      -2.6
+     ]
+    ],
+    "target": [
+     [
+      0.4,
+      0.95,
+      -3.1
+     ],
+     [
+      0.38,
+      1.25,
+      -3.31
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "jack_lamp",
+     "p": [
+      0.38,
+      1.3,
+      -3.305
+     ],
+     "at": 0.0,
+     "stopAt": 0.9
+    },
+    {
+     "type": "cord_plug",
+     "p": [
+      0.38,
+      0.81,
+      -3.12
+     ],
+     "to": [
+      0.38,
+      1.22,
+      -3.2800000000000002
+     ],
+     "span": [
+      0.3,
+      0.9
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.3,
+     "name": "cord_slide",
+     "volume": 0.4
+    },
+    {
+     "t": 0.9,
+     "name": "plug_in",
+     "volume": 0.9
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.84,
+     0.53,
+     0.1
+    ],
+    "weather": "ruang operator besar 1900: sinar jendela hangat dari kiri, isi biru dari kanan, lampu-lampu kecil papan berkedip"
+   },
+   "ambience": "exchange_1900"
+  },
+  {
+   "id": "S15",
+   "part": 3,
+   "stage": 3,
+   "start": 28.2,
+   "duration": 2.0,
+   "narration": "Nomor berapa?",
+   "purpose": "CU Si Topi berbicara lembut ke corong headset",
+   "action": "Si Topi mendekat ke corong dan berkata lembut (0.3-1.4 s), lalu mendengarkan dengan kepala miring",
+   "scale": "CU",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1900",
+     "busy": 0.25
+    }
+   },
+   "lighting": "exchange_1900",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.5,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "accessories": [
+      "high_collar",
+      "long_skirt",
+      "hair_bun"
+     ],
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)",
+     "talking": true,
+     "talkFrom": 0.3,
+     "talkUntil": 1.4,
+     "expressionChanges": [
+      {
+       "t": 1.4,
+       "expression": "thinking"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 36,
+    "path": [
+     [
+      1.0,
+      1.55,
+      -1.2
+     ],
+     [
+      0.92,
+      1.53,
+      -1.35
+     ]
+    ],
+    "target": [
+     [
+      0.5,
+      1.48,
+      -2.45
+     ],
+     [
+      0.5,
+      1.48,
+      -2.45
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 1.5,
+     "name": "line_crackle",
+     "volume": 0.35
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.82,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.84,
+     0.53,
+     0.1
+    ],
+    "weather": "ruang operator besar 1900: sinar jendela hangat dari kiri, isi biru dari kanan, lampu-lampu kecil papan berkedip"
+   },
+   "ambience": "exchange_1900"
+  },
+  {
+   "id": "S16",
+   "part": 3,
+   "stage": 3,
+   "start": 30.2,
+   "duration": 2.2,
+   "narration": "Kabel kedua dicolok ke nomor tujuan.",
+   "purpose": "kabel kedua naik tinggi ke lubang nomor tujuan; kamera mengikuti",
+   "action": "Si Topi meraih tinggi (0.3 s), colokan kedua naik melengkung ke baris atas (0.4-1.3 s); lampu tujuan menyala (1.3 s)",
+   "scale": "medium",
+   "cameraPlan": "crane naik mengikuti kabel",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1900",
+     "busy": 0.25
+    }
+   },
+   "lighting": "exchange_1900",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.5,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "thinking",
+     "accessories": [
+      "high_collar",
+      "long_skirt",
+      "hair_bun"
+     ],
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)",
+     "state": "plug",
+     "actFrom": 0.3,
+     "expressionChanges": [
+      {
+       "t": 1.3,
+       "expression": "smirk"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      1.6,
+      1.25,
+      -1.0
+     ],
+     [
+      1.45,
+      1.75,
+      -1.15
+     ]
+    ],
+    "target": [
+     [
+      0.5,
+      1.2,
+      -2.9
+     ],
+     [
+      0.5,
+      1.75,
+      -3.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "cord_plug",
+     "p": [
+      0.38,
+      0.81,
+      -3.12
+     ],
+     "to": [
+      0.38,
+      1.22,
+      -3.2800000000000002
+     ],
+     "span": [
+      0.0,
+      0.01
+     ]
+    },
+    {
+     "type": "cord_plug",
+     "p": [
+      0.46,
+      0.81,
+      -3.12
+     ],
+     "to": [
+      0.7,
+      2.02,
+      -3.2800000000000002
+     ],
+     "span": [
+      0.4,
+      1.3
+     ],
+     "color": "#1e1e22"
+    },
+    {
+     "type": "jack_lamp",
+     "p": [
+      0.7,
+      2.1,
+      -3.305
+     ],
+     "at": 1.3
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.4,
+     "name": "cord_slide",
+     "volume": 0.4
+    },
+    {
+     "t": 1.3,
+     "name": "plug_in",
+     "volume": 0.9
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.84,
+     0.53,
+     0.1
+    ],
+    "weather": "ruang operator besar 1900: sinar jendela hangat dari kiri, isi biru dari kanan, lampu-lampu kecil papan berkedip"
+   },
+   "ambience": "exchange_1900"
+  },
+  {
+   "id": "S17",
+   "part": 3,
+   "stage": 3,
+   "start": 32.4,
+   "duration": 2.2,
+   "narration": "Kring…",
+   "purpose": "CU telepon lilin di meja pengawas berdering di sisi penerima",
+   "action": "telepon lilin bergetar keras (0.0-1.2 s); tangan pengawas mengangkat gagang (1.2 s)",
+   "scale": "CU",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1900",
+     "busy": 0.25
+    }
+   },
+   "lighting": "exchange_1900",
+   "characters": [
+    {
+     "id": "matron",
+     "position": [
+      3.2,
+      0,
+      4.6
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "expressionChanges": [
+      {
+       "t": 1.2,
+       "expression": "smug"
+      }
+     ],
+     "accessories": [
+      "high_collar",
+      "long_skirt",
+      "hair_bun"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 34,
+    "path": [
+     [
+      4.25,
+      1.12,
+      4.5
+     ],
+     [
+      4.1,
+      1.06,
+      4.25
+     ]
+    ],
+    "target": [
+     [
+      3.9,
+      0.95,
+      3.6
+     ],
+     [
+      3.9,
+      0.93,
+      3.6
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "candlestick",
+     "p": [
+      3.9,
+      0.77,
+      3.65
+     ],
+     "ring": [
+      0.0,
+      1.2
+     ],
+     "dir": -0.4
+    }
+   ],
+   "foregroundProps": [
+    5
+   ],
+   "subjectOffscreen": "CU telepon penerima berdering (R4)",
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "bell_ring",
+     "volume": 0.9
+    },
+    {
+     "t": 1.2,
+     "name": "receiver_lift",
+     "volume": 0.6
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.78,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.84,
+     0.53,
+     0.1
+    ],
+    "weather": "ruang operator besar 1900: sinar jendela hangat dari kiri, isi biru dari kanan, lampu-lampu kecil papan berkedip"
+   },
+   "ambience": "exchange_1900"
+  },
+  {
+   "id": "S18",
+   "part": 3,
+   "stage": 3,
+   "start": 34.6,
+   "duration": 2.0,
+   "narration": "tersambung!",
+   "purpose": "MS Si Topi menyandar puas, dua kabel tersambung, lampu tujuan padam",
+   "action": "lampu tujuan padam (0.4 s), Si Topi bersandar, tersenyum lebar (0.5 s) dan mengangguk",
+   "scale": "medium",
+   "cameraPlan": "dolly mundur pelan",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1900",
+     "busy": 0.3
+    }
+   },
+   "lighting": "exchange_1900",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.5,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "smirk",
+     "accessories": [
+      "high_collar",
+      "long_skirt",
+      "hair_bun"
+     ],
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)",
+     "expressionChanges": [
+      {
+       "t": 0.5,
+       "expression": "laughing"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      1.4,
+      1.6,
+      -0.9
+     ],
+     [
+      1.6,
+      1.65,
+      -0.5
+     ]
+    ],
+    "target": [
+     [
+      0.5,
+      1.5,
+      -2.7
+     ],
+     [
+      0.5,
+      1.5,
+      -2.7
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "cord_plug",
+     "p": [
+      0.38,
+      0.81,
+      -3.12
+     ],
+     "to": [
+      0.38,
+      1.22,
+      -3.2800000000000002
+     ],
+     "span": [
+      0.0,
+      0.01
+     ]
+    },
+    {
+     "type": "cord_plug",
+     "p": [
+      0.46,
+      0.81,
+      -3.12
+     ],
+     "to": [
+      0.7,
+      2.02,
+      -3.2800000000000002
+     ],
+     "span": [
+      0.0,
+      0.01
+     ],
+     "color": "#1e1e22"
+    },
+    {
+     "type": "jack_lamp",
+     "p": [
+      0.7,
+      2.1,
+      -3.305
+     ],
+     "at": 0.0,
+     "stopAt": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.4,
+     "name": "connect_click",
+     "volume": 0.6
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.84,
+     0.53,
+     0.1
+    ],
+    "weather": "ruang operator besar 1900: sinar jendela hangat dari kiri, isi biru dari kanan, lampu-lampu kecil papan berkedip"
+   },
+   "ambience": "exchange_1900"
+  },
+  {
+   "id": "S19",
+   "part": 3,
+   "stage": 3,
+   "start": 36.6,
+   "duration": 2.4,
+   "narration": "Syaratnya ketat: belum menikah,",
+   "purpose": "wide lorong belakang: pengawas berjalan memeriksa barisan operator",
+   "action": "pengawas berjalan di karpet lorong (0.0-2.4 s), menatap tajam tiap operator; operator mencolok bergantian",
+   "scale": "wide tracking",
+   "cameraPlan": "tracking mengikuti pengawas",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1900",
+     "busy": 0.6
+    }
+   },
+   "lighting": "exchange_1900",
+   "characters": [
+    {
+     "id": "matron",
+     "position": [
+      2.6,
+      0,
+      -1.6
+     ],
+     "facing": 0,
+     "expression": "deadpan",
+     "walk": {
+      "to": [
+       -0.6,
+       0,
+       -1.6
+      ],
+      "start": 0.0,
+      "end": 2.4
+     },
+     "state": "walk",
+     "expressionChanges": [
+      {
+       "t": 1.4,
+       "expression": "angry"
+      }
+     ]
+    },
+    {
+     "id": "operator_row",
+     "position": [
+      -1.5,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "state": "plug",
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)",
+     "accessories": [
+      "high_collar",
+      "long_skirt",
+      "hair_bun"
+     ]
+    },
+    {
+     "id": "topi",
+     "position": [
+      0.5,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "high_collar",
+      "long_skirt",
+      "hair_bun"
+     ],
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)",
+     "state": "plug",
+     "actFrom": 0.6
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "path": [
+     [
+      3.8,
+      1.8,
+      1.6
+     ],
+     [
+      1.0,
+      1.8,
+      1.6
+     ]
+    ],
+    "target": [
+     [
+      2.0,
+      1.3,
+      -2.2
+     ],
+     [
+      -0.8,
+      1.3,
+      -2.2
+     ]
+    ],
+    "easing": "linear"
+   },
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 0.7,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 1.2,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 1.7,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 2.2,
+     "name": "foot_step",
+     "volume": 0.35
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.84,
+     0.53,
+     0.1
+    ],
+    "weather": "ruang operator besar 1900: sinar jendela hangat dari kiri, isi biru dari kanan, lampu-lampu kecil papan berkedip"
+   },
+   "ambience": "exchange_1900"
+  },
+  {
+   "id": "S20",
+   "part": 3,
+   "stage": 3,
+   "start": 39.0,
+   "duration": 2.2,
+   "narration": "umur tujuh belas sampai dua puluh enam,",
+   "purpose": "CU papan peraturan di dinding; pengawas mengetuk dengan jari",
+   "action": "papan peraturan berayun pelan; pengawas mengetuk baris umur (0.6 s, 1.2 s)",
+   "scale": "CU",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1900",
+     "busy": 0.6
+    }
+   },
+   "lighting": "exchange_1900",
+   "characters": [
+    {
+     "id": "matron",
+     "position": [
+      3.5,
+      0,
+      1.6
+     ],
+     "facing": 0,
+     "expression": "deadpan",
+     "accessories": [
+      "high_collar",
+      "long_skirt",
+      "hair_bun"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 36,
+    "path": [
+     [
+      3.4,
+      1.85,
+      0.35
+     ],
+     [
+      3.5,
+      1.85,
+      -0.05
+     ]
+    ],
+    "target": [
+     [
+      4.95,
+      1.8,
+      -1.0
+     ],
+     [
+      4.95,
+      1.8,
+      -1.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "document",
+     "p": [
+      4.93,
+      1.8,
+      -1.0
+     ],
+     "rot": [
+      0,
+      -1.5708,
+      0
+     ],
+     "text": "RULES FOR OPERATORS|UNMARRIED ONLY|AGE 17 TO 26|MUST REACH TOP OF BOARD",
+     "mode": "notice",
+     "size": 0.62
+    }
+   ],
+   "subjectOffscreen": "CU papan peraturan (R5)",
+   "sfx": [
+    {
+     "t": 0.6,
+     "name": "finger_tap",
+     "volume": 0.5
+    },
+    {
+     "t": 1.2,
+     "name": "finger_tap",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.8,
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "lompatan waktu: pengawas sudah di papan peraturan dinding kanan"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.84,
+     0.53,
+     0.1
+    ],
+    "weather": "ruang operator besar 1900: sinar jendela hangat dari kiri, isi biru dari kanan, lampu-lampu kecil papan berkedip"
+   },
+   "ambience": "exchange_1900"
+  },
+  {
+   "id": "S21",
+   "part": 3,
+   "stage": 3,
+   "start": 41.2,
+   "duration": 2.0,
+   "narration": "dan tangannya harus nyampe ke atas papan.",
+   "purpose": "sudut rendah: Si Topi meregang tinggi mencolok baris paling atas",
+   "action": "Si Topi berdiri di pijakan bangku, meraih ke baris teratas (0.2-1.0 s) dan mencolok (1.0 s)",
+   "scale": "low medium",
+   "cameraPlan": "tilt naik dari bawah",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1900",
+     "busy": 0.6
+    }
+   },
+   "lighting": "exchange_1900",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.5,
+      0,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "thinking",
+     "state": "plug",
+     "actFrom": 0.2,
+     "accessories": [
+      "high_collar",
+      "long_skirt",
+      "hair_bun"
+     ],
+     "expressionChanges": [
+      {
+       "t": 1.0,
+       "expression": "smirk"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "path": [
+     [
+      1.45,
+      0.55,
+      -0.75
+     ],
+     [
+      1.35,
+      0.6,
+      -0.9
+     ]
+    ],
+    "target": [
+     [
+      0.5,
+      1.2,
+      -2.8
+     ],
+     [
+      0.5,
+      2.0,
+      -3.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "cord_plug",
+     "p": [
+      0.46,
+      0.81,
+      -3.12
+     ],
+     "to": [
+      0.62,
+      2.18,
+      -3.2800000000000002
+     ],
+     "span": [
+      0.3,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "cloth_rustle",
+     "volume": 0.35
+    },
+    {
+     "t": 1.0,
+     "name": "plug_in",
+     "volume": 0.8
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.84,
+     0.53,
+     0.1
+    ],
+    "weather": "ruang operator besar 1900: sinar jendela hangat dari kiri, isi biru dari kanan, lampu-lampu kecil papan berkedip"
+   },
+   "ambience": "exchange_1900"
+  },
+  {
+   "id": "S22",
+   "part": 3,
+   "stage": 3,
+   "start": 43.2,
+   "duration": 2.2,
+   "narration": "Gajinya? Sepuluh dolar sebulan…",
+   "purpose": "CU telapak Si Topi menerima koin upah dari pengawas, wajah datar",
+   "action": "koin jatuh satu per satu ke telapak (0.5-1.6 s); Si Topi melirik ke kamera dengan wajah datar",
+   "scale": "CU",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1900",
+     "busy": 0.4
+    }
+   },
+   "lighting": "exchange_1900",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.5,
+      0,
+      -1.8
+     ],
+     "facing": 0,
+     "expression": "deadpan",
+     "accessories": [
+      "high_collar",
+      "long_skirt",
+      "hair_bun",
+      "coins_hand"
+     ],
+     "expressionChanges": [
+      {
+       "t": 1.6,
+       "expression": "tired"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 38,
+    "path": [
+     [
+      1.1,
+      1.5,
+      -0.6
+     ],
+     [
+      1.0,
+      1.46,
+      -0.85
+     ]
+    ],
+    "target": [
+     [
+      0.5,
+      1.3,
+      -1.8
+     ],
+     [
+      0.5,
+      1.3,
+      -1.8
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "coins",
+     "p": [
+      0.32,
+      1.25,
+      -1.75
+     ],
+     "to": [
+      0.32,
+      1.02,
+      -1.75
+     ],
+     "times": [
+      0.5,
+      0.85,
+      1.2,
+      1.55
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.5,
+     "name": "coin_clink",
+     "volume": 0.5
+    },
+    {
+     "t": 0.85,
+     "name": "coin_clink",
+     "volume": 0.5
+    },
+    {
+     "t": 1.2,
+     "name": "coin_clink",
+     "volume": 0.5
+    },
+    {
+     "t": 1.5499999999999998,
+     "name": "coin_clink",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.8,
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "Si Topi berdiri di lorong belakang menerima upah"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.84,
+     0.53,
+     0.1
+    ],
+    "weather": "ruang operator besar 1900: sinar jendela hangat dari kiri, isi biru dari kanan, lampu-lampu kecil papan berkedip"
+   },
+   "ambience": "exchange_1900"
+  },
+  {
+   "id": "S23",
+   "part": 3,
+   "stage": 3,
+   "start": 45.4,
+   "duration": 2.1,
+   "narration": "kerja lima puluh empat jam seminggu.",
+   "purpose": "jam dinding berputar cepat di atas papan, Si Topi lelah di bangku",
+   "action": "jarum menit berputar cepat (time-lapse), lampu-lampu berkedip makin cepat; Si Topi menguap dan bahunya turun",
+   "scale": "medium",
+   "cameraPlan": "push-in pelan lalu diam",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1900",
+     "busy": 0.9
+    }
+   },
+   "lighting": "exchange_1900",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.5,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "tired",
+     "accessories": [
+      "high_collar",
+      "long_skirt",
+      "hair_bun"
+     ],
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)",
+     "expressionChanges": [
+      {
+       "t": 1.0,
+       "expression": "asleep"
+      }
+     ]
+    }
+   ],
+   "subjectOffscreen": "jam dinding time-lapse (R6: 54 jam/minggu); Si Topi lelah di bawah frame",
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      0.9,
+      2.3,
+      -0.5
+     ],
+     [
+      0.8,
+      2.3,
+      -0.7
+     ]
+    ],
+    "target": [
+     [
+      0.3,
+      2.3,
+      -3.9
+     ],
+     [
+      0.3,
+      2.3,
+      -3.9
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "wall_clock",
+     "p": [
+      0.0,
+      3.25,
+      -3.92
+     ],
+     "hour": 9,
+     "at": 0,
+     "size": 900
+    }
+   ],
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "lompatan waktu: Si Topi kembali ke bangku, jam berputar cepat"
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.05,
+     "name": "clock_tick",
+     "volume": 0.45
+    },
+    {
+     "t": 0.3,
+     "name": "clock_tick",
+     "volume": 0.45
+    },
+    {
+     "t": 0.55,
+     "name": "clock_tick",
+     "volume": 0.45
+    },
+    {
+     "t": 0.8,
+     "name": "clock_tick",
+     "volume": 0.45
+    },
+    {
+     "t": 1.05,
+     "name": "clock_tick",
+     "volume": 0.45
+    },
+    {
+     "t": 1.3,
+     "name": "clock_tick",
+     "volume": 0.45
+    },
+    {
+     "t": 1.55,
+     "name": "clock_tick",
+     "volume": 0.45
+    },
+    {
+     "t": 1.8,
+     "name": "clock_tick",
+     "volume": 0.45
+    }
+   ],
+   "transition_out": "dissolve",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "camera_rest"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.84,
+     0.53,
+     0.1
+    ],
+    "weather": "ruang operator besar 1900: sinar jendela hangat dari kiri, isi biru dari kanan, lampu-lampu kecil papan berkedip"
+   },
+   "ambience": "exchange_1900"
+  },
+  {
+   "id": "S24",
+   "part": 4,
+   "stage": 4,
+   "start": 47.5,
+   "duration": 2.1,
+   "narration": "Sampai suatu hari…",
+   "purpose": "jalan Kansas City senja: papan nama STROWGER UNDERTAKER berayun, pria bertopi tinggi berjalan pulang",
+   "action": "Strowger berjalan di trotoar ke tokonya (0.0-2.1 s); papan nama berderit berayun; lampu gas menyala",
+   "scale": "wide",
+   "cameraPlan": "dolly maju + crane turun",
+   "environment": {
+    "kit": "street",
+    "seed": 83,
+    "props": {
+     "era": "victorian",
+     "lampsLitFrom": 0,
+     "windows": 0.7,
+     "focusX": 0
+    }
+   },
+   "lighting": "street_dusk_1889",
+   "characters": [
+    {
+     "id": "strowger",
+     "position": [
+      3.6,
+      0,
+      -3.9
+     ],
+     "facing": 0,
+     "expression": "deadpan",
+     "walk": {
+      "to": [
+       1.3,
+       0,
+       -4.4
+      ],
+      "start": 0.0,
+      "end": 2.1
+     },
+     "state": "walk"
+    },
+    {
+     "id": "warga_kc",
+     "position": [
+      -3.0,
+      0,
+      1.2
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       -0.8,
+       0,
+       1.5
+      ],
+      "start": 0.0,
+      "end": 2.1
+     },
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "path": [
+     [
+      6.6,
+      1.9,
+      2.2
+     ],
+     [
+      5.2,
+      1.6,
+      1.4
+     ]
+    ],
+    "target": [
+     [
+      0.5,
+      2.3,
+      -4.2
+     ],
+     [
+      0.6,
+      2.0,
+      -4.2
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "sign",
+     "p": [
+      0.8,
+      3.1,
+      -4.75
+     ],
+     "text": "UNDERTAKER",
+     "dir": 0
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 0.52,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 0.94,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 1.36,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 1.78,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 0.5,
+     "name": "sign_creak",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "pindah ke Kansas City, 1889 (R7)"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "18:30",
+    "sun_direction": [
+     -0.9,
+     0.36,
+     0.3
+    ],
+    "weather": "jalan Kansas City senja 1889: langit ungu-biru, cahaya barat jingga, lampu gas"
+   },
+   "ambience": "street_kc"
+  },
+  {
+   "id": "S25",
+   "part": 4,
+   "stage": 4,
+   "start": 49.6,
+   "duration": 2.5,
+   "narration": "seorang pengurus jenazah di Kansas City curiga.",
+   "purpose": "MCU Strowger berhenti, menyipitkan mata curiga ke arah tiang telepon",
+   "action": "Strowger berhenti (0.2 s), menoleh pelan, mata menyipit (1.0 s), mengelus kumis",
+   "scale": "MCU",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "street",
+    "seed": 83,
+    "props": {
+     "era": "victorian",
+     "lampsLitFrom": 0,
+     "windows": 0.7,
+     "focusX": 0
+    }
+   },
+   "lighting": "street_dusk_1889",
+   "characters": [
+    {
+     "id": "strowger",
+     "position": [
+      1.3,
+      0,
+      -4.4
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "expressionChanges": [
+      {
+       "t": 1.0,
+       "expression": "thinking"
+      },
+      {
+       "t": 1.8,
+       "expression": "angry"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      2.3,
+      1.75,
+      -2.6
+     ],
+     [
+      2.05,
+      1.72,
+      -3.0
+     ]
+    ],
+    "target": [
+     [
+      1.3,
+      1.5,
+      -4.4
+     ],
+     [
+      1.3,
+      1.5,
+      -4.4
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 1.0,
+     "name": "suspense_sting",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.8,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "18:30",
+    "sun_direction": [
+     -0.9,
+     0.36,
+     0.3
+    ],
+    "weather": "jalan Kansas City senja 1889: langit ungu-biru, cahaya barat jingga, lampu gas"
+   },
+   "ambience": "street_kc"
+  },
+  {
+   "id": "S26",
+   "part": 4,
+   "stage": 4,
+   "start": 52.1,
+   "duration": 2.2,
+   "narration": "Katanya, operator nyambungin pelanggannya ke saingan.",
+   "purpose": "sentral: seorang operator mengedip dan mencolok kabel ke lubang lain",
+   "action": "operator_b melirik ke kanan, mengedip (0.6 s), mencolok kabel ke lubang berbeda (0.8-1.5 s)",
+   "scale": "MCU",
+   "cameraPlan": "dolly samping pelan",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1900",
+     "busy": 0.5
+    }
+   },
+   "lighting": "exchange_1900",
+   "characters": [
+    {
+     "id": "operator_b",
+     "position": [
+      -1.5,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "smirk",
+     "state": "plug",
+     "actFrom": 0.8,
+     "expressionChanges": [
+      {
+       "t": 0.6,
+       "expression": "wink"
+      }
+     ],
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)"
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      -0.5,
+      1.6,
+      -1.0
+     ],
+     [
+      -0.75,
+      1.58,
+      -1.15
+     ]
+    ],
+    "target": [
+     [
+      -1.5,
+      1.45,
+      -2.45
+     ],
+     [
+      -1.5,
+      1.45,
+      -2.45
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "cord_plug",
+     "p": [
+      -1.62,
+      0.81,
+      -3.12
+     ],
+     "to": [
+      -1.3,
+      1.7,
+      -3.2800000000000002
+     ],
+     "span": [
+      0.8,
+      1.5
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.6,
+     "name": "wink_ting",
+     "volume": 0.4
+    },
+    {
+     "t": 1.5,
+     "name": "plug_in",
+     "volume": 0.7
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "tuduhan Strowger digambarkan di sentral (R7, 'katanya')"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.84,
+     0.53,
+     0.1
+    ],
+    "weather": "ruang operator besar 1900: sinar jendela hangat dari kiri, isi biru dari kanan, lampu-lampu kecil papan berkedip"
+   },
+   "ambience": "exchange_1900"
+  },
+  {
+   "id": "S27",
+   "part": 4,
+   "stage": 4,
+   "start": 54.3,
+   "duration": 1.9,
+   "narration": "Namanya Almon Strowger.",
+   "purpose": "CU Strowger marah, mengepalkan tangan di depan tokonya",
+   "action": "Strowger menatap kamera, alis turun, berbicara geram (0.3-1.4 s)",
+   "scale": "CU",
+   "cameraPlan": "push-in cepat",
+   "environment": {
+    "kit": "street",
+    "seed": 83,
+    "props": {
+     "era": "victorian",
+     "lampsLitFrom": 0,
+     "windows": 0.7,
+     "focusX": 0
+    }
+   },
+   "lighting": "street_dusk_1889",
+   "characters": [
+    {
+     "id": "strowger",
+     "position": [
+      1.3,
+      0,
+      -4.4
+     ],
+     "facing": 0,
+     "expression": "angry",
+     "talking": true,
+     "talkFrom": 0.3,
+     "talkUntil": 1.4
+    }
+   ],
+   "camera": {
+    "fov": 36,
+    "path": [
+     [
+      1.75,
+      1.62,
+      -3.3
+     ],
+     [
+      1.6,
+      1.6,
+      -3.6
+     ]
+    ],
+    "target": [
+     [
+      1.3,
+      1.5,
+      -4.4
+     ],
+     [
+      1.3,
+      1.5,
+      -4.4
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.3,
+     "name": "angry_mutter",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.82,
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "kembali ke Strowger di jalan"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "18:30",
+    "sun_direction": [
+     -0.9,
+     0.36,
+     0.3
+    ],
+    "weather": "jalan Kansas City senja 1889: langit ungu-biru, cahaya barat jingga, lampu gas"
+   },
+   "ambience": "street_kc"
+  },
+  {
+   "id": "S28",
+   "part": 4,
+   "stage": 4,
+   "start": 56.2,
+   "duration": 2.2,
+   "narration": "Dia bikin sentral otomatis,",
+   "purpose": "ECU selektor Strowger: poros naik bertahap lalu berputar ke kontak",
+   "action": "poros selektor naik tiga langkah (0.2-0.7 s) lalu lengan kontak berputar menyapu busur kuningan (1.2-2.0 s)",
+   "scale": "ECU",
+   "cameraPlan": "orbit makro pelan",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "auto"
+    }
+   },
+   "lighting": "exchange_auto",
+   "characters": [],
+   "subjectOffscreen": "ECU mekanisme selektor otomatis (R8); tanpa operator",
+   "camera": {
+    "fov": 30,
+    "path": [
+     [
+      0.6,
+      1.25,
+      -0.75
+     ],
+     [
+      0.45,
+      1.3,
+      -0.6
+     ]
+    ],
+    "target": [
+     [
+      0.0,
+      0.95,
+      -1.6
+     ],
+     [
+      0.0,
+      0.95,
+      -1.6
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "strowger",
+     "p": [
+      0.0,
+      0.7,
+      -1.6
+     ],
+     "at": 0.2,
+     "dir": 0.4,
+     "size": 1.0
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "relay_click",
+     "volume": 0.6
+    },
+    {
+     "t": 0.30000000000000004,
+     "name": "relay_click",
+     "volume": 0.6
+    },
+    {
+     "t": 0.4,
+     "name": "relay_click",
+     "volume": 0.6
+    },
+    {
+     "t": 0.5,
+     "name": "relay_click",
+     "volume": 0.6
+    },
+    {
+     "t": 1.2,
+     "name": "switch_whir",
+     "volume": 0.6
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "sentral otomatis, tanpa orang"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "13:00",
+    "sun_direction": [
+     0.2,
+     0.9,
+     0.4
+    ],
+    "weather": "sentral otomatis: tanpa orang, lampu neon dingin, rak selektor Strowger berdetak"
+   },
+   "ambience": "exchange_auto"
+  },
+  {
+   "id": "S29",
+   "part": 4,
+   "stage": 4,
+   "start": 58.4,
+   "duration": 2.5,
+   "narration": "dipatenkan tahun seribu delapan ratus sembilan puluh satu.",
+   "purpose": "CU dokumen paten US 447,918 tertanggal 10 Maret 1891",
+   "action": "kertas paten berbingkai di dinding sentral otomatis bergoyang pelan, kamera turun menyapu judul dan gambar busur kontak",
+   "scale": "CU",
+   "cameraPlan": "tilt turun",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "auto"
+    }
+   },
+   "lighting": "exchange_auto",
+   "characters": [],
+   "subjectOffscreen": "CU dokumen paten (R8, PRIMER)",
+   "camera": {
+    "fov": 34,
+    "path": [
+     [
+      0.08,
+      1.9,
+      -2.75
+     ],
+     [
+      0.06,
+      1.62,
+      -2.85
+     ]
+    ],
+    "target": [
+     [
+      0.0,
+      1.85,
+      -3.93
+     ],
+     [
+      0.0,
+      1.5,
+      -3.93
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "document",
+     "p": [
+      0.0,
+      1.65,
+      -3.92
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "text": "UNITED STATES PATENT|A. B. STROWGER|AUTOMATIC TELEPHONE-EXCHANGE|No. 447,918|MARCH 10, 1891",
+     "mode": "patent",
+     "size": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.3,
+     "name": "paper_rustle",
+     "volume": 0.5
+    },
+    {
+     "t": 1.6,
+     "name": "stamp_thud",
+     "volume": 0.6
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "13:00",
+    "sun_direction": [
+     0.2,
+     0.9,
+     0.4
+    ],
+    "weather": "sentral otomatis: tanpa orang, lampu neon dingin, rak selektor Strowger berdetak"
+   },
+   "ambience": "exchange_auto"
+  },
+  {
+   "id": "S30",
+   "part": 4,
+   "stage": 4,
+   "start": 60.9,
+   "duration": 2.4,
+   "narration": "(jeda)",
+   "purpose": "tracking panjang di antara rak-rak selektor yang berdetak sendiri, tanpa satu operator pun",
+   "action": "kamera melaju di lorong rak; ratusan selektor naik-berputar bergantian; ruangan kosong",
+   "scale": "wide tracking",
+   "cameraPlan": "dolly maju di lorong",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "auto"
+    }
+   },
+   "lighting": "exchange_auto",
+   "characters": [],
+   "subjectOffscreen": "ruang sentral otomatis tanpa orang (R8): absennya operator adalah subjeknya",
+   "camera": {
+    "fov": 46,
+    "path": [
+     [
+      0.0,
+      1.6,
+      4.6
+     ],
+     [
+      0.0,
+      1.5,
+      1.4
+     ]
+    ],
+    "target": [
+     [
+      0.0,
+      1.2,
+      -3.0
+     ],
+     [
+      0.0,
+      1.2,
+      -4.0
+     ]
+    ],
+    "easing": "linear"
+   },
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "relay_click",
+     "volume": 0.45
+    },
+    {
+     "t": 0.4,
+     "name": "relay_click",
+     "volume": 0.45
+    },
+    {
+     "t": 0.7,
+     "name": "relay_click",
+     "volume": 0.45
+    },
+    {
+     "t": 0.9999999999999999,
+     "name": "relay_click",
+     "volume": 0.45
+    },
+    {
+     "t": 1.3,
+     "name": "relay_click",
+     "volume": 0.45
+    },
+    {
+     "t": 1.6,
+     "name": "relay_click",
+     "volume": 0.45
+    },
+    {
+     "t": 1.9,
+     "name": "relay_click",
+     "volume": 0.45
+    },
+    {
+     "t": 2.2,
+     "name": "relay_click",
+     "volume": 0.45
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "13:00",
+    "sun_direction": [
+     0.2,
+     0.9,
+     0.4
+    ],
+    "weather": "sentral otomatis: tanpa orang, lampu neon dingin, rak selektor Strowger berdetak"
+   },
+   "ambience": "exchange_auto"
+  },
+  {
+   "id": "S31",
+   "part": 4,
+   "stage": 4,
+   "start": 63.3,
+   "duration": 2.5,
+   "narration": "Papan engkol manual terakhir di Amerika…",
+   "purpose": "ruang tamu pertanian Bryant Pond 1983, malam bersalju: operator tua di papan kecil",
+   "action": "salju turun di jendela; operator tua memutar engkol (crank) dan mencolok kabel; tungku menyala",
+   "scale": "wide",
+   "cameraPlan": "dolly maju pelan",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1983",
+     "busy": 0.3
+    }
+   },
+   "lighting": "farm_1983",
+   "characters": [
+    {
+     "id": "op_1983",
+     "position": [
+      0.5,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "state": "crank",
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)"
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "path": [
+     [
+      -1.6,
+      1.8,
+      2.0
+     ],
+     [
+      -1.2,
+      1.7,
+      1.2
+     ]
+    ],
+    "target": [
+     [
+      0.2,
+      1.3,
+      -2.6
+     ],
+     [
+      0.3,
+      1.3,
+      -2.6
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.3,
+     "name": "crank_ring",
+     "volume": 0.6
+    },
+    {
+     "t": 1.5,
+     "name": "stove_crackle",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "lompat ke Bryant Pond, Maine, Oktober 1983 (R9)"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "23:30",
+    "sun_direction": [
+     -0.89,
+     0.45,
+     0.18
+    ],
+    "weather": "ruang tamu rumah pertanian Bryant Pond, malam salju Oktober 1983: lampu & tungku hangat, cahaya salju biru dari jendela"
+   },
+   "ambience": "farm_1983"
+  },
+  {
+   "id": "S32",
+   "part": 4,
+   "stage": 4,
+   "start": 65.8,
+   "duration": 2.4,
+   "narration": "baru dimatikan",
+   "purpose": "CU operator tua mencabut kabel terakhir; lampu papan padam",
+   "action": "operator menarik colokan terakhir (0.4-1.0 s), lampu padam (1.0 s), dia menghela napas sedih",
+   "scale": "CU",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1983",
+     "busy": 0.0
+    }
+   },
+   "lighting": "farm_1983",
+   "characters": [
+    {
+     "id": "op_1983",
+     "position": [
+      0.5,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "sad",
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)",
+     "expressionChanges": [
+      {
+       "t": 1.2,
+       "expression": "tired"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 38,
+    "path": [
+     [
+      1.1,
+      1.55,
+      -1.3
+     ],
+     [
+      1.0,
+      1.53,
+      -1.55
+     ]
+    ],
+    "target": [
+     [
+      0.5,
+      1.45,
+      -2.45
+     ],
+     [
+      0.5,
+      1.45,
+      -2.45
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "cord_plug",
+     "p": [
+      0.38,
+      0.81,
+      -3.12
+     ],
+     "to": [
+      0.62,
+      0.84,
+      -3.0
+     ],
+     "span": [
+      0.4,
+      1.0
+     ],
+     "color": "#5a2a1e"
+    },
+    {
+     "type": "jack_lamp",
+     "p": [
+      0.62,
+      1.52,
+      -3.305
+     ],
+     "at": 0.0,
+     "stopAt": 1.0
+    }
+   ],
+   "sfx": [
+    {
+     "t": 1.0,
+     "name": "plug_out",
+     "volume": 0.7
+    },
+    {
+     "t": 1.4,
+     "name": "sigh_breath",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.8,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "23:30",
+    "sun_direction": [
+     -0.89,
+     0.45,
+     0.18
+    ],
+    "weather": "ruang tamu rumah pertanian Bryant Pond, malam salju Oktober 1983: lampu & tungku hangat, cahaya salju biru dari jendela"
+   },
+   "ambience": "farm_1983"
+  },
+  {
+   "id": "S33",
+   "part": 4,
+   "stage": 4,
+   "start": 68.2,
+   "duration": 2.5,
+   "narration": "tahun seribu sembilan ratus delapan puluh tiga.",
+   "purpose": "ECU kalender Oktober 1983 di dinding kayu; jam berdetak, ruangan sunyi",
+   "action": "kalender OCTOBER 1983 BRYANT POND; cahaya tungku bergoyang; kamera diam di akhir",
+   "scale": "ECU",
+   "cameraPlan": "push-in pelan lalu diam",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1983",
+     "busy": 0.0
+    }
+   },
+   "lighting": "farm_1983",
+   "characters": [],
+   "subjectOffscreen": "ECU kalender (R9, PRIMER)",
+   "camera": {
+    "fov": 36,
+    "path": [
+     [
+      -1.6,
+      2.1,
+      -2.9
+     ],
+     [
+      -1.65,
+      2.1,
+      -3.15
+     ]
+    ],
+    "target": [
+     [
+      -1.8,
+      2.1,
+      -3.93
+     ],
+     [
+      -1.8,
+      2.1,
+      -3.93
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "document",
+     "p": [
+      -1.8,
+      2.1,
+      -3.93
+     ],
+     "text": "OCTOBER|1983|BRYANT POND, MAINE",
+     "mode": "calendar",
+     "size": 0.55
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "clock_tick",
+     "volume": 0.4
+    },
+    {
+     "t": 0.6,
+     "name": "clock_tick",
+     "volume": 0.4
+    },
+    {
+     "t": 1.1,
+     "name": "clock_tick",
+     "volume": 0.4
+    },
+    {
+     "t": 1.6,
+     "name": "clock_tick",
+     "volume": 0.4
+    },
+    {
+     "t": 2.1,
+     "name": "clock_tick",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "dissolve",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "camera_rest"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "23:30",
+    "sun_direction": [
+     -0.89,
+     0.45,
+     0.18
+    ],
+    "weather": "ruang tamu rumah pertanian Bryant Pond, malam salju Oktober 1983: lampu & tungku hangat, cahaya salju biru dari jendela"
+   },
+   "ambience": "farm_1983"
+  },
+  {
+   "id": "S34",
+   "part": 5,
+   "stage": 5,
+   "start": 70.7,
+   "duration": 2.7,
+   "narration": "Topi berikutnya: pengantar susu,",
+   "purpose": "TOPI BERPINDAH: headset Si Topi terangkat, berputar, dan berubah jadi topi pet putih pengantar susu",
+   "action": "Si Topi melepas headset; topi terangkat dan berputar (0.3-1.5 s) lalu mendarat sebagai topi pet putih pengantar susu; dia tersenyum",
+   "scale": "MCU",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1900",
+     "busy": 0.2
+    }
+   },
+   "lighting": "exchange_1900",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.5,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "high_collar",
+      "long_skirt",
+      "hair_bun"
+     ],
+     "pose": "sit",
+     "offGround": "duduk di bangku tinggi operator (dudukan y 0.685)",
+     "hatSwap": {
+      "at": 0.3,
+      "dur": 1.2,
+      "to": "peaked_cap",
+      "toColor": "#f2efe6"
+     },
+     "expressionChanges": [
+      {
+       "t": 0.3,
+       "expression": "shocked"
+      },
+      {
+       "t": 1.6,
+       "expression": "smug"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      1.3,
+      1.65,
+      -0.95
+     ],
+     [
+      1.1,
+      1.62,
+      -1.3
+     ]
+    ],
+    "target": [
+     [
+      0.5,
+      1.55,
+      -2.45
+     ],
+     [
+      0.5,
+      1.55,
+      -2.45
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "hatTransfer": {
+    "fromHat": "headset",
+    "toHat": "peaked_cap",
+    "nextProfession": "pengantar susu (milkman)"
+   },
+   "sfx": [
+    {
+     "t": 0.3,
+     "name": "hat_whoosh",
+     "volume": 0.6
+    },
+    {
+     "t": 1.5,
+     "name": "hat_settle",
+     "volume": 0.6
+    },
+    {
+     "t": 1.6,
+     "name": "bottle_clink",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.82,
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "kembali ke Si Topi di ruang operator untuk penutup"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.84,
+     0.53,
+     0.1
+    ],
+    "weather": "ruang operator besar 1900: sinar jendela hangat dari kiri, isi biru dari kanan, lampu-lampu kecil papan berkedip"
+   },
+   "ambience": "exchange_1900"
+  },
+  {
+   "id": "S35",
+   "part": 5,
+   "stage": 5,
+   "start": 73.4,
+   "duration": 2.6,
+   "narration": "yang datang sebelum matahari terbit.",
+   "purpose": "Si Topi bertopi pet putih berdiri dan berjalan ke jendela bercahaya",
+   "action": "Si Topi turun dari bangku dan berjalan ke arah jendela kiri (0.3-2.6 s); sinar hangat menyapu wajahnya",
+   "scale": "medium",
+   "cameraPlan": "tracking samping",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1900",
+     "busy": 0.15
+    }
+   },
+   "lighting": "exchange_1900",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.5,
+      0.17,
+      -2.45
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "hat": "peaked_cap",
+     "hatColor": "#f2efe6",
+     "accessories": [
+      "high_collar",
+      "long_skirt",
+      "hair_bun"
+     ],
+     "pose": "sit",
+     "poseChanges": [
+      {
+       "t": 0.3,
+       "pose": "stand"
+      }
+     ],
+     "walk": {
+      "to": [
+       -1.8,
+       0,
+       -1.2
+      ],
+      "start": 0.3,
+      "end": 2.6
+     },
+     "state": "walk",
+     "offGround": "turun dari bangku tinggi lalu berjalan"
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      1.8,
+      1.6,
+      1.4
+     ],
+     [
+      0.2,
+      1.6,
+      1.6
+     ]
+    ],
+    "target": [
+     [
+      0.4,
+      1.3,
+      -1.8
+     ],
+     [
+      -1.6,
+      1.3,
+      -1.3
+     ]
+    ],
+    "easing": "linear"
+   },
+   "sfx": [
+    {
+     "t": 0.35,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 0.8,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 1.25,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 1.7000000000000002,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 2.15,
+     "name": "foot_step",
+     "volume": 0.35
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.84,
+     0.53,
+     0.1
+    ],
+    "weather": "ruang operator besar 1900: sinar jendela hangat dari kiri, isi biru dari kanan, lampu-lampu kecil papan berkedip"
+   },
+   "ambience": "exchange_1900"
+  },
+  {
+   "id": "S36",
+   "part": 5,
+   "stage": 5,
+   "start": 76.0,
+   "duration": 3.0,
+   "narration": "Satu topi lagi pensiun.",
+   "purpose": "outro: wide ruang operator, Si Topi berhenti di jendela, kamera diam",
+   "action": "Si Topi berjalan pelan ke jendela (0.0-1.6 s) dan berhenti menatap keluar; papan sepi berkedip pelan; kamera diam untuk outro",
+   "scale": "wide",
+   "cameraPlan": "kamera diam",
+   "environment": {
+    "kit": "exchange",
+    "seed": 61,
+    "props": {
+     "era": "1900",
+     "busy": 0.1
+    }
+   },
+   "lighting": "exchange_1900",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      -1.8,
+      0,
+      -1.2
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "hat": "peaked_cap",
+     "hatColor": "#f2efe6",
+     "accessories": [
+      "high_collar",
+      "long_skirt",
+      "hair_bun"
+     ],
+     "walk": {
+      "to": [
+       -2.5,
+       0,
+       -0.7
+      ],
+      "start": 0.0,
+      "end": 1.6
+     },
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "path": [
+     [
+      2.6,
+      1.8,
+      4.6
+     ],
+     [
+      2.58,
+      1.8,
+      4.58
+     ]
+    ],
+    "target": [
+     [
+      -1.9,
+      1.2,
+      -0.9
+     ],
+     [
+      -1.9,
+      1.2,
+      -0.9
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 0.52,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 0.94,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 1.36,
+     "name": "foot_step",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "camera_rest"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.84,
+     0.53,
+     0.1
+    ],
+    "weather": "ruang operator besar 1900: sinar jendela hangat dari kiri, isi biru dari kanan, lampu-lampu kecil papan berkedip"
+   },
+   "ambience": "exchange_1900"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Dulu",
+   "from": 3,
+   "durationInFrames": 21,
+   "emphasis": false
+  },
+  {
+   "text": "tiap",
+   "from": 24,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "telepon",
+   "from": 33,
+   "durationInFrames": 24,
+   "emphasis": false
+  },
+  {
+   "text": "lewat",
+   "from": 57,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "tangannya",
+   "from": 66,
+   "durationInFrames": 24,
+   "emphasis": true
+  },
+  {
+   "text": "Telepon",
+   "from": 93,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "zaman",
+   "from": 105,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "dulu",
+   "from": 114,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "belum",
+   "from": 126,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "bisa",
+   "from": 132,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "nyambung",
+   "from": 138,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "sendiri",
+   "from": 150,
+   "durationInFrames": 17,
+   "emphasis": true
+  },
+  {
+   "text": "Tiap",
+   "from": 183,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "panggilan",
+   "from": 189,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "dicolok",
+   "from": 201,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "pakai",
+   "from": 213,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "kabel",
+   "from": 219,
+   "durationInFrames": 21,
+   "emphasis": true
+  },
+  {
+   "text": "di",
+   "from": 240,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "papan",
+   "from": 243,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "sentral",
+   "from": 252,
+   "durationInFrames": 20,
+   "emphasis": false
+  },
+  {
+   "text": "Awalnya",
+   "from": 294,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "yang",
+   "from": 309,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "jaga",
+   "from": 312,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "anak-anak",
+   "from": 321,
+   "durationInFrames": 15,
+   "emphasis": true
+  },
+  {
+   "text": "cowok",
+   "from": 336,
+   "durationInFrames": 16,
+   "emphasis": false
+  },
+  {
+   "text": "tapi",
+   "from": 369,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "mereka",
+   "from": 372,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "iseng",
+   "from": 384,
+   "durationInFrames": 24,
+   "emphasis": true
+  },
+  {
+   "text": "malah",
+   "from": 408,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "ngomel",
+   "from": 414,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "ke",
+   "from": 429,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "penelepon",
+   "from": 432,
+   "durationInFrames": 20,
+   "emphasis": false
+  },
+  {
+   "text": "Tahun",
+   "from": 483,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "seribu",
+   "from": 495,
+   "durationInFrames": 11,
+   "emphasis": false
+  },
+  {
+   "text": "delapan",
+   "from": 506,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "ratus",
+   "from": 516,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "tujuh",
+   "from": 526,
+   "durationInFrames": 11,
+   "emphasis": false
+  },
+  {
+   "text": "puluh",
+   "from": 537,
+   "durationInFrames": 11,
+   "emphasis": false
+  },
+  {
+   "text": "delapan",
+   "from": 548,
+   "durationInFrames": 19,
+   "emphasis": false
+  },
+  {
+   "text": "datang",
+   "from": 567,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "Emma",
+   "from": 582,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "Nutt",
+   "from": 591,
+   "durationInFrames": 13,
+   "emphasis": true
+  },
+  {
+   "text": "Operator",
+   "from": 618,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "perempuan",
+   "from": 636,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "pertama",
+   "from": 651,
+   "durationInFrames": 21,
+   "emphasis": true
+  },
+  {
+   "text": "Lampu",
+   "from": 675,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "kecil",
+   "from": 684,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "nyala",
+   "from": 693,
+   "durationInFrames": 17,
+   "emphasis": false
+  },
+  {
+   "text": "ada",
+   "from": 729,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "yang",
+   "from": 732,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "nelpon",
+   "from": 735,
+   "durationInFrames": 16,
+   "emphasis": false
+  },
+  {
+   "text": "Colok",
+   "from": 780,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "kabel",
+   "from": 786,
+   "durationInFrames": 24,
+   "emphasis": true
+  },
+  {
+   "text": "terus",
+   "from": 810,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "bilang",
+   "from": 816,
+   "durationInFrames": 16,
+   "emphasis": false
+  },
+  {
+   "text": "Nomor",
+   "from": 849,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "berapa",
+   "from": 855,
+   "durationInFrames": 16,
+   "emphasis": true
+  },
+  {
+   "text": "Kabel",
+   "from": 900,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "kedua",
+   "from": 906,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "dicolok",
+   "from": 918,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "ke",
+   "from": 930,
+   "durationInFrames": 0,
+   "emphasis": false
+  },
+  {
+   "text": "nomor",
+   "from": 930,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "tujuan",
+   "from": 939,
+   "durationInFrames": 16,
+   "emphasis": false
+  },
+  {
+   "text": "Kring",
+   "from": 969,
+   "durationInFrames": 22,
+   "emphasis": true
+  },
+  {
+   "text": "tersambung",
+   "from": 1002,
+   "durationInFrames": 22,
+   "emphasis": true
+  },
+  {
+   "text": "Syaratnya",
+   "from": 1047,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "ketat",
+   "from": 1056,
+   "durationInFrames": 14,
+   "emphasis": true
+  },
+  {
+   "text": "belum",
+   "from": 1083,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "menikah",
+   "from": 1089,
+   "durationInFrames": 24,
+   "emphasis": false
+  },
+  {
+   "text": "umur",
+   "from": 1113,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "tujuh",
+   "from": 1119,
+   "durationInFrames": 7,
+   "emphasis": false
+  },
+  {
+   "text": "belas",
+   "from": 1126,
+   "durationInFrames": 8,
+   "emphasis": false
+  },
+  {
+   "text": "sampai",
+   "from": 1134,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "dua",
+   "from": 1143,
+   "durationInFrames": 8,
+   "emphasis": false
+  },
+  {
+   "text": "puluh",
+   "from": 1151,
+   "durationInFrames": 8,
+   "emphasis": false
+  },
+  {
+   "text": "enam",
+   "from": 1159,
+   "durationInFrames": 14,
+   "emphasis": false
+  },
+  {
+   "text": "dan",
+   "from": 1173,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "tangannya",
+   "from": 1179,
+   "durationInFrames": 21,
+   "emphasis": true
+  },
+  {
+   "text": "harus",
+   "from": 1200,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "nyampe",
+   "from": 1209,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "ke",
+   "from": 1221,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "atas",
+   "from": 1224,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "papan",
+   "from": 1230,
+   "durationInFrames": 16,
+   "emphasis": false
+  },
+  {
+   "text": "Gajinya",
+   "from": 1272,
+   "durationInFrames": 20,
+   "emphasis": false
+  },
+  {
+   "text": "Sepuluh",
+   "from": 1314,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "dolar",
+   "from": 1323,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "sebulan",
+   "from": 1332,
+   "durationInFrames": 16,
+   "emphasis": false
+  },
+  {
+   "text": "kerja",
+   "from": 1365,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "lima",
+   "from": 1377,
+   "durationInFrames": 7,
+   "emphasis": false
+  },
+  {
+   "text": "puluh",
+   "from": 1384,
+   "durationInFrames": 7,
+   "emphasis": false
+  },
+  {
+   "text": "empat",
+   "from": 1391,
+   "durationInFrames": 7,
+   "emphasis": false
+  },
+  {
+   "text": "jam",
+   "from": 1398,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "seminggu",
+   "from": 1404,
+   "durationInFrames": 21,
+   "emphasis": false
+  },
+  {
+   "text": "Sampai",
+   "from": 1428,
+   "durationInFrames": 15,
+   "emphasis": true
+  },
+  {
+   "text": "suatu",
+   "from": 1443,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "hari",
+   "from": 1452,
+   "durationInFrames": 14,
+   "emphasis": false
+  },
+  {
+   "text": "seorang",
+   "from": 1488,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "pengurus",
+   "from": 1497,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "jenazah",
+   "from": 1509,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "di",
+   "from": 1521,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "Kansas",
+   "from": 1524,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "City",
+   "from": 1536,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "curiga",
+   "from": 1545,
+   "durationInFrames": 19,
+   "emphasis": true
+  },
+  {
+   "text": "Katanya",
+   "from": 1581,
+   "durationInFrames": 19,
+   "emphasis": false
+  },
+  {
+   "text": "operator",
+   "from": 1614,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "nyambungin",
+   "from": 1629,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "pelanggannya",
+   "from": 1641,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "ke",
+   "from": 1656,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "saingan",
+   "from": 1659,
+   "durationInFrames": 19,
+   "emphasis": false
+  },
+  {
+   "text": "Namanya",
+   "from": 1692,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "Almon",
+   "from": 1710,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "Strowger",
+   "from": 1722,
+   "durationInFrames": 22,
+   "emphasis": true
+  },
+  {
+   "text": "Dia",
+   "from": 1758,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "bikin",
+   "from": 1764,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "sentral",
+   "from": 1770,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "otomatis",
+   "from": 1779,
+   "durationInFrames": 30,
+   "emphasis": true
+  },
+  {
+   "text": "dipatenkan",
+   "from": 1809,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "tahun",
+   "from": 1827,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "seribu",
+   "from": 1839,
+   "durationInFrames": 11,
+   "emphasis": false
+  },
+  {
+   "text": "delapan",
+   "from": 1850,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "ratus",
+   "from": 1860,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "sembilan",
+   "from": 1870,
+   "durationInFrames": 11,
+   "emphasis": false
+  },
+  {
+   "text": "puluh",
+   "from": 1881,
+   "durationInFrames": 11,
+   "emphasis": false
+  },
+  {
+   "text": "satu",
+   "from": 1892,
+   "durationInFrames": 14,
+   "emphasis": false
+  },
+  {
+   "text": "Papan",
+   "from": 1929,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "engkol",
+   "from": 1941,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "manual",
+   "from": 1953,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "terakhir",
+   "from": 1962,
+   "durationInFrames": 15,
+   "emphasis": true
+  },
+  {
+   "text": "di",
+   "from": 1977,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "Amerika",
+   "from": 1980,
+   "durationInFrames": 22,
+   "emphasis": false
+  },
+  {
+   "text": "baru",
+   "from": 2013,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "dimatikan",
+   "from": 2019,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "tahun",
+   "from": 2037,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "seribu",
+   "from": 2046,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "sembilan",
+   "from": 2056,
+   "durationInFrames": 11,
+   "emphasis": false
+  },
+  {
+   "text": "ratus",
+   "from": 2067,
+   "durationInFrames": 11,
+   "emphasis": false
+  },
+  {
+   "text": "delapan",
+   "from": 2078,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "puluh",
+   "from": 2088,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "tiga",
+   "from": 2098,
+   "durationInFrames": 20,
+   "emphasis": false
+  },
+  {
+   "text": "Topi",
+   "from": 2124,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "berikutnya",
+   "from": 2136,
+   "durationInFrames": 20,
+   "emphasis": true
+  },
+  {
+   "text": "pengantar",
+   "from": 2163,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "susu",
+   "from": 2178,
+   "durationInFrames": 20,
+   "emphasis": true
+  },
+  {
+   "text": "yang",
+   "from": 2205,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "datang",
+   "from": 2211,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "sebelum",
+   "from": 2220,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "matahari",
+   "from": 2229,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "terbit",
+   "from": 2241,
+   "durationInFrames": 17,
+   "emphasis": false
+  },
+  {
+   "text": "Satu",
+   "from": 2289,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "topi",
+   "from": 2295,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "lagi",
+   "from": 2301,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "pensiun",
+   "from": 2310,
+   "durationInFrames": 24,
+   "emphasis": true
+  }
+ ],
+ "audio": {
+  "vo": [
+   "narration_P1.mp3",
+   "narration_P2.mp3",
+   "narration_P3.mp3",
+   "narration_P4.mp3",
+   "narration_P5.mp3"
+  ],
+  "music": "music.mp3",
+  "musicBase": 0.45,
+  "duckGain": 0.4,
+  "attackFrames": 6,
+  "releaseFrames": 12,
+  "speechSpans": [
+   [
+    3,
+    81
+   ],
+   [
+    93,
+    162
+   ],
+   [
+    183,
+    267
+   ],
+   [
+    294,
+    348
+   ],
+   [
+    369,
+    447
+   ],
+   [
+    483,
+    558
+   ],
+   [
+    567,
+    600
+   ],
+   [
+    618,
+    663
+   ],
+   [
+    675,
+    705
+   ],
+   [
+    729,
+    747
+   ],
+   [
+    780,
+    801
+   ],
+   [
+    810,
+    828
+   ],
+   [
+    849,
+    867
+   ],
+   [
+    900,
+    951
+   ],
+   [
+    969,
+    987
+   ],
+   [
+    1002,
+    1020
+   ],
+   [
+    1047,
+    1065
+   ],
+   [
+    1083,
+    1104
+   ],
+   [
+    1113,
+    1242
+   ],
+   [
+    1272,
+    1287
+   ],
+   [
+    1314,
+    1344
+   ],
+   [
+    1365,
+    1416
+   ],
+   [
+    1428,
+    1461
+   ],
+   [
+    1488,
+    1560
+   ],
+   [
+    1581,
+    1596
+   ],
+   [
+    1614,
+    1674
+   ],
+   [
+    1692,
+    1740
+   ],
+   [
+    1758,
+    1902
+   ],
+   [
+    1929,
+    1998
+   ],
+   [
+    2013,
+    2109
+   ],
+   [
+    2124,
+    2151
+   ],
+   [
+    2163,
+    2193
+   ],
+   [
+    2205,
+    2253
+   ],
+   [
+    2289,
+    2325
+   ]
+  ],
+  "ambience": {
+   "file": "ambience.mp3",
+   "volume": 0.25,
+   "coverage": [
+    0,
+    2370
+   ]
+  },
+  "sfx": [
+   {
+    "name": "lamp_buzz",
+    "file": "lamp_buzz.mp3",
+    "from": 3,
+    "durationInFrames": 16,
+    "volume": 0.5,
+    "shot": "S01"
+   },
+   {
+    "name": "plug_in",
+    "file": "plug_in.mp3",
+    "from": 34,
+    "durationInFrames": 9,
+    "volume": 0.9,
+    "shot": "S01"
+   },
+   {
+    "name": "plug_in",
+    "file": "plug_in.mp3",
+    "from": 66,
+    "durationInFrames": 9,
+    "volume": 0.8,
+    "shot": "S02"
+   },
+   {
+    "name": "wink_ting",
+    "file": "wink_ting.mp3",
+    "from": 72,
+    "durationInFrames": 19,
+    "volume": 0.4,
+    "shot": "S02"
+   },
+   {
+    "name": "board_buzz",
+    "file": "board_buzz.mp3",
+    "from": 96,
+    "durationInFrames": 25,
+    "volume": 0.4,
+    "shot": "S03"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 102,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S03"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 117,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S03"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 132,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S03"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 147,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S03"
+   },
+   {
+    "name": "bell_ring",
+    "file": "bell_ring.mp3",
+    "from": 165,
+    "durationInFrames": 43,
+    "volume": 0.8,
+    "shot": "S04"
+   },
+   {
+    "name": "receiver_lift",
+    "file": "receiver_lift.mp3",
+    "from": 204,
+    "durationInFrames": 10,
+    "volume": 0.6,
+    "shot": "S04"
+   },
+   {
+    "name": "plug_in",
+    "file": "plug_in.mp3",
+    "from": 252,
+    "durationInFrames": 9,
+    "volume": 0.7,
+    "shot": "S05"
+   },
+   {
+    "name": "plug_in",
+    "file": "plug_in.mp3",
+    "from": 276,
+    "durationInFrames": 9,
+    "volume": 0.7,
+    "shot": "S05"
+   },
+   {
+    "name": "laugh_kid",
+    "file": "laugh_kid.mp3",
+    "from": 303,
+    "durationInFrames": 28,
+    "volume": 0.5,
+    "shot": "S06"
+   },
+   {
+    "name": "plug_in",
+    "file": "plug_in.mp3",
+    "from": 330,
+    "durationInFrames": 9,
+    "volume": 0.5,
+    "shot": "S06"
+   },
+   {
+    "name": "laugh_kid",
+    "file": "laugh_kid.mp3",
+    "from": 360,
+    "durationInFrames": 28,
+    "volume": 0.6,
+    "shot": "S07"
+   },
+   {
+    "name": "angry_mutter",
+    "file": "angry_mutter.mp3",
+    "from": 411,
+    "durationInFrames": 34,
+    "volume": 0.55,
+    "shot": "S08"
+   },
+   {
+    "name": "gasp",
+    "file": "gasp.mp3",
+    "from": 435,
+    "durationInFrames": 13,
+    "volume": 0.4,
+    "shot": "S08"
+   },
+   {
+    "name": "door_creak",
+    "file": "door_creak.mp3",
+    "from": 465,
+    "durationInFrames": 31,
+    "volume": 0.5,
+    "shot": "S09"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 471,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S09"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 484,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S09"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 498,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S09"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 512,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S09"
+   },
+   {
+    "name": "stool_creak",
+    "file": "stool_creak.mp3",
+    "from": 531,
+    "durationInFrames": 16,
+    "volume": 0.4,
+    "shot": "S10"
+   },
+   {
+    "name": "headset_click",
+    "file": "headset_click.mp3",
+    "from": 552,
+    "durationInFrames": 5,
+    "volume": 0.4,
+    "shot": "S10"
+   },
+   {
+    "name": "plug_in",
+    "file": "plug_in.mp3",
+    "from": 621,
+    "durationInFrames": 9,
+    "volume": 0.6,
+    "shot": "S11"
+   },
+   {
+    "name": "lamp_buzz",
+    "file": "lamp_buzz.mp3",
+    "from": 684,
+    "durationInFrames": 16,
+    "volume": 0.7,
+    "shot": "S12"
+   },
+   {
+    "name": "cloth_rustle",
+    "file": "cloth_rustle.mp3",
+    "from": 738,
+    "durationInFrames": 16,
+    "volume": 0.3,
+    "shot": "S13"
+   },
+   {
+    "name": "cord_slide",
+    "file": "cord_slide.mp3",
+    "from": 795,
+    "durationInFrames": 19,
+    "volume": 0.4,
+    "shot": "S14"
+   },
+   {
+    "name": "plug_in",
+    "file": "plug_in.mp3",
+    "from": 813,
+    "durationInFrames": 9,
+    "volume": 0.9,
+    "shot": "S14"
+   },
+   {
+    "name": "line_crackle",
+    "file": "line_crackle.mp3",
+    "from": 891,
+    "durationInFrames": 25,
+    "volume": 0.35,
+    "shot": "S15"
+   },
+   {
+    "name": "cord_slide",
+    "file": "cord_slide.mp3",
+    "from": 918,
+    "durationInFrames": 19,
+    "volume": 0.4,
+    "shot": "S16"
+   },
+   {
+    "name": "plug_in",
+    "file": "plug_in.mp3",
+    "from": 945,
+    "durationInFrames": 9,
+    "volume": 0.9,
+    "shot": "S16"
+   },
+   {
+    "name": "bell_ring",
+    "file": "bell_ring.mp3",
+    "from": 972,
+    "durationInFrames": 43,
+    "volume": 0.9,
+    "shot": "S17"
+   },
+   {
+    "name": "receiver_lift",
+    "file": "receiver_lift.mp3",
+    "from": 1008,
+    "durationInFrames": 10,
+    "volume": 0.6,
+    "shot": "S17"
+   },
+   {
+    "name": "connect_click",
+    "file": "connect_click.mp3",
+    "from": 1050,
+    "durationInFrames": 7,
+    "volume": 0.6,
+    "shot": "S18"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1104,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S19"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1119,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S19"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1134,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S19"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1149,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S19"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1164,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S19"
+   },
+   {
+    "name": "finger_tap",
+    "file": "finger_tap.mp3",
+    "from": 1188,
+    "durationInFrames": 5,
+    "volume": 0.5,
+    "shot": "S20"
+   },
+   {
+    "name": "finger_tap",
+    "file": "finger_tap.mp3",
+    "from": 1206,
+    "durationInFrames": 5,
+    "volume": 0.5,
+    "shot": "S20"
+   },
+   {
+    "name": "cloth_rustle",
+    "file": "cloth_rustle.mp3",
+    "from": 1242,
+    "durationInFrames": 16,
+    "volume": 0.35,
+    "shot": "S21"
+   },
+   {
+    "name": "plug_in",
+    "file": "plug_in.mp3",
+    "from": 1266,
+    "durationInFrames": 9,
+    "volume": 0.8,
+    "shot": "S21"
+   },
+   {
+    "name": "coin_clink",
+    "file": "coin_clink.mp3",
+    "from": 1311,
+    "durationInFrames": 19,
+    "volume": 0.5,
+    "shot": "S22"
+   },
+   {
+    "name": "coin_clink",
+    "file": "coin_clink.mp3",
+    "from": 1322,
+    "durationInFrames": 19,
+    "volume": 0.5,
+    "shot": "S22"
+   },
+   {
+    "name": "coin_clink",
+    "file": "coin_clink.mp3",
+    "from": 1332,
+    "durationInFrames": 19,
+    "volume": 0.5,
+    "shot": "S22"
+   },
+   {
+    "name": "coin_clink",
+    "file": "coin_clink.mp3",
+    "from": 1342,
+    "durationInFrames": 19,
+    "volume": 0.5,
+    "shot": "S22"
+   },
+   {
+    "name": "clock_tick",
+    "file": "clock_tick.mp3",
+    "from": 1363,
+    "durationInFrames": 3,
+    "volume": 0.45,
+    "shot": "S23"
+   },
+   {
+    "name": "clock_tick",
+    "file": "clock_tick.mp3",
+    "from": 1371,
+    "durationInFrames": 3,
+    "volume": 0.45,
+    "shot": "S23"
+   },
+   {
+    "name": "clock_tick",
+    "file": "clock_tick.mp3",
+    "from": 1378,
+    "durationInFrames": 3,
+    "volume": 0.45,
+    "shot": "S23"
+   },
+   {
+    "name": "clock_tick",
+    "file": "clock_tick.mp3",
+    "from": 1386,
+    "durationInFrames": 3,
+    "volume": 0.45,
+    "shot": "S23"
+   },
+   {
+    "name": "clock_tick",
+    "file": "clock_tick.mp3",
+    "from": 1393,
+    "durationInFrames": 3,
+    "volume": 0.45,
+    "shot": "S23"
+   },
+   {
+    "name": "clock_tick",
+    "file": "clock_tick.mp3",
+    "from": 1401,
+    "durationInFrames": 3,
+    "volume": 0.45,
+    "shot": "S23"
+   },
+   {
+    "name": "clock_tick",
+    "file": "clock_tick.mp3",
+    "from": 1408,
+    "durationInFrames": 3,
+    "volume": 0.45,
+    "shot": "S23"
+   },
+   {
+    "name": "clock_tick",
+    "file": "clock_tick.mp3",
+    "from": 1416,
+    "durationInFrames": 3,
+    "volume": 0.45,
+    "shot": "S23"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1428,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S24"
+   },
+   {
+    "name": "sign_creak",
+    "file": "sign_creak.mp3",
+    "from": 1440,
+    "durationInFrames": 28,
+    "volume": 0.4,
+    "shot": "S24"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1441,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S24"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1453,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S24"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1466,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S24"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1478,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S24"
+   },
+   {
+    "name": "suspense_sting",
+    "file": "suspense_sting.mp3",
+    "from": 1518,
+    "durationInFrames": 43,
+    "volume": 0.4,
+    "shot": "S25"
+   },
+   {
+    "name": "wink_ting",
+    "file": "wink_ting.mp3",
+    "from": 1581,
+    "durationInFrames": 19,
+    "volume": 0.4,
+    "shot": "S26"
+   },
+   {
+    "name": "plug_in",
+    "file": "plug_in.mp3",
+    "from": 1608,
+    "durationInFrames": 9,
+    "volume": 0.7,
+    "shot": "S26"
+   },
+   {
+    "name": "angry_mutter",
+    "file": "angry_mutter.mp3",
+    "from": 1638,
+    "durationInFrames": 34,
+    "volume": 0.4,
+    "shot": "S27"
+   },
+   {
+    "name": "relay_click",
+    "file": "relay_click.mp3",
+    "from": 1692,
+    "durationInFrames": 3,
+    "volume": 0.6,
+    "shot": "S28"
+   },
+   {
+    "name": "relay_click",
+    "file": "relay_click.mp3",
+    "from": 1695,
+    "durationInFrames": 3,
+    "volume": 0.6,
+    "shot": "S28"
+   },
+   {
+    "name": "relay_click",
+    "file": "relay_click.mp3",
+    "from": 1698,
+    "durationInFrames": 3,
+    "volume": 0.6,
+    "shot": "S28"
+   },
+   {
+    "name": "relay_click",
+    "file": "relay_click.mp3",
+    "from": 1701,
+    "durationInFrames": 3,
+    "volume": 0.6,
+    "shot": "S28"
+   },
+   {
+    "name": "switch_whir",
+    "file": "switch_whir.mp3",
+    "from": 1722,
+    "durationInFrames": 28,
+    "volume": 0.6,
+    "shot": "S28"
+   },
+   {
+    "name": "paper_rustle",
+    "file": "paper_rustle.mp3",
+    "from": 1761,
+    "durationInFrames": 19,
+    "volume": 0.5,
+    "shot": "S29"
+   },
+   {
+    "name": "stamp_thud",
+    "file": "stamp_thud.mp3",
+    "from": 1800,
+    "durationInFrames": 10,
+    "volume": 0.6,
+    "shot": "S29"
+   },
+   {
+    "name": "relay_click",
+    "file": "relay_click.mp3",
+    "from": 1830,
+    "durationInFrames": 3,
+    "volume": 0.45,
+    "shot": "S30"
+   },
+   {
+    "name": "relay_click",
+    "file": "relay_click.mp3",
+    "from": 1839,
+    "durationInFrames": 3,
+    "volume": 0.45,
+    "shot": "S30"
+   },
+   {
+    "name": "relay_click",
+    "file": "relay_click.mp3",
+    "from": 1848,
+    "durationInFrames": 3,
+    "volume": 0.45,
+    "shot": "S30"
+   },
+   {
+    "name": "relay_click",
+    "file": "relay_click.mp3",
+    "from": 1857,
+    "durationInFrames": 3,
+    "volume": 0.45,
+    "shot": "S30"
+   },
+   {
+    "name": "relay_click",
+    "file": "relay_click.mp3",
+    "from": 1866,
+    "durationInFrames": 3,
+    "volume": 0.45,
+    "shot": "S30"
+   },
+   {
+    "name": "relay_click",
+    "file": "relay_click.mp3",
+    "from": 1875,
+    "durationInFrames": 3,
+    "volume": 0.45,
+    "shot": "S30"
+   },
+   {
+    "name": "relay_click",
+    "file": "relay_click.mp3",
+    "from": 1884,
+    "durationInFrames": 3,
+    "volume": 0.45,
+    "shot": "S30"
+   },
+   {
+    "name": "relay_click",
+    "file": "relay_click.mp3",
+    "from": 1893,
+    "durationInFrames": 3,
+    "volume": 0.45,
+    "shot": "S30"
+   },
+   {
+    "name": "crank_ring",
+    "file": "crank_ring.mp3",
+    "from": 1908,
+    "durationInFrames": 37,
+    "volume": 0.6,
+    "shot": "S31"
+   },
+   {
+    "name": "stove_crackle",
+    "file": "stove_crackle.mp3",
+    "from": 1944,
+    "durationInFrames": 46,
+    "volume": 0.4,
+    "shot": "S31"
+   },
+   {
+    "name": "plug_out",
+    "file": "plug_out.mp3",
+    "from": 2004,
+    "durationInFrames": 10,
+    "volume": 0.7,
+    "shot": "S32"
+   },
+   {
+    "name": "sigh_breath",
+    "file": "sigh_breath.mp3",
+    "from": 2016,
+    "durationInFrames": 28,
+    "volume": 0.5,
+    "shot": "S32"
+   },
+   {
+    "name": "clock_tick",
+    "file": "clock_tick.mp3",
+    "from": 2049,
+    "durationInFrames": 3,
+    "volume": 0.4,
+    "shot": "S33"
+   },
+   {
+    "name": "clock_tick",
+    "file": "clock_tick.mp3",
+    "from": 2064,
+    "durationInFrames": 3,
+    "volume": 0.4,
+    "shot": "S33"
+   },
+   {
+    "name": "clock_tick",
+    "file": "clock_tick.mp3",
+    "from": 2079,
+    "durationInFrames": 3,
+    "volume": 0.4,
+    "shot": "S33"
+   },
+   {
+    "name": "clock_tick",
+    "file": "clock_tick.mp3",
+    "from": 2094,
+    "durationInFrames": 3,
+    "volume": 0.4,
+    "shot": "S33"
+   },
+   {
+    "name": "clock_tick",
+    "file": "clock_tick.mp3",
+    "from": 2109,
+    "durationInFrames": 3,
+    "volume": 0.4,
+    "shot": "S33"
+   },
+   {
+    "name": "hat_whoosh",
+    "file": "hat_whoosh.mp3",
+    "from": 2130,
+    "durationInFrames": 22,
+    "volume": 0.6,
+    "shot": "S34"
+   },
+   {
+    "name": "hat_settle",
+    "file": "hat_settle.mp3",
+    "from": 2166,
+    "durationInFrames": 7,
+    "volume": 0.6,
+    "shot": "S34"
+   },
+   {
+    "name": "bottle_clink",
+    "file": "bottle_clink.mp3",
+    "from": 2169,
+    "durationInFrames": 16,
+    "volume": 0.4,
+    "shot": "S34"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 2212,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S35"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 2226,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S35"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 2240,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S35"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 2253,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S35"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 2267,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S35"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 2283,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S36"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 2296,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S36"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 2308,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S36"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 2321,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S36"
+   }
+  ]
+ }
+}

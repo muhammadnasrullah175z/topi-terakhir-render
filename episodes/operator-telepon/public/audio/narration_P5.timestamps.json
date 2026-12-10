@@ -1,0 +1,70 @@
+{
+ "source": "google/gemini-3.5-transcribe word timestamps on tr5.json; text = locked script words (tools/align_timestamps.py)",
+ "words": [
+  {
+   "text": "Topi",
+   "start": 0.1,
+   "end": 0.5
+  },
+  {
+   "text": "berikutnya:",
+   "start": 0.5,
+   "end": 1
+  },
+  {
+   "text": "pengantar",
+   "start": 1.4,
+   "end": 1.9
+  },
+  {
+   "text": "susu,",
+   "start": 1.9,
+   "end": 2.4
+  },
+  {
+   "text": "yang",
+   "start": 2.8,
+   "end": 3
+  },
+  {
+   "text": "datang",
+   "start": 3,
+   "end": 3.3
+  },
+  {
+   "text": "sebelum",
+   "start": 3.3,
+   "end": 3.6
+  },
+  {
+   "text": "matahari",
+   "start": 3.6,
+   "end": 4
+  },
+  {
+   "text": "terbit.",
+   "start": 4,
+   "end": 4.4
+  },
+  {
+   "text": "Satu",
+   "start": 5.6,
+   "end": 5.8
+  },
+  {
+   "text": "topi",
+   "start": 5.8,
+   "end": 6
+  },
+  {
+   "text": "lagi",
+   "start": 6,
+   "end": 6.3
+  },
+  {
+   "text": "pensiun.",
+   "start": 6.3,
+   "end": 6.8
+  }
+ ]
+}
