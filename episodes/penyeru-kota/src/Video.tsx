@@ -20,7 +20,8 @@ const Dissolve: React.FC<{ frames: number; children: React.ReactNode }> = ({ fra
  */
 // C-01 (penyeru-kota CHECK 1, visual_gap FAIL): every shot also gets the channel base grade, a mid lift and a saturation
 // boost measured against the references (gamma 0.85, saturate 1.3). The per-shot gamma multiplies on top.
-const BASE_GAMMA = 0.85, BASE_SAT = 1.3;
+// C2-01 (CHECK 2: saturation .384 < .407, detail .130 < .148): stronger saturation plus a light unsharp kernel.
+const BASE_GAMMA = 0.85, BASE_SAT = 1.45, SHARP = 0.3;
 const Graded: React.FC<{ gamma?: number; children: React.ReactNode }> = ({ gamma, children }) => {
   const g = Math.round((gamma && gamma < 0.999 ? gamma : 1) * BASE_GAMMA * 1000) / 1000;
   const id = `grade-${Math.round(g * 1000)}`;
@@ -34,6 +35,7 @@ const Graded: React.FC<{ gamma?: number; children: React.ReactNode }> = ({ gamma
             <feFuncB type="gamma" amplitude={1} exponent={g} offset={0} />
           </feComponentTransfer>
           <feColorMatrix type="saturate" values={String(BASE_SAT)} />
+          <feConvolveMatrix order="3" preserveAlpha="true" kernelMatrix={`0 ${-SHARP} 0 ${-SHARP} ${1 + 4 * SHARP} ${-SHARP} 0 ${-SHARP} 0`} />
         </filter>
       </svg>
       <AbsoluteFill style={{ filter: `url(#${id})` }}>{children}</AbsoluteFill>

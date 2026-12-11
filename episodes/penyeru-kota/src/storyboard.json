@@ -1423,7 +1423,7 @@
       0,
       -0.75
      ],
-     "facing": -1.249,
+     "facing": -0.699,
      "expression": "thinking",
      "state": "write",
      "expressionChanges": [
@@ -1440,7 +1440,7 @@
       0,
       -0.8
      ],
-     "facing": -0.473,
+     "facing": -0.031,
      "expression": "smug"
     }
    ],
@@ -1448,14 +1448,14 @@
     "fov": 40,
     "path": [
      [
-      -1.0,
-      1.45,
-      -2.4
+      -0.05,
+      1.5,
+      -2.45
      ],
      [
-      -0.85,
-      1.42,
-      -2.2
+      -0.1,
+      1.48,
+      -2.25
      ]
     ],
     "target": [
@@ -2279,13 +2279,13 @@
        2.6
       ],
       "start": 0.0,
-      "end": 1.9
+      "end": 2.0
      },
      "state": "walk"
     }
    ],
    "camera": {
-    "fov": 50,
+    "fov": 60,
     "path": [
      [
       -2.6,
@@ -3194,6 +3194,18 @@
     ],
     "easing": "easeInOutCubic"
    },
+   "extras": [
+    {
+     "type": "glow",
+     "p": [
+      4.3,
+      2.4,
+      5.4
+     ],
+     "intensity": 7,
+     "color": "#ffe2b8"
+    }
+   ],
    "sfx": [
     {
      "t": 0.1,
@@ -3450,7 +3462,6 @@
    "ambience": "square_1750"
   },
   {
-   "backOk": "memaku maklumat ke tiang: badan memang menghadap tiang",
    "id": "S23",
    "part": 3,
    "stage": 3,
@@ -3478,7 +3489,7 @@
       0,
       -12.05
      ],
-     "facing": 2.231,
+     "facing": 0.67,
      "expression": "neutral",
      "accessories": [
       "frock_coat",
@@ -3493,14 +3504,14 @@
     "fov": 45,
     "path": [
      [
-      4.6,
+      5.0,
       1.6,
-      -10.2
+      -11.6
      ],
      [
-      4.3,
+      4.6,
       1.6,
-      -10.5
+      -11.75
      ]
     ],
     "target": [

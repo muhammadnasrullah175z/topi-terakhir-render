@@ -163,7 +163,7 @@ export const RegisterBook: React.FC<{ p: Vec3; rot?: Vec3; t: number; markAt?: n
 
 /** Travelling players' wagon stage (R5: Hamlet's jibe at actors who bellow like the town crier). */
 export const PlayersStage: React.FC<{ p: Vec3; rotY?: number; t: number }> = ({ p, rotY = 0, t }) => {
-  const curtain = useStripes("#5a1e3a", "#7a2e4a", 14);
+  const curtain = useStripes("#9a2a4a", "#c8445e", 14); // C2-05 (CHECK 2): S20 brightness .16, the curtain was near-black
   return (<group position={p} rotation-y={rotY}>
     <mesh position={[0, 0.6, 0]} castShadow receiveShadow><boxGeometry args={[3.2, 0.12, 2.0]} /><meshStandardMaterial roughnessMap={grain()} bumpMap={grain()} bumpScale={0.02} color="#8a6a44" roughness={0.9} /></mesh>
     <mesh position={[0, 0.3, 1.0]} castShadow><boxGeometry args={[3.2, 0.6, 0.04]} /><meshStandardMaterial map={curtain} roughness={0.95} /></mesh>
