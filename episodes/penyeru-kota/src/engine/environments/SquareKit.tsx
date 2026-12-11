@@ -36,7 +36,8 @@ const Cobbles: React.FC<{ seed: number; wet: boolean }> = ({ seed, wet }) => {
       const n = fbm2(Math.floor(sx) * 0.7 + seed, Math.floor(sz) * 0.7); const gap = Math.abs(sx % 1) < 0.13 || Math.abs(sz % 1) < 0.13;
       const dirt = Math.max(0, fbm2(x * 0.12 + seed, z * 0.12) - 0.55) * 2.2; const puddle = wet ? Math.max(0, fbm2(x * 0.2 + 3, z * 0.25) - 0.66) * 2.5 : 0;
       p.setY(i, gap ? -0.012 : 0.01 * n);
-      c.setHSL(0.08 + n * 0.03, 0.12 + dirt * 0.15, (gap ? 0.16 : 0.33 + n * 0.12) - dirt * 0.08 - puddle * 0.1); cols.push(c.r, c.g, c.b);
+      // C-01 (CHECK 1): pale grey cobbles made the square murky and colourless next to the references; warm ochre stones, dark joints
+      c.setHSL(0.075 + n * 0.04, (wet ? 0.26 : 0.34) + n * 0.12 + dirt * 0.1, (gap ? 0.1 : 0.4 + n * 0.16) - dirt * 0.08 - puddle * 0.1); cols.push(c.r, c.g, c.b);
     }
     g.setAttribute("color", new THREE.Float32BufferAttribute(cols, 3)); g.computeVertexNormals(); return g;
   }, [seed, wet]);

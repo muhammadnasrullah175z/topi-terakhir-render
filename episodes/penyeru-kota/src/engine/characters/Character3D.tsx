@@ -121,13 +121,16 @@ const Hat3D: React.FC<{ kind: HatKind; color: string; r: number }> = ({ kind, co
     case "top_hat": return (<group position={[0, r * 0.78, 0]}>
       {C(r * 0.66, r * 0.62, r * 1.15, r * 0.6, m)}{hullC(r * 0.66, r * 0.62, r * 1.15, r * 0.6)}{C(r * 0.635, r * 0.635, r * 0.18, r * 0.14, band)}{C(r * 1.08, r * 1.08, r * 0.05, 0, m)}
     </group>);
-    case "tricorn": return (<group position={[0, r * 0.68, 0]}>
-      <mesh material={m} scale={[r * 0.95, r * 0.5, r * 0.95]} castShadow><sphereGeometry args={[1, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2]} /></mesh>
-      {[0, 1, 2].map((i) => { const a = (i / 3) * Math.PI * 2 + Math.PI / 3; return (
-        <group key={i} rotation-y={a}><mesh position={[0, r * 0.14, r * 0.92]} rotation-x={-0.95} material={m} castShadow><boxGeometry args={[r * 1.55, r * 0.5, r * 0.06]} /></mesh>
-          <mesh position={[0, r * 0.33, r * 0.82]} rotation-x={-0.95} material={gold}><boxGeometry args={[r * 1.5, r * 0.05, r * 0.07]} /></mesh></group>); })}
-      <Ball p={[r * 0.75, r * 0.3, r * 0.55]} r={r * 0.1} mat={mat("#f2efe6")} />
-    </group>);
+    case "tricorn": { // C-13 (CHECK 1): three tilted flat boxes read as broken shards; now one closed triangular cocked brim
+      const mD = mat(color, { emissive: color, emissiveIntensity: 0.32, side: THREE.DoubleSide }); const goldD = mat("#d9a93c", { metalness: 0.8, roughness: 0.3, side: THREE.DoubleSide });
+      return (<group position={[0, r * 0.6, 0]}>
+      <mesh material={m} scale={[r * 0.92, r * 0.55, r * 0.92]} castShadow><sphereGeometry args={[1, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2]} /></mesh>
+      <mesh position={[0, r * 0.2, 0]} material={mD} castShadow receiveShadow><cylinderGeometry args={[r * 1.32, r * 1.0, r * 0.46, 3, 1, true]} /></mesh>
+      <mesh position={[0, r * 0.2, 0]} material={hullMat} scale={1.04}><cylinderGeometry args={[r * 1.32, r * 1.0, r * 0.46, 3, 1, true]} /></mesh>
+      <mesh position={[0, -r * 0.02, 0]} material={m}><cylinderGeometry args={[r * 1.0, r * 1.0, r * 0.04, 3]} /></mesh>
+      <mesh position={[0, r * 0.43, 0]} material={goldD}><cylinderGeometry args={[r * 1.335, r * 1.32, r * 0.05, 3, 1, true]} /></mesh>
+      <Ball p={[r * 0.55, r * 0.3, r * 0.7]} r={r * 0.11} mat={mat("#f2efe6")} />
+    </group>); }
     case "pillbox": return (<group position={[0, r * 0.74, r * 0.04]} rotation-z={0.12} rotation-x={-0.1}>
       {C(r * 0.6, r * 0.62, r * 0.42, r * 0.12, m)}{hullC(r * 0.6, r * 0.62, r * 0.42, r * 0.12)}
       {C(r * 0.625, r * 0.635, r * 0.07, r * 0.3, gold)}{C(r * 0.625, r * 0.635, r * 0.05, -r * 0.04, gold)}

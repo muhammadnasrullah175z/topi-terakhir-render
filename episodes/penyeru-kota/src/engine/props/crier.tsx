@@ -19,9 +19,10 @@ const canvasTex = (w: number, h: number, draw: (g: CanvasRenderingContext2D) => 
 export const useStone = (seed: number, rx = 1, ry = 1, warm = true) => useMemo(() => canvasTex(512, 512, (g) => {
   const r = mulberry32(seed); g.fillStyle = warm ? "#b8ab92" : "#9a978e"; g.fillRect(0, 0, 512, 512);
   for (let y = 0; y < 512; y += 64) for (let x = (y / 64) % 2 ? -48 : 0; x < 512; x += 96) {
-    const l = 58 + r() * 14; g.fillStyle = warm ? `hsl(${38 + r() * 8},${16 + r() * 8}%,${l}%)` : `hsl(40,${4 + r() * 4}%,${l - 6}%)`; g.fillRect(x + 2, y + 2, 92, 60);
+    const l = 58 + r() * 14; g.fillStyle = warm ? `hsl(${32 + r() * 10},${28 + r() * 12}%,${l}%)` : `hsl(38,${10 + r() * 6}%,${l - 6}%)`; g.fillRect(x + 2, y + 2, 92, 60);
     for (let k = 0; k < 30; k++) { g.fillStyle = `rgba(60,50,40,${r() * 0.12})`; g.fillRect(x + r() * 90, y + r() * 58, 2 + r() * 6, 1 + r() * 2); } }
-  g.strokeStyle = "rgba(50,42,34,0.55)"; g.lineWidth = 3; for (let y = 0; y <= 512; y += 64) { g.beginPath(); g.moveTo(0, y); g.lineTo(512, y); g.stroke(); }
+  g.strokeStyle = "rgba(40,32,26,0.8)"; g.lineWidth = 4; for (let y = 0; y <= 512; y += 64) { g.beginPath(); g.moveTo(0, y); g.lineTo(512, y); g.stroke();
+    for (let x = (y / 64) % 2 ? -48 : 0; x < 512; x += 96) { g.beginPath(); g.moveTo(x, y); g.lineTo(x, y + 64); g.stroke(); } }
   for (let k = 0; k < 26; k++) { g.fillStyle = `rgba(${110 + r() * 40},${130 + r() * 30},70,${0.15 + r() * 0.2})`; g.beginPath(); g.arc(r() * 512, r() * 512, 4 + r() * 18, 0, 6.28); g.fill(); }
 }, rx, ry), [seed, rx, ry, warm]);
 
@@ -177,7 +178,9 @@ const useSignTex = (text: string, bg = "#2a1e14", fg = "#e8c870") => useMemo(() 
   g.fillStyle = bg; g.fillRect(0, 0, 512, 128); g.strokeStyle = fg; g.lineWidth = 6; g.strokeRect(8, 8, 496, 112); g.fillStyle = fg; g.font = "bold 56px Georgia"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(text, 256, 68); }), [text, bg, fg]);
 export const SignBoard: React.FC<{ p: Vec3; text: string; rotY?: number; w?: number; bg?: string; fg?: string }> = ({ p, text, rotY = 0, w = 1.4, bg, fg }) => {
   const tex = useSignTex(text, bg, fg);
-  return <mesh position={p} rotation-y={rotY} castShadow><boxGeometry args={[w, w / 4, 0.04]} /><meshStandardMaterial map={tex} roughness={0.7} /></mesh>;
+  // C-02 (CHECK 1): one map on every box face printed the text mirrored on the back ("SREYA"); text only on the front face
+  const plain = <meshStandardMaterial color={bg ?? "#e8dcc0"} roughness={0.8} />;
+  return <mesh position={p} rotation-y={rotY} castShadow>{[0, 1, 2, 3].map((k) => React.cloneElement(plain, { key: k, attach: `material-${k}` }))}<meshStandardMaterial attach="material-4" map={tex} roughness={0.7} /><meshStandardMaterial attach="material-5" color="#5a4430" roughness={0.9} /><boxGeometry args={[w, w / 4, 0.04]} /></mesh>;
 };
 
 /** Notice nailed to the inn doorpost (R6): the sheet slides from the hand to the post at `at`, nail heads appear on the hammer hits. */

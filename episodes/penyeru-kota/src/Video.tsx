@@ -18,18 +18,22 @@ const Dissolve: React.FC<{ frames: number; children: React.ReactNode }> = ({ fra
  * C-06c: shadow-lift grade for shots darker than the references. An SVG gamma transfer in sRGB space raises mids and shadows
  * while 0 stays black and 1 stays white (no clipped highlights). Captions and brand sit outside the grade.
  */
+// C-01 (penyeru-kota CHECK 1, visual_gap FAIL): every shot also gets the channel base grade, a mid lift and a saturation
+// boost measured against the references (gamma 0.85, saturate 1.3). The per-shot gamma multiplies on top.
+const BASE_GAMMA = 0.85, BASE_SAT = 1.3;
 const Graded: React.FC<{ gamma?: number; children: React.ReactNode }> = ({ gamma, children }) => {
-  if (!gamma || gamma >= 0.999) return <>{children}</>;
-  const id = `grade-${Math.round(gamma * 1000)}`;
+  const g = Math.round((gamma && gamma < 0.999 ? gamma : 1) * BASE_GAMMA * 1000) / 1000;
+  const id = `grade-${Math.round(g * 1000)}`;
   return (
     <AbsoluteFill>
       <svg width={0} height={0} style={{ position: "absolute" }}>
         <filter id={id} colorInterpolationFilters="sRGB">
           <feComponentTransfer>
-            <feFuncR type="gamma" amplitude={1} exponent={gamma} offset={0} />
-            <feFuncG type="gamma" amplitude={1} exponent={gamma} offset={0} />
-            <feFuncB type="gamma" amplitude={1} exponent={gamma} offset={0} />
+            <feFuncR type="gamma" amplitude={1} exponent={g} offset={0} />
+            <feFuncG type="gamma" amplitude={1} exponent={g} offset={0} />
+            <feFuncB type="gamma" amplitude={1} exponent={g} offset={0} />
           </feComponentTransfer>
+          <feColorMatrix type="saturate" values={String(BASE_SAT)} />
         </filter>
       </svg>
       <AbsoluteFill style={{ filter: `url(#${id})` }}>{children}</AbsoluteFill>

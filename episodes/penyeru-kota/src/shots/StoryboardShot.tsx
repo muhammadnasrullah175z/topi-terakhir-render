@@ -40,7 +40,7 @@ export const StoryboardShot: React.FC<{ shot: Shot; board: Storyboard; lead?: nu
   return (
     <AbsoluteFill>
       <ThreeCanvas width={width} height={height} shadows
-        gl={{ antialias: true, toneMapping: THREE.ACESFilmicToneMapping, outputColorSpace: THREE.SRGBColorSpace, preserveDrawingBuffer: true }}
+        gl={{ antialias: true, toneMapping: THREE.NeutralToneMapping, toneMappingExposure: 1.08, outputColorSpace: THREE.SRGBColorSpace, preserveDrawingBuffer: true }}
         camera={{ fov: shot.camera.fov, position: shot.camera.path[0] }}>
         <ShotCamera def={shot.camera} u={u} t={t} />
         <ShotDOF def={shot.camera} u={u} scale={shot.scale} />

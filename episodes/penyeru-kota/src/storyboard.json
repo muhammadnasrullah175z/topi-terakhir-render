@@ -1083,7 +1083,7 @@
       0,
       6.2
      ],
-     "facing": 1.598,
+     "facing": -3.037,
      "expression": "shocked",
      "expressionChanges": [
       {
@@ -1097,14 +1097,14 @@
     "fov": 72,
     "path": [
      [
-      6.5,
+      -2.0,
       1.7,
-      9.0
+      10.0
      ],
      [
-      6.0,
+      -2.4,
       3.2,
-      9.6
+      10.8
      ]
     ],
     "target": [
@@ -1186,7 +1186,7 @@
       0,
       -11.95
      ],
-     "facing": 2.24,
+     "facing": 0.67,
      "expression": "thinking",
      "expressionChanges": [
       {
@@ -1423,7 +1423,7 @@
       0,
       -0.75
      ],
-     "facing": 1.654,
+     "facing": -1.249,
      "expression": "thinking",
      "state": "write",
      "expressionChanges": [
@@ -1440,7 +1440,7 @@
       0,
       -0.8
      ],
-     "facing": -2.985,
+     "facing": -0.473,
      "expression": "smug"
     }
    ],
@@ -1448,26 +1448,26 @@
     "fov": 40,
     "path": [
      [
-      0.6,
+      -1.0,
       1.45,
-      0.6
+      -2.4
      ],
      [
-      0.45,
-      1.4,
-      0.35
+      -0.85,
+      1.42,
+      -2.2
      ]
     ],
     "target": [
      [
-      -0.25,
-      1.15,
-      -0.95
+      -0.3,
+      1.2,
+      -0.75
      ],
      [
-      -0.2,
-      1.1,
-      -1.0
+      -0.3,
+      1.18,
+      -0.78
      ]
     ],
     "easing": "easeInOutCubic"
@@ -1753,26 +1753,6 @@
    "lighting": "square_1750",
    "characters": [
     {
-     "id": "warga",
-     "position": [
-      -4.5,
-      0,
-      4.8
-     ],
-     "facing": 0,
-     "expression": "neutral",
-     "walk": {
-      "to": [
-       -2.0,
-       0,
-       4.4
-      ],
-      "start": 0.0,
-      "end": 2.8
-     },
-     "state": "walk"
-    },
-    {
      "id": "topi",
      "position": [
       0.7,
@@ -1792,6 +1772,26 @@
      "actFrom": -1,
      "talking": true,
      "offGround": "berdiri di anak tangga teratas salib pasar (0.60 m, squareGroundY): kaki tertanam di batu"
+    },
+    {
+     "id": "warga",
+     "position": [
+      -4.5,
+      0,
+      4.8
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       -2.0,
+       0,
+       4.4
+      ],
+      "start": 0.0,
+      "end": 2.8
+     },
+     "state": "walk"
     }
    ],
    "camera": {
@@ -1907,7 +1907,7 @@
       0,
       -1.55
      ],
-     "facing": -2.558,
+     "facing": -1.43,
      "expression": "shocked",
      "accessories": [
       "bell_hand",
@@ -2012,7 +2012,7 @@
       0,
       -1.55
      ],
-     "facing": 2.37,
+     "facing": 0.67,
      "expression": "smirk",
      "accessories": [
       "bell_hand",
@@ -2295,22 +2295,22 @@
      [
       -2.4,
       1.5,
-      4.0
+      3.6
      ]
     ],
     "target": [
      [
       0.45,
       1.3,
-      10.4
+      11.0
      ],
      [
       0.4,
       1.3,
-      2.8
+      2.6
      ]
     ],
-    "easing": "linear"
+    "easing": "easeInOutCubic"
    },
    "sfx": [
     {
@@ -2365,10 +2365,10 @@
    "start": 28.0,
    "duration": 1.5,
    "narration": "Lonceng digoyang…",
-   "purpose": "ECU lonceng kuningan berayun di tangan Si Topi, debu pagi berkilau",
+   "purpose": "CU lonceng kuningan berayun di tangan Si Topi di samping wajahnya, debu pagi berkilau",
    "action": "lonceng diayun cepat sepanjang shot, bandul memukul; kamera sedikit bergetar mengikuti ayunan",
-   "scale": "ECU",
-   "cameraPlan": "ECU statis + getar",
+   "scale": "CU",
+   "cameraPlan": "CU statis + getar",
    "environment": {
     "kit": "square",
     "seed": 89,
@@ -2399,9 +2399,8 @@
      "offGround": "berdiri di anak tangga teratas salib pasar (0.60 m, squareGroundY): kaki tertanam di batu"
     }
    ],
-   "subjectOffscreen": "ECU lonceng di tangan kanan; kepala Si Topi sengaja di atas frame",
    "camera": {
-    "fov": 22,
+    "fov": 38,
     "path": [
      [
       1.75,
@@ -2416,14 +2415,14 @@
     ],
     "target": [
      [
-      0.95,
-      1.7,
-      0.7
+      0.8,
+      1.75,
+      0.55
      ],
      [
-      0.95,
-      1.72,
-      0.7
+      0.8,
+      1.78,
+      0.55
      ]
     ],
     "easing": "easeInOutCubic",
@@ -2741,12 +2740,12 @@
     "path": [
      [
       2.0,
-      1.9,
+      2.45,
       2.4
      ],
      [
       1.8,
-      1.9,
+      2.4,
       2.1
      ]
     ],
@@ -2758,7 +2757,7 @@
      ],
      [
       0.7,
-      1.85,
+      1.9,
       0.5
      ]
     ],
@@ -2799,7 +2798,7 @@
    "narration": "Dari perintah raja…",
    "purpose": "MCU rendah: gulungan terbuka dengan segel merah raja, Si Topi membaca dengan suara resmi",
    "action": "Si Topi membaca (mulut bergerak), alis naik pada 'raja'; kamera tilt naik dari segel ke wajah",
-   "scale": "MCU low",
+   "scale": "MCU",
    "cameraPlan": "tilt naik",
    "environment": {
     "kit": "square",
@@ -2818,7 +2817,7 @@
       0.6,
       0.5
      ],
-     "facing": -1.107,
+     "facing": -1.095,
      "expression": "deadpan",
      "accessories": [
       "bell_hand",
@@ -2837,25 +2836,25 @@
     "fov": 40,
     "path": [
      [
-      1.35,
-      1.35,
-      1.45
+      1.4,
+      2.2,
+      1.55
      ],
      [
-      1.3,
-      1.4,
-      1.4
+      1.35,
+      2.15,
+      1.45
      ]
     ],
     "target": [
      [
       0.75,
-      1.55,
+      1.6,
       0.55
      ],
      [
       0.72,
-      1.85,
+      1.95,
       0.5
      ]
     ],
@@ -2932,7 +2931,7 @@
       0,
       6.2
      ],
-     "facing": -1.85,
+     "facing": -1.43,
      "expression": "laughing",
      "state": "clap"
     }
@@ -3281,7 +3280,7 @@
       0,
       5.5
      ],
-     "facing": 0.952,
+     "facing": 0.67,
      "expression": "laughing",
      "state": "clap"
     }
@@ -3302,14 +3301,14 @@
     ],
     "target": [
      [
-      4.6,
-      1.6,
-      5.4
+      5.5,
+      1.9,
+      6.5
      ],
      [
-      1.2,
-      1.6,
-      1.2
+      0.7,
+      1.85,
+      0.5
      ]
     ],
     "easing": "easeInOutCubic"
@@ -3451,6 +3450,7 @@
    "ambience": "square_1750"
   },
   {
+   "backOk": "memaku maklumat ke tiang: badan memang menghadap tiang",
    "id": "S23",
    "part": 3,
    "stage": 3,
@@ -3601,7 +3601,7 @@
       0,
       -11.55
      ],
-     "facing": 1.821,
+     "facing": 0.67,
      "expression": "neutral",
      "state": "point",
      "talking": true
@@ -3613,7 +3613,7 @@
       0,
       -11.2
      ],
-     "facing": -2.185,
+     "facing": -1.43,
      "expression": "thinking",
      "expressionChanges": [
       {
@@ -3627,26 +3627,26 @@
     "fov": 48,
     "path": [
      [
-      3.4,
+      5.0,
       1.6,
-      -9.2
+      -8.4
      ],
      [
-      3.1,
+      4.8,
       1.6,
-      -9.5
+      -8.7
      ]
     ],
     "target": [
      [
-      2.8,
-      1.4,
-      -11.9
+      2.9,
+      1.35,
+      -11.6
      ],
      [
-      2.8,
-      1.4,
-      -11.9
+      2.9,
+      1.35,
+      -11.6
      ]
     ],
     "easing": "easeInOutCubic"
@@ -3724,7 +3724,7 @@
       0,
       -12.05
      ],
-     "facing": 1.469,
+     "facing": 0.67,
      "expression": "neutral",
      "accessories": [
       "frock_coat",
@@ -4394,7 +4394,7 @@
       0,
       2.5
      ],
-     "facing": -0.303,
+     "facing": 0.67,
      "expression": "laughing",
      "state": "offer"
     },
@@ -4405,22 +4405,22 @@
       0,
       3.3
      ],
-     "facing": 2.891,
+     "facing": -1.43,
      "expression": "smug"
     }
    ],
    "camera": {
-    "fov": 42,
+    "fov": 50,
     "path": [
      [
-      -1.2,
+      -4.9,
       1.5,
-      4.6
+      5.2
      ],
      [
-      -1.4,
+      -4.7,
       1.5,
-      4.3
+      4.9
      ]
     ],
     "target": [
@@ -4538,14 +4538,14 @@
     "fov": 70,
     "path": [
      [
-      -8.6,
+      -10.4,
       1.6,
-      -2.6
+      -1.0
      ],
      [
-      -8.8,
+      -10.6,
       1.7,
-      -3.0
+      -1.4
      ]
     ],
     "target": [
@@ -4556,7 +4556,7 @@
      ],
      [
       -10.4,
-      4.6,
+      4.4,
       -13
      ]
     ],
@@ -4658,7 +4658,7 @@
       0,
       -8.6
      ],
-     "facing": -2.646,
+     "facing": -1.43,
      "expression": "thinking",
      "accessories": [
       "bell_hand",
@@ -4672,26 +4672,26 @@
     "fov": 50,
     "path": [
      [
-      -7.6,
-      1.45,
-      -6.4
+      -5.6,
+      1.5,
+      -6.6
      ],
      [
-      -8.0,
-      1.45,
-      -6.6
+      -5.9,
+      1.5,
+      -6.8
      ]
     ],
     "target": [
      [
-      -9.6,
-      1.2,
-      -10.6
+      -8.3,
+      1.3,
+      -9.6
      ],
      [
-      -9.8,
-      1.2,
-      -11.0
+      -8.6,
+      1.3,
+      -10.0
      ]
     ],
     "easing": "easeInOutCubic"
@@ -4911,7 +4911,7 @@
       0,
       0.82
      ],
-     "facing": 0.968,
+     "facing": 0.67,
      "expression": "neutral",
      "pose": "sit",
      "state": "read"
@@ -4935,7 +4935,7 @@
       0,
       -0.42
      ],
-     "facing": -1.733,
+     "facing": -1.43,
      "expression": "thinking",
      "pose": "sit",
      "state": "read"
@@ -4952,19 +4952,19 @@
      [
       0.8,
       1.5,
-      1.1
+      1.2
      ]
     ],
     "target": [
      [
       2.3,
       1.4,
-      -2.2
+      -2.3
      ],
      [
-      2.2,
+      1.3,
       1.4,
-      -1.8
+      -1.1
      ]
     ],
     "easing": "easeInOutCubic"
@@ -5048,7 +5048,7 @@
       0,
       0.82
      ],
-     "facing": 2.744,
+     "facing": 0.67,
      "expression": "neutral",
      "pose": "sit",
      "state": "read"
@@ -5060,7 +5060,7 @@
       0,
       2.22
      ],
-     "facing": -2.667,
+     "facing": -1.43,
      "expression": "deadpan",
      "pose": "sit",
      "state": "read"
@@ -5286,7 +5286,7 @@
       0,
       -3.6
      ],
-     "facing": 2.024,
+     "facing": 0.67,
      "expression": "smirk",
      "state": "point"
     }
