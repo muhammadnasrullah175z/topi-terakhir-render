@@ -19,9 +19,9 @@ const canvasTex = (w: number, h: number, draw: (g: CanvasRenderingContext2D) => 
 export const useStone = (seed: number, rx = 1, ry = 1, warm = true) => useMemo(() => canvasTex(512, 512, (g) => {
   const r = mulberry32(seed); g.fillStyle = warm ? "#b8ab92" : "#9a978e"; g.fillRect(0, 0, 512, 512);
   for (let y = 0; y < 512; y += 64) for (let x = (y / 64) % 2 ? -48 : 0; x < 512; x += 96) {
-    const l = 58 + r() * 14; g.fillStyle = warm ? `hsl(${32 + r() * 10},${28 + r() * 12}%,${l}%)` : `hsl(38,${10 + r() * 6}%,${l - 6}%)`; g.fillRect(x + 2, y + 2, 92, 60);
+    const l = 50 + r() * 26; // C3-01 (CHECK 3 detail .143 < .148): wider per-stone value spread g.fillStyle = warm ? `hsl(${32 + r() * 10},${28 + r() * 12}%,${l}%)` : `hsl(38,${10 + r() * 6}%,${l - 6}%)`; g.fillRect(x + 2, y + 2, 92, 60);
     for (let k = 0; k < 30; k++) { g.fillStyle = `rgba(60,50,40,${r() * 0.12})`; g.fillRect(x + r() * 90, y + r() * 58, 2 + r() * 6, 1 + r() * 2); } }
-  g.strokeStyle = "rgba(40,32,26,0.8)"; g.lineWidth = 4; for (let y = 0; y <= 512; y += 64) { g.beginPath(); g.moveTo(0, y); g.lineTo(512, y); g.stroke();
+  g.strokeStyle = "rgba(34,26,20,1)"; g.lineWidth = 6; for (let y = 0; y <= 512; y += 64) { g.beginPath(); g.moveTo(0, y); g.lineTo(512, y); g.stroke();
     for (let x = (y / 64) % 2 ? -48 : 0; x < 512; x += 96) { g.beginPath(); g.moveTo(x, y); g.lineTo(x, y + 64); g.stroke(); } }
   for (let k = 0; k < 26; k++) { g.fillStyle = `rgba(${110 + r() * 40},${130 + r() * 30},70,${0.15 + r() * 0.2})`; g.beginPath(); g.arc(r() * 512, r() * 512, 4 + r() * 18, 0, 6.28); g.fill(); }
 }, rx, ry), [seed, rx, ry, warm]);
