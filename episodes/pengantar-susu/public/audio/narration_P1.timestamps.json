@@ -1,0 +1,35 @@
+{
+ "source": "google/gemini-3.5-transcribe word timestamps on tr1.json; text = locked script words (tools/align_timestamps.py)",
+ "words": [
+  {
+   "text": "Subuh-subuh…",
+   "start": 0.1,
+   "end": 1.2
+  },
+  {
+   "text": "susu",
+   "start": 1.3,
+   "end": 1.8
+  },
+  {
+   "text": "udah",
+   "start": 1.8,
+   "end": 2
+  },
+  {
+   "text": "di",
+   "start": 2,
+   "end": 2.1
+  },
+  {
+   "text": "depan",
+   "start": 2.1,
+   "end": 2.4
+  },
+  {
+   "text": "pintu.",
+   "start": 2.4,
+   "end": 2.9
+  }
+ ]
+}

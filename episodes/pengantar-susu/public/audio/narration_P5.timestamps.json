@@ -1,0 +1,45 @@
+{
+ "source": "google/gemini-3.5-transcribe word timestamps on tr5.json; text = locked script words (tools/align_timestamps.py)",
+ "words": [
+  {
+   "text": "Topi",
+   "start": 0.2,
+   "end": 0.4
+  },
+  {
+   "text": "berikutnya:",
+   "start": 0.4,
+   "end": 1
+  },
+  {
+   "text": "penyeru",
+   "start": 1.4,
+   "end": 1.9
+  },
+  {
+   "text": "kota.",
+   "start": 1.9,
+   "end": 2.4
+  },
+  {
+   "text": "Satu",
+   "start": 3,
+   "end": 3.3
+  },
+  {
+   "text": "topi",
+   "start": 3.3,
+   "end": 3.6
+  },
+  {
+   "text": "lagi",
+   "start": 3.6,
+   "end": 3.9
+  },
+  {
+   "text": "pensiun.",
+   "start": 3.9,
+   "end": 4.6
+  }
+ ]
+}

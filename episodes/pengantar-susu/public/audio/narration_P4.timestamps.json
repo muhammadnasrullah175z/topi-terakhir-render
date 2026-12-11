@@ -1,0 +1,245 @@
+{
+ "source": "google/gemini-3.5-transcribe word timestamps on tr4.json; text = locked script words (tools/align_timestamps.py)",
+ "words": [
+  {
+   "text": "Sampai",
+   "start": 0.1,
+   "end": 0.5
+  },
+  {
+   "text": "suatu",
+   "start": 0.5,
+   "end": 0.8
+  },
+  {
+   "text": "hari…",
+   "start": 0.8,
+   "end": 1.2
+  },
+  {
+   "text": "kulkas",
+   "start": 1.6,
+   "end": 2.1
+  },
+  {
+   "text": "masuk",
+   "start": 2.1,
+   "end": 2.5
+  },
+  {
+   "text": "ke",
+   "start": 2.5,
+   "end": 2.6
+  },
+  {
+   "text": "tiap",
+   "start": 2.6,
+   "end": 2.9
+  },
+  {
+   "text": "dapur.",
+   "start": 2.9,
+   "end": 3.4
+  },
+  {
+   "text": "Tahun",
+   "start": 3.7,
+   "end": 4.1
+  },
+  {
+   "text": "seribu",
+   "start": 4.1,
+   "end": 4.48
+  },
+  {
+   "text": "sembilan",
+   "start": 4.48,
+   "end": 4.86
+  },
+  {
+   "text": "ratus",
+   "start": 4.86,
+   "end": 5.24
+  },
+  {
+   "text": "lima",
+   "start": 5.24,
+   "end": 5.62
+  },
+  {
+   "text": "puluh,",
+   "start": 5.62,
+   "end": 6.0
+  },
+  {
+   "text": "delapan",
+   "start": 6.2,
+   "end": 6.6
+  },
+  {
+   "text": "dari",
+   "start": 6.6,
+   "end": 6.8
+  },
+  {
+   "text": "sepuluh",
+   "start": 6.8,
+   "end": 7.2
+  },
+  {
+   "text": "rumah",
+   "start": 7.2,
+   "end": 7.6
+  },
+  {
+   "text": "udah",
+   "start": 7.6,
+   "end": 7.9
+  },
+  {
+   "text": "punya.",
+   "start": 7.9,
+   "end": 8.3
+  },
+  {
+   "text": "Supermarket",
+   "start": 8.7,
+   "end": 9.3
+  },
+  {
+   "text": "jual",
+   "start": 9.3,
+   "end": 9.6
+  },
+  {
+   "text": "susu",
+   "start": 9.6,
+   "end": 9.9
+  },
+  {
+   "text": "kotak",
+   "start": 9.9,
+   "end": 10.2
+  },
+  {
+   "text": "kertas,",
+   "start": 10.2,
+   "end": 10.7
+  },
+  {
+   "text": "mobil",
+   "start": 11.1,
+   "end": 11.6
+  },
+  {
+   "text": "bikin",
+   "start": 11.6,
+   "end": 11.9
+  },
+  {
+   "text": "belanja",
+   "start": 11.9,
+   "end": 12.2
+  },
+  {
+   "text": "gampang.",
+   "start": 12.2,
+   "end": 12.8
+  },
+  {
+   "text": "Tahun",
+   "start": 13.2,
+   "end": 13.5
+  },
+  {
+   "text": "lima",
+   "start": 13.5,
+   "end": 13.8
+  },
+  {
+   "text": "puluh",
+   "start": 13.8,
+   "end": 14.1
+  },
+  {
+   "text": "empat,",
+   "start": 14.1,
+   "end": 14.4
+  },
+  {
+   "text": "separuh",
+   "start": 14.7,
+   "end": 15.1
+  },
+  {
+   "text": "lebih",
+   "start": 15.1,
+   "end": 15.4
+  },
+  {
+   "text": "susu",
+   "start": 15.4,
+   "end": 15.9
+  },
+  {
+   "text": "masih",
+   "start": 15.9,
+   "end": 16.3
+  },
+  {
+   "text": "diantar",
+   "start": 16.3,
+   "end": 16.7
+  },
+  {
+   "text": "ke",
+   "start": 16.7,
+   "end": 16.8
+  },
+  {
+   "text": "rumah.",
+   "start": 16.8,
+   "end": 17.2
+  },
+  {
+   "text": "Tahun",
+   "start": 17.6,
+   "end": 17.8
+  },
+  {
+   "text": "tujuh",
+   "start": 17.8,
+   "end": 18.1
+  },
+  {
+   "text": "puluh",
+   "start": 18.1,
+   "end": 18.4
+  },
+  {
+   "text": "satu?",
+   "start": 18.4,
+   "end": 18.7
+  },
+  {
+   "text": "Tinggal",
+   "start": 19.2,
+   "end": 19.5
+  },
+  {
+   "text": "sembilan",
+   "start": 19.5,
+   "end": 19.867
+  },
+  {
+   "text": "belas",
+   "start": 19.867,
+   "end": 20.233
+  },
+  {
+   "text": "persen.",
+   "start": 20.233,
+   "end": 20.6
+  }
+ ]
+}

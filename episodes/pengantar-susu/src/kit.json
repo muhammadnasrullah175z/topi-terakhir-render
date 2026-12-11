@@ -1,0 +1,316 @@
+{
+ "version": "1.0",
+ "changelog": [
+  {
+   "version": "1.0",
+   "reason": "kunci awal episode pengantar-susu: Si Topi (pet putih + kostum pengantar susu), 7 karakter pendukung, 4 lokasi + seed (rute susu 3 era, dapur 2 era, supermarket 1955 baru; jalan kota tua dipakai ulang dari StreetKit sebagai teaser penyeru kota), 7 rig cahaya baru, narasi eleven_v3, ambience + SFX + ducking"
+  }
+ ],
+ "channel": {
+  "name": "Topi Terakhir",
+  "watermark": true,
+  "outro": true,
+  "outroFromFrame": 2268
+ },
+ "characters": [
+  {
+   "id": "topi",
+   "name": "Si Topi (pengantar susu)",
+   "outfitColor": "#5b4a3a",
+   "height": 1.7,
+   "proportions": "kepala bulat putih ~40% tinggi badan, wajah minimal (2 mata titik, alis garis, mulut garis), lengan dan kaki garis hitam tipis",
+   "hat": "peaked_cap",
+   "hatColor": "#f2efe6",
+   "accessories": [
+    "bow_tie",
+    "change_belt",
+    "milk_carrier"
+   ],
+   "notes": "pet putih pengantar susu (topi dari akhir episode operator-telepon), dasi kupu-kupu hitam, sabuk penukar koin, pembawa botol kawat (kostum baru: bow_tie, change_belt, milk_carrier)"
+  },
+  {
+   "id": "ibu_30",
+   "name": "Ibu rumah tangga 1930-an",
+   "hat": "none",
+   "hatColor": "#3a2a1e",
+   "outfitColor": "#7a9a8a",
+   "height": 1.62,
+   "accessories": [
+    "pinafore",
+    "hair_bun"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "dapur dengan es-box (R6)"
+  },
+  {
+   "id": "ibu_55",
+   "name": "Ibu rumah tangga 1955",
+   "hat": "none",
+   "hatColor": "#6a3a22",
+   "outfitColor": "#e07a7a",
+   "height": 1.63,
+   "accessories": [
+    "hair_bun"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "kulkas listrik + supermarket (R7–R9)"
+  },
+  {
+   "id": "dipper",
+   "name": "Pengantar susu 1884 (ciduk)",
+   "hat": "flat_cap",
+   "hatColor": "#4a4036",
+   "outfitColor": "#6a5a42",
+   "height": 1.72,
+   "accessories": [
+    "ladle",
+    "mustache"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "menciduk dari kaleng 40 quart (R1–R2)"
+  },
+  {
+   "id": "gadis",
+   "name": "Gadis kecil dengan boneka (1884)",
+   "hat": "none",
+   "hatColor": "#8a5a2a",
+   "outfitColor": "#b0403a",
+   "height": 1.2,
+   "accessories": [
+    "pinafore",
+    "doll_hand"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "bonekanya jatuh ke kaleng susu (R2, anekdot Thatcher)"
+  },
+  {
+   "id": "thatcher",
+   "name": "Dr. Hervey D. Thatcher (1884)",
+   "hat": "top_hat",
+   "hatColor": "#141414",
+   "outfitColor": "#2a2a30",
+   "height": 1.78,
+   "accessories": [
+    "frock_coat",
+    "mustache"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "apoteker Potsdam NY, mempopulerkan botol susu kaca (R2–R3)"
+  },
+  {
+   "id": "pembeli",
+   "name": "Pembeli supermarket 1955",
+   "hat": "fedora",
+   "hatColor": "#5a4a3a",
+   "outfitColor": "#4a6a8a",
+   "height": 1.75,
+   "accessories": [],
+   "proportions": "gaya kanal yang sama",
+   "notes": "mendorong troli (R9)"
+  },
+  {
+   "id": "crier",
+   "name": "Penyeru kota (teaser episode berikutnya)",
+   "hat": "tricorn",
+   "hatColor": "#16161a",
+   "outfitColor": "#7a1e22",
+   "height": 1.76,
+   "accessories": [
+    "bell_hand",
+    "frock_coat"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "teaser: lonceng tangan + 'Oyez' (R11)"
+  }
+ ],
+ "locations": [
+  {
+   "kit": "route",
+   "seed": 41,
+   "notes": "RouteKit: jalan rumah deret 13 rumah per sisi, trotoar + kerb, kotak susu galvanis per pintu, botol kosong di anak tangga rumah yang memesan, lampu jalan, pohon, hidran; era 1884 = jalan tanah berparit + deret toko + tiang tambat; era 1955 = mobil parkir, antena TV, lampu padam"
+  },
+  {
+   "kit": "kitchen",
+   "seed": 53,
+   "notes": "KitchenKit (cangkang ruangan dari library kit/bowling-alley): jendela dengan sinar matahari sebagai satu-satunya key, wallpaper bermotif, konter + wastafel + rak toples, kompor, meja + kursi; 1930 = es-box kayu, 1955 = kulkas listrik putih, meja krom, karton"
+  },
+  {
+   "kit": "market",
+   "seed": 67,
+   "notes": "MarketKit: rak dingin karton susu (2200 instance), 3 gondola (2160 instance), papan DAIRY, kasir krom, troli, keranjang buah, lampu neon"
+  },
+  {
+   "kit": "street",
+   "seed": 89,
+   "teaser": true,
+   "nextProfession": "penyeru kota (town crier)",
+   "seedPath": "library/seed/penyeru-kota",
+   "notes": "jalan kota tua (StreetKit dari library/penyala-lampu-gas), pagi berkabut: teaser penyeru kota, disimpan sebagai library/seed/penyeru-kota untuk BUATKAN berikutnya"
+  }
+ ],
+ "scaleRefs": {
+  "door": 2.1,
+  "doorstep": 0.18,
+  "milk_box": 0.34,
+  "milk_bottle": 0.24,
+  "table": 0.76,
+  "chair_seat": 0.46,
+  "counter": 0.92,
+  "fridge": 1.6,
+  "wagon_body_top": 1.9,
+  "street_lamp": 4.2,
+  "dairy_case": 2.3,
+  "car_roof": 1.3
+ },
+ "palette": [
+  "#f2efe6",
+  "#c8322a",
+  "#1d4a7a",
+  "#b8bec2",
+  "#ffcf80",
+  "#22345e",
+  "#7ab0b8",
+  "#e8d0c8"
+ ],
+ "lighting": {
+  "route_1884_day": {
+   "time_of_day": "12:00",
+   "sun_direction": [
+    -0.52,
+    0.76,
+    0.4
+   ],
+   "weather": "Market Street Potsdam NY, siang musim panas 1884: matahari tinggi hangat, debu jalan tanah"
+  },
+  "route_predawn_1930": {
+   "time_of_day": "04:30",
+   "sun_direction": [
+    0.89,
+    0.41,
+    -0.18
+   ],
+   "weather": "jalan rumah deret 1930-an sebelum subuh: langit biru tua, garis jingga di timur, lampu jalan listrik menyala, napas berembun"
+  },
+  "route_morning_1955": {
+   "time_of_day": "08:30",
+   "sun_direction": [
+    0.92,
+    0.36,
+    -0.3
+   ],
+   "weather": "jalan yang sama 1955: pagi cerah, matahari rendah menyusuri jalan, bayangan panjang, mobil keluarga parkir"
+  },
+  "kitchen_1930": {
+   "time_of_day": "06:00",
+   "sun_direction": [
+    -0.9,
+    0.42,
+    0.15
+   ],
+   "weather": "dapur 1930-an: matahari pagi rendah hanya lewat jendela kiri, es-box kayu, debu melayang"
+  },
+  "kitchen_1955": {
+   "time_of_day": "08:30",
+   "sun_direction": [
+    -0.85,
+    0.52,
+    0.1
+   ],
+   "weather": "dapur 1955: pagi terang lewat jendela, dinding pastel, kulkas listrik putih"
+  },
+  "market_1955": {
+   "time_of_day": "10:00",
+   "sun_direction": [
+    0.2,
+    0.31,
+    0.93
+   ],
+   "weather": "supermarket 1955: lampu neon dingin + matahari rendah hangat lewat jendela depan"
+  },
+  "town_morning_teaser": {
+   "time_of_day": "07:30",
+   "sun_direction": [
+    -0.92,
+    0.37,
+    0.3
+   ],
+   "weather": "teaser: jalan kota tua pagi berkabut, matahari rendah dari kiri, lonceng penyeru kota"
+  }
+ },
+ "camera": {
+  "defaultFov": 42,
+  "style": "CU/ECU rendah di anak tangga untuk botol dan kotak susu, tracking samping sepanjang jalan bersama kereta, crane establishing, MCU 38-40 mm, shot baru tiap 1.4-2.6 s"
+ },
+ "music": {
+  "bpm": 92,
+  "key": "G major",
+  "file": "public/audio/music.mp3",
+  "planFrames": 2394,
+  "measuredSeconds": 79.8,
+  "model": "elevenlabs/music_v2",
+  "job": "audio_5gva0yakpp9egsn6jvr01hn5aj",
+  "seed": 11,
+  "billed_credits": 0.8,
+  "note": "composition plan 5 chunk = 5 tahap (3.0/21.6/26.6/21.4/7.2 s): glockenspiel subuh, piano tua + klarinet, clip-clop woodblock + bass, vibrafon 1950-an yang melemah, piano hangat + lonceng tangan; dipotong 79.8 s, fade-out 1.6 s"
+ },
+ "voice": {
+  "provider": "elevenlabs",
+  "voice_id": "ktkP7Nsj67dw2zcplQYt",
+  "voice_name": "Lawrence",
+  "model_id": "eleven_v3",
+  "language": "id",
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0.0,
+  "speed": 1.0,
+  "output_format": "mp3_44100_128",
+  "seed": 7,
+  "jobs": {
+   "model": "elevenlabs/eleven_v3",
+   "voice_id": "ktkP7Nsj67dw2zcplQYt",
+   "seed": 7,
+   "jobs": {
+    "P1": "aud_905c0a5150314f3d98dc1eb5ec0bb25d",
+    "P2": "aud_d71bafd21cd84d68afba5b1b5fe7d397",
+    "P3": "aud_d6ece977d51c41c7a1dadeb8c1f2c02b",
+    "P4": "aud_009f1380b8f640d4aecc5b3aabda61ef",
+    "P5": "aud_f5010411f8314ba9b57662079566ca55"
+   },
+   "billed_credits": 0.0
+  },
+  "note": "voice_id & setelan dari channel/voice.json tidak diubah; model eleven_v3 sesuai rule 17 (tag emosi inline)",
+  "timestamps": "google/gemini-3.5-transcribe, granularity word; teks = kata naskah terkunci (tools/align_timestamps.py)"
+ },
+ "sound": {
+  "ambience": "tools/make_audio.py: satu bed kontinu per lokasi/era (route_1884, route_predawn, route_morning, kitchen_1930, kitchen_1955, market, town_teaser), crossfade 0.3 s",
+  "sfx": "sintesis prosedural deterministik (numpy, seed tetap) di tools/make_audio.py",
+  "ducking": "musik base di jeda, x0.4 saat narasi, attack 6 / release 12 frame"
+ },
+ "library": [
+  {
+   "id": "kit/bowling-alley",
+   "from": "2.0",
+   "upgrade": "cangkang ruangan (dinding, plafon, Motes/Scatter) jadi dasar KitchenKit; ditingkatkan: dinding kiri dibangun di sekitar lubang jendela dan memberi bayangan sehingga matahari hanya masuk lewat jendela (M-032), poros cahaya, 2 era dalam satu kit"
+  }
+ ],
+ "assets": {
+  "reused": [
+   "StreetKit (penyala-lampu-gas)",
+   "props.tsx Motes/Scatter/TerraceHouse/ArcLamp",
+   "ice.tsx Horse2D/Icebox/Fridge/useSignTexture (pemanen-es-danau)",
+   "WallClock (pemasang-pin-bowling)",
+   "Character2D + hat swap",
+   "camera/dof/captions/brand/audio pipeline",
+   "build_storyboard.py + make_audio.py + align_timestamps.py (operator-telepon)"
+  ],
+  "new": [
+   "RouteKit (3 era)",
+   "KitchenKit (2 era)",
+   "MarketKit",
+   "props/milk.tsx MilkBottle/Bottles/MilkCrate/MilkBox/DipCan/Doll/MilkWagon/OrderCard/Carton/Car50s/HandBell",
+   "Character2D state deliver/pick/ladle/ring/wave + topi tricorn",
+   "kostum bow_tie/change_belt/milk_carrier/pinafore/ladle/doll_hand/bell_hand/bottle_hand",
+   "7 rig cahaya"
+  ]
+ }
+}

@@ -1,0 +1,265 @@
+{
+ "source": "google/gemini-3.5-transcribe word timestamps on tr2.json; text = locked script words (tools/align_timestamps.py)",
+ "words": [
+  {
+   "text": "Dulu",
+   "start": 0.1,
+   "end": 0.4
+  },
+  {
+   "text": "rumah",
+   "start": 0.4,
+   "end": 0.7
+  },
+  {
+   "text": "belum",
+   "start": 0.7,
+   "end": 0.9
+  },
+  {
+   "text": "punya",
+   "start": 0.9,
+   "end": 1.2
+  },
+  {
+   "text": "kulkas,",
+   "start": 1.2,
+   "end": 1.8
+  },
+  {
+   "text": "jadi",
+   "start": 2.1,
+   "end": 2.4
+  },
+  {
+   "text": "susu",
+   "start": 2.4,
+   "end": 2.7
+  },
+  {
+   "text": "harus",
+   "start": 2.7,
+   "end": 2.9
+  },
+  {
+   "text": "diantar",
+   "start": 2.9,
+   "end": 3.4
+  },
+  {
+   "text": "tiap",
+   "start": 3.4,
+   "end": 3.6
+  },
+  {
+   "text": "pagi,",
+   "start": 3.6,
+   "end": 4.1
+  },
+  {
+   "text": "sebelum",
+   "start": 4.2,
+   "end": 4.5
+  },
+  {
+   "text": "basi.",
+   "start": 4.5,
+   "end": 5.1
+  },
+  {
+   "text": "Awalnya",
+   "start": 5.4,
+   "end": 5.9
+  },
+  {
+   "text": "susu",
+   "start": 5.9,
+   "end": 6.1
+  },
+  {
+   "text": "diciduk",
+   "start": 6.1,
+   "end": 6.6
+  },
+  {
+   "text": "dari",
+   "start": 6.6,
+   "end": 6.7
+  },
+  {
+   "text": "ember",
+   "start": 6.7,
+   "end": 7
+  },
+  {
+   "text": "besar.",
+   "start": 7,
+   "end": 7.5
+  },
+  {
+   "text": "Tahun",
+   "start": 7.8,
+   "end": 8.1
+  },
+  {
+   "text": "seribu",
+   "start": 8.1,
+   "end": 8.471
+  },
+  {
+   "text": "delapan",
+   "start": 8.471,
+   "end": 8.843
+  },
+  {
+   "text": "ratus",
+   "start": 8.843,
+   "end": 9.214
+  },
+  {
+   "text": "delapan",
+   "start": 9.214,
+   "end": 9.586
+  },
+  {
+   "text": "puluh",
+   "start": 9.586,
+   "end": 9.957
+  },
+  {
+   "text": "empat,",
+   "start": 9.957,
+   "end": 10.329
+  },
+  {
+   "text": "Dokter",
+   "start": 10.329,
+   "end": 10.7
+  },
+  {
+   "text": "Thatcher",
+   "start": 10.7,
+   "end": 11.2
+  },
+  {
+   "text": "lihat",
+   "start": 11.2,
+   "end": 11.5
+  },
+  {
+   "text": "boneka",
+   "start": 11.5,
+   "end": 11.9
+  },
+  {
+   "text": "anak",
+   "start": 11.9,
+   "end": 12.1
+  },
+  {
+   "text": "kecil",
+   "start": 12.1,
+   "end": 12.4
+  },
+  {
+   "text": "kecemplung",
+   "start": 12.4,
+   "end": 13
+  },
+  {
+   "text": "ke",
+   "start": 13,
+   "end": 13.1
+  },
+  {
+   "text": "ember",
+   "start": 13.1,
+   "end": 13.4
+  },
+  {
+   "text": "itu…",
+   "start": 13.4,
+   "end": 13.7
+  },
+  {
+   "text": "pengantarnya",
+   "start": 14.4,
+   "end": 15
+  },
+  {
+   "text": "cuma",
+   "start": 15,
+   "end": 15.2
+  },
+  {
+   "text": "ngangkat",
+   "start": 15.2,
+   "end": 15.5
+  },
+  {
+   "text": "bonekanya,",
+   "start": 15.5,
+   "end": 16.2
+  },
+  {
+   "text": "terus",
+   "start": 16.4,
+   "end": 16.9
+  },
+  {
+   "text": "lanjut",
+   "start": 16.9,
+   "end": 17.2
+  },
+  {
+   "text": "jualan.",
+   "start": 17.2,
+   "end": 17.8
+  },
+  {
+   "text": "Dari",
+   "start": 18.2,
+   "end": 18.4
+  },
+  {
+   "text": "situ,",
+   "start": 18.4,
+   "end": 18.8
+  },
+  {
+   "text": "dia",
+   "start": 19,
+   "end": 19.2
+  },
+  {
+   "text": "bawa",
+   "start": 19.2,
+   "end": 19.4
+  },
+  {
+   "text": "botol",
+   "start": 19.4,
+   "end": 19.7
+  },
+  {
+   "text": "susu",
+   "start": 19.7,
+   "end": 20
+  },
+  {
+   "text": "kaca",
+   "start": 20,
+   "end": 20.3
+  },
+  {
+   "text": "ke",
+   "start": 20.3,
+   "end": 20.4
+  },
+  {
+   "text": "pasaran.",
+   "start": 20.4,
+   "end": 21
+  }
+ ]
+}

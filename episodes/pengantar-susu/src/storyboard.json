@@ -1,0 +1,7028 @@
+{
+ "title": "Pengantar Susu: Botol di Depan Pintu",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "dissolveFrames": 8,
+ "episode": {
+  "slug": "pengantar-susu",
+  "title": "Pengantar Susu: Botol di Depan Pintu",
+  "kitVersion": "1.0",
+  "durationInFrames": 2394,
+  "profession": "pengantar susu (milkman)",
+  "aliases": [
+   "milkman",
+   "milk man",
+   "milk delivery man",
+   "pengantar susu",
+   "tukang susu",
+   "milkmen"
+  ],
+  "next_profession": "penyeru kota (town crier)",
+  "music": {
+   "bpm": 92,
+   "key": "G major",
+   "file": "public/audio/music.mp3",
+   "planFrames": 2394
+  },
+  "parts": [
+   {
+    "n": 1,
+    "title": "HOOK: susu sudah di depan pintu",
+    "stage": 1,
+    "narration": "public/audio/narration_P1.mp3",
+    "timestamps": "public/audio/narration_P1.timestamps.json",
+    "measuredDuration": 2.933991
+   },
+   {
+    "n": 2,
+    "title": "Kenapa ini ada: belum ada kulkas, susu ciduk, boneka Thatcher, botol kaca",
+    "stage": 2,
+    "narration": "public/audio/narration_P2.mp3",
+    "timestamps": "public/audio/narration_P2.timestamps.json",
+    "measuredDuration": 21.006032
+   },
+   {
+    "n": 3,
+    "title": "Prosesnya: kereta kuda, kuda hafal rute, botol kosong = pesanan, kartu jendela, kotak susu, 8 dari 100",
+    "stage": 3,
+    "narration": "public/audio/narration_P3.mp3",
+    "timestamps": "public/audio/narration_P3.timestamps.json",
+    "measuredDuration": 26.007075
+   },
+   {
+    "n": 4,
+    "title": "Twist: kulkas di tiap dapur, supermarket + mobil, 54% (1954) jadi 19% (1971)",
+    "stage": 4,
+    "narration": "public/audio/narration_P4.mp3",
+    "timestamps": "public/audio/narration_P4.timestamps.json",
+    "measuredDuration": 20.710045
+   },
+   {
+    "n": 5,
+    "title": "Topi berpindah",
+    "stage": 5,
+    "narration": "public/audio/narration_P5.mp3",
+    "timestamps": "public/audio/narration_P5.timestamps.json",
+    "measuredDuration": 4.562993
+   }
+  ],
+  "outro": {
+   "fromFrame": 2268
+  },
+  "cameraSolids": {
+   "route": [
+    [
+     -55,
+     -1,
+     -14,
+     55,
+     14,
+     -6.05
+    ],
+    [
+     -55,
+     -1,
+     6.05,
+     55,
+     14,
+     14
+    ]
+   ],
+   "kitchen": [
+    [
+     -4,
+     -1,
+     -4,
+     -2.95,
+     4,
+     5
+    ],
+    [
+     2.95,
+     -1,
+     -4,
+     4,
+     4,
+     5
+    ],
+    [
+     -4,
+     -1,
+     -4,
+     4,
+     4,
+     -2.95
+    ],
+    [
+     -4,
+     -1,
+     3.95,
+     4,
+     4,
+     5
+    ],
+    [
+     -4,
+     2.75,
+     -4,
+     4,
+     4,
+     5
+    ],
+    [
+     -2.45,
+     -1,
+     -3.0,
+     1.25,
+     0.95,
+     -2.37
+    ],
+    [
+     1.75,
+     -1,
+     -3.0,
+     2.65,
+     1.75,
+     -2.2
+    ]
+   ],
+   "market": [
+    [
+     -10,
+     -1,
+     -11,
+     -8.95,
+     5,
+     8
+    ],
+    [
+     8.95,
+     -1,
+     -11,
+     10,
+     5,
+     8
+    ],
+    [
+     -10,
+     -1,
+     -11,
+     10,
+     5,
+     -9.0
+    ],
+    [
+     -10,
+     -1,
+     6.9,
+     10,
+     5,
+     8
+    ],
+    [
+     -10,
+     3.95,
+     -11,
+     10,
+     5,
+     8
+    ],
+    [
+     -5.45,
+     -1,
+     -6.5,
+     -4.55,
+     2.2,
+     1.5
+    ],
+    [
+     -2.45,
+     -1,
+     -6.5,
+     -1.55,
+     2.2,
+     1.5
+    ],
+    [
+     0.55,
+     -1,
+     -6.5,
+     1.45,
+     2.2,
+     1.5
+    ]
+   ],
+   "street": [
+    [
+     -44.5,
+     -1,
+     -11.6,
+     44.5,
+     11.6,
+     -5.4
+    ],
+    [
+     -44.5,
+     -1,
+     5.4,
+     44.5,
+     11.6,
+     11.6
+    ]
+   ]
+  },
+  "lensBlockers": {
+   "kitchen": [
+    {
+     "box": [
+      -0.75,
+      0,
+      0.1,
+      0.75,
+      0.8,
+      1.1
+     ],
+     "name": "meja dapur"
+    }
+   ],
+   "market": [
+    {
+     "box": [
+      3.8,
+      0,
+      3.15,
+      6.2,
+      1.3,
+      3.85
+     ],
+     "name": "kasir"
+    }
+   ]
+  },
+  "interiorKits": [
+   "kitchen",
+   "market"
+  ]
+ },
+ "characters": [
+  {
+   "id": "topi",
+   "name": "Si Topi (pengantar susu)",
+   "outfitColor": "#5b4a3a",
+   "height": 1.7,
+   "proportions": "kepala bulat putih ~40% tinggi badan, wajah minimal (2 mata titik, alis garis, mulut garis), lengan dan kaki garis hitam tipis",
+   "hat": "peaked_cap",
+   "hatColor": "#f2efe6",
+   "accessories": [
+    "bow_tie",
+    "change_belt",
+    "milk_carrier"
+   ],
+   "notes": "pet putih pengantar susu (topi dari akhir episode operator-telepon), dasi kupu-kupu hitam, sabuk penukar koin, pembawa botol kawat (kostum baru: bow_tie, change_belt, milk_carrier)"
+  },
+  {
+   "id": "ibu_30",
+   "name": "Ibu rumah tangga 1930-an",
+   "hat": "none",
+   "hatColor": "#3a2a1e",
+   "outfitColor": "#7a9a8a",
+   "height": 1.62,
+   "accessories": [
+    "pinafore",
+    "hair_bun"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "dapur dengan es-box (R6)"
+  },
+  {
+   "id": "ibu_55",
+   "name": "Ibu rumah tangga 1955",
+   "hat": "none",
+   "hatColor": "#6a3a22",
+   "outfitColor": "#e07a7a",
+   "height": 1.63,
+   "accessories": [
+    "hair_bun"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "kulkas listrik + supermarket (R7–R9)"
+  },
+  {
+   "id": "dipper",
+   "name": "Pengantar susu 1884 (ciduk)",
+   "hat": "flat_cap",
+   "hatColor": "#4a4036",
+   "outfitColor": "#6a5a42",
+   "height": 1.72,
+   "accessories": [
+    "ladle",
+    "mustache"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "menciduk dari kaleng 40 quart (R1–R2)"
+  },
+  {
+   "id": "gadis",
+   "name": "Gadis kecil dengan boneka (1884)",
+   "hat": "none",
+   "hatColor": "#8a5a2a",
+   "outfitColor": "#b0403a",
+   "height": 1.2,
+   "accessories": [
+    "pinafore",
+    "doll_hand"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "bonekanya jatuh ke kaleng susu (R2, anekdot Thatcher)"
+  },
+  {
+   "id": "thatcher",
+   "name": "Dr. Hervey D. Thatcher (1884)",
+   "hat": "top_hat",
+   "hatColor": "#141414",
+   "outfitColor": "#2a2a30",
+   "height": 1.78,
+   "accessories": [
+    "frock_coat",
+    "mustache"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "apoteker Potsdam NY, mempopulerkan botol susu kaca (R2–R3)"
+  },
+  {
+   "id": "pembeli",
+   "name": "Pembeli supermarket 1955",
+   "hat": "fedora",
+   "hatColor": "#5a4a3a",
+   "outfitColor": "#4a6a8a",
+   "height": 1.75,
+   "accessories": [],
+   "proportions": "gaya kanal yang sama",
+   "notes": "mendorong troli (R9)"
+  },
+  {
+   "id": "crier",
+   "name": "Penyeru kota (teaser episode berikutnya)",
+   "hat": "tricorn",
+   "hatColor": "#16161a",
+   "outfitColor": "#7a1e22",
+   "height": 1.76,
+   "accessories": [
+    "bell_hand",
+    "frock_coat"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "teaser: lonceng tangan + 'Oyez' (R11)"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "part": 1,
+   "stage": 1,
+   "start": 0.0,
+   "duration": 1.5,
+   "narration": "Subuh-subuh…",
+   "purpose": "HOOK: sebelum subuh, tangan Si Topi menaruh botol susu penuh di anak tangga di samping dua botol kosong",
+   "action": "Si Topi membungkuk dan menaruh botol (0.2-0.9 s), napas berembun, lampu jalan memantul di kaca botol; kamera rendah push-in",
+   "scale": "CU",
+   "cameraPlan": "push-in rendah di anak tangga",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1930",
+     "hideBox": [
+      6
+     ],
+     "empties": [
+      3,
+      5,
+      8
+     ]
+    }
+   },
+   "lighting": "route_predawn_1930",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      -1.8,
+      0.12,
+      -5.25
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "bow_tie",
+      "change_belt",
+      "milk_carrier"
+     ],
+     "state": "deliver",
+     "actFrom": 0.2,
+     "expressionChanges": [
+      {
+       "t": 1.0,
+       "expression": "smug"
+      }
+     ]
+    }
+   ],
+   "subjectOffscreen": "CU rendah tangan + botol di anak tangga (R5); kepala Si Topi sengaja di atas frame, hanya tangan, pembawa botol dan kaki terlihat",
+   "camera": {
+    "fov": 36,
+    "path": [
+     [
+      -0.9,
+      0.55,
+      -3.7
+     ],
+     [
+      -1.15,
+      0.6,
+      -4.15
+     ]
+    ],
+    "target": [
+     [
+      -1.75,
+      0.7,
+      -5.35
+     ],
+     [
+      -1.75,
+      0.75,
+      -5.35
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "bottles",
+     "p": [
+      -2.35,
+      0.12,
+      -5.45
+     ],
+     "n": 2,
+     "full": false
+    },
+    {
+     "type": "milk_box",
+     "p": [
+      -0.8500000000000001,
+      0.12,
+      -5.5
+     ]
+    },
+    {
+     "type": "breath",
+     "p": [
+      -1.8,
+      1.45,
+      -5.1
+     ],
+     "size": 1.2
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.85,
+     "name": "bottle_clink",
+     "volume": 0.8
+    },
+    {
+     "t": 0.1,
+     "name": "foot_step",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "props": [
+    "botol susu",
+    "anak tangga"
+   ],
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0.12,
+   "world": {
+    "time_of_day": "04:30",
+    "sun_direction": [
+     0.89,
+     0.41,
+     -0.18
+    ],
+    "weather": "jalan rumah deret 1930-an sebelum subuh: langit biru tua, garis jingga di timur, lampu jalan listrik menyala, napas berembun"
+   },
+   "ambience": "route_predawn"
+  },
+  {
+   "id": "S02",
+   "part": 1,
+   "stage": 1,
+   "start": 1.5,
+   "duration": 1.5,
+   "narration": "susu udah di depan pintu.",
+   "purpose": "HOOK: crane naik, Si Topi bertopi putih kembali ke kereta susu berkuda di jalan yang masih gelap",
+   "action": "Si Topi berjalan dari pintu ke kereta (0.0-1.4 s) sambil mengayun pembawa botol, kuda menggeleng; kamera crane naik",
+   "scale": "wide",
+   "cameraPlan": "establishing: crane naik pendek + mundur",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1930",
+     "hideBox": [
+      6
+     ],
+     "empties": [
+      3,
+      5,
+      8
+     ]
+    }
+   },
+   "lighting": "route_predawn_1930",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      -1.8,
+      0.12,
+      -5.25
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "accessories": [
+      "bow_tie",
+      "change_belt",
+      "milk_carrier"
+     ],
+     "walk": {
+      "to": [
+       -2.6,
+       0,
+       -3.0
+      ],
+      "start": 0.0,
+      "end": 1.4
+     },
+     "state": "walk",
+     "offGround": "turun/naik kerb: trotoar 0.12 m (PAVE_Y) <-> jalan 0 m, kaki tetap di tanah"
+    }
+   ],
+   "camera": {
+    "fov": 70,
+    "path": [
+     [
+      2.6,
+      1.55,
+      1.8
+     ],
+     [
+      2.9,
+      1.85,
+      2.5
+     ]
+    ],
+    "target": [
+     [
+      -2.2,
+      1.0,
+      -3.6
+     ],
+     [
+      -2.4,
+      1.0,
+      -3.4
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "milk_wagon",
+     "p": [
+      -3.6,
+      0,
+      -2.0
+     ],
+     "mode": "1930",
+     "name": "MEADOW DAIRY"
+    },
+    {
+     "type": "bottles",
+     "p": [
+      -2.35,
+      0.12,
+      -5.45
+     ],
+     "n": 2,
+     "full": false
+    },
+    {
+     "type": "milk_bottle",
+     "p": [
+      -1.85,
+      0.12,
+      -5.3
+     ]
+    },
+    {
+     "type": "milk_box",
+     "p": [
+      -0.8500000000000001,
+      0.12,
+      -5.5
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 0.5,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 0.9,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 1.3000000000000003,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 0.6,
+     "name": "horse_snort",
+     "volume": 0.5
+    },
+    {
+     "t": 0.2,
+     "name": "bottle_rattle",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "cut"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "04:30",
+    "sun_direction": [
+     0.89,
+     0.41,
+     -0.18
+    ],
+    "weather": "jalan rumah deret 1930-an sebelum subuh: langit biru tua, garis jingga di timur, lampu jalan listrik menyala, napas berembun"
+   },
+   "ambience": "route_predawn"
+  },
+  {
+   "id": "S03",
+   "part": 2,
+   "stage": 2,
+   "start": 3.0,
+   "duration": 2.4,
+   "narration": "Dulu rumah belum punya kulkas,",
+   "purpose": "establishing dapur 1930-an: es-box kayu, sinar pagi dari jendela, ibu rumah tangga berjalan ke es-box",
+   "action": "ibu berjalan dari meja ke es-box (0.2-2.0 s), debu melayang di sinar jendela; kamera dolly maju",
+   "scale": "wide",
+   "cameraPlan": "establishing: dolly maju",
+   "environment": {
+    "kit": "kitchen",
+    "seed": 53,
+    "props": {
+     "era": "1930"
+    }
+   },
+   "lighting": "kitchen_1930",
+   "characters": [
+    {
+     "id": "ibu_30",
+     "position": [
+      -1.0,
+      0,
+      1.6
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       0.9,
+       0,
+       -1.6
+      ],
+      "start": 0.2,
+      "end": 2.0
+     },
+     "state": "walk",
+     "expressionChanges": [
+      {
+       "t": 2.0,
+       "expression": "thinking"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 68,
+    "path": [
+     [
+      1.9,
+      1.65,
+      3.5
+     ],
+     [
+      1.6,
+      1.6,
+      2.9
+     ]
+    ],
+    "target": [
+     [
+      0.6,
+      1.0,
+      -2.6
+     ],
+     [
+      0.9,
+      1.0,
+      -2.6
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.3,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 0.75,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 1.2,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 1.6500000000000001,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 0.0,
+     "name": "clock_tick",
+     "volume": 0.2
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "lompat ke dapur 1930-an (R6)"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "06:00",
+    "sun_direction": [
+     -0.9,
+     0.42,
+     0.15
+    ],
+    "weather": "dapur 1930-an: matahari pagi rendah hanya lewat jendela kiri, es-box kayu, debu melayang"
+   },
+   "ambience": "kitchen_1930"
+  },
+  {
+   "id": "S04",
+   "part": 2,
+   "stage": 2,
+   "start": 5.4,
+   "duration": 2.6,
+   "narration": "jadi susu harus diantar tiap pagi, sebelum basi.",
+   "purpose": "CU meja: botol susu kemarin, lalat berputar, ibu mencium dan meringis",
+   "action": "lalat mengitari botol (sepanjang shot), ibu mendekat dan wajahnya berubah jijik (1.2 s); kamera push-in ke botol",
+   "scale": "CU",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "kitchen",
+    "seed": 53,
+    "props": {
+     "era": "1930"
+    }
+   },
+   "lighting": "kitchen_1930",
+   "characters": [
+    {
+     "id": "ibu_30",
+     "position": [
+      0.55,
+      0,
+      0.0
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "expressionChanges": [
+      {
+       "t": 1.2,
+       "expression": "angry"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 38,
+    "path": [
+     [
+      -0.9,
+      1.55,
+      1.6
+     ],
+     [
+      -0.75,
+      1.5,
+      1.3
+     ]
+    ],
+    "target": [
+     [
+      0.2,
+      1.15,
+      0.1
+     ],
+     [
+      0.25,
+      1.15,
+      0.1
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "lompatan waktu singkat: ibu kembali ke meja dengan botol kemarin"
+    }
+   ],
+   "extras": [
+    {
+     "type": "flies",
+     "p": [
+      -0.1,
+      1.05,
+      0.7
+     ],
+     "size": 6
+    }
+   ],
+   "foregroundProps": [
+    1
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "fly_buzz",
+     "volume": 0.35
+    },
+    {
+     "t": 1.2,
+     "name": "sniff_yuck",
+     "volume": 0.45
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "06:00",
+    "sun_direction": [
+     -0.9,
+     0.42,
+     0.15
+    ],
+    "weather": "dapur 1930-an: matahari pagi rendah hanya lewat jendela kiri, es-box kayu, debu melayang"
+   },
+   "ambience": "kitchen_1930"
+  },
+  {
+   "id": "S05",
+   "part": 2,
+   "stage": 2,
+   "start": 8.0,
+   "duration": 2.6,
+   "narration": "Awalnya susu diciduk dari ember besar.",
+   "purpose": "Potsdam 1884: pengantar susu menciduk susu dari kaleng besar di trotoar ke kendi pembeli",
+   "action": "pengantar menciduk dua kali (0.3-1.1 s, 1.4-2.2 s), kereta kuda 1884 di belakang, debu siang",
+   "scale": "medium",
+   "cameraPlan": "dolly samping",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1884"
+    }
+   },
+   "lighting": "route_1884_day",
+   "characters": [
+    {
+     "id": "dipper",
+     "position": [
+      1.0,
+      0.12,
+      -4.5
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "state": "ladle",
+     "actFrom": 0.3,
+     "accessories": [
+      "ladle",
+      "mustache"
+     ]
+    },
+    {
+     "id": "gadis",
+     "position": [
+      -0.4,
+      0.12,
+      -4.7
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "pinafore",
+      "doll_hand"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      2.4,
+      1.4,
+      -1.2
+     ],
+     [
+      1.6,
+      1.4,
+      -1.0
+     ]
+    ],
+    "target": [
+     [
+      0.4,
+      0.95,
+      -4.5
+     ],
+     [
+      0.2,
+      0.95,
+      -4.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "dip_can",
+     "p": [
+      0.3,
+      0.12,
+      -4.4
+     ],
+     "span": [
+      0.3,
+      1.1
+     ]
+    },
+    {
+     "type": "dip_can",
+     "p": [
+      0.85,
+      0.12,
+      -5.1
+     ],
+     "span": [
+      1.4,
+      2.2
+     ],
+     "size": 0.9
+    },
+    {
+     "type": "milk_wagon",
+     "p": [
+      -3.0,
+      0,
+      -1.6
+     ],
+     "mode": "1884",
+     "name": "THATCHER MILK"
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.6,
+     "name": "milk_pour",
+     "volume": 0.6
+    },
+    {
+     "t": 1.7,
+     "name": "milk_pour",
+     "volume": 0.5
+    },
+    {
+     "t": 0.0,
+     "name": "horse_snort",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "lompat ke Potsdam 1884 (R1)"
+    }
+   ],
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0.12,
+   "world": {
+    "time_of_day": "12:00",
+    "sun_direction": [
+     -0.52,
+     0.76,
+     0.4
+    ],
+    "weather": "Market Street Potsdam NY, siang musim panas 1884: matahari tinggi hangat, debu jalan tanah"
+   },
+   "ambience": "route_1884"
+  },
+  {
+   "id": "S06",
+   "part": 2,
+   "stage": 2,
+   "start": 10.6,
+   "duration": 2.2,
+   "narration": "Tahun seribu delapan ratus delapan puluh empat, Dokter Thatcher",
+   "purpose": "wide jalan Potsdam 1884: Dokter Thatcher bertopi tinggi berjalan di trotoar menuju kerumunan kecil",
+   "action": "Thatcher berjalan dari kiri (0.0-2.0 s), menoleh ke arah kaleng susu; kamera crane turun pelan",
+   "scale": "wide",
+   "cameraPlan": "establishing: crane turun pendek",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1884"
+    }
+   },
+   "lighting": "route_1884_day",
+   "characters": [
+    {
+     "id": "thatcher",
+     "position": [
+      -4.5,
+      0.12,
+      -4.9
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       -2.2,
+       0.12,
+       -4.9
+      ],
+      "start": 0.0,
+      "end": 2.0
+     },
+     "state": "walk",
+     "expressionChanges": [
+      {
+       "t": 1.6,
+       "expression": "thinking"
+      }
+     ]
+    },
+    {
+     "id": "dipper",
+     "position": [
+      1.0,
+      0.12,
+      -4.5
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "accessories": [
+      "ladle",
+      "mustache"
+     ]
+    },
+    {
+     "id": "gadis",
+     "position": [
+      -0.4,
+      0.12,
+      -4.7
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "pinafore",
+      "doll_hand"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 68,
+    "path": [
+     [
+      -0.4,
+      1.75,
+      2.6
+     ],
+     [
+      -0.7,
+      1.6,
+      2.1
+     ]
+    ],
+    "target": [
+     [
+      -1.6,
+      1.0,
+      -4.7
+     ],
+     [
+      -1.5,
+      1.0,
+      -4.7
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "dip_can",
+     "p": [
+      0.3,
+      0.12,
+      -4.4
+     ]
+    },
+    {
+     "type": "milk_wagon",
+     "p": [
+      -3.0,
+      0,
+      -1.6
+     ],
+     "mode": "1884",
+     "name": "THATCHER MILK"
+    },
+    {
+     "type": "document",
+     "p": [
+      -6.0,
+      2.6,
+      -5.98
+     ],
+     "text": "POTSDAM|1884",
+     "mode": "calendar",
+     "size": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 0.55,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 1.0,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 1.4500000000000002,
+     "name": "foot_step",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0.12,
+   "world": {
+    "time_of_day": "12:00",
+    "sun_direction": [
+     -0.52,
+     0.76,
+     0.4
+    ],
+    "weather": "Market Street Potsdam NY, siang musim panas 1884: matahari tinggi hangat, debu jalan tanah"
+   },
+   "ambience": "route_1884"
+  },
+  {
+   "id": "S07",
+   "part": 2,
+   "stage": 2,
+   "start": 12.8,
+   "duration": 1.8,
+   "narration": "lihat boneka anak kecil",
+   "purpose": "MCU Thatcher melihat; di belakang, gadis kecil memegang boneka kain di atas kaleng",
+   "action": "Thatcher berhenti, alis naik (0.6 s); gadis berjinjit mengintip ke kaleng sambil memegang boneka",
+   "scale": "MCU",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1884"
+    }
+   },
+   "lighting": "route_1884_day",
+   "characters": [
+    {
+     "id": "thatcher",
+     "position": [
+      -2.2,
+      0.12,
+      -4.9
+     ],
+     "facing": 0,
+     "expression": "thinking",
+     "expressionChanges": [
+      {
+       "t": 0.6,
+       "expression": "shocked"
+      }
+     ]
+    },
+    {
+     "id": "gadis",
+     "position": [
+      -0.4,
+      0.12,
+      -4.7
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "pinafore",
+      "doll_hand"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      -3.0,
+      1.6,
+      -2.5
+     ],
+     [
+      -2.9,
+      1.58,
+      -2.8
+     ]
+    ],
+    "target": [
+     [
+      -2.05,
+      1.45,
+      -4.85
+     ],
+     [
+      -2.05,
+      1.45,
+      -4.85
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "dip_can",
+     "p": [
+      0.3,
+      0.12,
+      -4.4
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.6,
+     "name": "gasp",
+     "volume": 0.35
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0.12,
+   "world": {
+    "time_of_day": "12:00",
+    "sun_direction": [
+     -0.52,
+     0.76,
+     0.4
+    ],
+    "weather": "Market Street Potsdam NY, siang musim panas 1884: matahari tinggi hangat, debu jalan tanah"
+   },
+   "ambience": "route_1884"
+  },
+  {
+   "id": "S08",
+   "part": 2,
+   "stage": 2,
+   "start": 14.6,
+   "duration": 2.4,
+   "narration": "kecemplung ke ember itu…",
+   "purpose": "CU kaleng susu: boneka jatuh berputar dan tercebur ke susu",
+   "action": "boneka lepas dari tangan gadis (0.2 s), melengkung jatuh dan tercebur (0.2-0.9 s), percikan susu (0.9 s); gadis kaget",
+   "scale": "CU",
+   "cameraPlan": "tilt turun mengikuti boneka",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1884"
+    }
+   },
+   "lighting": "route_1884_day",
+   "characters": [
+    {
+     "id": "gadis",
+     "position": [
+      -0.4,
+      0.12,
+      -4.7
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "pinafore"
+     ],
+     "expressionChanges": [
+      {
+       "t": 0.9,
+       "expression": "scared"
+      }
+     ]
+    }
+   ],
+   "subjectOffscreen": "CU mulut kaleng (R2): boneka jatuh dan tercebur; badan gadis terlihat di tepi, kepalanya di atas frame",
+   "camera": {
+    "fov": 36,
+    "path": [
+     [
+      0.9,
+      1.25,
+      -3.0
+     ],
+     [
+      0.85,
+      1.05,
+      -3.2
+     ]
+    ],
+    "target": [
+     [
+      0.1,
+      0.95,
+      -4.5
+     ],
+     [
+      0.25,
+      0.78,
+      -4.4
+     ]
+    ],
+    "easing": "easeInOutCubic",
+    "shake": [
+     {
+      "t": 0.9,
+      "strength": 0.015
+     }
+    ]
+   },
+   "extras": [
+    {
+     "type": "dip_can",
+     "p": [
+      0.3,
+      0.12,
+      -4.4
+     ]
+    },
+    {
+     "type": "doll",
+     "p": [
+      -0.15,
+      1.05,
+      -4.6
+     ],
+     "to": [
+      0.3,
+      0.8,
+      -4.4
+     ],
+     "span": [
+      0.2,
+      0.9
+     ]
+    },
+    {
+     "type": "splash",
+     "p": [
+      0.3,
+      0.84,
+      -4.4
+     ],
+     "at": 0.9,
+     "size": 0.25
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.9,
+     "name": "milk_splash",
+     "volume": 0.8
+    },
+    {
+     "t": 1.0,
+     "name": "gasp",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0.12,
+   "world": {
+    "time_of_day": "12:00",
+    "sun_direction": [
+     -0.52,
+     0.76,
+     0.4
+    ],
+    "weather": "Market Street Potsdam NY, siang musim panas 1884: matahari tinggi hangat, debu jalan tanah"
+   },
+   "ambience": "route_1884"
+  },
+  {
+   "id": "S09",
+   "part": 2,
+   "stage": 2,
+   "start": 17.0,
+   "duration": 2.0,
+   "narration": "pengantarnya cuma ngangkat bonekanya,",
+   "purpose": "pengantar susu memancing boneka basah keluar dengan tangan, cuek",
+   "action": "boneka basah terangkat dari kaleng (0.2-1.0 s), pengantar mengibaskan dan tersenyum santai, menyerahkan ke gadis",
+   "scale": "medium",
+   "cameraPlan": "orbit pendek",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1884"
+    }
+   },
+   "lighting": "route_1884_day",
+   "characters": [
+    {
+     "id": "dipper",
+     "position": [
+      1.0,
+      0.12,
+      -4.5
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "accessories": [
+      "ladle",
+      "mustache"
+     ],
+     "expressionChanges": [
+      {
+       "t": 1.2,
+       "expression": "laughing"
+      }
+     ]
+    },
+    {
+     "id": "gadis",
+     "position": [
+      -0.4,
+      0.12,
+      -4.7
+     ],
+     "facing": 0,
+     "expression": "sad",
+     "accessories": [
+      "pinafore"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      1.8,
+      1.4,
+      -2.3
+     ],
+     [
+      1.2,
+      1.45,
+      -2.1
+     ]
+    ],
+    "target": [
+     [
+      0.4,
+      1.0,
+      -4.5
+     ],
+     [
+      0.3,
+      1.0,
+      -4.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "dip_can",
+     "p": [
+      0.3,
+      0.12,
+      -4.4
+     ]
+    },
+    {
+     "type": "doll",
+     "p": [
+      -0.15,
+      1.05,
+      -4.6
+     ],
+     "to": [
+      0.3,
+      0.8,
+      -4.4
+     ],
+     "span": [
+      -1.0,
+      -0.5
+     ],
+     "open": [
+      0.2,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "milk_drip",
+     "volume": 0.5
+    },
+    {
+     "t": 1.2,
+     "name": "laugh_man",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0.12,
+   "world": {
+    "time_of_day": "12:00",
+    "sun_direction": [
+     -0.52,
+     0.76,
+     0.4
+    ],
+    "weather": "Market Street Potsdam NY, siang musim panas 1884: matahari tinggi hangat, debu jalan tanah"
+   },
+   "ambience": "route_1884"
+  },
+  {
+   "id": "S10",
+   "part": 2,
+   "stage": 2,
+   "start": 19.0,
+   "duration": 2.0,
+   "narration": "terus lanjut jualan.",
+   "purpose": "CU Thatcher melongo jijik saat pengantar langsung menciduk lagi dari kaleng yang sama",
+   "action": "pengantar menciduk lagi (0.2-1.0 s) di latar, Thatcher menutup mulut, wajah marah (0.8 s)",
+   "scale": "MCU",
+   "cameraPlan": "handheld pelan",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1884"
+    }
+   },
+   "lighting": "route_1884_day",
+   "characters": [
+    {
+     "id": "thatcher",
+     "position": [
+      -1.6,
+      0.12,
+      -4.9
+     ],
+     "facing": 0,
+     "expression": "shocked",
+     "expressionChanges": [
+      {
+       "t": 0.8,
+       "expression": "angry"
+      }
+     ]
+    },
+    {
+     "id": "dipper",
+     "position": [
+      1.0,
+      0.12,
+      -4.5
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "state": "ladle",
+     "actFrom": 0.2,
+     "accessories": [
+      "ladle",
+      "mustache"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      -2.6,
+      1.55,
+      -2.7
+     ],
+     [
+      -2.5,
+      1.55,
+      -2.85
+     ]
+    ],
+    "target": [
+     [
+      -1.45,
+      1.45,
+      -4.85
+     ],
+     [
+      -1.45,
+      1.45,
+      -4.85
+     ]
+    ],
+    "easing": "easeInOutCubic",
+    "shake": [
+     {
+      "t": 0.8,
+      "strength": 0.01
+     }
+    ]
+   },
+   "extras": [
+    {
+     "type": "dip_can",
+     "p": [
+      0.3,
+      0.12,
+      -4.4
+     ],
+     "span": [
+      0.2,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.5,
+     "name": "milk_pour",
+     "volume": 0.4
+    },
+    {
+     "t": 0.8,
+     "name": "angry_mutter",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0.12,
+   "world": {
+    "time_of_day": "12:00",
+    "sun_direction": [
+     -0.52,
+     0.76,
+     0.4
+    ],
+    "weather": "Market Street Potsdam NY, siang musim panas 1884: matahari tinggi hangat, debu jalan tanah"
+   },
+   "ambience": "route_1884"
+  },
+  {
+   "id": "S11",
+   "part": 2,
+   "stage": 2,
+   "start": 21.0,
+   "duration": 1.8,
+   "narration": "Dari situ, dia bawa botol susu kaca",
+   "purpose": "CU Thatcher mengangkat botol susu kaca bertutup ke cahaya, bangga",
+   "action": "Thatcher mengangkat botol (0.2 s), botol berkilau di matahari, ia tersenyum (0.8 s)",
+   "scale": "MCU",
+   "cameraPlan": "push-in rendah",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1884"
+    }
+   },
+   "lighting": "route_1884_day",
+   "characters": [
+    {
+     "id": "thatcher",
+     "position": [
+      -0.5,
+      0.12,
+      -4.9
+     ],
+     "facing": 0,
+     "expression": "thinking",
+     "accessories": [
+      "frock_coat",
+      "mustache",
+      "bottle_hand"
+     ],
+     "expressionChanges": [
+      {
+       "t": 0.8,
+       "expression": "smug"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 38,
+    "path": [
+     [
+      0.2,
+      1.1,
+      -2.9
+     ],
+     [
+      0.1,
+      1.15,
+      -3.2
+     ]
+    ],
+    "target": [
+     [
+      -0.5,
+      1.35,
+      -4.9
+     ],
+     [
+      -0.5,
+      1.4,
+      -4.9
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.3,
+     "name": "bottle_clink",
+     "volume": 0.5
+    },
+    {
+     "t": 0.8,
+     "name": "wink_ting",
+     "volume": 0.35
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "lompatan waktu: Thatcher dengan botol kaca (R3)"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0.12,
+   "world": {
+    "time_of_day": "12:00",
+    "sun_direction": [
+     -0.52,
+     0.76,
+     0.4
+    ],
+    "weather": "Market Street Potsdam NY, siang musim panas 1884: matahari tinggi hangat, debu jalan tanah"
+   },
+   "ambience": "route_1884"
+  },
+  {
+   "id": "S12",
+   "part": 2,
+   "stage": 2,
+   "start": 22.8,
+   "duration": 1.8,
+   "narration": "ke pasaran.",
+   "purpose": "kereta THATCHER MILK berisi peti botol berangkat menyusuri jalan; kamera diam",
+   "action": "kereta 1884 berjalan dari kiri ke kanan (0.0-1.8 s), roda berputar, kuda melangkah; kamera diam (titik lanjut aman)",
+   "scale": "wide",
+   "cameraPlan": "kamera diam",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1884"
+    }
+   },
+   "lighting": "route_1884_day",
+   "characters": [
+    {
+     "id": "thatcher",
+     "position": [
+      -0.5,
+      0.12,
+      -4.9
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "accessories": [
+      "frock_coat",
+      "mustache"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "path": [
+     [
+      0.5,
+      1.6,
+      6.0
+     ],
+     [
+      0.5,
+      1.6,
+      6.0
+     ]
+    ],
+    "target": [
+     [
+      0.5,
+      1.2,
+      -2.0
+     ],
+     [
+      0.5,
+      1.2,
+      -2.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "milk_wagon",
+     "p": [
+      -6.0,
+      0,
+      -1.6
+     ],
+     "mode": "1884",
+     "name": "THATCHER MILK",
+     "to": [
+      3.0,
+      0,
+      -1.6
+     ],
+     "span": [
+      0.0,
+      1.8
+     ]
+    },
+    {
+     "type": "milk_crate",
+     "p": [
+      -1.2,
+      0.12,
+      -4.7
+     ],
+     "mode": "wood",
+     "n": 8
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "hoof_clop",
+     "volume": 0.6
+    },
+    {
+     "t": 0.2,
+     "name": "wagon_creak",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "dissolve",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "camera_rest"
+   },
+   "status": "DONE",
+   "ground_y": 0.12,
+   "world": {
+    "time_of_day": "12:00",
+    "sun_direction": [
+     -0.52,
+     0.76,
+     0.4
+    ],
+    "weather": "Market Street Potsdam NY, siang musim panas 1884: matahari tinggi hangat, debu jalan tanah"
+   },
+   "ambience": "route_1884"
+  },
+  {
+   "id": "S13",
+   "part": 3,
+   "stage": 3,
+   "start": 24.6,
+   "duration": 1.8,
+   "narration": "Begini kerjanya.",
+   "purpose": "Si Topi naik ke kereta susu di depan kandang, lentera kereta berayun, langit masih biru tua",
+   "action": "Si Topi melangkah ke kereta (0.0-1.2 s), menoleh ke kamera dan mengangguk (1.3 s)",
+   "scale": "medium",
+   "cameraPlan": "dolly maju",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1930",
+     "empties": [
+      3,
+      5,
+      6,
+      8
+     ]
+    }
+   },
+   "lighting": "route_predawn_1930",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      -6.0,
+      0,
+      -3.1
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "bow_tie",
+      "change_belt",
+      "milk_carrier"
+     ],
+     "walk": {
+      "to": [
+       -5.0,
+       0,
+       -2.95
+      ],
+      "start": 0.0,
+      "end": 1.2
+     },
+     "state": "walk",
+     "expressionChanges": [
+      {
+       "t": 1.3,
+       "expression": "smug"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      -3.4,
+      1.6,
+      0.6
+     ],
+     [
+      -3.8,
+      1.55,
+      0.1
+     ]
+    ],
+    "target": [
+     [
+      -5.0,
+      1.2,
+      -2.6
+     ],
+     [
+      -5.0,
+      1.2,
+      -2.6
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "milk_wagon",
+     "p": [
+      -6.4,
+      0,
+      -2.0
+     ],
+     "mode": "1930",
+     "name": "MEADOW DAIRY"
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 0.5,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 0.9,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 1.0,
+     "name": "lantern_squeak",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "kembali ke rute 1930-an bersama Si Topi"
+    }
+   ],
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "04:30",
+    "sun_direction": [
+     0.89,
+     0.41,
+     -0.18
+    ],
+    "weather": "jalan rumah deret 1930-an sebelum subuh: langit biru tua, garis jingga di timur, lampu jalan listrik menyala, napas berembun"
+   },
+   "ambience": "route_predawn"
+  },
+  {
+   "id": "S14",
+   "part": 3,
+   "stage": 3,
+   "start": 26.4,
+   "duration": 2.4,
+   "narration": "Berangkat sebelum subuh, keretanya ditarik kuda.",
+   "purpose": "tracking samping: kereta susu menyusuri jalan sepi, lampu jalan lewat satu per satu",
+   "action": "kereta berjalan ke kanan (0.0-2.4 s), roda berputar, Si Topi di pintu depan; kamera ikut bergeser sejajar",
+   "scale": "wide tracking",
+   "cameraPlan": "tracking samping",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1930",
+     "empties": [
+      3,
+      5,
+      6,
+      8
+     ]
+    }
+   },
+   "lighting": "route_predawn_1930",
+   "characters": [],
+   "subjectOffscreen": "kereta susu di jalan (R4); Si Topi naik di pintu depan kereta (disembunyikan bodi van)",
+   "camera": {
+    "fov": 66,
+    "path": [
+     [
+      -12.0,
+      1.5,
+      4.2
+     ],
+     [
+      -5.0,
+      1.5,
+      4.2
+     ]
+    ],
+    "target": [
+     [
+      -12.0,
+      1.2,
+      -2.0
+     ],
+     [
+      -5.0,
+      1.2,
+      -2.0
+     ]
+    ],
+    "easing": "linear"
+   },
+   "extras": [
+    {
+     "type": "milk_wagon",
+     "p": [
+      -15.0,
+      0,
+      -2.0
+     ],
+     "mode": "1930",
+     "name": "MEADOW DAIRY",
+     "to": [
+      -8.0,
+      0,
+      -2.0
+     ],
+     "span": [
+      0.0,
+      2.4
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "hoof_clop",
+     "volume": 0.6
+    },
+    {
+     "t": 0.0,
+     "name": "wagon_creak",
+     "volume": 0.35
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "04:30",
+    "sun_direction": [
+     0.89,
+     0.41,
+     -0.18
+    ],
+    "weather": "jalan rumah deret 1930-an sebelum subuh: langit biru tua, garis jingga di timur, lampu jalan listrik menyala, napas berembun"
+   },
+   "ambience": "route_predawn"
+  },
+  {
+   "id": "S15",
+   "part": 3,
+   "stage": 3,
+   "start": 28.8,
+   "duration": 1.6,
+   "narration": "",
+   "purpose": "CU kepala kuda berembun di bawah lampu jalan, melangkah",
+   "action": "kuda melangkah, napas berembun (0.3 s, 1.1 s), lentera kereta berayun",
+   "scale": "CU",
+   "cameraPlan": "tracking pendek",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1930",
+     "empties": [
+      3,
+      5,
+      6,
+      8
+     ]
+    }
+   },
+   "lighting": "route_predawn_1930",
+   "characters": [],
+   "subjectOffscreen": "detail kuda (R4); Si Topi di dalam kereta",
+   "camera": {
+    "fov": 36,
+    "path": [
+     [
+      -4.4,
+      1.7,
+      0.4
+     ],
+     [
+      -3.6,
+      1.7,
+      0.4
+     ]
+    ],
+    "target": [
+     [
+      -4.9,
+      1.4,
+      -2.0
+     ],
+     [
+      -4.1,
+      1.4,
+      -2.0
+     ]
+    ],
+    "easing": "linear"
+   },
+   "extras": [
+    {
+     "type": "milk_wagon",
+     "p": [
+      -8.5,
+      0,
+      -2.0
+     ],
+     "mode": "1930",
+     "name": "MEADOW DAIRY",
+     "to": [
+      -7.7,
+      0,
+      -2.0
+     ],
+     "span": [
+      0.0,
+      1.6
+     ]
+    },
+    {
+     "type": "breath",
+     "p": [
+      -5.2,
+      1.5,
+      -2.0
+     ],
+     "size": 0.8,
+     "dir": 1
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "hoof_clop",
+     "volume": 0.7
+    },
+    {
+     "t": 0.3,
+     "name": "horse_snort",
+     "volume": 0.45
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "04:30",
+    "sun_direction": [
+     0.89,
+     0.41,
+     -0.18
+    ],
+    "weather": "jalan rumah deret 1930-an sebelum subuh: langit biru tua, garis jingga di timur, lampu jalan listrik menyala, napas berembun"
+   },
+   "ambience": "route_predawn"
+  },
+  {
+   "id": "S16",
+   "part": 3,
+   "stage": 3,
+   "start": 30.4,
+   "duration": 2.4,
+   "narration": "Kudanya hafal rute… berhenti sendiri di depan tiap rumah.",
+   "purpose": "wide: kereta melambat dan berhenti sendiri di depan rumah 6 tanpa tali kekang ditarik; Si Topi turun",
+   "action": "kereta melambat dan berhenti (0.0-1.6 s), Si Topi turun dengan pembawa botol (1.6-2.4 s), tersenyum bangga",
+   "scale": "wide",
+   "cameraPlan": "dolly mundur pelan",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1930",
+     "empties": [
+      3,
+      5,
+      6,
+      8
+     ]
+    }
+   },
+   "lighting": "route_predawn_1930",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      -2.6,
+      0,
+      -3.0
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "accessories": [
+      "bow_tie",
+      "change_belt",
+      "milk_carrier"
+     ],
+     "walk": {
+      "to": [
+       -2.3,
+       0,
+       -3.4
+      ],
+      "start": 1.6,
+      "end": 2.4
+     },
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "path": [
+     [
+      1.6,
+      1.8,
+      3.6
+     ],
+     [
+      2.0,
+      1.9,
+      4.4
+     ]
+    ],
+    "target": [
+     [
+      -2.6,
+      1.0,
+      -2.6
+     ],
+     [
+      -2.4,
+      1.0,
+      -2.8
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "milk_wagon",
+     "p": [
+      -7.5,
+      0,
+      -2.0
+     ],
+     "mode": "1930",
+     "name": "MEADOW DAIRY",
+     "to": [
+      -3.6,
+      0,
+      -2.0
+     ],
+     "span": [
+      0.0,
+      1.6
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "hoof_clop",
+     "volume": 0.5
+    },
+    {
+     "t": 1.5,
+     "name": "horse_snort",
+     "volume": 0.5
+    },
+    {
+     "t": 1.8,
+     "name": "bottle_rattle",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "Si Topi turun dari kereta yang berhenti"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "04:30",
+    "sun_direction": [
+     0.89,
+     0.41,
+     -0.18
+    ],
+    "weather": "jalan rumah deret 1930-an sebelum subuh: langit biru tua, garis jingga di timur, lampu jalan listrik menyala, napas berembun"
+   },
+   "ambience": "route_predawn"
+  },
+  {
+   "id": "S17",
+   "part": 3,
+   "stage": 3,
+   "start": 32.8,
+   "duration": 2.0,
+   "narration": "Botol kosong di depan pintu?",
+   "purpose": "ECU dua botol kosong di anak tangga, lampu jalan memantul, kamera turun mendekat",
+   "action": "kamera turun mendekati botol kosong (0.0-2.0 s), kaki Si Topi masuk frame (1.4 s)",
+   "scale": "ECU",
+   "cameraPlan": "crane turun makro",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1930",
+     "empties": [
+      3,
+      5,
+      8
+     ],
+     "hideBox": [
+      6
+     ]
+    }
+   },
+   "lighting": "route_predawn_1930",
+   "characters": [],
+   "subjectOffscreen": "ECU botol kosong (R5); Si Topi berjalan di belakang kamera",
+   "camera": {
+    "fov": 34,
+    "path": [
+     [
+      -1.7,
+      0.9,
+      -4.2
+     ],
+     [
+      -1.85,
+      0.45,
+      -4.6
+     ]
+    ],
+    "target": [
+     [
+      -1.9,
+      0.3,
+      -5.45
+     ],
+     [
+      -1.9,
+      0.25,
+      -5.45
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "bottles",
+     "p": [
+      -1.9,
+      0.12,
+      -5.45
+     ],
+     "n": 2,
+     "full": false
+    },
+    {
+     "type": "milk_box",
+     "p": [
+      -0.8500000000000001,
+      0.12,
+      -5.5
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 1.4,
+     "name": "foot_step",
+     "volume": 0.35
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "props": [
+    "botol kosong"
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "04:30",
+    "sun_direction": [
+     0.89,
+     0.41,
+     -0.18
+    ],
+    "weather": "jalan rumah deret 1930-an sebelum subuh: langit biru tua, garis jingga di timur, lampu jalan listrik menyala, napas berembun"
+   },
+   "ambience": "route_predawn"
+  },
+  {
+   "id": "S18",
+   "part": 3,
+   "stage": 3,
+   "start": 34.8,
+   "duration": 1.6,
+   "narration": "Itu pesanan.",
+   "purpose": "MCU Si Topi memungut botol kosong dan mengangguk tahu",
+   "action": "Si Topi membungkuk mengambil botol kosong (0.1-0.8 s), mengedip ke kamera (1.0 s)",
+   "scale": "MCU",
+   "cameraPlan": "orbit pendek",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1930",
+     "empties": [
+      3,
+      5,
+      8
+     ],
+     "hideBox": [
+      6
+     ]
+    }
+   },
+   "lighting": "route_predawn_1930",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      -1.8,
+      0.12,
+      -5.25
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "bow_tie",
+      "change_belt",
+      "milk_carrier"
+     ],
+     "state": "pick",
+     "actFrom": 0.1,
+     "expressionChanges": [
+      {
+       "t": 1.0,
+       "expression": "wink"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      -0.6,
+      1.5,
+      -3.1
+     ],
+     [
+      -1.1,
+      1.52,
+      -3.0
+     ]
+    ],
+    "target": [
+     [
+      -1.8,
+      1.35,
+      -5.25
+     ],
+     [
+      -1.8,
+      1.35,
+      -5.25
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "bottles",
+     "p": [
+      -2.0,
+      0.12,
+      -5.45
+     ],
+     "n": 1,
+     "full": false
+    },
+    {
+     "type": "milk_box",
+     "p": [
+      -0.8500000000000001,
+      0.12,
+      -5.5
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.7,
+     "name": "bottle_clink",
+     "volume": 0.6
+    },
+    {
+     "t": 1.0,
+     "name": "wink_ting",
+     "volume": 0.35
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0.12,
+   "world": {
+    "time_of_day": "04:30",
+    "sun_direction": [
+     0.89,
+     0.41,
+     -0.18
+    ],
+    "weather": "jalan rumah deret 1930-an sebelum subuh: langit biru tua, garis jingga di timur, lampu jalan listrik menyala, napas berembun"
+   },
+   "ambience": "route_predawn"
+  },
+  {
+   "id": "S19",
+   "part": 3,
+   "stage": 3,
+   "start": 36.4,
+   "duration": 2.0,
+   "narration": "Ada kartu di jendela? Tanda mau nambah.",
+   "purpose": "CU jendela rumah sebelah: kartu pesanan '2 QTS' dibalik oleh tangan dari dalam, cahaya lampu kamar menyala",
+   "action": "kartu berputar dan tegak (0.3-0.65 s), lampu kamar menyala di belakangnya; kamera dolly menyamping",
+   "scale": "CU",
+   "cameraPlan": "dolly samping",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1930",
+     "empties": [
+      3,
+      5,
+      8
+     ]
+    }
+   },
+   "lighting": "route_predawn_1930",
+   "characters": [],
+   "subjectOffscreen": "kartu pesanan di jendela (R5); Si Topi di trotoar di belakang kamera",
+   "camera": {
+    "fov": 36,
+    "path": [
+     [
+      3.1,
+      1.75,
+      -4.4
+     ],
+     [
+      3.6,
+      1.75,
+      -4.5
+     ]
+    ],
+    "target": [
+     [
+      3.7,
+      1.55,
+      -5.9
+     ],
+     [
+      3.95,
+      1.55,
+      -5.9
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "order_card",
+     "p": [
+      3.8,
+      1.55,
+      -5.93
+     ],
+     "text": "2 QTS",
+     "at": 0.3
+    },
+    {
+     "type": "glow",
+     "p": [
+      3.8,
+      1.6,
+      -6.2
+     ],
+     "color": "#ffcf80",
+     "at": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.3,
+     "name": "card_flip",
+     "volume": 0.5
+    },
+    {
+     "t": 0.5,
+     "name": "light_switch",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.78,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "04:30",
+    "sun_direction": [
+     0.89,
+     0.41,
+     -0.18
+    ],
+    "weather": "jalan rumah deret 1930-an sebelum subuh: langit biru tua, garis jingga di timur, lampu jalan listrik menyala, napas berembun"
+   },
+   "ambience": "route_predawn"
+  },
+  {
+   "id": "S20",
+   "part": 3,
+   "stage": 3,
+   "start": 38.4,
+   "duration": 2.0,
+   "narration": "Botol penuh masuk kotak susu,",
+   "purpose": "CU kotak susu galvanis: tutup terbuka, Si Topi memasukkan botol penuh, tutup ditutup",
+   "action": "tutup terbuka (0.1-0.4 s), Si Topi menaruh botol (0.3-1.0 s), tutup menutup (1.5 s)",
+   "scale": "CU",
+   "cameraPlan": "push-in rendah",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1930",
+     "empties": [
+      3,
+      5,
+      8
+     ],
+     "hideBox": [
+      6
+     ]
+    }
+   },
+   "lighting": "route_predawn_1930",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      -1.4000000000000001,
+      0.12,
+      -5.15
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "bow_tie",
+      "change_belt",
+      "milk_carrier"
+     ],
+     "state": "deliver",
+     "actFrom": 0.3
+    }
+   ],
+   "subjectOffscreen": "CU kotak susu setinggi lutut (R5); hanya tangan dan botol Si Topi masuk frame, kepalanya di atas frame",
+   "camera": {
+    "fov": 38,
+    "path": [
+     [
+      0.2,
+      0.95,
+      -3.9
+     ],
+     [
+      0.0,
+      0.85,
+      -4.25
+     ]
+    ],
+    "target": [
+     [
+      -0.85,
+      0.45,
+      -5.5
+     ],
+     [
+      -0.85,
+      0.45,
+      -5.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "milk_box",
+     "p": [
+      -0.8500000000000001,
+      0.12,
+      -5.5
+     ],
+     "open": [
+      0.1,
+      0.4
+     ],
+     "close": 1.5,
+     "n": 2
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.15,
+     "name": "milkbox_lid",
+     "volume": 0.6
+    },
+    {
+     "t": 0.9,
+     "name": "bottle_clink",
+     "volume": 0.6
+    },
+    {
+     "t": 1.5,
+     "name": "milkbox_lid",
+     "volume": 0.7
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0.12,
+   "world": {
+    "time_of_day": "04:30",
+    "sun_direction": [
+     0.89,
+     0.41,
+     -0.18
+    ],
+    "weather": "jalan rumah deret 1930-an sebelum subuh: langit biru tua, garis jingga di timur, lampu jalan listrik menyala, napas berembun"
+   },
+   "ambience": "route_predawn"
+  },
+  {
+   "id": "S21",
+   "part": 3,
+   "stage": 3,
+   "start": 40.4,
+   "duration": 2.0,
+   "narration": "yang kosong dibawa pulang.",
+   "purpose": "Si Topi kembali ke kereta dan memasukkan botol kosong ke peti kawat",
+   "action": "Si Topi berjalan ke ekor kereta (0.0-1.2 s), botol kosong dimasukkan ke peti (1.3-1.8 s)",
+   "scale": "medium wide",
+   "cameraPlan": "tracking ikut",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1930",
+     "empties": [
+      3,
+      5,
+      8
+     ],
+     "hideBox": [
+      6
+     ]
+    }
+   },
+   "lighting": "route_predawn_1930",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      -1.4000000000000001,
+      0.12,
+      -5.15
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "accessories": [
+      "bow_tie",
+      "change_belt",
+      "milk_carrier"
+     ],
+     "walk": {
+      "to": [
+       -4.6,
+       0,
+       -2.9
+      ],
+      "start": 0.0,
+      "end": 1.2
+     },
+     "state": "walk",
+     "offGround": "turun/naik kerb: trotoar 0.12 m (PAVE_Y) <-> jalan 0 m, kaki tetap di tanah"
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "path": [
+     [
+      0.6,
+      1.6,
+      1.6
+     ],
+     [
+      -1.2,
+      1.6,
+      1.8
+     ]
+    ],
+    "target": [
+     [
+      -2.4,
+      1.1,
+      -3.6
+     ],
+     [
+      -4.0,
+      1.1,
+      -2.8
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "milk_wagon",
+     "p": [
+      -3.6,
+      0,
+      -2.0
+     ],
+     "mode": "1930",
+     "name": "MEADOW DAIRY"
+    },
+    {
+     "type": "milk_crate",
+     "p": [
+      -5.2,
+      0.86,
+      -2.0
+     ],
+     "n": 4
+    },
+    {
+     "type": "milk_box",
+     "p": [
+      -0.8500000000000001,
+      0.12,
+      -5.5
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 0.5,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 0.9,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 1.5,
+     "name": "crate_rattle",
+     "volume": 0.6
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "04:30",
+    "sun_direction": [
+     0.89,
+     0.41,
+     -0.18
+    ],
+    "weather": "jalan rumah deret 1930-an sebelum subuh: langit biru tua, garis jingga di timur, lampu jalan listrik menyala, napas berembun"
+   },
+   "ambience": "route_predawn"
+  },
+  {
+   "id": "S22",
+   "part": 3,
+   "stage": 3,
+   "start": 42.4,
+   "duration": 2.6,
+   "narration": "Tahun seribu sembilan ratus tiga puluh,",
+   "purpose": "high wide jalan rumah deret saat fajar: kotak susu di tiap rumah, kereta di kejauhan",
+   "action": "crane naik tinggi (0.0-2.6 s), lampu-lampu jalan berderet, satu-dua jendela menyala, kereta bergerak pelan",
+   "scale": "high wide",
+   "cameraPlan": "crane naik",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1930",
+     "empties": [
+      3,
+      5,
+      6,
+      8
+     ]
+    }
+   },
+   "lighting": "route_predawn_1930",
+   "characters": [],
+   "subjectOffscreen": "establishing jalan (R6); Si Topi di kereta di kejauhan",
+   "camera": {
+    "fov": 48,
+    "path": [
+     [
+      6.0,
+      2.4,
+      4.6
+     ],
+     [
+      6.5,
+      5.2,
+      5.6
+     ]
+    ],
+    "target": [
+     [
+      -2.0,
+      0.8,
+      -3.0
+     ],
+     [
+      -3.0,
+      0.5,
+      -3.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "milk_wagon",
+     "p": [
+      -14.0,
+      0,
+      -2.0
+     ],
+     "mode": "1930",
+     "name": "MEADOW DAIRY",
+     "to": [
+      -11.0,
+      0,
+      -2.0
+     ],
+     "span": [
+      0.0,
+      2.6
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "hoof_clop",
+     "volume": 0.3
+    },
+    {
+     "t": 0.6,
+     "name": "dog_bark_far",
+     "volume": 0.25
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "04:30",
+    "sun_direction": [
+     0.89,
+     0.41,
+     -0.18
+    ],
+    "weather": "jalan rumah deret 1930-an sebelum subuh: langit biru tua, garis jingga di timur, lampu jalan listrik menyala, napas berembun"
+   },
+   "ambience": "route_predawn"
+  },
+  {
+   "id": "S23",
+   "part": 3,
+   "stage": 3,
+   "start": 45.0,
+   "duration": 2.6,
+   "narration": "cuma delapan dari seratus rumah di Amerika punya kulkas.",
+   "purpose": "dapur 1930-an: ibu memasukkan botol susu ke es-box berisi balok es yang mencair",
+   "action": "ibu berjalan ke es-box dengan botol (0.0-1.4 s), membungkuk menaruh (1.6 s), menghela napas",
+   "scale": "medium",
+   "cameraPlan": "dolly samping",
+   "environment": {
+    "kit": "kitchen",
+    "seed": 53,
+    "props": {
+     "era": "1930"
+    }
+   },
+   "lighting": "kitchen_1930",
+   "characters": [
+    {
+     "id": "ibu_30",
+     "position": [
+      0.6,
+      0,
+      -0.6
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       1.5,
+       0,
+       -1.8
+      ],
+      "start": 0.0,
+      "end": 1.4
+     },
+     "state": "walk",
+     "accessories": [
+      "pinafore",
+      "bottle_hand"
+     ],
+     "expressionChanges": [
+      {
+       "t": 1.8,
+       "expression": "tired"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      -0.8,
+      1.55,
+      1.6
+     ],
+     [
+      -0.3,
+      1.5,
+      1.2
+     ]
+    ],
+    "target": [
+     [
+      1.6,
+      1.0,
+      -2.0
+     ],
+     [
+      1.8,
+      1.0,
+      -2.2
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "document",
+     "p": [
+      -2.94,
+      1.4,
+      -2.4
+     ],
+     "text": "1930|8 / 100",
+     "mode": "calendar",
+     "size": 0.45,
+     "rot": [
+      0,
+      1.5708,
+      0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 0.55,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 1.0,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 1.6,
+     "name": "ice_creak",
+     "volume": 0.4
+    },
+    {
+     "t": 1.9,
+     "name": "sigh_breath",
+     "volume": 0.35
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "ke dapur pelanggan (R6)"
+    }
+   ],
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "06:00",
+    "sun_direction": [
+     -0.9,
+     0.42,
+     0.15
+    ],
+    "weather": "dapur 1930-an: matahari pagi rendah hanya lewat jendela kiri, es-box kayu, debu melayang"
+   },
+   "ambience": "kitchen_1930"
+  },
+  {
+   "id": "S24",
+   "part": 3,
+   "stage": 3,
+   "start": 47.6,
+   "duration": 1.8,
+   "narration": "Jadi besok…",
+   "purpose": "MCU Si Topi di samping kereta, melihat ke langit fajar lalu tersenyum",
+   "action": "Si Topi menatap ke timur (0.0-0.8 s), tersenyum dan mengangkat pembawa botol (1.0 s)",
+   "scale": "MCU",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1930",
+     "empties": [
+      3,
+      5,
+      8
+     ]
+    }
+   },
+   "lighting": "route_predawn_1930",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      -2.6,
+      0,
+      -3.0
+     ],
+     "facing": 0,
+     "expression": "thinking",
+     "accessories": [
+      "bow_tie",
+      "change_belt",
+      "milk_carrier"
+     ],
+     "expressionChanges": [
+      {
+       "t": 1.0,
+       "expression": "smug"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      -1.6,
+      1.55,
+      -0.6
+     ],
+     [
+      -1.75,
+      1.55,
+      -1.0
+     ]
+    ],
+    "target": [
+     [
+      -2.6,
+      1.4,
+      -3.0
+     ],
+     [
+      -2.6,
+      1.4,
+      -3.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "milk_wagon",
+     "p": [
+      -3.6,
+      0,
+      -2.0
+     ],
+     "mode": "1930",
+     "name": "MEADOW DAIRY"
+    }
+   ],
+   "sfx": [
+    {
+     "t": 1.0,
+     "name": "bottle_rattle",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "04:30",
+    "sun_direction": [
+     0.89,
+     0.41,
+     -0.18
+    ],
+    "weather": "jalan rumah deret 1930-an sebelum subuh: langit biru tua, garis jingga di timur, lampu jalan listrik menyala, napas berembun"
+   },
+   "ambience": "route_predawn"
+  },
+  {
+   "id": "S25",
+   "part": 3,
+   "stage": 3,
+   "start": 49.4,
+   "duration": 1.8,
+   "narration": "diantar lagi.",
+   "purpose": "kereta susu menjauh ke ujung jalan menuju cahaya fajar; kamera diam",
+   "action": "kereta berjalan menjauh ke kanan (0.0-1.8 s), lampu-lampu jalan meredup; kamera diam (titik lanjut aman)",
+   "scale": "wide",
+   "cameraPlan": "kamera diam",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1930",
+     "empties": [
+      3,
+      5,
+      8
+     ]
+    }
+   },
+   "lighting": "route_predawn_1930",
+   "characters": [],
+   "subjectOffscreen": "kereta menjauh (R4); Si Topi naik di kereta",
+   "camera": {
+    "fov": 66,
+    "path": [
+     [
+      -6.0,
+      1.6,
+      2.2
+     ],
+     [
+      -6.0,
+      1.6,
+      2.2
+     ]
+    ],
+    "target": [
+     [
+      4.0,
+      1.2,
+      -2.0
+     ],
+     [
+      4.0,
+      1.2,
+      -2.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "milk_wagon",
+     "p": [
+      -3.6,
+      0,
+      -2.0
+     ],
+     "mode": "1930",
+     "name": "MEADOW DAIRY",
+     "to": [
+      6.0,
+      0,
+      -2.0
+     ],
+     "span": [
+      0.0,
+      1.8
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "hoof_clop",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "dissolve",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "camera_rest"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "04:30",
+    "sun_direction": [
+     0.89,
+     0.41,
+     -0.18
+    ],
+    "weather": "jalan rumah deret 1930-an sebelum subuh: langit biru tua, garis jingga di timur, lampu jalan listrik menyala, napas berembun"
+   },
+   "ambience": "route_predawn"
+  },
+  {
+   "id": "S26",
+   "part": 4,
+   "stage": 4,
+   "start": 51.2,
+   "duration": 1.6,
+   "narration": "Sampai suatu hari…",
+   "purpose": "dapur 1955 gelap-terang: kamera bergeser pelan ke benda putih besar di sudut, nada tegang",
+   "action": "kamera dolly menyamping melewati meja krom ke kulkas listrik putih (0.0-1.6 s)",
+   "scale": "medium",
+   "cameraPlan": "dolly samping lambat",
+   "environment": {
+    "kit": "kitchen",
+    "seed": 53,
+    "props": {
+     "era": "1955"
+    }
+   },
+   "lighting": "kitchen_1955",
+   "characters": [],
+   "subjectOffscreen": "kulkas listrik pertama (R7); Si Topi di luar rumah",
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      -1.2,
+      1.4,
+      1.8
+     ],
+     [
+      0.4,
+      1.35,
+      1.3
+     ]
+    ],
+    "target": [
+     [
+      1.6,
+      1.1,
+      -2.2
+     ],
+     [
+      2.2,
+      1.0,
+      -2.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "suspense_sting",
+     "volume": 0.55
+    },
+    {
+     "t": 0.4,
+     "name": "fridge_hum",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "lompat ke 1955 (R7)"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:30",
+    "sun_direction": [
+     -0.85,
+     0.52,
+     0.1
+    ],
+    "weather": "dapur 1955: pagi terang lewat jendela, dinding pastel, kulkas listrik putih"
+   },
+   "ambience": "kitchen_1955"
+  },
+  {
+   "id": "S27",
+   "part": 4,
+   "stage": 4,
+   "start": 52.8,
+   "duration": 2.2,
+   "narration": "kulkas masuk ke tiap dapur.",
+   "purpose": "ibu 1955 membuka pintu kulkas: cahaya dalam menyala, karton susu berjajar, ia tersenyum lebar",
+   "action": "ibu menarik pintu kulkas (0.2-0.9 s), cahaya putih menyiram wajahnya, ia mengambil karton (1.4 s)",
+   "scale": "medium",
+   "cameraPlan": "push-in",
+   "environment": {
+    "kit": "kitchen",
+    "seed": 53,
+    "props": {
+     "era": "1955",
+     "fridgeOpen": 53.0
+    }
+   },
+   "lighting": "kitchen_1955",
+   "characters": [
+    {
+     "id": "ibu_55",
+     "position": [
+      1.4,
+      0,
+      -1.6
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "expressionChanges": [
+      {
+       "t": 0.9,
+       "expression": "laughing"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      -0.4,
+      1.5,
+      1.2
+     ],
+     [
+      0.1,
+      1.45,
+      0.6
+     ]
+    ],
+    "target": [
+     [
+      1.8,
+      1.1,
+      -2.3
+     ],
+     [
+      1.9,
+      1.1,
+      -2.4
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "carton",
+     "p": [
+      2.1,
+      1.0,
+      -2.45
+     ]
+    },
+    {
+     "type": "carton",
+     "p": [
+      2.25,
+      1.0,
+      -2.45
+     ],
+     "color": "#c84a3a"
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "fridge_open",
+     "volume": 0.6
+    },
+    {
+     "t": 0.9,
+     "name": "fridge_hum",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:30",
+    "sun_direction": [
+     -0.85,
+     0.52,
+     0.1
+    ],
+    "weather": "dapur 1955: pagi terang lewat jendela, dinding pastel, kulkas listrik putih"
+   },
+   "ambience": "kitchen_1955"
+  },
+  {
+   "id": "S28",
+   "part": 4,
+   "stage": 4,
+   "start": 55.0,
+   "duration": 2.2,
+   "narration": "Tahun seribu sembilan ratus lima puluh,",
+   "purpose": "crane wide jalan yang sama tahun 1955: mobil keluarga, antena TV, pagi cerah",
+   "action": "crane turun (0.0-2.2 s), mobil lewat di jalan (0.2-2.2 s), bayangan panjang",
+   "scale": "wide",
+   "cameraPlan": "establishing: crane turun pendek",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1955"
+    }
+   },
+   "lighting": "route_morning_1955",
+   "characters": [],
+   "subjectOffscreen": "establishing jalan 1955 (R8)",
+   "camera": {
+    "fov": 70,
+    "path": [
+     [
+      5.0,
+      1.9,
+      5.0
+     ],
+     [
+      4.3,
+      1.6,
+      4.6
+     ]
+    ],
+    "target": [
+     [
+      -6.0,
+      1.0,
+      -3.5
+     ],
+     [
+      -6.5,
+      1.0,
+      -3.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "car",
+     "p": [
+      -20.0,
+      0,
+      1.4
+     ],
+     "to": [
+      8.0,
+      0,
+      1.4
+     ],
+     "span": [
+      0.2,
+      2.2
+     ],
+     "color": "#e8b8a0"
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "street_car",
+     "volume": 0.5
+    },
+    {
+     "t": 0.0,
+     "name": "bird_chirp",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "jalan yang sama, 1955 (R8)"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:30",
+    "sun_direction": [
+     0.92,
+     0.36,
+     -0.3
+    ],
+    "weather": "jalan yang sama 1955: pagi cerah, matahari rendah menyusuri jalan, bayangan panjang, mobil keluarga parkir"
+   },
+   "ambience": "route_morning"
+  },
+  {
+   "id": "S29",
+   "part": 4,
+   "stage": 4,
+   "start": 57.2,
+   "duration": 2.0,
+   "narration": "delapan dari sepuluh rumah udah punya.",
+   "purpose": "CU kotak susu terbuka dan kosong di anak tangga, tak ada botol kosong; daun berguguran",
+   "action": "kamera turun ke kotak susu kosong, tutup terbuka bergoyang tertiup angin (0.2-1.0 s)",
+   "scale": "CU",
+   "cameraPlan": "tilt turun",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1955",
+     "hideBox": [
+      6
+     ]
+    }
+   },
+   "lighting": "route_morning_1955",
+   "characters": [],
+   "subjectOffscreen": "kotak susu kosong (R8); Si Topi belum datang",
+   "camera": {
+    "fov": 36,
+    "path": [
+     [
+      -0.2,
+      1.2,
+      -4.0
+     ],
+     [
+      -0.3,
+      0.85,
+      -4.25
+     ]
+    ],
+    "target": [
+     [
+      -0.85,
+      0.6,
+      -5.5
+     ],
+     [
+      -0.85,
+      0.4,
+      -5.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "milk_box",
+     "p": [
+      -0.8500000000000001,
+      0.12,
+      -5.5
+     ],
+     "open": [
+      0.2,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "milkbox_lid",
+     "volume": 0.4
+    },
+    {
+     "t": 0.0,
+     "name": "wind_gust",
+     "volume": 0.35
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:30",
+    "sun_direction": [
+     0.92,
+     0.36,
+     -0.3
+    ],
+    "weather": "jalan yang sama 1955: pagi cerah, matahari rendah menyusuri jalan, bayangan panjang, mobil keluarga parkir"
+   },
+   "ambience": "route_morning"
+  },
+  {
+   "id": "S30",
+   "part": 4,
+   "stage": 4,
+   "start": 59.2,
+   "duration": 2.3,
+   "narration": "Supermarket jual susu kotak kertas,",
+   "purpose": "supermarket 1955: dolly panjang di sepanjang rak dingin penuh karton susu, papan DAIRY",
+   "action": "kamera bergeser sepanjang rak (0.0-2.4 s), pembeli mendorong troli di latar",
+   "scale": "wide tracking",
+   "cameraPlan": "establishing: tracking menyusuri lorong rak dingin",
+   "environment": {
+    "kit": "market",
+    "seed": 67,
+    "props": {}
+   },
+   "lighting": "market_1955",
+   "characters": [
+    {
+     "id": "pembeli",
+     "position": [
+      2.0,
+      0,
+      -7.9
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       4.0,
+       0,
+       -8.0
+      ],
+      "start": 0.0,
+      "end": 2.3
+     },
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 70,
+    "path": [
+     [
+      -7.5,
+      1.6,
+      -7.4
+     ],
+     [
+      -5.6,
+      1.6,
+      -7.5
+     ]
+    ],
+    "target": [
+     [
+      4.0,
+      1.2,
+      -8.4
+     ],
+     [
+      6.0,
+      1.2,
+      -8.4
+     ]
+    ],
+    "easing": "linear"
+   },
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "store_music",
+     "volume": 0.25
+    },
+    {
+     "t": 0.3,
+     "name": "cart_rattle",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "lompat ke supermarket 1955 (R9)"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "10:00",
+    "sun_direction": [
+     0.2,
+     0.31,
+     0.93
+    ],
+    "weather": "supermarket 1955: lampu neon dingin + matahari rendah hangat lewat jendela depan"
+   },
+   "ambience": "market"
+  },
+  {
+   "id": "S31",
+   "part": 4,
+   "stage": 4,
+   "start": 61.5,
+   "duration": 1.5,
+   "narration": "mobil",
+   "purpose": "ibu 1955 keluar rumah membawa karton susu ke mobil keluarga yang parkir",
+   "action": "ibu berjalan dari pintu ke mobil (0.0-1.4 s) dengan karton di tangan, tersenyum",
+   "scale": "medium",
+   "cameraPlan": "tracking ikut",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1955",
+     "hideBox": [
+      6
+     ]
+    }
+   },
+   "lighting": "route_morning_1955",
+   "characters": [
+    {
+     "id": "ibu_55",
+     "position": [
+      -1.8,
+      0.12,
+      -5.0
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "walk": {
+      "to": [
+       -2.6,
+       0,
+       -3.3
+      ],
+      "start": 0.0,
+      "end": 1.5
+     },
+     "state": "walk",
+     "accessories": [
+      "hair_bun",
+      "bottle_hand"
+     ],
+     "offGround": "turun/naik kerb: trotoar 0.12 m (PAVE_Y) <-> jalan 0 m, kaki tetap di tanah"
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      0.4,
+      1.5,
+      -0.6
+     ],
+     [
+      -0.4,
+      1.5,
+      -0.5
+     ]
+    ],
+    "target": [
+     [
+      -1.9,
+      1.1,
+      -4.4
+     ],
+     [
+      -2.6,
+      1.1,
+      -3.4
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "car",
+     "p": [
+      -4.0,
+      0,
+      -2.2
+     ],
+     "color": "#7ab0b8"
+    },
+    {
+     "type": "carton",
+     "p": [
+      -0.95,
+      0.47,
+      -5.5
+     ]
+    },
+    {
+     "type": "milk_box",
+     "p": [
+      -0.8500000000000001,
+      0.12,
+      -5.5
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 0.5,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 0.9,
+     "name": "foot_step",
+     "volume": 0.25
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:30",
+    "sun_direction": [
+     0.92,
+     0.36,
+     -0.3
+    ],
+    "weather": "jalan yang sama 1955: pagi cerah, matahari rendah menyusuri jalan, bayangan panjang, mobil keluarga parkir"
+   },
+   "ambience": "route_morning"
+  },
+  {
+   "id": "S32",
+   "part": 4,
+   "stage": 4,
+   "start": 63.0,
+   "duration": 2.0,
+   "narration": "bikin belanja gampang.",
+   "purpose": "mobil keluarga berangkat dari rumah dengan belanjaan, melewati kotak susu kosong",
+   "action": "mobil melaju (0.2-2.0 s) dari depan rumah 6, ibu melambai dari jendela mobil",
+   "scale": "wide",
+   "cameraPlan": "pan mengikuti",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1955",
+     "hideBox": [
+      6
+     ]
+    }
+   },
+   "lighting": "route_morning_1955",
+   "characters": [],
+   "subjectOffscreen": "mobil dan kotak susu kosong (R8)",
+   "camera": {
+    "fov": 66,
+    "path": [
+     [
+      2.0,
+      1.4,
+      4.4
+     ],
+     [
+      2.6,
+      1.4,
+      4.6
+     ]
+    ],
+    "target": [
+     [
+      -3.0,
+      0.9,
+      -2.0
+     ],
+     [
+      3.0,
+      0.9,
+      -2.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "car",
+     "p": [
+      -4.0,
+      0,
+      -2.2
+     ],
+     "to": [
+      10.0,
+      0,
+      -2.2
+     ],
+     "span": [
+      0.2,
+      2.0
+     ],
+     "color": "#7ab0b8"
+    },
+    {
+     "type": "milk_box",
+     "p": [
+      -0.8500000000000001,
+      0.12,
+      -5.5
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "street_car",
+     "volume": 0.6
+    },
+    {
+     "t": 0.0,
+     "name": "car_door",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:30",
+    "sun_direction": [
+     0.92,
+     0.36,
+     -0.3
+    ],
+    "weather": "jalan yang sama 1955: pagi cerah, matahari rendah menyusuri jalan, bayangan panjang, mobil keluarga parkir"
+   },
+   "ambience": "route_morning"
+  },
+  {
+   "id": "S33",
+   "part": 4,
+   "stage": 4,
+   "start": 65.0,
+   "duration": 2.0,
+   "narration": "Tahun lima puluh empat, separuh lebih susu masih diantar ke rumah.",
+   "purpose": "Si Topi 1955 dengan truk susu masih mengantar, menaruh botol di rumah 7",
+   "action": "Si Topi menaruh botol di anak tangga (0.3-1.0 s), truk susu parkir di belakang",
+   "scale": "medium",
+   "cameraPlan": "orbit pendek",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1955",
+     "hideBox": [
+      6
+     ]
+    }
+   },
+   "lighting": "route_morning_1955",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      4.2,
+      0.12,
+      -5.25
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "bow_tie",
+      "change_belt",
+      "milk_carrier"
+     ],
+     "state": "deliver",
+     "actFrom": 0.3,
+     "expressionChanges": [
+      {
+       "t": 1.2,
+       "expression": "smug"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      5.6,
+      1.5,
+      -2.6
+     ],
+     [
+      5.0,
+      1.5,
+      -2.4
+     ]
+    ],
+    "target": [
+     [
+      4.2,
+      1.0,
+      -5.3
+     ],
+     [
+      4.2,
+      1.0,
+      -5.3
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "milk_wagon",
+     "p": [
+      2.4,
+      0,
+      -2.0
+     ],
+     "mode": "1955",
+     "name": "MEADOW DAIRY",
+     "truck": true
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.9,
+     "name": "bottle_clink",
+     "volume": 0.6
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "Si Topi kembali, 1955 (R10)"
+    }
+   ],
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0.12,
+   "world": {
+    "time_of_day": "08:30",
+    "sun_direction": [
+     0.92,
+     0.36,
+     -0.3
+    ],
+    "weather": "jalan yang sama 1955: pagi cerah, matahari rendah menyusuri jalan, bayangan panjang, mobil keluarga parkir"
+   },
+   "ambience": "route_morning"
+  },
+  {
+   "id": "S34",
+   "part": 4,
+   "stage": 4,
+   "start": 67.0,
+   "duration": 2.4,
+   "narration": "Tahun tujuh puluh satu?",
+   "purpose": "wide jalan panjang: deretan pintu tanpa botol kosong, hanya satu rumah yang memesan",
+   "action": "kamera crane mundur (0.0-2.4 s), Si Topi kecil di tengah jalan sepi, truk diam",
+   "scale": "high wide",
+   "cameraPlan": "crane mundur",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1955"
+    }
+   },
+   "lighting": "route_morning_1955",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      3.0,
+      0,
+      -3.0
+     ],
+     "facing": 0,
+     "expression": "sad",
+     "accessories": [
+      "bow_tie",
+      "change_belt",
+      "milk_carrier"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 48,
+    "path": [
+     [
+      4.0,
+      2.4,
+      2.0
+     ],
+     [
+      5.5,
+      4.2,
+      5.2
+     ]
+    ],
+    "target": [
+     [
+      3.0,
+      1.0,
+      -3.0
+     ],
+     [
+      2.0,
+      0.6,
+      -3.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "milk_wagon",
+     "p": [
+      2.4,
+      0,
+      -2.0
+     ],
+     "mode": "1955",
+     "name": "MEADOW DAIRY",
+     "truck": true
+    },
+    {
+     "type": "bottles",
+     "p": [
+      -13.85,
+      0.12,
+      -5.45
+     ],
+     "n": 1,
+     "full": false
+    }
+   ],
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "lompatan waktu ke 1971: Si Topi berdiri di jalan"
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "wind_gust",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:30",
+    "sun_direction": [
+     0.92,
+     0.36,
+     -0.3
+    ],
+    "weather": "jalan yang sama 1955: pagi cerah, matahari rendah menyusuri jalan, bayangan panjang, mobil keluarga parkir"
+   },
+   "ambience": "route_morning"
+  },
+  {
+   "id": "S35",
+   "part": 4,
+   "stage": 4,
+   "start": 69.4,
+   "duration": 1.6,
+   "narration": "Tinggal sembilan belas",
+   "purpose": "MCU Si Topi sendirian di samping truk, tersenyum pahit",
+   "action": "Si Topi menunduk (0.0-0.6 s), lalu menatap kamera sedih (0.9 s)",
+   "scale": "MCU",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1955"
+    }
+   },
+   "lighting": "route_morning_1955",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      3.0,
+      0,
+      -3.0
+     ],
+     "facing": 0,
+     "expression": "tired",
+     "accessories": [
+      "bow_tie",
+      "change_belt",
+      "milk_carrier"
+     ],
+     "expressionChanges": [
+      {
+       "t": 0.9,
+       "expression": "sad"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      3.8,
+      1.55,
+      -0.7
+     ],
+     [
+      3.7,
+      1.55,
+      -1.1
+     ]
+    ],
+    "target": [
+     [
+      3.0,
+      1.4,
+      -3.0
+     ],
+     [
+      3.0,
+      1.4,
+      -3.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "milk_wagon",
+     "p": [
+      2.4,
+      0,
+      -2.0
+     ],
+     "mode": "1955",
+     "name": "MEADOW DAIRY",
+     "truck": true
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.6,
+     "name": "sigh_breath",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:30",
+    "sun_direction": [
+     0.92,
+     0.36,
+     -0.3
+    ],
+    "weather": "jalan yang sama 1955: pagi cerah, matahari rendah menyusuri jalan, bayangan panjang, mobil keluarga parkir"
+   },
+   "ambience": "route_morning"
+  },
+  {
+   "id": "S36",
+   "part": 4,
+   "stage": 4,
+   "start": 71.0,
+   "duration": 1.6,
+   "narration": "persen.",
+   "purpose": "CU pembawa botol diletakkan di trotoar, botol-botolnya masih penuh; kamera diam",
+   "action": "pembawa botol turun ke trotoar (0.0-0.6 s), botol berdenting; kamera diam (titik lanjut aman)",
+   "scale": "CU",
+   "cameraPlan": "kamera diam",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1955"
+    }
+   },
+   "lighting": "route_morning_1955",
+   "characters": [],
+   "subjectOffscreen": "pembawa botol (R10); Si Topi berdiri di luar frame",
+   "camera": {
+    "fov": 36,
+    "path": [
+     [
+      3.9,
+      0.55,
+      -2.3
+     ],
+     [
+      3.9,
+      0.55,
+      -2.3
+     ]
+    ],
+    "target": [
+     [
+      3.2,
+      0.25,
+      -3.4
+     ],
+     [
+      3.2,
+      0.25,
+      -3.4
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "milk_crate",
+     "p": [
+      3.0,
+      0,
+      -3.5
+     ],
+     "n": 4
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.4,
+     "name": "crate_rattle",
+     "volume": 0.6
+    }
+   ],
+   "transition_out": "dissolve",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "camera_rest"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:30",
+    "sun_direction": [
+     0.92,
+     0.36,
+     -0.3
+    ],
+    "weather": "jalan yang sama 1955: pagi cerah, matahari rendah menyusuri jalan, bayangan panjang, mobil keluarga parkir"
+   },
+   "ambience": "route_morning"
+  },
+  {
+   "id": "S37",
+   "part": 5,
+   "stage": 5,
+   "start": 72.6,
+   "duration": 1.5,
+   "narration": "Topi berikutnya:",
+   "purpose": "hat transfer: topi putih Si Topi terangkat dan berganti menjadi topi tricorn hitam",
+   "action": "topi putih terangkat (0.2 s) berputar dan berganti tricorn hitam bergaris emas (0.2-1.2 s); Si Topi kaget lalu bangga",
+   "scale": "MCU",
+   "cameraPlan": "push-in",
+   "environment": {
+    "kit": "route",
+    "seed": 41,
+    "props": {
+     "era": "1955"
+    }
+   },
+   "lighting": "route_morning_1955",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      3.0,
+      0,
+      -3.0
+     ],
+     "facing": 0,
+     "expression": "sad",
+     "accessories": [
+      "bow_tie",
+      "change_belt",
+      "milk_carrier"
+     ],
+     "hatSwap": {
+      "at": 0.2,
+      "dur": 1.0,
+      "to": "tricorn",
+      "toColor": "#16161a"
+     },
+     "expressionChanges": [
+      {
+       "t": 0.2,
+       "expression": "shocked"
+      },
+      {
+       "t": 1.2,
+       "expression": "smug"
+      }
+     ]
+    }
+   ],
+   "hatTransfer": {
+    "fromHat": "peaked_cap",
+    "toHat": "tricorn",
+    "nextProfession": "penyeru kota (town crier)",
+    "at": 0.2
+   },
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      3.7,
+      1.6,
+      -1.0
+     ],
+     [
+      3.55,
+      1.62,
+      -1.5
+     ]
+    ],
+    "target": [
+     [
+      3.0,
+      1.55,
+      -3.0
+     ],
+     [
+      3.0,
+      1.6,
+      -3.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "hat_whoosh",
+     "volume": 0.6
+    },
+    {
+     "t": 1.2,
+     "name": "hat_settle",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:30",
+    "sun_direction": [
+     0.92,
+     0.36,
+     -0.3
+    ],
+    "weather": "jalan yang sama 1955: pagi cerah, matahari rendah menyusuri jalan, bayangan panjang, mobil keluarga parkir"
+   },
+   "ambience": "route_morning"
+  },
+  {
+   "id": "S38",
+   "part": 5,
+   "stage": 5,
+   "start": 74.1,
+   "duration": 2.7,
+   "narration": "penyeru kota. Satu topi",
+   "purpose": "teaser: jalan kota tua pagi berkabut, penyeru kota bertricorn mengayun lonceng tangan",
+   "action": "penyeru mengayun lonceng (0.0-1.6 s), lalu berhenti dan mengangguk ke kamera (2.0 s); merpati beterbangan; kamera dolly maju pelan",
+   "scale": "medium",
+   "cameraPlan": "dolly maju",
+   "environment": {
+    "kit": "street",
+    "seed": 89,
+    "props": {
+     "era": "victorian",
+     "lampsLitFrom": 999,
+     "windows": 0.15,
+     "focusX": 0
+    }
+   },
+   "lighting": "town_morning_teaser",
+   "characters": [
+    {
+     "id": "crier",
+     "position": [
+      0.0,
+      0,
+      -3.6
+     ],
+     "facing": 0,
+     "expression": "smug",
+     "state": "ring",
+     "accessories": [
+      "bell_hand",
+      "frock_coat"
+     ],
+     "expressionChanges": [
+      {
+       "t": 2.0,
+       "expression": "smirk"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      1.0,
+      1.6,
+      0.9
+     ],
+     [
+      0.7,
+      1.6,
+      0.2
+     ]
+    ],
+    "target": [
+     [
+      0.0,
+      1.35,
+      -3.6
+     ],
+     [
+      0.0,
+      1.4,
+      -3.6
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "hand_bell",
+     "volume": 0.7
+    },
+    {
+     "t": 0.5,
+     "name": "pigeons",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "teaser lokasi profesi berikutnya (library/seed/penyeru-kota)"
+    }
+   ],
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "07:30",
+    "sun_direction": [
+     -0.92,
+     0.37,
+     0.3
+    ],
+    "weather": "teaser: jalan kota tua pagi berkabut, matahari rendah dari kiri, lonceng penyeru kota"
+   },
+   "ambience": "town_teaser"
+  },
+  {
+   "id": "S39",
+   "part": 5,
+   "stage": 5,
+   "start": 76.8,
+   "duration": 3.0,
+   "narration": "lagi pensiun.",
+   "purpose": "outro: wide jalan kota tua berkabut, penyeru berjalan menjauh, kamera diam",
+   "action": "penyeru berjalan menjauh pelan (0.0-2.6 s), lonceng berayun; kamera diam untuk outro",
+   "scale": "wide",
+   "cameraPlan": "kamera diam",
+   "environment": {
+    "kit": "street",
+    "seed": 89,
+    "props": {
+     "era": "victorian",
+     "lampsLitFrom": 999,
+     "windows": 0.15,
+     "focusX": 0
+    }
+   },
+   "lighting": "town_morning_teaser",
+   "characters": [
+    {
+     "id": "crier",
+     "position": [
+      0.0,
+      0,
+      -3.6
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       -3.0,
+       0,
+       -3.8
+      ],
+      "start": 0.0,
+      "end": 2.6
+     },
+     "state": "walk",
+     "accessories": [
+      "bell_hand",
+      "frock_coat"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 66,
+    "path": [
+     [
+      3.0,
+      1.7,
+      5.0
+     ],
+     [
+      3.0,
+      1.7,
+      5.0
+     ]
+    ],
+    "target": [
+     [
+      -1.0,
+      1.2,
+      -3.4
+     ],
+     [
+      -1.0,
+      1.2,
+      -3.4
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 0.55,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 1.0,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 1.4500000000000002,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 1.9000000000000001,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 0.0,
+     "name": "hand_bell",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "camera_rest"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "07:30",
+    "sun_direction": [
+     -0.92,
+     0.37,
+     0.3
+    ],
+    "weather": "teaser: jalan kota tua pagi berkabut, matahari rendah dari kiri, lonceng penyeru kota"
+   },
+   "ambience": "town_teaser"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Subuh-subuh",
+   "from": 3,
+   "durationInFrames": 36,
+   "emphasis": true
+  },
+  {
+   "text": "susu",
+   "from": 39,
+   "durationInFrames": 15,
+   "emphasis": true
+  },
+  {
+   "text": "udah",
+   "from": 54,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "di",
+   "from": 60,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "depan",
+   "from": 63,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "pintu",
+   "from": 72,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "Dulu",
+   "from": 93,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "rumah",
+   "from": 102,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "belum",
+   "from": 111,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "punya",
+   "from": 117,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "kulkas",
+   "from": 126,
+   "durationInFrames": 27,
+   "emphasis": true
+  },
+  {
+   "text": "jadi",
+   "from": 153,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "susu",
+   "from": 162,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "harus",
+   "from": 171,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "diantar",
+   "from": 177,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "tiap",
+   "from": 192,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "pagi",
+   "from": 198,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "sebelum",
+   "from": 216,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "basi",
+   "from": 225,
+   "durationInFrames": 27,
+   "emphasis": true
+  },
+  {
+   "text": "Awalnya",
+   "from": 252,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "susu",
+   "from": 267,
+   "durationInFrames": 6,
+   "emphasis": true
+  },
+  {
+   "text": "diciduk",
+   "from": 273,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "dari",
+   "from": 288,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "ember",
+   "from": 291,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "besar",
+   "from": 300,
+   "durationInFrames": 24,
+   "emphasis": false
+  },
+  {
+   "text": "Tahun",
+   "from": 324,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "seribu",
+   "from": 333,
+   "durationInFrames": 11,
+   "emphasis": false
+  },
+  {
+   "text": "delapan",
+   "from": 344,
+   "durationInFrames": 11,
+   "emphasis": true
+  },
+  {
+   "text": "ratus",
+   "from": 355,
+   "durationInFrames": 11,
+   "emphasis": false
+  },
+  {
+   "text": "delapan",
+   "from": 366,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "puluh",
+   "from": 378,
+   "durationInFrames": 11,
+   "emphasis": false
+  },
+  {
+   "text": "empat",
+   "from": 389,
+   "durationInFrames": 11,
+   "emphasis": false
+  },
+  {
+   "text": "Dokter",
+   "from": 400,
+   "durationInFrames": 11,
+   "emphasis": false
+  },
+  {
+   "text": "Thatcher",
+   "from": 411,
+   "durationInFrames": 15,
+   "emphasis": true
+  },
+  {
+   "text": "lihat",
+   "from": 426,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "boneka",
+   "from": 435,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "anak",
+   "from": 447,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "kecil",
+   "from": 453,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "kecemplung",
+   "from": 462,
+   "durationInFrames": 18,
+   "emphasis": true
+  },
+  {
+   "text": "ke",
+   "from": 480,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "ember",
+   "from": 483,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "itu",
+   "from": 492,
+   "durationInFrames": 13,
+   "emphasis": false
+  },
+  {
+   "text": "pengantarnya",
+   "from": 522,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "cuma",
+   "from": 540,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "ngangkat",
+   "from": 546,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "bonekanya",
+   "from": 555,
+   "durationInFrames": 27,
+   "emphasis": false
+  },
+  {
+   "text": "terus",
+   "from": 582,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "lanjut",
+   "from": 597,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "jualan",
+   "from": 606,
+   "durationInFrames": 22,
+   "emphasis": false
+  },
+  {
+   "text": "Dari",
+   "from": 636,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "situ",
+   "from": 642,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "dia",
+   "from": 660,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "bawa",
+   "from": 666,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "botol",
+   "from": 672,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "susu",
+   "from": 681,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "kaca",
+   "from": 690,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "ke",
+   "from": 699,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "pasaran",
+   "from": 702,
+   "durationInFrames": 27,
+   "emphasis": false
+  },
+  {
+   "text": "Begini",
+   "from": 741,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "kerjanya",
+   "from": 753,
+   "durationInFrames": 23,
+   "emphasis": false
+  },
+  {
+   "text": "Berangkat",
+   "from": 783,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "sebelum",
+   "from": 792,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "subuh",
+   "from": 801,
+   "durationInFrames": 24,
+   "emphasis": false
+  },
+  {
+   "text": "keretanya",
+   "from": 825,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "ditarik",
+   "from": 840,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "kuda",
+   "from": 849,
+   "durationInFrames": 17,
+   "emphasis": true
+  },
+  {
+   "text": "Kudanya",
+   "from": 873,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "hafal",
+   "from": 888,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "rute",
+   "from": 900,
+   "durationInFrames": 20,
+   "emphasis": false
+  },
+  {
+   "text": "berhenti",
+   "from": 927,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "sendiri",
+   "from": 939,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "di",
+   "from": 951,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "depan",
+   "from": 954,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "tiap",
+   "from": 963,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "rumah",
+   "from": 972,
+   "durationInFrames": 24,
+   "emphasis": false
+  },
+  {
+   "text": "Botol",
+   "from": 996,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "kosong",
+   "from": 1005,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "di",
+   "from": 1017,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "depan",
+   "from": 1020,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "pintu",
+   "from": 1029,
+   "durationInFrames": 19,
+   "emphasis": false
+  },
+  {
+   "text": "Itu",
+   "from": 1056,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "pesanan",
+   "from": 1062,
+   "durationInFrames": 20,
+   "emphasis": true
+  },
+  {
+   "text": "Ada",
+   "from": 1089,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "kartu",
+   "from": 1095,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "di",
+   "from": 1104,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "jendela",
+   "from": 1107,
+   "durationInFrames": 20,
+   "emphasis": false
+  },
+  {
+   "text": "Tanda",
+   "from": 1134,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "mau",
+   "from": 1143,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "nambah",
+   "from": 1149,
+   "durationInFrames": 19,
+   "emphasis": false
+  },
+  {
+   "text": "Botol",
+   "from": 1179,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "penuh",
+   "from": 1188,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "masuk",
+   "from": 1197,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "kotak",
+   "from": 1206,
+   "durationInFrames": 6,
+   "emphasis": true
+  },
+  {
+   "text": "susu",
+   "from": 1212,
+   "durationInFrames": 24,
+   "emphasis": true
+  },
+  {
+   "text": "yang",
+   "from": 1236,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "kosong",
+   "from": 1242,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "dibawa",
+   "from": 1254,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "pulang",
+   "from": 1263,
+   "durationInFrames": 17,
+   "emphasis": false
+  },
+  {
+   "text": "Tahun",
+   "from": 1287,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "seribu",
+   "from": 1296,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "sembilan",
+   "from": 1306,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "ratus",
+   "from": 1315,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "tiga",
+   "from": 1325,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "puluh",
+   "from": 1334,
+   "durationInFrames": 14,
+   "emphasis": false
+  },
+  {
+   "text": "cuma",
+   "from": 1356,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "delapan",
+   "from": 1362,
+   "durationInFrames": 18,
+   "emphasis": true
+  },
+  {
+   "text": "dari",
+   "from": 1380,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "seratus",
+   "from": 1386,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "rumah",
+   "from": 1398,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "di",
+   "from": 1407,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "Amerika",
+   "from": 1410,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "punya",
+   "from": 1425,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "kulkas",
+   "from": 1431,
+   "durationInFrames": 26,
+   "emphasis": true
+  },
+  {
+   "text": "Jadi",
+   "from": 1464,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "besok",
+   "from": 1470,
+   "durationInFrames": 27,
+   "emphasis": false
+  },
+  {
+   "text": "diantar",
+   "from": 1497,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "lagi",
+   "from": 1506,
+   "durationInFrames": 21,
+   "emphasis": true
+  },
+  {
+   "text": "Sampai",
+   "from": 1539,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "suatu",
+   "from": 1551,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "hari",
+   "from": 1560,
+   "durationInFrames": 17,
+   "emphasis": false
+  },
+  {
+   "text": "kulkas",
+   "from": 1584,
+   "durationInFrames": 15,
+   "emphasis": true
+  },
+  {
+   "text": "masuk",
+   "from": 1599,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "ke",
+   "from": 1611,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "tiap",
+   "from": 1614,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "dapur",
+   "from": 1623,
+   "durationInFrames": 24,
+   "emphasis": false
+  },
+  {
+   "text": "Tahun",
+   "from": 1647,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "seribu",
+   "from": 1659,
+   "durationInFrames": 11,
+   "emphasis": false
+  },
+  {
+   "text": "sembilan",
+   "from": 1670,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "ratus",
+   "from": 1682,
+   "durationInFrames": 11,
+   "emphasis": false
+  },
+  {
+   "text": "lima",
+   "from": 1693,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "puluh",
+   "from": 1705,
+   "durationInFrames": 17,
+   "emphasis": false
+  },
+  {
+   "text": "delapan",
+   "from": 1722,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "dari",
+   "from": 1734,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "sepuluh",
+   "from": 1740,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "rumah",
+   "from": 1752,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "udah",
+   "from": 1764,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "punya",
+   "from": 1773,
+   "durationInFrames": 17,
+   "emphasis": false
+  },
+  {
+   "text": "Supermarket",
+   "from": 1797,
+   "durationInFrames": 18,
+   "emphasis": true
+  },
+  {
+   "text": "jual",
+   "from": 1815,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "susu",
+   "from": 1824,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "kotak",
+   "from": 1833,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "kertas",
+   "from": 1842,
+   "durationInFrames": 20,
+   "emphasis": false
+  },
+  {
+   "text": "mobil",
+   "from": 1869,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "bikin",
+   "from": 1884,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "belanja",
+   "from": 1893,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "gampang",
+   "from": 1902,
+   "durationInFrames": 23,
+   "emphasis": false
+  },
+  {
+   "text": "Tahun",
+   "from": 1932,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "lima",
+   "from": 1941,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "puluh",
+   "from": 1950,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "empat",
+   "from": 1959,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "separuh",
+   "from": 1977,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "lebih",
+   "from": 1989,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "susu",
+   "from": 1998,
+   "durationInFrames": 15,
+   "emphasis": true
+  },
+  {
+   "text": "masih",
+   "from": 2013,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "diantar",
+   "from": 2025,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "ke",
+   "from": 2037,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "rumah",
+   "from": 2040,
+   "durationInFrames": 17,
+   "emphasis": false
+  },
+  {
+   "text": "Tahun",
+   "from": 2064,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "tujuh",
+   "from": 2070,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "puluh",
+   "from": 2079,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "satu",
+   "from": 2088,
+   "durationInFrames": 14,
+   "emphasis": false
+  },
+  {
+   "text": "Tinggal",
+   "from": 2112,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "sembilan",
+   "from": 2121,
+   "durationInFrames": 11,
+   "emphasis": true
+  },
+  {
+   "text": "belas",
+   "from": 2132,
+   "durationInFrames": 11,
+   "emphasis": false
+  },
+  {
+   "text": "persen",
+   "from": 2143,
+   "durationInFrames": 20,
+   "emphasis": true
+  },
+  {
+   "text": "Topi",
+   "from": 2184,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "berikutnya",
+   "from": 2190,
+   "durationInFrames": 22,
+   "emphasis": true
+  },
+  {
+   "text": "penyeru",
+   "from": 2220,
+   "durationInFrames": 15,
+   "emphasis": true
+  },
+  {
+   "text": "kota",
+   "from": 2235,
+   "durationInFrames": 19,
+   "emphasis": false
+  },
+  {
+   "text": "Satu",
+   "from": 2268,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "topi",
+   "from": 2277,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "lagi",
+   "from": 2286,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "pensiun",
+   "from": 2295,
+   "durationInFrames": 30,
+   "emphasis": true
+  }
+ ],
+ "audio": {
+  "vo": [
+   "narration_P1.mp3",
+   "narration_P2.mp3",
+   "narration_P3.mp3",
+   "narration_P4.mp3",
+   "narration_P5.mp3"
+  ],
+  "music": "music.mp3",
+  "musicBase": 0.45,
+  "duckGain": 0.4,
+  "attackFrames": 6,
+  "releaseFrames": 12,
+  "speechSpans": [
+   [
+    3,
+    144
+   ],
+   [
+    153,
+    243
+   ],
+   [
+    252,
+    315
+   ],
+   [
+    324,
+    501
+   ],
+   [
+    522,
+    624
+   ],
+   [
+    636,
+    720
+   ],
+   [
+    741,
+    771
+   ],
+   [
+    783,
+    816
+   ],
+   [
+    825,
+    861
+   ],
+   [
+    873,
+    915
+   ],
+   [
+    927,
+    987
+   ],
+   [
+    996,
+    1044
+   ],
+   [
+    1056,
+    1077
+   ],
+   [
+    1089,
+    1122
+   ],
+   [
+    1134,
+    1164
+   ],
+   [
+    1179,
+    1227
+   ],
+   [
+    1236,
+    1275
+   ],
+   [
+    1287,
+    1344
+   ],
+   [
+    1356,
+    1452
+   ],
+   [
+    1464,
+    1488
+   ],
+   [
+    1497,
+    1518
+   ],
+   [
+    1539,
+    1572
+   ],
+   [
+    1584,
+    1638
+   ],
+   [
+    1647,
+    1785
+   ],
+   [
+    1797,
+    1857
+   ],
+   [
+    1869,
+    1920
+   ],
+   [
+    1932,
+    1968
+   ],
+   [
+    1977,
+    2052
+   ],
+   [
+    2064,
+    2097
+   ],
+   [
+    2112,
+    2154
+   ],
+   [
+    2184,
+    2208
+   ],
+   [
+    2220,
+    2250
+   ],
+   [
+    2268,
+    2316
+   ]
+  ],
+  "ambience": {
+   "file": "ambience.mp3",
+   "volume": 0.25,
+   "coverage": [
+    0,
+    2394
+   ]
+  },
+  "sfx": [
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 3,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S01"
+   },
+   {
+    "name": "bottle_clink",
+    "file": "bottle_clink.mp3",
+    "from": 26,
+    "durationInFrames": 16,
+    "volume": 0.8,
+    "shot": "S01"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 48,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S02"
+   },
+   {
+    "name": "bottle_rattle",
+    "file": "bottle_rattle.mp3",
+    "from": 51,
+    "durationInFrames": 28,
+    "volume": 0.4,
+    "shot": "S02"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 60,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S02"
+   },
+   {
+    "name": "horse_snort",
+    "file": "horse_snort.mp3",
+    "from": 63,
+    "durationInFrames": 28,
+    "volume": 0.5,
+    "shot": "S02"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 72,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S02"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 84,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S02"
+   },
+   {
+    "name": "clock_tick",
+    "file": "clock_tick.mp3",
+    "from": 90,
+    "durationInFrames": 3,
+    "volume": 0.2,
+    "shot": "S03"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 99,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S03"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 112,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S03"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 126,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S03"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 140,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S03"
+   },
+   {
+    "name": "fly_buzz",
+    "file": "fly_buzz.mp3",
+    "from": 162,
+    "durationInFrames": 61,
+    "volume": 0.35,
+    "shot": "S04"
+   },
+   {
+    "name": "sniff_yuck",
+    "file": "sniff_yuck.mp3",
+    "from": 198,
+    "durationInFrames": 22,
+    "volume": 0.45,
+    "shot": "S04"
+   },
+   {
+    "name": "horse_snort",
+    "file": "horse_snort.mp3",
+    "from": 240,
+    "durationInFrames": 28,
+    "volume": 0.3,
+    "shot": "S05"
+   },
+   {
+    "name": "milk_pour",
+    "file": "milk_pour.mp3",
+    "from": 258,
+    "durationInFrames": 31,
+    "volume": 0.6,
+    "shot": "S05"
+   },
+   {
+    "name": "milk_pour",
+    "file": "milk_pour.mp3",
+    "from": 291,
+    "durationInFrames": 31,
+    "volume": 0.5,
+    "shot": "S05"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 321,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S06"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 334,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S06"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 348,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S06"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 362,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S06"
+   },
+   {
+    "name": "gasp",
+    "file": "gasp.mp3",
+    "from": 402,
+    "durationInFrames": 13,
+    "volume": 0.35,
+    "shot": "S07"
+   },
+   {
+    "name": "milk_splash",
+    "file": "milk_splash.mp3",
+    "from": 465,
+    "durationInFrames": 22,
+    "volume": 0.8,
+    "shot": "S08"
+   },
+   {
+    "name": "gasp",
+    "file": "gasp.mp3",
+    "from": 468,
+    "durationInFrames": 13,
+    "volume": 0.4,
+    "shot": "S08"
+   },
+   {
+    "name": "milk_drip",
+    "file": "milk_drip.mp3",
+    "from": 516,
+    "durationInFrames": 31,
+    "volume": 0.5,
+    "shot": "S09"
+   },
+   {
+    "name": "laugh_man",
+    "file": "laugh_man.mp3",
+    "from": 546,
+    "durationInFrames": 25,
+    "volume": 0.4,
+    "shot": "S09"
+   },
+   {
+    "name": "milk_pour",
+    "file": "milk_pour.mp3",
+    "from": 585,
+    "durationInFrames": 31,
+    "volume": 0.4,
+    "shot": "S10"
+   },
+   {
+    "name": "angry_mutter",
+    "file": "angry_mutter.mp3",
+    "from": 594,
+    "durationInFrames": 34,
+    "volume": 0.4,
+    "shot": "S10"
+   },
+   {
+    "name": "bottle_clink",
+    "file": "bottle_clink.mp3",
+    "from": 639,
+    "durationInFrames": 16,
+    "volume": 0.5,
+    "shot": "S11"
+   },
+   {
+    "name": "wink_ting",
+    "file": "wink_ting.mp3",
+    "from": 654,
+    "durationInFrames": 19,
+    "volume": 0.35,
+    "shot": "S11"
+   },
+   {
+    "name": "hoof_clop",
+    "file": "hoof_clop.mp3",
+    "from": 684,
+    "durationInFrames": 73,
+    "volume": 0.6,
+    "shot": "S12"
+   },
+   {
+    "name": "wagon_creak",
+    "file": "wagon_creak.mp3",
+    "from": 690,
+    "durationInFrames": 43,
+    "volume": 0.4,
+    "shot": "S12"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 741,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S13"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 753,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S13"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 765,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S13"
+   },
+   {
+    "name": "lantern_squeak",
+    "file": "lantern_squeak.mp3",
+    "from": 768,
+    "durationInFrames": 16,
+    "volume": 0.4,
+    "shot": "S13"
+   },
+   {
+    "name": "hoof_clop",
+    "file": "hoof_clop.mp3",
+    "from": 792,
+    "durationInFrames": 73,
+    "volume": 0.6,
+    "shot": "S14"
+   },
+   {
+    "name": "wagon_creak",
+    "file": "wagon_creak.mp3",
+    "from": 792,
+    "durationInFrames": 43,
+    "volume": 0.35,
+    "shot": "S14"
+   },
+   {
+    "name": "hoof_clop",
+    "file": "hoof_clop.mp3",
+    "from": 864,
+    "durationInFrames": 73,
+    "volume": 0.7,
+    "shot": "S15"
+   },
+   {
+    "name": "horse_snort",
+    "file": "horse_snort.mp3",
+    "from": 873,
+    "durationInFrames": 28,
+    "volume": 0.45,
+    "shot": "S15"
+   },
+   {
+    "name": "hoof_clop",
+    "file": "hoof_clop.mp3",
+    "from": 912,
+    "durationInFrames": 73,
+    "volume": 0.5,
+    "shot": "S16"
+   },
+   {
+    "name": "horse_snort",
+    "file": "horse_snort.mp3",
+    "from": 957,
+    "durationInFrames": 28,
+    "volume": 0.5,
+    "shot": "S16"
+   },
+   {
+    "name": "bottle_rattle",
+    "file": "bottle_rattle.mp3",
+    "from": 966,
+    "durationInFrames": 28,
+    "volume": 0.4,
+    "shot": "S16"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1026,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S17"
+   },
+   {
+    "name": "bottle_clink",
+    "file": "bottle_clink.mp3",
+    "from": 1065,
+    "durationInFrames": 16,
+    "volume": 0.6,
+    "shot": "S18"
+   },
+   {
+    "name": "wink_ting",
+    "file": "wink_ting.mp3",
+    "from": 1074,
+    "durationInFrames": 19,
+    "volume": 0.35,
+    "shot": "S18"
+   },
+   {
+    "name": "card_flip",
+    "file": "card_flip.mp3",
+    "from": 1101,
+    "durationInFrames": 9,
+    "volume": 0.5,
+    "shot": "S19"
+   },
+   {
+    "name": "light_switch",
+    "file": "light_switch.mp3",
+    "from": 1107,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S19"
+   },
+   {
+    "name": "milkbox_lid",
+    "file": "milkbox_lid.mp3",
+    "from": 1156,
+    "durationInFrames": 16,
+    "volume": 0.6,
+    "shot": "S20"
+   },
+   {
+    "name": "bottle_clink",
+    "file": "bottle_clink.mp3",
+    "from": 1179,
+    "durationInFrames": 16,
+    "volume": 0.6,
+    "shot": "S20"
+   },
+   {
+    "name": "milkbox_lid",
+    "file": "milkbox_lid.mp3",
+    "from": 1197,
+    "durationInFrames": 16,
+    "volume": 0.7,
+    "shot": "S20"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1215,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S21"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1227,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S21"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1239,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S21"
+   },
+   {
+    "name": "crate_rattle",
+    "file": "crate_rattle.mp3",
+    "from": 1257,
+    "durationInFrames": 25,
+    "volume": 0.6,
+    "shot": "S21"
+   },
+   {
+    "name": "hoof_clop",
+    "file": "hoof_clop.mp3",
+    "from": 1272,
+    "durationInFrames": 73,
+    "volume": 0.3,
+    "shot": "S22"
+   },
+   {
+    "name": "dog_bark_far",
+    "file": "dog_bark_far.mp3",
+    "from": 1290,
+    "durationInFrames": 37,
+    "volume": 0.25,
+    "shot": "S22"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1353,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S23"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1366,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S23"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1380,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S23"
+   },
+   {
+    "name": "ice_creak",
+    "file": "ice_creak.mp3",
+    "from": 1398,
+    "durationInFrames": 19,
+    "volume": 0.4,
+    "shot": "S23"
+   },
+   {
+    "name": "sigh_breath",
+    "file": "sigh_breath.mp3",
+    "from": 1407,
+    "durationInFrames": 28,
+    "volume": 0.35,
+    "shot": "S23"
+   },
+   {
+    "name": "bottle_rattle",
+    "file": "bottle_rattle.mp3",
+    "from": 1458,
+    "durationInFrames": 28,
+    "volume": 0.4,
+    "shot": "S24"
+   },
+   {
+    "name": "hoof_clop",
+    "file": "hoof_clop.mp3",
+    "from": 1482,
+    "durationInFrames": 73,
+    "volume": 0.5,
+    "shot": "S25"
+   },
+   {
+    "name": "suspense_sting",
+    "file": "suspense_sting.mp3",
+    "from": 1536,
+    "durationInFrames": 43,
+    "volume": 0.55,
+    "shot": "S26"
+   },
+   {
+    "name": "fridge_hum",
+    "file": "fridge_hum.mp3",
+    "from": 1548,
+    "durationInFrames": 43,
+    "volume": 0.4,
+    "shot": "S26"
+   },
+   {
+    "name": "fridge_open",
+    "file": "fridge_open.mp3",
+    "from": 1590,
+    "durationInFrames": 19,
+    "volume": 0.6,
+    "shot": "S27"
+   },
+   {
+    "name": "fridge_hum",
+    "file": "fridge_hum.mp3",
+    "from": 1611,
+    "durationInFrames": 43,
+    "volume": 0.4,
+    "shot": "S27"
+   },
+   {
+    "name": "bird_chirp",
+    "file": "bird_chirp.mp3",
+    "from": 1650,
+    "durationInFrames": 49,
+    "volume": 0.3,
+    "shot": "S28"
+   },
+   {
+    "name": "street_car",
+    "file": "street_car.mp3",
+    "from": 1656,
+    "durationInFrames": 61,
+    "volume": 0.5,
+    "shot": "S28"
+   },
+   {
+    "name": "wind_gust",
+    "file": "wind_gust.mp3",
+    "from": 1716,
+    "durationInFrames": 49,
+    "volume": 0.35,
+    "shot": "S29"
+   },
+   {
+    "name": "milkbox_lid",
+    "file": "milkbox_lid.mp3",
+    "from": 1722,
+    "durationInFrames": 16,
+    "volume": 0.4,
+    "shot": "S29"
+   },
+   {
+    "name": "store_music",
+    "file": "store_music.mp3",
+    "from": 1776,
+    "durationInFrames": 73,
+    "volume": 0.25,
+    "shot": "S30"
+   },
+   {
+    "name": "cart_rattle",
+    "file": "cart_rattle.mp3",
+    "from": 1785,
+    "durationInFrames": 37,
+    "volume": 0.4,
+    "shot": "S30"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1848,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S31"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1860,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S31"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1872,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S31"
+   },
+   {
+    "name": "car_door",
+    "file": "car_door.mp3",
+    "from": 1890,
+    "durationInFrames": 13,
+    "volume": 0.5,
+    "shot": "S32"
+   },
+   {
+    "name": "street_car",
+    "file": "street_car.mp3",
+    "from": 1896,
+    "durationInFrames": 61,
+    "volume": 0.6,
+    "shot": "S32"
+   },
+   {
+    "name": "bottle_clink",
+    "file": "bottle_clink.mp3",
+    "from": 1977,
+    "durationInFrames": 16,
+    "volume": 0.6,
+    "shot": "S33"
+   },
+   {
+    "name": "wind_gust",
+    "file": "wind_gust.mp3",
+    "from": 2010,
+    "durationInFrames": 49,
+    "volume": 0.4,
+    "shot": "S34"
+   },
+   {
+    "name": "sigh_breath",
+    "file": "sigh_breath.mp3",
+    "from": 2100,
+    "durationInFrames": 28,
+    "volume": 0.4,
+    "shot": "S35"
+   },
+   {
+    "name": "crate_rattle",
+    "file": "crate_rattle.mp3",
+    "from": 2142,
+    "durationInFrames": 25,
+    "volume": 0.6,
+    "shot": "S36"
+   },
+   {
+    "name": "hat_whoosh",
+    "file": "hat_whoosh.mp3",
+    "from": 2184,
+    "durationInFrames": 22,
+    "volume": 0.6,
+    "shot": "S37"
+   },
+   {
+    "name": "hat_settle",
+    "file": "hat_settle.mp3",
+    "from": 2214,
+    "durationInFrames": 7,
+    "volume": 0.5,
+    "shot": "S37"
+   },
+   {
+    "name": "hand_bell",
+    "file": "hand_bell.mp3",
+    "from": 2223,
+    "durationInFrames": 49,
+    "volume": 0.7,
+    "shot": "S38"
+   },
+   {
+    "name": "pigeons",
+    "file": "pigeons.mp3",
+    "from": 2238,
+    "durationInFrames": 37,
+    "volume": 0.4,
+    "shot": "S38"
+   },
+   {
+    "name": "hand_bell",
+    "file": "hand_bell.mp3",
+    "from": 2304,
+    "durationInFrames": 49,
+    "volume": 0.3,
+    "shot": "S39"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 2307,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S39"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 2320,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S39"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 2334,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S39"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 2348,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S39"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 2361,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S39"
+   }
+  ]
+ }
+}
