@@ -21,7 +21,7 @@ import type { KitProps, Vec3 } from "../../types";
 export const PAVE_Y = 0.12;
 export const HOUSE_X = Array.from({ length: 13 }, (_, i) => -36 + i * 6);
 export const doorX = (i: number) => HOUSE_X[i] - 1.8;
-export const boxPos = (i: number): Vec3 => [doorX(i) + 0.95, PAVE_Y, -5.5];
+export const boxPos = (i: number): Vec3 => [doorX(i) + 0.5, PAVE_Y, -5.5]; // inside the railing gap (M-035)
 export const routeGroundY = (_x: number, z: number) => (Math.abs(z) > 3.45 ? PAVE_Y : 0);
 
 const useRoad = (seed: number, dirt: boolean) => useMemo(() => {
@@ -84,7 +84,7 @@ export const RouteKit: React.FC<KitProps> = ({ seed, t, props = {} }) => {
     {HOUSE_X.map((x, i) => <TerraceHouse key={`n${i}`} p={[x, PAVE_Y, -6]} w={6} seed={seed * 10 + i} lit={windows} t={t} floors={2} railings={!old} aerial={late} smoke={!late} />)}
     {HOUSE_X.map((x, i) => <TerraceHouse key={`s${i}`} p={[x + 3, PAVE_Y, 6]} w={6} seed={seed * 10 + 50 + i} rotY={Math.PI} lit={windows} t={t} floors={2} railings={!old} aerial={late} smoke={!late} />)}
     {!old && HOUSE_X.map((_, i) => hideBox.has(i) ? null : <MilkBox key={`b${i}`} p={boxPos(i)} t={t} open={bo && bo.i === i ? bo.open : undefined} close={bo && bo.i === i ? bo.close : undefined} />)}
-    {era === "1930" && HOUSE_X.map((_, i) => empties.has(i) ? <Bottles key={`e${i}`} p={[doorX(i) + 0.35, PAVE_Y + 0.32, -5.62]} n={1 + (i % 3)} full={false} seed={i} /> : null)}
+    {era === "1930" && HOUSE_X.map((_, i) => empties.has(i) ? <Bottles key={`e${i}`} p={[doorX(i) - 0.5, PAVE_Y + 0.32, -5.62]} n={1 + (i % 3)} full={false} seed={i} /> : null)}
     {/* street trees + lamps + hydrants */}
     {HOUSE_X.map((x, i) => <Tree key={`t${i}`} p={[x + 3, PAVE_Y, -4.7]} seed={seed + i * 7} autumn={late} />)}
     {HOUSE_X.filter((_, i) => i % 2).map((x, i) => <Tree key={`ts${i}`} p={[x, PAVE_Y, 4.7]} seed={seed + 300 + i * 7} autumn={late} />)}

@@ -22,6 +22,7 @@ export const MilkBottle: React.FC<{ p: Vec3; full?: boolean; cap?: string; tilt?
   return (<group position={p} rotation={[0, rotY, tilt]} scale={s}>
     {full && <mesh geometry={g.milk} castShadow><meshStandardMaterial color="#f7f5ee" roughness={0.35} /></mesh>}
     <mesh geometry={g.shell} castShadow={!full}><meshPhysicalMaterial color="#e8f2f0" roughness={0.05} metalness={0} transparent opacity={full ? 0.28 : 0.42} clearcoat={1} depthWrite={false} /></mesh>
+    {!full && <mesh position={[0, 0.012, 0]}><cylinderGeometry args={[0.043, 0.045, 0.018, 16]} /><meshStandardMaterial color="#f4f2ea" roughness={0.4} transparent opacity={0.85} /></mesh>}
     {full && <mesh position={[0, 0.238, 0]}><cylinderGeometry args={[0.027, 0.027, 0.006, 16]} /><meshStandardMaterial color={cap} roughness={0.4} metalness={0.3} /></mesh>}
     {/* embossed dairy band: a slightly whiter ring that catches the light */}
     <mesh position={[0, 0.08, 0]}><cylinderGeometry args={[0.0485, 0.0485, 0.03, 20, 1, true]} /><meshStandardMaterial color="#ffffff" transparent opacity={0.25} roughness={0.2} /></mesh>
