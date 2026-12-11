@@ -1,0 +1,20 @@
+{
+ "source": "google/gemini-3.5-transcribe word timestamps on transcript_P1.json; text = locked script words (tools/align_timestamps.py)",
+ "words": [
+  {
+   "text": "Oyez!",
+   "start": 0.1,
+   "end": 1.033
+  },
+  {
+   "text": "Oyez!",
+   "start": 1.033,
+   "end": 1.967
+  },
+  {
+   "text": "Oyez!",
+   "start": 1.967,
+   "end": 2.9
+  }
+ ]
+}

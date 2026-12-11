@@ -1,0 +1,7496 @@
+{
+ "title": "Penyeru Kota: Oyez!",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "dissolveFrames": 8,
+ "episode": {
+  "slug": "penyeru-kota",
+  "title": "Penyeru Kota: Oyez!",
+  "kitVersion": "1.0",
+  "durationInFrames": 2442,
+  "profession": "penyeru kota (town crier)",
+  "aliases": [
+   "town crier",
+   "town criers",
+   "bellman",
+   "bellmen",
+   "crier",
+   "tukang seru",
+   "pengumum kota",
+   "tukang tabuh pengumuman",
+   "penyeru kota"
+  ],
+  "next_profession": "operator lift (elevator operator)",
+  "music": {
+   "bpm": 96,
+   "key": "D major",
+   "file": "public/audio/music.mp3",
+   "planFrames": 2442
+  },
+  "parts": [
+   {
+    "n": 1,
+    "title": "HOOK: Oyez! seluruh pasar berhenti",
+    "stage": 1,
+    "narration": "public/audio/narration_P1.mp3",
+    "timestamps": "public/audio/narration_P1.timestamps.json",
+    "measuredDuration": 2.95
+   },
+   {
+    "n": 2,
+    "title": "Kenapa ini ada: buta huruf (register nikah 1840-an), berita harus diteriakkan, lonceng di Permadani Bayeux",
+    "stage": 2,
+    "narration": "public/audio/narration_P2.mp3",
+    "timestamps": "public/audio/narration_P2.timestamps.json",
+    "measuredDuration": 20.070998
+   },
+   {
+    "n": 3,
+    "title": "Prosesnya: alun-alun, lonceng, Oyez, isi seruan, suara keras (Hamlet), God save the King, dipaku di pintu penginapan, konon dilindungi raja",
+    "stage": 3,
+    "narration": "public/audio/narration_P3.mp3",
+    "timestamps": "public/audio/narration_P3.timestamps.json",
+    "measuredDuration": 34.058957
+   },
+   {
+    "n": 4,
+    "title": "Twist: pajak koran dihapus 1855, koran satu penny, sekolah dasar 1870, tak ada yang menoleh",
+    "stage": 4,
+    "narration": "public/audio/narration_P4.mp3",
+    "timestamps": "public/audio/narration_P4.timestamps.json",
+    "measuredDuration": 16.452041
+   },
+   {
+    "n": 5,
+    "title": "Topi berpindah",
+    "stage": 5,
+    "narration": "public/audio/narration_P5.mp3",
+    "timestamps": "public/audio/narration_P5.timestamps.json",
+    "measuredDuration": 4.168005
+   }
+  ],
+  "outro": {
+   "fromFrame": 2331
+  },
+  "cameraSolids": {
+   "square": [
+    [
+     -20,
+     -1,
+     -22,
+     20,
+     14,
+     -13.0
+    ],
+    [
+     -20,
+     -1,
+     13.0,
+     20,
+     14,
+     22
+    ],
+    [
+     -22,
+     -1,
+     -20,
+     -13.0,
+     14,
+     20
+    ],
+    [
+     13.0,
+     -1,
+     -20,
+     22,
+     14,
+     20
+    ]
+   ],
+   "chapel": [
+    [
+     -4,
+     -1,
+     -4,
+     -2.85,
+     5,
+     4.5
+    ],
+    [
+     2.85,
+     -1,
+     -4,
+     4,
+     5,
+     4.5
+    ],
+    [
+     -4,
+     -1,
+     -4,
+     4,
+     5,
+     -2.85
+    ],
+    [
+     -4,
+     -1,
+     3.35,
+     4,
+     5,
+     4.5
+    ],
+    [
+     -4,
+     4.15,
+     -4,
+     4,
+     5,
+     4.5
+    ]
+   ],
+   "inn": [
+    [
+     -5,
+     -1,
+     -4,
+     -3.93,
+     4,
+     5
+    ],
+    [
+     3.93,
+     -1,
+     -4,
+     5,
+     4,
+     5
+    ],
+    [
+     -5,
+     -1,
+     -4,
+     1.9,
+     4,
+     -2.93
+    ],
+    [
+     2.9,
+     -1,
+     -4,
+     5,
+     4,
+     -2.93
+    ],
+    [
+     -5,
+     -1,
+     3.93,
+     5,
+     4,
+     5
+    ],
+    [
+     -5,
+     2.75,
+     -4,
+     5,
+     4,
+     5
+    ],
+    [
+     -3.6,
+     -1,
+     -2.75,
+     0.6,
+     1.04,
+     -2.15
+    ]
+   ],
+   "lobby": [
+    [
+     -5,
+     -1,
+     -4,
+     -3.9,
+     4,
+     6
+    ],
+    [
+     3.9,
+     -1,
+     -4,
+     5,
+     4,
+     6
+    ],
+    [
+     -5,
+     -1,
+     -4.6,
+     -0.65,
+     4,
+     -2.9
+    ],
+    [
+     0.65,
+     -1,
+     -4.6,
+     5,
+     4,
+     -2.9
+    ],
+    [
+     -5,
+     -1,
+     4.9,
+     5,
+     4,
+     6
+    ],
+    [
+     -5,
+     3.15,
+     -5,
+     5,
+     4,
+     6
+    ]
+   ]
+  },
+  "lensBlockers": {
+   "inn": [
+    {
+     "box": [
+      -2.4000000000000004,
+      0,
+      -0.18,
+      -0.8,
+      0.8,
+      0.5800000000000001
+     ],
+     "name": "meja 0"
+    },
+    {
+     "box": [
+      0.09999999999999998,
+      0,
+      1.2200000000000002,
+      1.7000000000000002,
+      0.8,
+      1.98
+     ],
+     "name": "meja 1"
+    },
+    {
+     "box": [
+      -2.2,
+      0,
+      2.42,
+      -0.5999999999999999,
+      0.8,
+      3.1799999999999997
+     ],
+     "name": "meja 2"
+    }
+   ]
+  },
+  "interiorKits": [
+   "chapel",
+   "inn",
+   "lobby"
+  ],
+  "extraBoxes": {
+   "cow": [
+    [
+     -0.95,
+     0.0,
+     -0.35,
+     1.25,
+     1.5,
+     0.35
+    ]
+   ],
+   "players_stage": [
+    [
+     -1.6,
+     0.0,
+     -1.0,
+     1.6,
+     0.66,
+     1.0
+    ]
+   ]
+  },
+  "kitOccluders": {
+   "square": [
+    {
+     "box": [
+      -0.48,
+      0.6,
+      -0.48,
+      0.48,
+      1.1,
+      0.48
+     ],
+     "name": "tiang salib pasar"
+    },
+    {
+     "box": [
+      -0.24,
+      1.1,
+      -0.24,
+      0.24,
+      5.3,
+      0.24
+     ],
+     "name": "tiang salib pasar"
+    },
+    {
+     "box": [
+      2.74,
+      0,
+      -12.66,
+      2.96,
+      2.7,
+      -12.440000000000001
+     ],
+     "name": "tiang pintu penginapan"
+    },
+    {
+     "box": [
+      -7.816153564852903,
+      0.8,
+      -5.685806994095581,
+      -5.183846435147097,
+      2.25,
+      -3.3141930059044187
+     ],
+     "name": "lapak 0",
+     "era": [
+      "1750",
+      "1860",
+      "1870"
+     ]
+    },
+    {
+     "box": [
+      -8.229719523210493,
+      0.8,
+      -0.19309841567866948,
+      -6.770280476789506,
+      2.25,
+      2.1930984156786693
+     ],
+     "name": "lapak 1",
+     "era": "1750"
+    },
+    {
+     "box": [
+      -6.78705384023068,
+      0.8,
+      4.743911427264367,
+      -4.21294615976932,
+      2.25,
+      7.256088572735633
+     ],
+     "name": "lapak 2",
+     "era": "1750"
+    },
+    {
+     "box": [
+      5.183846435147097,
+      0.8,
+      -5.685806994095581,
+      7.816153564852903,
+      2.25,
+      -3.3141930059044187
+     ],
+     "name": "lapak 3",
+     "era": [
+      "1750",
+      "1860",
+      "1870"
+     ]
+    },
+    {
+     "box": [
+      6.770280476789506,
+      0.8,
+      0.006901584321330478,
+      8.229719523210493,
+      2.25,
+      2.3930984156786694
+     ],
+     "name": "lapak 4",
+     "era": "1750"
+    },
+    {
+     "box": [
+      -3.709146510890168,
+      0.8,
+      -8.761561136574569,
+      -1.2908534891098322,
+      2.25,
+      -7.238438863425431
+     ],
+     "name": "lapak 5",
+     "era": "1750"
+    },
+    {
+     "box": [
+      1.590853489109832,
+      0.8,
+      -8.961561136574568,
+      4.009146510890168,
+      2.25,
+      -7.43843886342543
+     ],
+     "name": "lapak 6",
+     "era": [
+      "1750",
+      "1860",
+      "1870"
+     ]
+    },
+    {
+     "box": [
+      -11.224013954769129,
+      0.8,
+      -8.804872425447538,
+      -8.775986045230871,
+      2.25,
+      -6.195127574552462
+     ],
+     "name": "lapak 7",
+     "era": "1750"
+    },
+    {
+     "box": [
+      8.775986045230871,
+      0.8,
+      -8.304872425447538,
+      11.224013954769129,
+      2.25,
+      -5.695127574552462
+     ],
+     "name": "lapak 8",
+     "era": "1750"
+    },
+    {
+     "box": [
+      3.9,
+      0,
+      5.1,
+      7.1,
+      0.66,
+      7.9
+     ],
+     "name": "panggung pemain",
+     "era": "1750"
+    },
+    {
+     "box": [
+      -6.62,
+      0,
+      -6.62,
+      -6.38,
+      3.6,
+      -6.38
+     ],
+     "name": "lampu gas 0",
+     "era": [
+      "1860",
+      "1870"
+     ]
+    },
+    {
+     "box": [
+      6.38,
+      0,
+      -6.62,
+      6.62,
+      3.6,
+      -6.38
+     ],
+     "name": "lampu gas 1",
+     "era": [
+      "1860",
+      "1870"
+     ]
+    },
+    {
+     "box": [
+      -6.62,
+      0,
+      6.38,
+      -6.38,
+      3.6,
+      6.62
+     ],
+     "name": "lampu gas 2",
+     "era": [
+      "1860",
+      "1870"
+     ]
+    },
+    {
+     "box": [
+      6.38,
+      0,
+      6.38,
+      6.62,
+      3.6,
+      6.62
+     ],
+     "name": "lampu gas 3",
+     "era": [
+      "1860",
+      "1870"
+     ]
+    }
+   ],
+   "inn": [
+    {
+     "box": [
+      -2.4000000000000004,
+      0,
+      -0.18,
+      -0.8,
+      0.8,
+      0.5800000000000001
+     ],
+     "name": "meja 0"
+    },
+    {
+     "box": [
+      0.09999999999999998,
+      0,
+      1.2200000000000002,
+      1.7000000000000002,
+      0.8,
+      1.98
+     ],
+     "name": "meja 1"
+    },
+    {
+     "box": [
+      -2.2,
+      0,
+      2.42,
+      -0.5999999999999999,
+      0.8,
+      3.1799999999999997
+     ],
+     "name": "meja 2"
+    }
+   ],
+   "lobby": [
+    {
+     "box": [
+      -2.65,
+      0,
+      -1.85,
+      -2.15,
+      3.2,
+      -1.35
+     ],
+     "name": "kolom 0"
+    },
+    {
+     "box": [
+      2.15,
+      0,
+      -1.85,
+      2.65,
+      3.2,
+      -1.35
+     ],
+     "name": "kolom 1"
+    }
+   ],
+   "chapel": [
+    {
+     "box": [
+      -2.4299999999999997,
+      0,
+      -2.03,
+      -2.37,
+      0.9,
+      -1.97
+     ],
+     "name": "tiang tali 0"
+    },
+    {
+     "box": [
+      -0.8300000000000001,
+      0,
+      -2.03,
+      -0.77,
+      0.9,
+      -1.97
+     ],
+     "name": "tiang tali 1"
+    },
+    {
+     "box": [
+      0.77,
+      0,
+      -2.03,
+      0.8300000000000001,
+      0.9,
+      -1.97
+     ],
+     "name": "tiang tali 2"
+    },
+    {
+     "box": [
+      2.37,
+      0,
+      -2.03,
+      2.4299999999999997,
+      0.9,
+      -1.97
+     ],
+     "name": "tiang tali 3"
+    }
+   ]
+  }
+ },
+ "characters": [
+  {
+   "id": "topi",
+   "name": "Si Topi (penyeru kota)",
+   "outfitColor": "#5b4a3a",
+   "height": 1.7,
+   "proportions": "kepala bulat putih ~40% tinggi badan, wajah minimal (2 mata titik, alis garis, mulut garis), lengan dan kaki garis hitam tipis",
+   "hat": "tricorn",
+   "hatColor": "#16161a",
+   "accessories": [
+    "bell_hand",
+    "frock_coat",
+    "crier_sash",
+    "breeches_boots",
+    "scroll_hand"
+   ],
+   "notes": "tricorn hitam bergaris emas (topi dari akhir episode pengantar-susu), lonceng tangan, jas panjang, selempang emas + jabot renda, celana putih + sepatu bot, gulungan maklumat (baru: crier_sash, breeches_boots, scroll_hand, hammer_hand)"
+  },
+  {
+   "id": "warga",
+   "name": "Warga pasar 1750",
+   "hat": "flat_cap",
+   "hatColor": "#5d5446",
+   "outfitColor": "#6a5a42",
+   "height": 1.7,
+   "crowd": 9,
+   "crowdSpread": [
+    8,
+    3.5
+   ],
+   "crowdHats": [
+    "flat_cap",
+    "bonnet",
+    "cap",
+    "knit_cap"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "kerumunan hari pasar"
+  },
+  {
+   "id": "petani",
+   "name": "Petani buta huruf",
+   "hat": "flat_cap",
+   "hatColor": "#5d5446",
+   "outfitColor": "#7a6a4a",
+   "height": 1.68,
+   "accessories": [
+    "mustache",
+    "apron"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "tidak bisa membaca maklumat (R1)"
+  },
+  {
+   "id": "juru_tulis",
+   "name": "Juru tulis yang bisa membaca",
+   "hat": "none",
+   "hatColor": "#3a2a1e",
+   "outfitColor": "#3a4a5a",
+   "height": 1.72,
+   "accessories": [
+    "high_collar"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "membacakan maklumat yang dipaku (R6)"
+  },
+  {
+   "id": "pengantin",
+   "name": "Pengantin perempuan 1843",
+   "hat": "bonnet",
+   "hatColor": "#e8e0d0",
+   "outfitColor": "#d8ccb8",
+   "height": 1.6,
+   "accessories": [
+    "long_skirt",
+    "shawl",
+    "quill_hand"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "menandatangani register dengan tanda X (R1)"
+  },
+  {
+   "id": "mempelai",
+   "name": "Pengantin laki-laki 1843",
+   "hat": "none",
+   "hatColor": "#4a2e1a",
+   "outfitColor": "#2c2f3a",
+   "height": 1.74,
+   "accessories": [
+    "high_collar"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R1"
+  },
+  {
+   "id": "aktor",
+   "name": "Aktor rombongan pemain",
+   "hat": "none",
+   "hatColor": "#2a1a10",
+   "outfitColor": "#5a2a6a",
+   "height": 1.72,
+   "accessories": [
+    "frock_coat",
+    "scarf",
+    "mustache"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "sindiran Hamlet (R5)"
+  },
+  {
+   "id": "preman",
+   "name": "Preman pasar",
+   "hat": "knit_cap",
+   "hatColor": "#4a3a2a",
+   "outfitColor": "#5a4632",
+   "height": 1.75,
+   "accessories": [
+    "mustache"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "konon menyerang penyeru = melawan raja (R7)"
+  },
+  {
+   "id": "konstabel",
+   "name": "Konstabel paroki",
+   "hat": "cap",
+   "hatColor": "#1c2433",
+   "outfitColor": "#1c2433",
+   "height": 1.78,
+   "accessories": [
+    "staff_hand",
+    "high_collar"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "tongkat jabatan berkepala kuningan (R7)"
+  },
+  {
+   "id": "loper",
+   "name": "Loper koran 1855",
+   "hat": "flat_cap",
+   "hatColor": "#4a4036",
+   "outfitColor": "#6a5a42",
+   "height": 1.42,
+   "accessories": [
+    "news_bag",
+    "newspaper_hand"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "koran harian satu penny (R8)"
+  },
+  {
+   "id": "pembeli",
+   "name": "Pembeli koran 1855",
+   "hat": "top_hat",
+   "hatColor": "#141414",
+   "outfitColor": "#2a2a30",
+   "height": 1.78,
+   "accessories": [
+    "frock_coat",
+    "mustache"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R8"
+  },
+  {
+   "id": "warga_1860",
+   "name": "Warga kota 1855-1871",
+   "hat": "top_hat",
+   "hatColor": "#141414",
+   "outfitColor": "#2c2f3a",
+   "height": 1.72,
+   "crowd": 6,
+   "crowdSpread": [
+    5,
+    2.5
+   ],
+   "crowdHats": [
+    "top_hat",
+    "bowler",
+    "bonnet",
+    "flat_cap"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R8"
+  },
+  {
+   "id": "murid",
+   "name": "Murid board school 1871",
+   "hat": "cap",
+   "hatColor": "#3a3a5a",
+   "outfitColor": "#5a4a6a",
+   "height": 1.15,
+   "crowd": 6,
+   "crowdSpread": [
+    2.4,
+    1.6
+   ],
+   "crowdHats": [
+    "cap",
+    "flat_cap",
+    "bonnet"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R9"
+  },
+  {
+   "id": "pembaca1",
+   "name": "Pembaca koran 1",
+   "hat": "bowler",
+   "hatColor": "#1c1c1c",
+   "outfitColor": "#3b4a3a",
+   "height": 1.74,
+   "accessories": [
+    "newspaper_hand",
+    "mustache"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R10"
+  },
+  {
+   "id": "pembaca2",
+   "name": "Pembaca koran 2",
+   "hat": "top_hat",
+   "hatColor": "#141414",
+   "outfitColor": "#4a3b2c",
+   "height": 1.76,
+   "accessories": [
+    "newspaper_hand"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R10"
+  },
+  {
+   "id": "pembaca3",
+   "name": "Pembaca koran 3",
+   "hat": "flat_cap",
+   "hatColor": "#5d5446",
+   "outfitColor": "#5a2a2e",
+   "height": 1.7,
+   "accessories": [
+    "newspaper_hand",
+    "mustache"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R10"
+  },
+  {
+   "id": "operator_lift",
+   "name": "Operator lift (teaser episode berikutnya)",
+   "hat": "pillbox",
+   "hatColor": "#7a1e22",
+   "outfitColor": "#7a1e22",
+   "height": 1.74,
+   "accessories": [
+    "high_collar"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "teaser R12"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "foregroundProps": [
+    "tiang salib pasar"
+   ],
+   "part": 1,
+   "stage": 1,
+   "start": 0.0,
+   "duration": 1.5,
+   "narration": "Oyez!",
+   "purpose": "HOOK: dari bawah, Si Topi bertricorn di tangga salib pasar mengayun lonceng dan berteriak; merpati di kaki tangga kaget",
+   "action": "lonceng berayun sejak frame 0, mulut terbuka lebar (teriak), merpati mulai mengepak (0.3 s); kamera rendah push-in",
+   "scale": "CU low",
+   "cameraPlan": "push-in rendah",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1750",
+     "stage": true
+    }
+   },
+   "lighting": "square_1750",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.7,
+      0.6,
+      0.5
+     ],
+     "facing": -0.943,
+     "expression": "angry",
+     "accessories": [
+      "bell_hand",
+      "frock_coat",
+      "crier_sash",
+      "breeches_boots",
+      "scroll_hand"
+     ],
+     "state": "ring",
+     "talking": true,
+     "offGround": "berdiri di anak tangga teratas salib pasar (0.60 m, squareGroundY): kaki tertanam di batu"
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      1.4,
+      1.05,
+      2.0
+     ],
+     [
+      1.25,
+      1.1,
+      1.75
+     ]
+    ],
+    "target": [
+     [
+      0.72,
+      1.85,
+      0.5
+     ],
+     [
+      0.72,
+      1.9,
+      0.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "pigeons",
+     "p": [
+      2.4,
+      0,
+      2.6
+     ],
+     "at": 0.3,
+     "size": 12
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "hand_bell",
+     "volume": 0.8
+    },
+    {
+     "t": 0.3,
+     "name": "pigeons",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "hard_cut",
+   "props": [
+    "lonceng tangan",
+    "salib pasar"
+   ],
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "10:30",
+    "sun_direction": [
+     0.54,
+     0.74,
+     0.47
+    ],
+    "weather": "alun-alun pasar Inggris 1750-an, hari pasar: matahari hangat dari tenggara, debu jerami melayang"
+   },
+   "ambience": "square_1750"
+  },
+  {
+   "id": "S02",
+   "part": 1,
+   "stage": 1,
+   "start": 1.5,
+   "duration": 1.5,
+   "narration": "Oyez! Oyez!",
+   "purpose": "HOOK: crane naik, seluruh pasar berhenti dan menoleh ke salib pasar",
+   "action": "kerumunan menoleh ke Si Topi (0.0-0.6 s), Si Topi terus mengayun lonceng; kamera crane naik + mundur",
+   "scale": "wide crane",
+   "cameraPlan": "establishing: crane naik",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1750",
+     "stage": true
+    }
+   },
+   "lighting": "square_1750",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.7,
+      0.6,
+      0.5
+     ],
+     "facing": 0,
+     "expression": "angry",
+     "accessories": [
+      "bell_hand",
+      "frock_coat",
+      "crier_sash",
+      "breeches_boots",
+      "scroll_hand"
+     ],
+     "state": "ring",
+     "talking": true,
+     "offGround": "berdiri di anak tangga teratas salib pasar (0.60 m, squareGroundY): kaki tertanam di batu"
+    },
+    {
+     "id": "warga",
+     "position": [
+      0.0,
+      0,
+      6.2
+     ],
+     "facing": 1.598,
+     "expression": "shocked",
+     "expressionChanges": [
+      {
+       "t": 0.8,
+       "expression": "neutral"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 72,
+    "path": [
+     [
+      6.5,
+      1.7,
+      9.0
+     ],
+     [
+      6.0,
+      3.2,
+      9.6
+     ]
+    ],
+    "target": [
+     [
+      0,
+      1.4,
+      0
+     ],
+     [
+      0,
+      1.2,
+      0
+     ]
+    ],
+    "easing": "easeInOutCubic",
+    "angle": "crane"
+   },
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "hand_bell",
+     "volume": 0.6
+    },
+    {
+     "t": 0.5,
+     "name": "hand_bell",
+     "volume": 0.5
+    },
+    {
+     "t": 0.2,
+     "name": "crowd_murmur",
+     "volume": 0.35
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "cut"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "10:30",
+    "sun_direction": [
+     0.54,
+     0.74,
+     0.47
+    ],
+    "weather": "alun-alun pasar Inggris 1750-an, hari pasar: matahari hangat dari tenggara, debu jerami melayang"
+   },
+   "ambience": "square_1750"
+  },
+  {
+   "id": "S03",
+   "part": 2,
+   "stage": 2,
+   "start": 3.0,
+   "duration": 2.6,
+   "narration": "Dulu, kebanyakan orang nggak bisa baca.",
+   "purpose": "petani memandangi maklumat di tiang pintu penginapan, bingung, menggaruk kepala",
+   "action": "petani memiringkan kepala ke kertas (0-1.2 s), menggaruk kepala (state point 1.2 s), menyerah dan menoleh ke kamera; kamera dolly pelan",
+   "scale": "medium",
+   "cameraPlan": "dolly pelan",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1750",
+     "stage": true
+    }
+   },
+   "lighting": "square_1750",
+   "characters": [
+    {
+     "id": "petani",
+     "position": [
+      2.85,
+      0,
+      -11.95
+     ],
+     "facing": 2.24,
+     "expression": "thinking",
+     "expressionChanges": [
+      {
+       "t": 1.6,
+       "expression": "deadpan"
+      }
+     ],
+     "poseChanges": []
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "path": [
+     [
+      4.2,
+      1.5,
+      -9.6
+     ],
+     [
+      4.0,
+      1.5,
+      -10.0
+     ]
+    ],
+    "target": [
+     [
+      2.85,
+      1.35,
+      -12.3
+     ],
+     [
+      2.85,
+      1.4,
+      -12.3
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "notice",
+     "p": [
+      2.85,
+      1.6,
+      -12.43
+     ],
+     "at": -1,
+     "text": "BY THE KING|PROCLAMATION|MARKET DUES"
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.3,
+     "name": "paper_rustle",
+     "volume": 0.4
+    },
+    {
+     "t": 1.6,
+     "name": "sigh_breath",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "10:30",
+    "sun_direction": [
+     0.54,
+     0.74,
+     0.47
+    ],
+    "weather": "alun-alun pasar Inggris 1750-an, hari pasar: matahari hangat dari tenggara, debu jerami melayang"
+   },
+   "ambience": "square_1750"
+  },
+  {
+   "id": "S04",
+   "part": 2,
+   "stage": 2,
+   "start": 5.6,
+   "duration": 2.6,
+   "narration": "Tahun seribu delapan ratus empat puluhan aja,",
+   "purpose": "establishing vestry gereja paroki 1843: pengantin berdiri di meja register, matahari lewat jendela",
+   "action": "pengantin perempuan melangkah ke meja (0-1.4 s), pengantin laki-laki menunggu, lilin berkedip; kamera dolly masuk setinggi mata",
+   "scale": "wide",
+   "cameraPlan": "establishing setinggi mata, dolly masuk",
+   "environment": {
+    "kit": "chapel",
+    "seed": 97,
+    "props": {
+     "mode": "vestry"
+    }
+   },
+   "lighting": "vestry_1843",
+   "characters": [
+    {
+     "id": "pengantin",
+     "position": [
+      -0.9,
+      0,
+      0.4
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       -0.35,
+       0,
+       -0.75
+      ],
+      "start": 0.0,
+      "end": 1.4
+     },
+     "state": "walk"
+    },
+    {
+     "id": "mempelai",
+     "position": [
+      0.45,
+      0,
+      -0.8
+     ],
+     "facing": 3.079,
+     "expression": "smug"
+    }
+   ],
+   "camera": {
+    "fov": 72,
+    "path": [
+     [
+      1.6,
+      1.55,
+      2.6
+     ],
+     [
+      1.2,
+      1.55,
+      2.2
+     ]
+    ],
+    "target": [
+     [
+      0,
+      1.0,
+      -1.4
+     ],
+     [
+      0,
+      1.0,
+      -1.4
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "register",
+     "p": [
+      0,
+      0.955,
+      -1.4
+     ],
+     "rot": [
+      0.18,
+      0,
+      0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 0.55,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 1.0,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 1.5,
+     "name": "page_flip",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "11:00",
+    "sun_direction": [
+     -0.85,
+     0.52,
+     0.05
+    ],
+    "weather": "ruang vestry gereja paroki 1843: matahari hanya lewat jendela kiri, lilin di meja register"
+   },
+   "ambience": "vestry"
+  },
+  {
+   "id": "S05",
+   "part": 2,
+   "stage": 2,
+   "start": 8.2,
+   "duration": 2.5,
+   "narration": "hampir separuh pengantin perempuan di Inggris",
+   "purpose": "MCU pengantin perempuan memegang pena bulu, ragu, lalu membungkuk menulis",
+   "action": "ragu (0-0.8 s), melirik mempelai, mulai menulis (0.9 s); kamera push-in pelan",
+   "scale": "MCU",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "chapel",
+    "seed": 97,
+    "props": {
+     "mode": "vestry"
+    }
+   },
+   "lighting": "vestry_1843",
+   "characters": [
+    {
+     "id": "pengantin",
+     "position": [
+      -0.35,
+      0,
+      -0.75
+     ],
+     "facing": 1.654,
+     "expression": "thinking",
+     "state": "write",
+     "expressionChanges": [
+      {
+       "t": 0.9,
+       "expression": "neutral"
+      }
+     ]
+    },
+    {
+     "id": "mempelai",
+     "position": [
+      0.45,
+      0,
+      -0.8
+     ],
+     "facing": -2.985,
+     "expression": "smug"
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      0.6,
+      1.45,
+      0.6
+     ],
+     [
+      0.45,
+      1.4,
+      0.35
+     ]
+    ],
+    "target": [
+     [
+      -0.25,
+      1.15,
+      -0.95
+     ],
+     [
+      -0.2,
+      1.1,
+      -1.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "register",
+     "p": [
+      0,
+      0.955,
+      -1.4
+     ],
+     "rot": [
+      0.18,
+      0,
+      0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.9,
+     "name": "quill_scratch",
+     "volume": 0.45
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "11:00",
+    "sun_direction": [
+     -0.85,
+     0.52,
+     0.05
+    ],
+    "weather": "ruang vestry gereja paroki 1843: matahari hanya lewat jendela kiri, lilin di meja register"
+   },
+   "ambience": "vestry"
+  },
+  {
+   "id": "S06",
+   "part": 2,
+   "stage": 2,
+   "start": 10.7,
+   "duration": 1.6,
+   "narration": "tanda tangan pakai silang.",
+   "purpose": "ECU halaman register: pena menggores tanda X di samping nama 'Hannah Cole, her mark'",
+   "action": "garis pertama X (0.5-1.0 s), garis kedua (1.0-1.5 s); kamera turun pelan ke halaman",
+   "scale": "ECU",
+   "cameraPlan": "tilt turun ke halaman",
+   "environment": {
+    "kit": "chapel",
+    "seed": 97,
+    "props": {
+     "mode": "vestry"
+    }
+   },
+   "lighting": "vestry_1843",
+   "characters": [
+    {
+     "id": "pengantin",
+     "position": [
+      -0.35,
+      0,
+      -0.75
+     ],
+     "facing": 0.405,
+     "expression": "neutral",
+     "state": "write"
+    }
+   ],
+   "subjectOffscreen": "ECU halaman register (R1): kepala pengantin sengaja di luar frame, hanya halaman dan tanda X",
+   "camera": {
+    "fov": 30,
+    "path": [
+     [
+      0.15,
+      1.45,
+      -0.9
+     ],
+     [
+      0.12,
+      1.3,
+      -1.0
+     ]
+    ],
+    "target": [
+     [
+      0.1,
+      0.96,
+      -1.4
+     ],
+     [
+      0.1,
+      0.95,
+      -1.42
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "register",
+     "p": [
+      0,
+      0.955,
+      -1.4
+     ],
+     "rot": [
+      0.18,
+      0,
+      0
+     ],
+     "at": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.5,
+     "name": "quill_scratch",
+     "volume": 0.55
+    },
+    {
+     "t": 1.0,
+     "name": "quill_scratch",
+     "volume": 0.55
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "props": [
+    "buku register nikah 1843"
+   ],
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "11:00",
+    "sun_direction": [
+     -0.85,
+     0.52,
+     0.05
+    ],
+    "weather": "ruang vestry gereja paroki 1843: matahari hanya lewat jendela kiri, lilin di meja register"
+   },
+   "ambience": "vestry"
+  },
+  {
+   "id": "S07",
+   "foregroundProps": [
+    "tiang salib pasar"
+   ],
+   "part": 2,
+   "stage": 2,
+   "start": 12.3,
+   "duration": 2.6,
+   "narration": "Jadi berita raja, pajak baru,",
+   "purpose": "Si Topi membuka gulungan maklumat bersegel merah di salib pasar, warga mendengarkan",
+   "action": "gulungan terbuka (0.2-0.8 s), Si Topi membaca keras (mulut bergerak), warga di belakang mengangguk; kamera arc kecil",
+   "scale": "medium",
+   "cameraPlan": "arc kecil",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1750",
+     "stage": true
+    }
+   },
+   "lighting": "square_1750",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.7,
+      0.6,
+      0.5
+     ],
+     "facing": -0.984,
+     "expression": "neutral",
+     "accessories": [
+      "bell_hand",
+      "frock_coat",
+      "crier_sash",
+      "breeches_boots",
+      "scroll_hand"
+     ],
+     "state": "proclaim",
+     "actFrom": 0.2,
+     "talking": true,
+     "offGround": "berdiri di anak tangga teratas salib pasar (0.60 m, squareGroundY): kaki tertanam di batu"
+    },
+    {
+     "id": "warga",
+     "position": [
+      -0.5,
+      0,
+      -5.2
+     ],
+     "facing": -0.588,
+     "expression": "neutral"
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "path": [
+     [
+      2.2,
+      1.8,
+      3.4
+     ],
+     [
+      2.0,
+      1.85,
+      3.0
+     ]
+    ],
+    "target": [
+     [
+      0.7,
+      1.85,
+      0.5
+     ],
+     [
+      0.7,
+      1.9,
+      0.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "paper_rustle",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "lompatan ke hari pasar lain (ilustrasi R1→seruan)"
+    }
+   ],
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "10:30",
+    "sun_direction": [
+     0.54,
+     0.74,
+     0.47
+    ],
+    "weather": "alun-alun pasar Inggris 1750-an, hari pasar: matahari hangat dari tenggara, debu jerami melayang"
+   },
+   "ambience": "square_1750"
+  },
+  {
+   "id": "S08",
+   "part": 2,
+   "stage": 2,
+   "start": 14.9,
+   "duration": 3.0,
+   "narration": "hari pasar… semuanya harus diteriakin.",
+   "purpose": "wide tracking menyusuri pasar 1750: lapak, domba, warga lalu-lalang, Si Topi berteriak di salib",
+   "action": "warga berjalan antar lapak (0-2.8 s), domba menggeleng, Si Topi membaca keras di kejauhan; kamera tracking ke kanan setinggi mata",
+   "scale": "wide",
+   "cameraPlan": "tracking samping setinggi mata",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1750",
+     "stage": true
+    }
+   },
+   "lighting": "square_1750",
+   "characters": [
+    {
+     "id": "warga",
+     "position": [
+      -4.5,
+      0,
+      4.8
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       -2.0,
+       0,
+       4.4
+      ],
+      "start": 0.0,
+      "end": 2.8
+     },
+     "state": "walk"
+    },
+    {
+     "id": "topi",
+     "position": [
+      0.7,
+      0.6,
+      0.5
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "bell_hand",
+      "frock_coat",
+      "crier_sash",
+      "breeches_boots",
+      "scroll_hand"
+     ],
+     "state": "proclaim",
+     "actFrom": -1,
+     "talking": true,
+     "offGround": "berdiri di anak tangga teratas salib pasar (0.60 m, squareGroundY): kaki tertanam di batu"
+    }
+   ],
+   "camera": {
+    "fov": 74,
+    "path": [
+     [
+      -3.5,
+      1.6,
+      10.5
+     ],
+     [
+      0.5,
+      1.6,
+      11.0
+     ]
+    ],
+    "target": [
+     [
+      -2.0,
+      1.2,
+      1.0
+     ],
+     [
+      2.0,
+      1.2,
+      1.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "foot_step",
+     "volume": 0.2
+    },
+    {
+     "t": 0.6,
+     "name": "foot_step",
+     "volume": 0.2
+    },
+    {
+     "t": 1.1,
+     "name": "foot_step",
+     "volume": 0.2
+    },
+    {
+     "t": 1.6,
+     "name": "foot_step",
+     "volume": 0.2
+    },
+    {
+     "t": 2.1,
+     "name": "foot_step",
+     "volume": 0.2
+    },
+    {
+     "t": 0.0,
+     "name": "crowd_murmur",
+     "volume": 0.4
+    },
+    {
+     "t": 1.4,
+     "name": "sheep_baa",
+     "volume": 0.35
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "warga lain di bagian pasar lain"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "10:30",
+    "sun_direction": [
+     0.54,
+     0.74,
+     0.47
+    ],
+    "weather": "alun-alun pasar Inggris 1750-an, hari pasar: matahari hangat dari tenggara, debu jerami melayang"
+   },
+   "ambience": "square_1750"
+  },
+  {
+   "id": "S09",
+   "part": 2,
+   "stage": 2,
+   "start": 17.9,
+   "duration": 2.7,
+   "narration": "Orang bawa lonceng tangan udah kejahit di Permadani",
+   "purpose": "pan menyusuri Permadani Bayeux di galeri: iring-iringan jenazah Edward, dua orang membawa lonceng tangan",
+   "action": "kamera pan ke kanan menyusuri kain (0-2.7 s), Si Topi di ujung kanan memandang kain dengan kagum",
+   "scale": "medium",
+   "cameraPlan": "pan menyusuri permadani",
+   "environment": {
+    "kit": "chapel",
+    "seed": 97,
+    "props": {
+     "mode": "gallery"
+    }
+   },
+   "lighting": "gallery_bayeux",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.95,
+      0,
+      -1.55
+     ],
+     "facing": -2.558,
+     "expression": "shocked",
+     "accessories": [
+      "bell_hand",
+      "frock_coat",
+      "crier_sash",
+      "breeches_boots"
+     ],
+     "expressionChanges": [
+      {
+       "t": 1.6,
+       "expression": "smirk"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "path": [
+     [
+      -1.8,
+      1.7,
+      0.2
+     ],
+     [
+      0.6,
+      1.7,
+      0.2
+     ]
+    ],
+    "target": [
+     [
+      -1.5,
+      1.75,
+      -2.8
+     ],
+     [
+      0.9,
+      1.75,
+      -2.8
+     ]
+    ],
+    "easing": "linear"
+   },
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "foot_step",
+     "volume": 0.2
+    },
+    {
+     "t": 1.6,
+     "name": "wink_ting",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "pindah ke galeri museum (ilustrasi R2)"
+    }
+   ],
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "14:00",
+    "sun_direction": [
+     -0.87,
+     0.48,
+     0.1
+    ],
+    "weather": "galeri museum: redup, lampu sorot di permadani, cahaya siang lembut dari jendela kiri"
+   },
+   "ambience": "gallery"
+  },
+  {
+   "id": "S10",
+   "part": 2,
+   "stage": 2,
+   "start": 20.6,
+   "duration": 3.0,
+   "narration": "Bayeux, zaman seribu enam puluh enam.",
+   "purpose": "MCU Si Topi mengangkat loncengnya sendiri di depan figur pembawa lonceng di permadani, bangga",
+   "action": "mengangkat lonceng (0.4 s) dan mengayunnya pelan (0.6-2.6 s), melirik kain lalu kamera; kamera push-in",
+   "scale": "MCU",
+   "cameraPlan": "push-in",
+   "environment": {
+    "kit": "chapel",
+    "seed": 97,
+    "props": {
+     "mode": "gallery"
+    }
+   },
+   "lighting": "gallery_bayeux",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.95,
+      0,
+      -1.55
+     ],
+     "facing": 2.37,
+     "expression": "smirk",
+     "accessories": [
+      "bell_hand",
+      "frock_coat",
+      "crier_sash",
+      "breeches_boots"
+     ],
+     "state": "ring",
+     "actFrom": 0.4,
+     "expressionChanges": [
+      {
+       "t": 1.8,
+       "expression": "smug"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      2.4,
+      1.5,
+      0.3
+     ],
+     [
+      2.2,
+      1.5,
+      0.0
+     ]
+    ],
+    "target": [
+     [
+      0.95,
+      1.45,
+      -1.55
+     ],
+     [
+      0.95,
+      1.5,
+      -1.6
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.6,
+     "name": "hand_bell",
+     "volume": 0.45
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "camera_rest"
+   },
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "14:00",
+    "sun_direction": [
+     -0.87,
+     0.48,
+     0.1
+    ],
+    "weather": "galeri museum: redup, lampu sorot di permadani, cahaya siang lembut dari jendela kiri"
+   },
+   "ambience": "gallery"
+  },
+  {
+   "id": "S11",
+   "part": 3,
+   "stage": 3,
+   "start": 23.6,
+   "duration": 2.4,
+   "narration": "Begini kerjanya. Pagi hari pasar,",
+   "purpose": "establishing pagi hari pasar: matahari emas rendah, pedagang menata lapak, Si Topi masuk dari gang selatan",
+   "action": "pedagang berjalan ke lapak, Si Topi melangkah masuk alun-alun (0.2-2.3 s); kamera dolly maju setinggi mata",
+   "scale": "wide",
+   "cameraPlan": "establishing setinggi mata, dolly maju",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1750",
+     "stage": true
+    }
+   },
+   "lighting": "square_dawn_1750",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.6,
+      0,
+      12.4
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "bell_hand",
+      "frock_coat",
+      "crier_sash",
+      "breeches_boots",
+      "scroll_hand"
+     ],
+     "walk": {
+      "to": [
+       0.45,
+       0,
+       11.0
+      ],
+      "start": 0.2,
+      "end": 2.3
+     },
+     "state": "walk"
+    },
+    {
+     "id": "warga",
+     "position": [
+      -2.4,
+      0,
+      11.6
+     ],
+     "facing": 0,
+     "expression": "tired",
+     "walk": {
+      "to": [
+       -1.6,
+       0,
+       10.8
+      ],
+      "start": 0.0,
+      "end": 2.3
+     },
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 76,
+    "path": [
+     [
+      -3.2,
+      1.6,
+      3.0
+     ],
+     [
+      -3.5,
+      1.6,
+      3.6
+     ]
+    ],
+    "target": [
+     [
+      0.5,
+      1.4,
+      11.8
+     ],
+     [
+      0.45,
+      1.4,
+      11.2
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.3,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 0.75,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 1.2,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 1.6500000000000001,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 0.2,
+     "name": "bird_chirp",
+     "volume": 0.35
+    },
+    {
+     "t": 1.0,
+     "name": "cart_creak",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "pagi hari pasar berikutnya"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "06:30",
+    "sun_direction": [
+     0.95,
+     0.28,
+     0.19
+    ],
+    "weather": "pagi hari pasar 1750-an: matahari emas rendah dari timur di sela atap, bayangan panjang, kabut tipis"
+   },
+   "ambience": "square_dawn"
+  },
+  {
+   "id": "S12",
+   "part": 3,
+   "stage": 3,
+   "start": 26.0,
+   "duration": 2.0,
+   "narration": "dia jalan ke tengah alun-alun.",
+   "purpose": "tracking Si Topi berjalan menyeberangi alun-alun ke salib pasar, lonceng di tangan",
+   "action": "Si Topi berjalan (0-1.9 s), lonceng berayun pelan mengikuti langkah; kamera tracking sejajar",
+   "scale": "medium tracking",
+   "cameraPlan": "tracking sejajar",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1750",
+     "stage": true
+    }
+   },
+   "lighting": "square_dawn_1750",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.45,
+      0,
+      11.0
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "bell_hand",
+      "frock_coat",
+      "crier_sash",
+      "breeches_boots",
+      "scroll_hand"
+     ],
+     "walk": {
+      "to": [
+       0.4,
+       0,
+       2.6
+      ],
+      "start": 0.0,
+      "end": 1.9
+     },
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "path": [
+     [
+      -2.6,
+      1.5,
+      10.6
+     ],
+     [
+      -2.4,
+      1.5,
+      4.0
+     ]
+    ],
+    "target": [
+     [
+      0.45,
+      1.3,
+      10.4
+     ],
+     [
+      0.4,
+      1.3,
+      2.8
+     ]
+    ],
+    "easing": "linear"
+   },
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 0.52,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 0.94,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 1.36,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 1.78,
+     "name": "foot_step",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "06:30",
+    "sun_direction": [
+     0.95,
+     0.28,
+     0.19
+    ],
+    "weather": "pagi hari pasar 1750-an: matahari emas rendah dari timur di sela atap, bayangan panjang, kabut tipis"
+   },
+   "ambience": "square_dawn"
+  },
+  {
+   "id": "S13",
+   "foregroundProps": [
+    "tiang salib pasar"
+   ],
+   "part": 3,
+   "stage": 3,
+   "start": 28.0,
+   "duration": 1.5,
+   "narration": "Lonceng digoyang…",
+   "purpose": "ECU lonceng kuningan berayun di tangan Si Topi, debu pagi berkilau",
+   "action": "lonceng diayun cepat sepanjang shot, bandul memukul; kamera sedikit bergetar mengikuti ayunan",
+   "scale": "ECU",
+   "cameraPlan": "ECU statis + getar",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1750",
+     "stage": true
+    }
+   },
+   "lighting": "square_dawn_1750",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.7,
+      0.6,
+      0.5
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "bell_hand",
+      "frock_coat",
+      "crier_sash",
+      "breeches_boots",
+      "scroll_hand"
+     ],
+     "state": "ring",
+     "offGround": "berdiri di anak tangga teratas salib pasar (0.60 m, squareGroundY): kaki tertanam di batu"
+    }
+   ],
+   "subjectOffscreen": "ECU lonceng di tangan kanan; kepala Si Topi sengaja di atas frame",
+   "camera": {
+    "fov": 22,
+    "path": [
+     [
+      1.75,
+      1.8,
+      1.7
+     ],
+     [
+      1.65,
+      1.82,
+      1.55
+     ]
+    ],
+    "target": [
+     [
+      0.95,
+      1.7,
+      0.7
+     ],
+     [
+      0.95,
+      1.72,
+      0.7
+     ]
+    ],
+    "easing": "easeInOutCubic",
+    "shake": [
+     {
+      "t": 0.2,
+      "strength": 0.004
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "hand_bell",
+     "volume": 0.85
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "naik ke anak tangga teratas di antara shot"
+    }
+   ],
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "06:30",
+    "sun_direction": [
+     0.95,
+     0.28,
+     0.19
+    ],
+    "weather": "pagi hari pasar 1750-an: matahari emas rendah dari timur di sela atap, bayangan panjang, kabut tipis"
+   },
+   "ambience": "square_dawn"
+  },
+  {
+   "id": "S14",
+   "foregroundProps": [
+    "tiang salib pasar"
+   ],
+   "part": 3,
+   "stage": 3,
+   "start": 29.5,
+   "duration": 1.8,
+   "narration": "terus teriak \"Oyez!\",",
+   "purpose": "MCU rendah: Si Topi berteriak Oyez, merpati terbang berhamburan",
+   "action": "tarik napas (0-0.4 s), teriak (0.4-1.6 s), merpati terbang (0.5 s); kamera rendah push-in",
+   "scale": "MCU low",
+   "cameraPlan": "push-in rendah",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1750",
+     "stage": true
+    }
+   },
+   "lighting": "square_dawn_1750",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.7,
+      0.6,
+      0.5
+     ],
+     "facing": -1.121,
+     "expression": "angry",
+     "accessories": [
+      "bell_hand",
+      "frock_coat",
+      "crier_sash",
+      "breeches_boots",
+      "scroll_hand"
+     ],
+     "state": "ring",
+     "talking": true,
+     "talkFrom": 0.4,
+     "offGround": "berdiri di anak tangga teratas salib pasar (0.60 m, squareGroundY): kaki tertanam di batu"
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "path": [
+     [
+      1.9,
+      1.2,
+      2.2
+     ],
+     [
+      1.75,
+      1.15,
+      1.95
+     ]
+    ],
+    "target": [
+     [
+      0.72,
+      1.9,
+      0.5
+     ],
+     [
+      0.72,
+      1.95,
+      0.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "pigeons",
+     "p": [
+      2.3,
+      0,
+      2.2
+     ],
+     "at": 0.5,
+     "size": 14
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.5,
+     "name": "pigeons",
+     "volume": 0.55
+    },
+    {
+     "t": 0.4,
+     "name": "hand_bell",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "06:30",
+    "sun_direction": [
+     0.95,
+     0.28,
+     0.19
+    ],
+    "weather": "pagi hari pasar 1750-an: matahari emas rendah dari timur di sela atap, bayangan panjang, kabut tipis"
+   },
+   "ambience": "square_dawn"
+  },
+  {
+   "id": "S15",
+   "part": 3,
+   "stage": 3,
+   "start": 31.3,
+   "duration": 2.2,
+   "narration": "artinya, dengarlah!",
+   "purpose": "dari salib pasar: kerumunan pagi berhenti, menoleh dan mendekat",
+   "action": "warga menoleh (0-0.5 s) lalu melangkah mendekat (0.6-2.0 s); kamera turun pelan",
+   "scale": "medium wide",
+   "cameraPlan": "crane turun pelan dari tangga",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1750",
+     "stage": true
+    }
+   },
+   "lighting": "square_dawn_1750",
+   "characters": [
+    {
+     "id": "warga",
+     "position": [
+      0.0,
+      0,
+      7.8
+     ],
+     "facing": 0,
+     "expression": "shocked",
+     "walk": {
+      "to": [
+       0.0,
+       0,
+       7.0
+      ],
+      "start": 0.6,
+      "end": 2.0
+     },
+     "state": "walk",
+     "expressionChanges": [
+      {
+       "t": 0.9,
+       "expression": "neutral"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 58,
+    "path": [
+     [
+      0.2,
+      1.9,
+      1.5
+     ],
+     [
+      0.6,
+      1.7,
+      1.9
+     ]
+    ],
+    "target": [
+     [
+      0,
+      1.3,
+      6.0
+     ],
+     [
+      0.4,
+      1.25,
+      6.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "crowd_murmur",
+     "volume": 0.4
+    },
+    {
+     "t": 0.7,
+     "name": "foot_step",
+     "volume": 0.2
+    },
+    {
+     "t": 1.15,
+     "name": "foot_step",
+     "volume": 0.2
+    },
+    {
+     "t": 1.6,
+     "name": "foot_step",
+     "volume": 0.2
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "06:30",
+    "sun_direction": [
+     0.95,
+     0.28,
+     0.19
+    ],
+    "weather": "pagi hari pasar 1750-an: matahari emas rendah dari timur di sela atap, bayangan panjang, kabut tipis"
+   },
+   "ambience": "square_dawn"
+  },
+  {
+   "id": "S16",
+   "foregroundProps": [
+    "tiang salib pasar"
+   ],
+   "part": 3,
+   "stage": 3,
+   "start": 33.5,
+   "duration": 1.5,
+   "narration": "Isinya macem-macem.",
+   "purpose": "Si Topi membuka gulungan maklumat panjang",
+   "action": "gulungan terbuka ke bawah (0.1-0.7 s), Si Topi berdeham; kamera push-in",
+   "scale": "medium",
+   "cameraPlan": "push-in",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1750",
+     "stage": true
+    }
+   },
+   "lighting": "square_dawn_1750",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.7,
+      0.6,
+      0.5
+     ],
+     "facing": -1.107,
+     "expression": "neutral",
+     "accessories": [
+      "bell_hand",
+      "frock_coat",
+      "crier_sash",
+      "breeches_boots",
+      "scroll_hand"
+     ],
+     "state": "proclaim",
+     "actFrom": 0.1,
+     "offGround": "berdiri di anak tangga teratas salib pasar (0.60 m, squareGroundY): kaki tertanam di batu"
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "path": [
+     [
+      2.0,
+      1.9,
+      2.4
+     ],
+     [
+      1.8,
+      1.9,
+      2.1
+     ]
+    ],
+    "target": [
+     [
+      0.7,
+      1.85,
+      0.5
+     ],
+     [
+      0.7,
+      1.85,
+      0.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "paper_rustle",
+     "volume": 0.55
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "06:30",
+    "sun_direction": [
+     0.95,
+     0.28,
+     0.19
+    ],
+    "weather": "pagi hari pasar 1750-an: matahari emas rendah dari timur di sela atap, bayangan panjang, kabut tipis"
+   },
+   "ambience": "square_dawn"
+  },
+  {
+   "id": "S17",
+   "foregroundProps": [
+    "tiang salib pasar"
+   ],
+   "part": 3,
+   "stage": 3,
+   "start": 35.0,
+   "duration": 1.5,
+   "narration": "Dari perintah raja…",
+   "purpose": "MCU rendah: gulungan terbuka dengan segel merah raja, Si Topi membaca dengan suara resmi",
+   "action": "Si Topi membaca (mulut bergerak), alis naik pada 'raja'; kamera tilt naik dari segel ke wajah",
+   "scale": "MCU low",
+   "cameraPlan": "tilt naik",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1750",
+     "stage": true
+    }
+   },
+   "lighting": "square_dawn_1750",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.7,
+      0.6,
+      0.5
+     ],
+     "facing": -1.107,
+     "expression": "deadpan",
+     "accessories": [
+      "bell_hand",
+      "frock_coat",
+      "crier_sash",
+      "breeches_boots",
+      "scroll_hand"
+     ],
+     "state": "proclaim",
+     "actFrom": -1,
+     "talking": true,
+     "offGround": "berdiri di anak tangga teratas salib pasar (0.60 m, squareGroundY): kaki tertanam di batu"
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      1.35,
+      1.35,
+      1.45
+     ],
+     [
+      1.3,
+      1.4,
+      1.4
+     ]
+    ],
+    "target": [
+     [
+      0.75,
+      1.55,
+      0.55
+     ],
+     [
+      0.72,
+      1.85,
+      0.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "stamp_thud",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "06:30",
+    "sun_direction": [
+     0.95,
+     0.28,
+     0.19
+    ],
+    "weather": "pagi hari pasar 1750-an: matahari emas rendah dari timur di sela atap, bayangan panjang, kabut tipis"
+   },
+   "ambience": "square_dawn"
+  },
+  {
+   "id": "S18",
+   "part": 3,
+   "stage": 3,
+   "start": 36.5,
+   "duration": 3.0,
+   "narration": "sampai sapi jangan keluyuran di jalan malam-malam.",
+   "purpose": "sapi santai melenggang di depan salib pasar; Si Topi menunjuknya dengan kesal, warga tertawa",
+   "action": "sapi berjalan dari kiri ke kanan (0-2.8 s) dan melenguh (1.2 s), Si Topi menunjuk (state point), warga tertawa; kamera dolly mengikuti sapi",
+   "scale": "medium",
+   "cameraPlan": "dolly mengikuti sapi",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1750",
+     "stage": true
+    }
+   },
+   "lighting": "square_1750",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.7,
+      0.6,
+      0.5
+     ],
+     "facing": -0.817,
+     "expression": "angry",
+     "accessories": [
+      "bell_hand",
+      "frock_coat",
+      "crier_sash",
+      "breeches_boots",
+      "scroll_hand"
+     ],
+     "state": "point",
+     "talking": true,
+     "offGround": "berdiri di anak tangga teratas salib pasar (0.60 m, squareGroundY): kaki tertanam di batu"
+    },
+    {
+     "id": "warga",
+     "position": [
+      0.0,
+      0,
+      6.2
+     ],
+     "facing": -1.85,
+     "expression": "laughing",
+     "state": "clap"
+    }
+   ],
+   "camera": {
+    "fov": 60,
+    "path": [
+     [
+      -3.5,
+      1.5,
+      9.5
+     ],
+     [
+      -2.6,
+      1.5,
+      9.0
+     ]
+    ],
+    "target": [
+     [
+      -4.0,
+      1.0,
+      2.5
+     ],
+     [
+      -1.5,
+      1.0,
+      2.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "cow",
+     "p": [
+      -6.2,
+      0,
+      3.4
+     ],
+     "to": [
+      -2.2,
+      0,
+      3.6
+     ],
+     "span": [
+      0.0,
+      2.8
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 1.2,
+     "name": "cow_moo",
+     "volume": 0.6
+    },
+    {
+     "t": 2.0,
+     "name": "laugh_man",
+     "volume": 0.45
+    },
+    {
+     "t": 0.3,
+     "name": "hoof_clop",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "siang hari, warga berkumpul"
+    }
+   ],
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "10:30",
+    "sun_direction": [
+     0.54,
+     0.74,
+     0.47
+    ],
+    "weather": "alun-alun pasar Inggris 1750-an, hari pasar: matahari hangat dari tenggara, debu jerami melayang"
+   },
+   "ambience": "square_1750"
+  },
+  {
+   "id": "S19",
+   "part": 3,
+   "stage": 3,
+   "start": 39.5,
+   "duration": 1.5,
+   "narration": "Suaranya harus kenceng.",
+   "purpose": "MCU petani di depan salib menutup telinga, Si Topi berteriak di belakangnya",
+   "action": "petani menutup telinga dan meringis (0.2 s), Si Topi berteriak di latar; kamera push-in cepat",
+   "scale": "MCU",
+   "cameraPlan": "push-in cepat",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1750",
+     "stage": true
+    }
+   },
+   "lighting": "square_1750",
+   "characters": [
+    {
+     "id": "petani",
+     "position": [
+      1.9,
+      0,
+      3.0
+     ],
+     "facing": -0.38,
+     "expression": "scared",
+     "state": "cover_ears"
+    },
+    {
+     "id": "topi",
+     "position": [
+      0.7,
+      0.6,
+      0.5
+     ],
+     "facing": -0.44,
+     "expression": "angry",
+     "accessories": [
+      "bell_hand",
+      "frock_coat",
+      "crier_sash",
+      "breeches_boots",
+      "scroll_hand"
+     ],
+     "state": "ring",
+     "talking": true,
+     "offGround": "berdiri di anak tangga teratas salib pasar (0.60 m, squareGroundY): kaki tertanam di batu"
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "path": [
+     [
+      3.2,
+      1.5,
+      5.0
+     ],
+     [
+      3.0,
+      1.5,
+      4.7
+     ]
+    ],
+    "target": [
+     [
+      1.6,
+      1.45,
+      2.6
+     ],
+     [
+      1.5,
+      1.5,
+      2.4
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "hand_bell",
+     "volume": 0.6
+    },
+    {
+     "t": 0.3,
+     "name": "gasp",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "10:30",
+    "sun_direction": [
+     0.54,
+     0.74,
+     0.47
+    ],
+    "weather": "alun-alun pasar Inggris 1750-an, hari pasar: matahari hangat dari tenggara, debu jerami melayang"
+   },
+   "ambience": "square_1750"
+  },
+  {
+   "id": "S20",
+   "part": 3,
+   "stage": 3,
+   "start": 41.0,
+   "duration": 2.2,
+   "narration": "Shakespeare aja nyindir aktor lebay:",
+   "purpose": "panggung rombongan pemain di sudut alun-alun: aktor berlagak berlebihan, tangan melambai dramatis",
+   "action": "aktor melambai dramatis dan berteriak (0-2.0 s); kamera arc mendekat",
+   "scale": "medium",
+   "cameraPlan": "arc mendekat ke panggung",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1750",
+     "stage": true
+    }
+   },
+   "lighting": "square_1750",
+   "characters": [
+    {
+     "id": "aktor",
+     "position": [
+      5.5,
+      0.66,
+      6.5
+     ],
+     "facing": -0.372,
+     "expression": "laughing",
+     "state": "wave",
+     "talking": true,
+     "offGround": "berdiri di lantai panggung kereta pemain (0.66 m)"
+    }
+   ],
+   "camera": {
+    "fov": 52,
+    "path": [
+     [
+      3.0,
+      1.6,
+      3.5
+     ],
+     [
+      3.3,
+      1.65,
+      3.9
+     ]
+    ],
+    "target": [
+     [
+      5.4,
+      1.8,
+      6.4
+     ],
+     [
+      5.4,
+      1.85,
+      6.4
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "cloth_whoosh",
+     "volume": 0.4
+    },
+    {
+     "t": 0.8,
+     "name": "laugh_man",
+     "volume": 0.35
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "10:30",
+    "sun_direction": [
+     0.54,
+     0.74,
+     0.47
+    ],
+    "weather": "alun-alun pasar Inggris 1750-an, hari pasar: matahari hangat dari tenggara, debu jerami melayang"
+   },
+   "ambience": "square_1750"
+  },
+  {
+   "id": "S21",
+   "part": 3,
+   "stage": 3,
+   "start": 43.2,
+   "duration": 2.8,
+   "narration": "mending penyeru kota aja yang baca dialogku.",
+   "purpose": "aktor menunjuk Si Topi: 'biar penyeru kota saja!'; warga tertawa dan bertepuk",
+   "action": "aktor menunjuk ke salib (0.3 s), Si Topi menoleh bangga (1.0 s), warga bertepuk; kamera pan dari panggung ke salib",
+   "scale": "medium wide",
+   "cameraPlan": "pan panggung → salib",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1750",
+     "stage": true
+    }
+   },
+   "lighting": "square_1750",
+   "characters": [
+    {
+     "id": "aktor",
+     "position": [
+      5.5,
+      0.66,
+      6.5
+     ],
+     "facing": -1.01,
+     "expression": "smirk",
+     "state": "point",
+     "offGround": "berdiri di lantai panggung kereta pemain (0.66 m)"
+    },
+    {
+     "id": "topi",
+     "position": [
+      0.7,
+      0.6,
+      0.5
+     ],
+     "facing": 0.009,
+     "expression": "smug",
+     "accessories": [
+      "bell_hand",
+      "frock_coat",
+      "crier_sash",
+      "breeches_boots",
+      "scroll_hand"
+     ],
+     "offGround": "berdiri di anak tangga teratas salib pasar (0.60 m, squareGroundY): kaki tertanam di batu"
+    },
+    {
+     "id": "warga",
+     "position": [
+      -1.5,
+      0,
+      5.5
+     ],
+     "facing": 0.952,
+     "expression": "laughing",
+     "state": "clap"
+    }
+   ],
+   "camera": {
+    "fov": 58,
+    "path": [
+     [
+      2.2,
+      1.7,
+      5.6
+     ],
+     [
+      2.0,
+      1.7,
+      5.2
+     ]
+    ],
+    "target": [
+     [
+      4.6,
+      1.6,
+      5.4
+     ],
+     [
+      1.2,
+      1.6,
+      1.2
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.6,
+     "name": "clap",
+     "volume": 0.5
+    },
+    {
+     "t": 1.0,
+     "name": "laugh_man",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "10:30",
+    "sun_direction": [
+     0.54,
+     0.74,
+     0.47
+    ],
+    "weather": "alun-alun pasar Inggris 1750-an, hari pasar: matahari hangat dari tenggara, debu jerami melayang"
+   },
+   "ambience": "square_1750"
+  },
+  {
+   "id": "S22",
+   "part": 3,
+   "stage": 3,
+   "start": 46.0,
+   "duration": 2.4,
+   "narration": "Ditutup \"God save the King\"…",
+   "purpose": "wide: Si Topi mengangkat lonceng tinggi, warga mengangkat topi serempak",
+   "action": "Si Topi mengangkat lonceng (0.4 s), warga mengangkat tangan/topi (0.8 s); kamera crane naik pelan",
+   "scale": "wide",
+   "cameraPlan": "crane naik pelan",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1750",
+     "stage": true
+    }
+   },
+   "lighting": "square_1750",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.7,
+      0.6,
+      0.5
+     ],
+     "facing": -0.108,
+     "expression": "smug",
+     "accessories": [
+      "bell_hand",
+      "frock_coat",
+      "crier_sash",
+      "breeches_boots",
+      "scroll_hand"
+     ],
+     "state": "hat_raise",
+     "talking": true,
+     "offGround": "berdiri di anak tangga teratas salib pasar (0.60 m, squareGroundY): kaki tertanam di batu"
+    },
+    {
+     "id": "warga",
+     "position": [
+      -1.5,
+      0,
+      5.5
+     ],
+     "facing": 2.871,
+     "expression": "smug",
+     "state": "hat_raise"
+    }
+   ],
+   "camera": {
+    "fov": 70,
+    "path": [
+     [
+      -2.8,
+      1.6,
+      8.8
+     ],
+     [
+      -2.5,
+      1.9,
+      8.3
+     ]
+    ],
+    "target": [
+     [
+      0,
+      1.6,
+      0.5
+     ],
+     [
+      0,
+      1.7,
+      0.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.4,
+     "name": "hand_bell",
+     "volume": 0.5
+    },
+    {
+     "t": 0.9,
+     "name": "crowd_cheer",
+     "volume": 0.45
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "10:30",
+    "sun_direction": [
+     0.54,
+     0.74,
+     0.47
+    ],
+    "weather": "alun-alun pasar Inggris 1750-an, hari pasar: matahari hangat dari tenggara, debu jerami melayang"
+   },
+   "ambience": "square_1750"
+  },
+  {
+   "id": "S23",
+   "part": 3,
+   "stage": 3,
+   "start": 48.4,
+   "duration": 2.1,
+   "narration": "kertasnya dipaku di pintu penginapan,",
+   "purpose": "Si Topi memaku maklumat di tiang pintu penginapan The Crown",
+   "action": "kertas ditempel (0.1 s), palu memukul tiga kali (0.5/0.9/1.3 s), paku muncul; kamera dolly pelan",
+   "scale": "medium",
+   "cameraPlan": "dolly pelan",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1750",
+     "stage": true
+    }
+   },
+   "lighting": "square_1750",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      2.95,
+      0,
+      -12.05
+     ],
+     "facing": 2.231,
+     "expression": "neutral",
+     "accessories": [
+      "frock_coat",
+      "crier_sash",
+      "breeches_boots",
+      "hammer_hand"
+     ],
+     "state": "nail"
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "path": [
+     [
+      4.6,
+      1.6,
+      -10.2
+     ],
+     [
+      4.3,
+      1.6,
+      -10.5
+     ]
+    ],
+    "target": [
+     [
+      2.9,
+      1.5,
+      -12.3
+     ],
+     [
+      2.9,
+      1.5,
+      -12.3
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "notice",
+     "p": [
+      2.85,
+      1.6,
+      -12.43
+     ],
+     "at": 0.1,
+     "times": [
+      0.5,
+      0.9,
+      1.3
+     ],
+     "text": "BY THE KING|PROCLAMATION|MARKET DUES"
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.5,
+     "name": "hammer_nail",
+     "volume": 0.6
+    },
+    {
+     "t": 0.9,
+     "name": "hammer_nail",
+     "volume": 0.6
+    },
+    {
+     "t": 1.3,
+     "name": "hammer_nail",
+     "volume": 0.6
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "selesai berseru, Si Topi berjalan ke penginapan (elipsis)"
+    }
+   ],
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "10:30",
+    "sun_direction": [
+     0.54,
+     0.74,
+     0.47
+    ],
+    "weather": "alun-alun pasar Inggris 1750-an, hari pasar: matahari hangat dari tenggara, debu jerami melayang"
+   },
+   "ambience": "square_1750"
+  },
+  {
+   "id": "S24",
+   "part": 3,
+   "stage": 3,
+   "start": 50.5,
+   "duration": 2.4,
+   "narration": "biar yang bisa baca, baca sendiri.",
+   "purpose": "juru tulis yang bisa membaca membacakan maklumat untuk petani yang mendengarkan",
+   "action": "juru tulis menunjuk baris (0.2 s) dan membaca (mulut bergerak), petani mengangguk-angguk; kamera arc kecil",
+   "scale": "medium",
+   "cameraPlan": "arc kecil",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1750",
+     "stage": true
+    }
+   },
+   "lighting": "square_1750",
+   "characters": [
+    {
+     "id": "juru_tulis",
+     "position": [
+      2.3,
+      0,
+      -11.55
+     ],
+     "facing": 1.821,
+     "expression": "neutral",
+     "state": "point",
+     "talking": true
+    },
+    {
+     "id": "petani",
+     "position": [
+      3.5,
+      0,
+      -11.2
+     ],
+     "facing": -2.185,
+     "expression": "thinking",
+     "expressionChanges": [
+      {
+       "t": 1.4,
+       "expression": "smirk"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 48,
+    "path": [
+     [
+      3.4,
+      1.6,
+      -9.2
+     ],
+     [
+      3.1,
+      1.6,
+      -9.5
+     ]
+    ],
+    "target": [
+     [
+      2.8,
+      1.4,
+      -11.9
+     ],
+     [
+      2.8,
+      1.4,
+      -11.9
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "notice",
+     "p": [
+      2.85,
+      1.6,
+      -12.43
+     ],
+     "at": -1,
+     "times": [
+      -1,
+      -1,
+      -1
+     ],
+     "text": "BY THE KING|PROCLAMATION|MARKET DUES"
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "paper_rustle",
+     "volume": 0.35
+    },
+    {
+     "t": 1.4,
+     "name": "laugh_man",
+     "volume": 0.25
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "10:30",
+    "sun_direction": [
+     0.54,
+     0.74,
+     0.47
+    ],
+    "weather": "alun-alun pasar Inggris 1750-an, hari pasar: matahari hangat dari tenggara, debu jerami melayang"
+   },
+   "ambience": "square_1750"
+  },
+  {
+   "id": "S25",
+   "part": 3,
+   "stage": 3,
+   "start": 52.9,
+   "duration": 2.9,
+   "narration": "Dan konon, nyakitin penyeru kota…",
+   "purpose": "seorang preman mendekat dari belakang dan mengangkat tinju ke arah Si Topi",
+   "action": "preman melangkah pelan (0-1.4 s), mengangkat tinju (1.5 s); Si Topi belum sadar; kamera push-in tegang",
+   "scale": "medium",
+   "cameraPlan": "push-in tegang",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1750",
+     "stage": true
+    }
+   },
+   "lighting": "square_1750",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      2.95,
+      0,
+      -12.05
+     ],
+     "facing": 1.469,
+     "expression": "neutral",
+     "accessories": [
+      "frock_coat",
+      "crier_sash",
+      "breeches_boots",
+      "hammer_hand"
+     ]
+    },
+    {
+     "id": "preman",
+     "position": [
+      4.6,
+      0,
+      -9.9
+     ],
+     "facing": 0,
+     "expression": "angry",
+     "walk": {
+      "to": [
+       3.8,
+       0,
+       -10.9
+      ],
+      "start": 0.0,
+      "end": 1.4
+     },
+     "state": "walk",
+     "poseChanges": []
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "path": [
+     [
+      8.5,
+      1.6,
+      -11.6
+     ],
+     [
+      8.0,
+      1.55,
+      -11.5
+     ]
+    ],
+    "target": [
+     [
+      3.4,
+      1.35,
+      -11.5
+     ],
+     [
+      3.4,
+      1.35,
+      -11.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 0.55,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 1.0,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 1.5,
+     "name": "suspense_sting",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "10:30",
+    "sun_direction": [
+     0.54,
+     0.74,
+     0.47
+    ],
+    "weather": "alun-alun pasar Inggris 1750-an, hari pasar: matahari hangat dari tenggara, debu jerami melayang"
+   },
+   "ambience": "square_1750"
+  },
+  {
+   "id": "S26",
+   "part": 3,
+   "stage": 3,
+   "start": 55.8,
+   "duration": 2.4,
+   "narration": "sama aja ngelawan raja.",
+   "purpose": "konstabel bertongkat datang; preman mundur ketakutan, Si Topi tersenyum puas",
+   "action": "konstabel melangkah masuk (0-1.2 s), preman mundur (0.6-2.0 s), Si Topi menoleh dan tersenyum; kamera mundur sedikit",
+   "scale": "medium wide",
+   "cameraPlan": "dolly mundur",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1750",
+     "stage": true
+    }
+   },
+   "lighting": "square_1750",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      2.95,
+      0,
+      -12.05
+     ],
+     "facing": -0.434,
+     "expression": "smug",
+     "accessories": [
+      "frock_coat",
+      "crier_sash",
+      "breeches_boots",
+      "hammer_hand"
+     ]
+    },
+    {
+     "id": "preman",
+     "position": [
+      3.8,
+      0,
+      -10.9
+     ],
+     "facing": 0,
+     "expression": "scared",
+     "walk": {
+      "to": [
+       2.6,
+       0,
+       -9.0
+      ],
+      "start": 0.6,
+      "end": 2.0
+     },
+     "state": "walk"
+    },
+    {
+     "id": "konstabel",
+     "position": [
+      6.6,
+      0,
+      -10.6
+     ],
+     "facing": 0,
+     "expression": "angry",
+     "walk": {
+      "to": [
+       4.6,
+       0,
+       -10.8
+      ],
+      "start": 0.0,
+      "end": 1.2
+     },
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 60,
+    "path": [
+     [
+      5.8,
+      1.6,
+      -8.6
+     ],
+     [
+      6.0,
+      1.6,
+      -8.3
+     ]
+    ],
+    "target": [
+     [
+      3.6,
+      1.3,
+      -10.6
+     ],
+     [
+      3.6,
+      1.3,
+      -10.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 0.5,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 0.9,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 0.7,
+     "name": "gasp",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "camera_rest"
+   },
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "10:30",
+    "sun_direction": [
+     0.54,
+     0.74,
+     0.47
+    ],
+    "weather": "alun-alun pasar Inggris 1750-an, hari pasar: matahari hangat dari tenggara, debu jerami melayang"
+   },
+   "ambience": "square_1750"
+  },
+  {
+   "id": "S27",
+   "foregroundProps": [
+    "tiang salib pasar"
+   ],
+   "part": 4,
+   "stage": 4,
+   "start": 58.2,
+   "duration": 1.5,
+   "narration": "Sampai suatu hari…",
+   "purpose": "1855: alun-alun yang sama, lampu gas, langit berasap; Si Topi di salib, angin meniup selembar kertas",
+   "action": "Si Topi menurunkan lonceng, kertas tertiup di depannya (0.2-1.4 s); kamera push-in pelan",
+   "scale": "medium",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1860",
+     "windows": 0.2
+    }
+   },
+   "lighting": "square_1860",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.7,
+      0.6,
+      0.5
+     ],
+     "facing": -1.12,
+     "expression": "thinking",
+     "accessories": [
+      "bell_hand",
+      "frock_coat",
+      "crier_sash",
+      "breeches_boots"
+     ],
+     "offGround": "berdiri di anak tangga teratas salib pasar (0.60 m, squareGroundY): kaki tertanam di batu"
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "path": [
+     [
+      2.6,
+      1.9,
+      3.2
+     ],
+     [
+      2.4,
+      1.95,
+      2.8
+     ]
+    ],
+    "target": [
+     [
+      0.7,
+      1.9,
+      0.5
+     ],
+     [
+      0.7,
+      1.9,
+      0.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "document",
+     "p": [
+      1.6,
+      1.2,
+      1.6
+     ],
+     "rot": [
+      0.3,
+      0.8,
+      0.2
+     ],
+     "text": "THE TIMES|1855",
+     "mode": "news",
+     "size": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "wind_gust",
+     "volume": 0.45
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "lompatan waktu ke 1855 (twist)"
+    }
+   ],
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.56,
+     0.72,
+     0.48
+    ],
+    "weather": "alun-alun yang sama 1855-1871: sore pucat di balik asap batu bara, batu jalan basah, lampu gas"
+   },
+   "ambience": "square_1860"
+  },
+  {
+   "id": "S28",
+   "foregroundProps": [
+    "tiang pintu penginapan"
+   ],
+   "part": 4,
+   "stage": 4,
+   "start": 59.7,
+   "duration": 1.6,
+   "narration": "pajak koran dihapus,",
+   "purpose": "ECU koran di tiang penginapan: 'NEWSPAPER STAMP ABOLISHED'",
+   "action": "kertas berkibar pelan, kamera push-in ke judul",
+   "scale": "ECU",
+   "cameraPlan": "push-in ke judul",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1860",
+     "windows": 0.2
+    }
+   },
+   "lighting": "square_1860",
+   "characters": [],
+   "subjectOffscreen": "ECU judul koran (R8), tanpa karakter",
+   "camera": {
+    "fov": 30,
+    "path": [
+     [
+      3.0,
+      1.8,
+      -11.55
+     ],
+     [
+      2.95,
+      1.77,
+      -11.8
+     ]
+    ],
+    "target": [
+     [
+      2.85,
+      1.75,
+      -12.43
+     ],
+     [
+      2.85,
+      1.75,
+      -12.43
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "document",
+     "p": [
+      2.85,
+      1.75,
+      -12.42
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "text": "NEWSPAPER STAMP|ABOLISHED|30 JUNE 1855",
+     "mode": "news",
+     "size": 0.36
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "paper_rustle",
+     "volume": 0.5
+    },
+    {
+     "t": 0.8,
+     "name": "stamp_thud",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.56,
+     0.72,
+     0.48
+    ],
+    "weather": "alun-alun yang sama 1855-1871: sore pucat di balik asap batu bara, batu jalan basah, lampu gas"
+   },
+   "ambience": "square_1860"
+  },
+  {
+   "id": "S29",
+   "part": 4,
+   "stage": 4,
+   "start": 61.3,
+   "duration": 2.8,
+   "narration": "tahun seribu delapan ratus lima puluh lima.",
+   "purpose": "wide 1855: loper koran berlari masuk alun-alun membawa tas koran, warga bertopi tinggi berkerumun ke arahnya",
+   "action": "loper berlari (0-2.4 s) sambil mengacungkan koran, warga berbelok ke arahnya, Si Topi mengayun lonceng tak dihiraukan; kamera dolly setinggi mata",
+   "scale": "wide",
+   "cameraPlan": "dolly setinggi mata",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1860",
+     "windows": 0.2
+    }
+   },
+   "lighting": "square_1860",
+   "characters": [
+    {
+     "id": "loper",
+     "position": [
+      -5.0,
+      0,
+      -2.0
+     ],
+     "facing": 0,
+     "expression": "laughing",
+     "walk": {
+      "to": [
+       -3.0,
+       0,
+       2.5
+      ],
+      "start": 0.0,
+      "end": 2.4
+     },
+     "state": "walk",
+     "talking": true
+    },
+    {
+     "id": "warga_1860",
+     "position": [
+      -6.0,
+      0,
+      5.2
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       -4.2,
+       0,
+       4.4
+      ],
+      "start": 0.4,
+      "end": 2.6
+     },
+     "state": "walk"
+    },
+    {
+     "id": "topi",
+     "position": [
+      0.7,
+      0.6,
+      0.5
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "bell_hand",
+      "frock_coat",
+      "crier_sash",
+      "breeches_boots"
+     ],
+     "state": "ring",
+     "offGround": "berdiri di anak tangga teratas salib pasar (0.60 m, squareGroundY): kaki tertanam di batu"
+    }
+   ],
+   "camera": {
+    "fov": 74,
+    "path": [
+     [
+      -4.2,
+      1.6,
+      9.6
+     ],
+     [
+      -3.8,
+      1.6,
+      9.0
+     ]
+    ],
+    "target": [
+     [
+      -2.5,
+      1.3,
+      0
+     ],
+     [
+      -2.8,
+      1.3,
+      0.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.05,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 0.35,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 0.65,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 0.95,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 1.25,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 1.55,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 1.8499999999999999,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 2.15,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 0.3,
+     "name": "crowd_murmur",
+     "volume": 0.4
+    },
+    {
+     "t": 1.0,
+     "name": "hand_bell",
+     "volume": 0.25
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "hari yang sama 1855, sudut lain"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.56,
+     0.72,
+     0.48
+    ],
+    "weather": "alun-alun yang sama 1855-1871: sore pucat di balik asap batu bara, batu jalan basah, lampu gas"
+   },
+   "ambience": "square_1860"
+  },
+  {
+   "id": "S30",
+   "part": 4,
+   "stage": 4,
+   "start": 64.1,
+   "duration": 2.2,
+   "narration": "Koran harian jadi cuma satu penny!",
+   "purpose": "MCU loper menyerahkan koran, pembeli bertopi tinggi melempar satu keping penny",
+   "action": "pembeli melempar koin (0.4-0.9 s), loper menangkap dan menyerahkan koran (1.0 s); kamera push-in",
+   "scale": "MCU",
+   "cameraPlan": "push-in",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1860",
+     "windows": 0.2
+    }
+   },
+   "lighting": "square_1860",
+   "characters": [
+    {
+     "id": "loper",
+     "position": [
+      -3.0,
+      0,
+      2.5
+     ],
+     "facing": -0.303,
+     "expression": "laughing",
+     "state": "offer"
+    },
+    {
+     "id": "pembeli",
+     "position": [
+      -2.2,
+      0,
+      3.3
+     ],
+     "facing": 2.891,
+     "expression": "smug"
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      -1.2,
+      1.5,
+      4.6
+     ],
+     [
+      -1.4,
+      1.5,
+      4.3
+     ]
+    ],
+    "target": [
+     [
+      -2.6,
+      1.3,
+      2.9
+     ],
+     [
+      -2.6,
+      1.3,
+      2.9
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "coins",
+     "p": [
+      -2.3,
+      1.2,
+      3.1
+     ],
+     "to": [
+      -2.85,
+      1.05,
+      2.75
+     ],
+     "times": [
+      0.4
+     ]
+    },
+    {
+     "type": "news_stack",
+     "p": [
+      -3.7,
+      0,
+      2.0
+     ],
+     "dir": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.9,
+     "name": "coin_clink",
+     "volume": 0.55
+    },
+    {
+     "t": 1.1,
+     "name": "paper_rustle",
+     "volume": 0.45
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.56,
+     0.72,
+     0.48
+    ],
+    "weather": "alun-alun yang sama 1855-1871: sore pucat di balik asap batu bara, batu jalan basah, lampu gas"
+   },
+   "ambience": "square_1860"
+  },
+  {
+   "id": "S31",
+   "part": 4,
+   "stage": 4,
+   "start": 66.3,
+   "duration": 1.6,
+   "narration": "Lima belas tahun kemudian,",
+   "purpose": "1871: sekolah dasar bata merah 'BOARD SCHOOL 1871' berdiri di sudut alun-alun, lonceng sekolahnya berbunyi",
+   "action": "anak-anak berjalan ke gerbang (0-1.6 s); kamera tilt naik ke papan nama",
+   "scale": "wide",
+   "cameraPlan": "tilt naik ke papan sekolah",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1870",
+     "windows": 0.2
+    }
+   },
+   "lighting": "square_1860",
+   "characters": [
+    {
+     "id": "murid",
+     "position": [
+      -8.2,
+      0,
+      -7.2
+     ],
+     "facing": 0,
+     "expression": "laughing",
+     "walk": {
+      "to": [
+       -9.4,
+       0,
+       -9.6
+      ],
+      "start": 0.0,
+      "end": 1.6
+     },
+     "state": "walk"
+    }
+   ],
+   "camera": {
+    "fov": 70,
+    "path": [
+     [
+      -8.6,
+      1.6,
+      -2.6
+     ],
+     [
+      -8.8,
+      1.7,
+      -3.0
+     ]
+    ],
+    "target": [
+     [
+      -10.4,
+      2.6,
+      -13
+     ],
+     [
+      -10.4,
+      4.6,
+      -13
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "school_bell",
+     "volume": 0.5
+    },
+    {
+     "t": 0.2,
+     "name": "foot_step",
+     "volume": 0.2
+    },
+    {
+     "t": 0.55,
+     "name": "foot_step",
+     "volume": 0.2
+    },
+    {
+     "t": 0.8999999999999999,
+     "name": "foot_step",
+     "volume": 0.2
+    },
+    {
+     "t": 1.2499999999999998,
+     "name": "foot_step",
+     "volume": 0.2
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "lompatan waktu ke 1871"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.56,
+     0.72,
+     0.48
+    ],
+    "weather": "alun-alun yang sama 1855-1871: sore pucat di balik asap batu bara, batu jalan basah, lampu gas"
+   },
+   "ambience": "square_1860"
+  },
+  {
+   "id": "S32",
+   "part": 4,
+   "stage": 4,
+   "start": 67.9,
+   "duration": 2.4,
+   "narration": "sekolah dasar dibangun di seluruh Inggris.",
+   "purpose": "anak-anak berlari masuk gerbang sekolah; Si Topi berdiri di samping, memandangi mereka",
+   "action": "murid masuk gerbang (0-2.2 s), Si Topi menoleh mengikuti mereka, senyum tipis; kamera dolly pelan",
+   "scale": "medium",
+   "cameraPlan": "dolly pelan",
+   "environment": {
+    "kit": "square",
+    "seed": 89,
+    "props": {
+     "era": "1870",
+     "windows": 0.2
+    }
+   },
+   "lighting": "square_1860",
+   "characters": [
+    {
+     "id": "murid",
+     "position": [
+      -9.4,
+      0,
+      -9.6
+     ],
+     "facing": 0,
+     "expression": "laughing",
+     "walk": {
+      "to": [
+       -10.4,
+       0,
+       -12.3
+      ],
+      "start": 0.0,
+      "end": 2.2
+     },
+     "state": "walk"
+    },
+    {
+     "id": "topi",
+     "position": [
+      -7.4,
+      0,
+      -8.6
+     ],
+     "facing": -2.646,
+     "expression": "thinking",
+     "accessories": [
+      "bell_hand",
+      "frock_coat",
+      "crier_sash",
+      "breeches_boots"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "path": [
+     [
+      -7.6,
+      1.45,
+      -6.4
+     ],
+     [
+      -8.0,
+      1.45,
+      -6.6
+     ]
+    ],
+    "target": [
+     [
+      -9.6,
+      1.2,
+      -10.6
+     ],
+     [
+      -9.8,
+      1.2,
+      -11.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 0.44999999999999996,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 0.7999999999999999,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 1.15,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 1.5,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 0.6,
+     "name": "laugh_kid",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "15:00",
+    "sun_direction": [
+     -0.56,
+     0.72,
+     0.48
+    ],
+    "weather": "alun-alun yang sama 1855-1871: sore pucat di balik asap batu bara, batu jalan basah, lampu gas"
+   },
+   "ambience": "square_1860"
+  },
+  {
+   "id": "S33",
+   "part": 4,
+   "stage": 4,
+   "start": 70.3,
+   "duration": 1.5,
+   "narration": "Orang bisa baca sendiri…",
+   "purpose": "establishing kedai The Crown 1870-an: para pria duduk membaca koran penny, matahari sore lewat jendela",
+   "action": "pembaca membalik halaman (0.6 s), asap pipa, api perapian; kamera dolly masuk setinggi mata",
+   "scale": "wide",
+   "cameraPlan": "establishing setinggi mata, dolly masuk",
+   "environment": {
+    "kit": "inn",
+    "seed": 103,
+    "props": {}
+   },
+   "lighting": "inn_1870",
+   "characters": [
+    {
+     "id": "pembaca1",
+     "position": [
+      -1.9,
+      0,
+      0.82
+     ],
+     "facing": 1.261,
+     "expression": "neutral",
+     "pose": "sit",
+     "state": "read"
+    },
+    {
+     "id": "pembaca2",
+     "position": [
+      0.6,
+      0,
+      2.22
+     ],
+     "facing": 1.273,
+     "expression": "deadpan",
+     "pose": "sit",
+     "state": "read"
+    },
+    {
+     "id": "pembaca3",
+     "position": [
+      -1.2,
+      0,
+      -0.42
+     ],
+     "facing": -1.736,
+     "expression": "thinking",
+     "pose": "sit",
+     "state": "read"
+    }
+   ],
+   "camera": {
+    "fov": 72,
+    "path": [
+     [
+      2.6,
+      1.6,
+      3.4
+     ],
+     [
+      2.3,
+      1.6,
+      3.0
+     ]
+    ],
+    "target": [
+     [
+      -1.5,
+      1.0,
+      0.5
+     ],
+     [
+      -1.5,
+      1.0,
+      0.4
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.6,
+     "name": "page_flip",
+     "volume": 0.45
+    },
+    {
+     "t": 0.0,
+     "name": "stove_crackle",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "pindah ke kedai The Crown"
+    }
+   ],
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "16:00",
+    "sun_direction": [
+     -0.9,
+     0.4,
+     0.13
+    ],
+    "weather": "kedai The Crown 1870-an: matahari sore lewat jendela timah, api perapian, pintu jalan terbuka"
+   },
+   "ambience": "inn"
+  },
+  {
+   "id": "S34",
+   "part": 4,
+   "stage": 4,
+   "start": 71.8,
+   "duration": 1.5,
+   "narration": "dan lonceng itu,",
+   "purpose": "Si Topi masuk lewat pintu jalan yang terang sambil mengayun lonceng",
+   "action": "Si Topi melangkah masuk (0-1.2 s) mengayun lonceng; pembaca di depan tetap menunduk; kamera pan kecil ke pintu",
+   "scale": "medium",
+   "cameraPlan": "pan ke pintu",
+   "environment": {
+    "kit": "inn",
+    "seed": 103,
+    "props": {}
+   },
+   "lighting": "inn_1870",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      2.4,
+      0,
+      -2.5
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "accessories": [
+      "bell_hand",
+      "frock_coat",
+      "crier_sash",
+      "breeches_boots"
+     ],
+     "walk": {
+      "to": [
+       1.2,
+       0,
+       -1.0
+      ],
+      "start": 0.0,
+      "end": 1.2
+     },
+     "state": "ring"
+    },
+    {
+     "id": "pembaca1",
+     "position": [
+      -1.9,
+      0,
+      0.82
+     ],
+     "facing": 0.968,
+     "expression": "neutral",
+     "pose": "sit",
+     "state": "read"
+    },
+    {
+     "id": "pembaca2",
+     "position": [
+      0.6,
+      0,
+      2.22
+     ],
+     "facing": -0.831,
+     "expression": "deadpan",
+     "pose": "sit",
+     "state": "read"
+    },
+    {
+     "id": "pembaca3",
+     "position": [
+      -1.2,
+      0,
+      -0.42
+     ],
+     "facing": -1.733,
+     "expression": "thinking",
+     "pose": "sit",
+     "state": "read"
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "path": [
+     [
+      0.6,
+      1.5,
+      1.4
+     ],
+     [
+      0.8,
+      1.5,
+      1.1
+     ]
+    ],
+    "target": [
+     [
+      2.3,
+      1.4,
+      -2.2
+     ],
+     [
+      2.2,
+      1.4,
+      -1.8
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "hand_bell",
+     "volume": 0.7
+    },
+    {
+     "t": 0.1,
+     "name": "door_creak",
+     "volume": 0.35
+    },
+    {
+     "t": 0.4,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 0.8,
+     "name": "foot_step",
+     "volume": 0.25
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "16:00",
+    "sun_direction": [
+     -0.9,
+     0.4,
+     0.13
+    ],
+    "weather": "kedai The Crown 1870-an: matahari sore lewat jendela timah, api perapian, pintu jalan terbuka"
+   },
+   "ambience": "inn"
+  },
+  {
+   "id": "S35",
+   "part": 4,
+   "stage": 4,
+   "start": 73.3,
+   "duration": 1.9,
+   "narration": "nggak ada yang noleh lagi.",
+   "purpose": "medium wide: tak seorang pun mengangkat kepala; Si Topi menurunkan lonceng pelan, sedih",
+   "action": "lonceng berhenti (0.3 s) dan turun, Si Topi menunduk (1.0 s); seorang pembaca membalik halaman; kamera dolly pelan",
+   "scale": "medium wide",
+   "cameraPlan": "dolly pelan",
+   "environment": {
+    "kit": "inn",
+    "seed": 103,
+    "props": {}
+   },
+   "lighting": "inn_1870",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      1.2,
+      0,
+      -1.0
+     ],
+     "facing": -0.428,
+     "expression": "sad",
+     "accessories": [
+      "bell_hand",
+      "frock_coat",
+      "crier_sash",
+      "breeches_boots"
+     ]
+    },
+    {
+     "id": "pembaca1",
+     "position": [
+      -1.9,
+      0,
+      0.82
+     ],
+     "facing": 2.744,
+     "expression": "neutral",
+     "pose": "sit",
+     "state": "read"
+    },
+    {
+     "id": "pembaca2",
+     "position": [
+      0.6,
+      0,
+      2.22
+     ],
+     "facing": -2.667,
+     "expression": "deadpan",
+     "pose": "sit",
+     "state": "read"
+    },
+    {
+     "id": "pembaca3",
+     "position": [
+      -1.2,
+      0,
+      -0.42
+     ],
+     "facing": -0.492,
+     "expression": "thinking",
+     "pose": "sit",
+     "state": "read"
+    }
+   ],
+   "camera": {
+    "fov": 60,
+    "path": [
+     [
+      -3.0,
+      1.7,
+      3.2
+     ],
+     [
+      -2.7,
+      1.7,
+      3.0
+     ]
+    ],
+    "target": [
+     [
+      0.6,
+      1.2,
+      -0.6
+     ],
+     [
+      0.8,
+      1.2,
+      -0.8
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.3,
+     "name": "sigh_breath",
+     "volume": 0.45
+    },
+    {
+     "t": 1.0,
+     "name": "page_flip",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "still_character"
+   },
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "16:00",
+    "sun_direction": [
+     -0.9,
+     0.4,
+     0.13
+    ],
+    "weather": "kedai The Crown 1870-an: matahari sore lewat jendela timah, api perapian, pintu jalan terbuka"
+   },
+   "ambience": "inn"
+  },
+  {
+   "id": "S36",
+   "part": 5,
+   "stage": 5,
+   "start": 75.2,
+   "duration": 1.5,
+   "narration": "Topi berikutnya:",
+   "purpose": "hat transfer: tricorn hitam terangkat, berputar dan berganti menjadi topi pillbox merah marun operator lift",
+   "action": "tricorn terangkat (0.2 s), berputar, berganti pillbox (0.2-1.2 s); Si Topi kaget lalu bangga",
+   "scale": "MCU",
+   "cameraPlan": "push-in",
+   "environment": {
+    "kit": "inn",
+    "seed": 103,
+    "props": {}
+   },
+   "lighting": "inn_1870",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      1.2,
+      0,
+      -1.0
+     ],
+     "facing": -0.38,
+     "expression": "sad",
+     "accessories": [
+      "bell_hand",
+      "frock_coat",
+      "crier_sash",
+      "breeches_boots"
+     ],
+     "hatSwap": {
+      "at": 0.2,
+      "dur": 1.0,
+      "to": "pillbox",
+      "toColor": "#7a1e22"
+     },
+     "expressionChanges": [
+      {
+       "t": 0.2,
+       "expression": "shocked"
+      },
+      {
+       "t": 1.2,
+       "expression": "smug"
+      }
+     ]
+    }
+   ],
+   "hatTransfer": {
+    "fromHat": "tricorn",
+    "toHat": "pillbox",
+    "nextProfession": "operator lift (elevator operator)",
+    "at": 0.2
+   },
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      2.9,
+      1.55,
+      0.1
+     ],
+     [
+      2.75,
+      1.6,
+      -0.15
+     ]
+    ],
+    "target": [
+     [
+      1.2,
+      1.55,
+      -1.0
+     ],
+     [
+      1.2,
+      1.6,
+      -1.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "hat_whoosh",
+     "volume": 0.6
+    },
+    {
+     "t": 1.2,
+     "name": "hat_settle",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "16:00",
+    "sun_direction": [
+     -0.9,
+     0.4,
+     0.13
+    ],
+    "weather": "kedai The Crown 1870-an: matahari sore lewat jendela timah, api perapian, pintu jalan terbuka"
+   },
+   "ambience": "inn"
+  },
+  {
+   "id": "S37",
+   "part": 5,
+   "stage": 5,
+   "start": 76.7,
+   "duration": 2.1,
+   "narration": "operator lift. Satu topi",
+   "purpose": "teaser: lobi gedung 1930-an, pintu lift kuningan terbuka, operator berpillbox di tuas kendali",
+   "action": "ding (0.1 s), pintu membuka (0.2-0.9 s), operator mengangguk dan memutar tuas (1.2 s), jarum lantai bergerak; kamera dolly maju",
+   "scale": "medium",
+   "cameraPlan": "dolly maju",
+   "environment": {
+    "kit": "lobby",
+    "seed": 113,
+    "props": {
+     "open": [
+      76.9,
+      77.6
+     ],
+     "dial": [
+      77.0,
+      80.6
+     ],
+     "close": 80.0
+    }
+   },
+   "lighting": "lobby_1930",
+   "characters": [
+    {
+     "id": "operator_lift",
+     "position": [
+      0.15,
+      0,
+      -3.6
+     ],
+     "facing": 2.024,
+     "expression": "smirk",
+     "state": "point"
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "path": [
+     [
+      0.8,
+      1.6,
+      1.5
+     ],
+     [
+      0.6,
+      1.6,
+      0.6
+     ]
+    ],
+    "target": [
+     [
+      0,
+      1.4,
+      -3.4
+     ],
+     [
+      0,
+      1.45,
+      -3.4
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "lift_ding",
+     "volume": 0.6
+    },
+    {
+     "t": 0.2,
+     "name": "lift_door",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "teaser lokasi profesi berikutnya (library/seed/operator-lift)"
+    }
+   ],
+   "captionY": 0.86,
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "17:00",
+    "sun_direction": [
+     -0.92,
+     0.37,
+     0.28
+    ],
+    "weather": "teaser: lobi gedung kantor akhir 1930-an, matahari rendah lewat jendela tinggi, pintu lift kuningan"
+   },
+   "ambience": "lobby"
+  },
+  {
+   "id": "S38",
+   "part": 5,
+   "stage": 5,
+   "start": 78.8,
+   "duration": 2.6,
+   "narration": "lagi pensiun.",
+   "purpose": "outro: wide lobi, operator menyentuh pinggir topi, pintu lift menutup, jarum naik",
+   "action": "operator menyentuh topi (0.3 s), pintu menutup (1.2-2.1 s), jarum naik; kamera dorong pelan (QC freeze)",
+   "scale": "wide",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "lobby",
+    "seed": 113,
+    "props": {
+     "open": [
+      76.9,
+      77.6
+     ],
+     "dial": [
+      77.0,
+      80.6
+     ],
+     "close": 80.0
+    }
+   },
+   "lighting": "lobby_1930",
+   "characters": [
+    {
+     "id": "operator_lift",
+     "position": [
+      0.15,
+      0,
+      -3.6
+     ],
+     "facing": -0.38,
+     "expression": "smirk",
+     "state": "hat_raise"
+    }
+   ],
+   "camera": {
+    "fov": 66,
+    "path": [
+     [
+      1.8,
+      1.7,
+      4.2
+     ],
+     [
+      1.2,
+      1.65,
+      3.3
+     ]
+    ],
+    "target": [
+     [
+      0,
+      1.5,
+      -3
+     ],
+     [
+      0,
+      1.5,
+      -3
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 1.2,
+     "name": "lift_door",
+     "volume": 0.45
+    },
+    {
+     "t": 2.2,
+     "name": "lift_ding",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "camera_rest"
+   },
+   "status": "DONE",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "17:00",
+    "sun_direction": [
+     -0.92,
+     0.37,
+     0.28
+    ],
+    "weather": "teaser: lobi gedung kantor akhir 1930-an, matahari rendah lewat jendela tinggi, pintu lift kuningan"
+   },
+   "ambience": "lobby"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Oyez",
+   "from": 3,
+   "durationInFrames": 28,
+   "emphasis": true
+  },
+  {
+   "text": "Oyez",
+   "from": 31,
+   "durationInFrames": 28,
+   "emphasis": true
+  },
+  {
+   "text": "Oyez",
+   "from": 59,
+   "durationInFrames": 31,
+   "emphasis": true
+  },
+  {
+   "text": "Dulu",
+   "from": 93,
+   "durationInFrames": 21,
+   "emphasis": false
+  },
+  {
+   "text": "kebanyakan",
+   "from": 114,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "orang",
+   "from": 126,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "nggak",
+   "from": 132,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "bisa",
+   "from": 138,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "baca",
+   "from": 144,
+   "durationInFrames": 27,
+   "emphasis": true
+  },
+  {
+   "text": "Tahun",
+   "from": 171,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "seribu",
+   "from": 180,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "delapan",
+   "from": 190,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "ratus",
+   "from": 200,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "empat",
+   "from": 210,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "puluhan",
+   "from": 220,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "aja",
+   "from": 230,
+   "durationInFrames": 19,
+   "emphasis": false
+  },
+  {
+   "text": "hampir",
+   "from": 249,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "separuh",
+   "from": 261,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "pengantin",
+   "from": 273,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "perempuan",
+   "from": 285,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "di",
+   "from": 297,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "Inggris",
+   "from": 300,
+   "durationInFrames": 24,
+   "emphasis": false
+  },
+  {
+   "text": "tanda",
+   "from": 324,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "tangan",
+   "from": 330,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "pakai",
+   "from": 342,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "silang",
+   "from": 348,
+   "durationInFrames": 24,
+   "emphasis": true
+  },
+  {
+   "text": "Jadi",
+   "from": 372,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "berita",
+   "from": 381,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "raja",
+   "from": 390,
+   "durationInFrames": 27,
+   "emphasis": true
+  },
+  {
+   "text": "pajak",
+   "from": 417,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "baru",
+   "from": 426,
+   "durationInFrames": 24,
+   "emphasis": false
+  },
+  {
+   "text": "hari",
+   "from": 450,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "pasar",
+   "from": 456,
+   "durationInFrames": 23,
+   "emphasis": false
+  },
+  {
+   "text": "semuanya",
+   "from": 486,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "harus",
+   "from": 501,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "diteriakin",
+   "from": 513,
+   "durationInFrames": 33,
+   "emphasis": true
+  },
+  {
+   "text": "Orang",
+   "from": 546,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "bawa",
+   "from": 552,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "lonceng",
+   "from": 558,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "tangan",
+   "from": 570,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "udah",
+   "from": 582,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "kejahit",
+   "from": 588,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "di",
+   "from": 603,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "Permadani",
+   "from": 606,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "Bayeux",
+   "from": 618,
+   "durationInFrames": 27,
+   "emphasis": true
+  },
+  {
+   "text": "zaman",
+   "from": 645,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "seribu",
+   "from": 657,
+   "durationInFrames": 8,
+   "emphasis": false
+  },
+  {
+   "text": "enam",
+   "from": 665,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "puluh",
+   "from": 674,
+   "durationInFrames": 8,
+   "emphasis": false
+  },
+  {
+   "text": "enam",
+   "from": 682,
+   "durationInFrames": 17,
+   "emphasis": false
+  },
+  {
+   "text": "Begini",
+   "from": 711,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "kerjanya",
+   "from": 720,
+   "durationInFrames": 27,
+   "emphasis": false
+  },
+  {
+   "text": "Pagi",
+   "from": 747,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "hari",
+   "from": 753,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "pasar",
+   "from": 759,
+   "durationInFrames": 27,
+   "emphasis": false
+  },
+  {
+   "text": "dia",
+   "from": 786,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "jalan",
+   "from": 795,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "ke",
+   "from": 804,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "tengah",
+   "from": 807,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "alun-alun",
+   "from": 816,
+   "durationInFrames": 20,
+   "emphasis": false
+  },
+  {
+   "text": "Lonceng",
+   "from": 843,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "digoyang",
+   "from": 855,
+   "durationInFrames": 30,
+   "emphasis": false
+  },
+  {
+   "text": "terus",
+   "from": 885,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "teriak",
+   "from": 891,
+   "durationInFrames": 21,
+   "emphasis": false
+  },
+  {
+   "text": "\"Oyez!\"",
+   "from": 912,
+   "durationInFrames": 30,
+   "emphasis": false
+  },
+  {
+   "text": "artinya",
+   "from": 942,
+   "durationInFrames": 24,
+   "emphasis": false
+  },
+  {
+   "text": "dengarlah",
+   "from": 966,
+   "durationInFrames": 16,
+   "emphasis": true
+  },
+  {
+   "text": "Isinya",
+   "from": 1011,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "macem-macem",
+   "from": 1020,
+   "durationInFrames": 30,
+   "emphasis": false
+  },
+  {
+   "text": "Dari",
+   "from": 1050,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "perintah",
+   "from": 1056,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "raja",
+   "from": 1068,
+   "durationInFrames": 20,
+   "emphasis": true
+  },
+  {
+   "text": "sampai",
+   "from": 1095,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "sapi",
+   "from": 1107,
+   "durationInFrames": 15,
+   "emphasis": true
+  },
+  {
+   "text": "jangan",
+   "from": 1122,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "keluyuran",
+   "from": 1131,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "di",
+   "from": 1146,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "jalan",
+   "from": 1149,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "malam-malam",
+   "from": 1158,
+   "durationInFrames": 22,
+   "emphasis": false
+  },
+  {
+   "text": "Suaranya",
+   "from": 1188,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "harus",
+   "from": 1200,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "kenceng",
+   "from": 1206,
+   "durationInFrames": 16,
+   "emphasis": true
+  },
+  {
+   "text": "Shakespeare",
+   "from": 1233,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "aja",
+   "from": 1242,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "nyindir",
+   "from": 1251,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "aktor",
+   "from": 1269,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "lebay",
+   "from": 1278,
+   "durationInFrames": 21,
+   "emphasis": false
+  },
+  {
+   "text": "mending",
+   "from": 1299,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "penyeru",
+   "from": 1311,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "kota",
+   "from": 1323,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "aja",
+   "from": 1332,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "yang",
+   "from": 1341,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "baca",
+   "from": 1344,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "dialogku",
+   "from": 1353,
+   "durationInFrames": 23,
+   "emphasis": false
+  },
+  {
+   "text": "Ditutup",
+   "from": 1383,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "\"God",
+   "from": 1401,
+   "durationInFrames": 14,
+   "emphasis": false
+  },
+  {
+   "text": "save",
+   "from": 1415,
+   "durationInFrames": 13,
+   "emphasis": false
+  },
+  {
+   "text": "the",
+   "from": 1428,
+   "durationInFrames": 14,
+   "emphasis": false
+  },
+  {
+   "text": "King\"",
+   "from": 1442,
+   "durationInFrames": 13,
+   "emphasis": false
+  },
+  {
+   "text": "kertasnya",
+   "from": 1455,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "dipaku",
+   "from": 1467,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "di",
+   "from": 1479,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "pintu",
+   "from": 1482,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "penginapan",
+   "from": 1491,
+   "durationInFrames": 27,
+   "emphasis": false
+  },
+  {
+   "text": "biar",
+   "from": 1518,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "yang",
+   "from": 1524,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "bisa",
+   "from": 1530,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "baca",
+   "from": 1536,
+   "durationInFrames": 18,
+   "emphasis": true
+  },
+  {
+   "text": "baca",
+   "from": 1554,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "sendiri",
+   "from": 1563,
+   "durationInFrames": 19,
+   "emphasis": false
+  },
+  {
+   "text": "Dan",
+   "from": 1590,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "konon",
+   "from": 1596,
+   "durationInFrames": 24,
+   "emphasis": true
+  },
+  {
+   "text": "nyakitin",
+   "from": 1620,
+   "durationInFrames": 21,
+   "emphasis": false
+  },
+  {
+   "text": "penyeru",
+   "from": 1641,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "kota",
+   "from": 1650,
+   "durationInFrames": 20,
+   "emphasis": false
+  },
+  {
+   "text": "sama",
+   "from": 1677,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "aja",
+   "from": 1692,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "ngelawan",
+   "from": 1704,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "raja",
+   "from": 1716,
+   "durationInFrames": 21,
+   "emphasis": true
+  },
+  {
+   "text": "Sampai",
+   "from": 1749,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "suatu",
+   "from": 1761,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "hari",
+   "from": 1767,
+   "durationInFrames": 17,
+   "emphasis": false
+  },
+  {
+   "text": "pajak",
+   "from": 1791,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "koran",
+   "from": 1800,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "dihapus",
+   "from": 1809,
+   "durationInFrames": 19,
+   "emphasis": false
+  },
+  {
+   "text": "tahun",
+   "from": 1839,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "seribu",
+   "from": 1848,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "delapan",
+   "from": 1858,
+   "durationInFrames": 11,
+   "emphasis": false
+  },
+  {
+   "text": "ratus",
+   "from": 1869,
+   "durationInFrames": 11,
+   "emphasis": false
+  },
+  {
+   "text": "lima",
+   "from": 1880,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "puluh",
+   "from": 1890,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "lima",
+   "from": 1900,
+   "durationInFrames": 16,
+   "emphasis": false
+  },
+  {
+   "text": "Koran",
+   "from": 1923,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "harian",
+   "from": 1929,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "jadi",
+   "from": 1941,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "cuma",
+   "from": 1947,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "satu",
+   "from": 1953,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "penny",
+   "from": 1959,
+   "durationInFrames": 30,
+   "emphasis": true
+  },
+  {
+   "text": "Lima",
+   "from": 1989,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "belas",
+   "from": 1995,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "tahun",
+   "from": 2001,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "kemudian",
+   "from": 2010,
+   "durationInFrames": 27,
+   "emphasis": false
+  },
+  {
+   "text": "sekolah",
+   "from": 2037,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "dasar",
+   "from": 2046,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "dibangun",
+   "from": 2055,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "di",
+   "from": 2067,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "seluruh",
+   "from": 2070,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "Inggris",
+   "from": 2082,
+   "durationInFrames": 27,
+   "emphasis": false
+  },
+  {
+   "text": "Orang",
+   "from": 2109,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "bisa",
+   "from": 2118,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "baca",
+   "from": 2121,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "sendiri",
+   "from": 2130,
+   "durationInFrames": 27,
+   "emphasis": false
+  },
+  {
+   "text": "dan",
+   "from": 2157,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "lonceng",
+   "from": 2163,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "itu",
+   "from": 2175,
+   "durationInFrames": 24,
+   "emphasis": false
+  },
+  {
+   "text": "nggak",
+   "from": 2199,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "ada",
+   "from": 2208,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "yang",
+   "from": 2214,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "noleh",
+   "from": 2217,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "lagi",
+   "from": 2226,
+   "durationInFrames": 21,
+   "emphasis": false
+  },
+  {
+   "text": "Topi",
+   "from": 2259,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "berikutnya",
+   "from": 2268,
+   "durationInFrames": 24,
+   "emphasis": true
+  },
+  {
+   "text": "operator",
+   "from": 2292,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "lift",
+   "from": 2307,
+   "durationInFrames": 27,
+   "emphasis": true
+  },
+  {
+   "text": "Satu",
+   "from": 2334,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "topi",
+   "from": 2343,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "lagi",
+   "from": 2349,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "pensiun",
+   "from": 2358,
+   "durationInFrames": 30,
+   "emphasis": true
+  }
+ ],
+ "audio": {
+  "vo": [
+   "narration_P1.mp3",
+   "narration_P2.mp3",
+   "narration_P3.mp3",
+   "narration_P4.mp3",
+   "narration_P5.mp3"
+  ],
+  "music": "music.mp3",
+  "musicBase": 0.45,
+  "duckGain": 0.4,
+  "attackFrames": 6,
+  "releaseFrames": 12,
+  "speechSpans": [
+   [
+    3,
+    162
+   ],
+   [
+    171,
+    240
+   ],
+   [
+    249,
+    363
+   ],
+   [
+    372,
+    408
+   ],
+   [
+    417,
+    441
+   ],
+   [
+    450,
+    474
+   ],
+   [
+    486,
+    537
+   ],
+   [
+    546,
+    636
+   ],
+   [
+    645,
+    690
+   ],
+   [
+    711,
+    777
+   ],
+   [
+    786,
+    831
+   ],
+   [
+    843,
+    876
+   ],
+   [
+    885,
+    933
+   ],
+   [
+    942,
+    978
+   ],
+   [
+    1011,
+    1041
+   ],
+   [
+    1050,
+    1083
+   ],
+   [
+    1095,
+    1176
+   ],
+   [
+    1188,
+    1218
+   ],
+   [
+    1233,
+    1290
+   ],
+   [
+    1299,
+    1371
+   ],
+   [
+    1383,
+    1509
+   ],
+   [
+    1518,
+    1578
+   ],
+   [
+    1590,
+    1665
+   ],
+   [
+    1677,
+    1728
+   ],
+   [
+    1749,
+    1779
+   ],
+   [
+    1791,
+    1824
+   ],
+   [
+    1839,
+    1911
+   ],
+   [
+    1923,
+    1980
+   ],
+   [
+    1989,
+    2100
+   ],
+   [
+    2109,
+    2148
+   ],
+   [
+    2157,
+    2190
+   ],
+   [
+    2199,
+    2238
+   ],
+   [
+    2259,
+    2379
+   ]
+  ],
+  "ambience": {
+   "file": "ambience.mp3",
+   "volume": 0.25,
+   "coverage": [
+    0,
+    2442
+   ]
+  },
+  "sfx": [
+   {
+    "name": "hand_bell",
+    "file": "hand_bell.mp3",
+    "from": 0,
+    "durationInFrames": 49,
+    "volume": 0.8,
+    "shot": "S01"
+   },
+   {
+    "name": "pigeons",
+    "file": "pigeons.mp3",
+    "from": 9,
+    "durationInFrames": 37,
+    "volume": 0.5,
+    "shot": "S01"
+   },
+   {
+    "name": "hand_bell",
+    "file": "hand_bell.mp3",
+    "from": 45,
+    "durationInFrames": 49,
+    "volume": 0.6,
+    "shot": "S02"
+   },
+   {
+    "name": "crowd_murmur",
+    "file": "crowd_murmur.mp3",
+    "from": 51,
+    "durationInFrames": 61,
+    "volume": 0.35,
+    "shot": "S02"
+   },
+   {
+    "name": "hand_bell",
+    "file": "hand_bell.mp3",
+    "from": 60,
+    "durationInFrames": 49,
+    "volume": 0.5,
+    "shot": "S02"
+   },
+   {
+    "name": "paper_rustle",
+    "file": "paper_rustle.mp3",
+    "from": 99,
+    "durationInFrames": 19,
+    "volume": 0.4,
+    "shot": "S03"
+   },
+   {
+    "name": "sigh_breath",
+    "file": "sigh_breath.mp3",
+    "from": 138,
+    "durationInFrames": 28,
+    "volume": 0.4,
+    "shot": "S03"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 171,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S04"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 184,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S04"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 198,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S04"
+   },
+   {
+    "name": "page_flip",
+    "file": "page_flip.mp3",
+    "from": 213,
+    "durationInFrames": 16,
+    "volume": 0.4,
+    "shot": "S04"
+   },
+   {
+    "name": "quill_scratch",
+    "file": "quill_scratch.mp3",
+    "from": 273,
+    "durationInFrames": 28,
+    "volume": 0.45,
+    "shot": "S05"
+   },
+   {
+    "name": "quill_scratch",
+    "file": "quill_scratch.mp3",
+    "from": 336,
+    "durationInFrames": 28,
+    "volume": 0.55,
+    "shot": "S06"
+   },
+   {
+    "name": "quill_scratch",
+    "file": "quill_scratch.mp3",
+    "from": 351,
+    "durationInFrames": 28,
+    "volume": 0.55,
+    "shot": "S06"
+   },
+   {
+    "name": "paper_rustle",
+    "file": "paper_rustle.mp3",
+    "from": 375,
+    "durationInFrames": 19,
+    "volume": 0.5,
+    "shot": "S07"
+   },
+   {
+    "name": "crowd_murmur",
+    "file": "crowd_murmur.mp3",
+    "from": 447,
+    "durationInFrames": 61,
+    "volume": 0.4,
+    "shot": "S08"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 450,
+    "durationInFrames": 5,
+    "volume": 0.2,
+    "shot": "S08"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 465,
+    "durationInFrames": 5,
+    "volume": 0.2,
+    "shot": "S08"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 480,
+    "durationInFrames": 5,
+    "volume": 0.2,
+    "shot": "S08"
+   },
+   {
+    "name": "sheep_baa",
+    "file": "sheep_baa.mp3",
+    "from": 489,
+    "durationInFrames": 25,
+    "volume": 0.35,
+    "shot": "S08"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 495,
+    "durationInFrames": 5,
+    "volume": 0.2,
+    "shot": "S08"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 510,
+    "durationInFrames": 5,
+    "volume": 0.2,
+    "shot": "S08"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 543,
+    "durationInFrames": 5,
+    "volume": 0.2,
+    "shot": "S09"
+   },
+   {
+    "name": "wink_ting",
+    "file": "wink_ting.mp3",
+    "from": 585,
+    "durationInFrames": 19,
+    "volume": 0.3,
+    "shot": "S09"
+   },
+   {
+    "name": "hand_bell",
+    "file": "hand_bell.mp3",
+    "from": 636,
+    "durationInFrames": 49,
+    "volume": 0.45,
+    "shot": "S10"
+   },
+   {
+    "name": "bird_chirp",
+    "file": "bird_chirp.mp3",
+    "from": 714,
+    "durationInFrames": 49,
+    "volume": 0.35,
+    "shot": "S11"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 717,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S11"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 730,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S11"
+   },
+   {
+    "name": "cart_creak",
+    "file": "cart_creak.mp3",
+    "from": 738,
+    "durationInFrames": 34,
+    "volume": 0.3,
+    "shot": "S11"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 744,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S11"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 758,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S11"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 783,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S12"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 796,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S12"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 808,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S12"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 821,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S12"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 833,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S12"
+   },
+   {
+    "name": "hand_bell",
+    "file": "hand_bell.mp3",
+    "from": 840,
+    "durationInFrames": 49,
+    "volume": 0.85,
+    "shot": "S13"
+   },
+   {
+    "name": "hand_bell",
+    "file": "hand_bell.mp3",
+    "from": 897,
+    "durationInFrames": 49,
+    "volume": 0.4,
+    "shot": "S14"
+   },
+   {
+    "name": "pigeons",
+    "file": "pigeons.mp3",
+    "from": 900,
+    "durationInFrames": 37,
+    "volume": 0.55,
+    "shot": "S14"
+   },
+   {
+    "name": "crowd_murmur",
+    "file": "crowd_murmur.mp3",
+    "from": 942,
+    "durationInFrames": 61,
+    "volume": 0.4,
+    "shot": "S15"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 960,
+    "durationInFrames": 5,
+    "volume": 0.2,
+    "shot": "S15"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 974,
+    "durationInFrames": 5,
+    "volume": 0.2,
+    "shot": "S15"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 987,
+    "durationInFrames": 5,
+    "volume": 0.2,
+    "shot": "S15"
+   },
+   {
+    "name": "paper_rustle",
+    "file": "paper_rustle.mp3",
+    "from": 1008,
+    "durationInFrames": 19,
+    "volume": 0.55,
+    "shot": "S16"
+   },
+   {
+    "name": "stamp_thud",
+    "file": "stamp_thud.mp3",
+    "from": 1056,
+    "durationInFrames": 10,
+    "volume": 0.3,
+    "shot": "S17"
+   },
+   {
+    "name": "hoof_clop",
+    "file": "hoof_clop.mp3",
+    "from": 1104,
+    "durationInFrames": 73,
+    "volume": 0.3,
+    "shot": "S18"
+   },
+   {
+    "name": "cow_moo",
+    "file": "cow_moo.mp3",
+    "from": 1131,
+    "durationInFrames": 43,
+    "volume": 0.6,
+    "shot": "S18"
+   },
+   {
+    "name": "laugh_man",
+    "file": "laugh_man.mp3",
+    "from": 1155,
+    "durationInFrames": 25,
+    "volume": 0.45,
+    "shot": "S18"
+   },
+   {
+    "name": "hand_bell",
+    "file": "hand_bell.mp3",
+    "from": 1185,
+    "durationInFrames": 49,
+    "volume": 0.6,
+    "shot": "S19"
+   },
+   {
+    "name": "gasp",
+    "file": "gasp.mp3",
+    "from": 1194,
+    "durationInFrames": 13,
+    "volume": 0.4,
+    "shot": "S19"
+   },
+   {
+    "name": "cloth_whoosh",
+    "file": "cloth_whoosh.mp3",
+    "from": 1233,
+    "durationInFrames": 15,
+    "volume": 0.4,
+    "shot": "S20"
+   },
+   {
+    "name": "laugh_man",
+    "file": "laugh_man.mp3",
+    "from": 1254,
+    "durationInFrames": 25,
+    "volume": 0.35,
+    "shot": "S20"
+   },
+   {
+    "name": "clap",
+    "file": "clap.mp3",
+    "from": 1314,
+    "durationInFrames": 55,
+    "volume": 0.5,
+    "shot": "S21"
+   },
+   {
+    "name": "laugh_man",
+    "file": "laugh_man.mp3",
+    "from": 1326,
+    "durationInFrames": 25,
+    "volume": 0.4,
+    "shot": "S21"
+   },
+   {
+    "name": "hand_bell",
+    "file": "hand_bell.mp3",
+    "from": 1392,
+    "durationInFrames": 49,
+    "volume": 0.5,
+    "shot": "S22"
+   },
+   {
+    "name": "crowd_cheer",
+    "file": "crowd_cheer.mp3",
+    "from": 1407,
+    "durationInFrames": 61,
+    "volume": 0.45,
+    "shot": "S22"
+   },
+   {
+    "name": "hammer_nail",
+    "file": "hammer_nail.mp3",
+    "from": 1467,
+    "durationInFrames": 13,
+    "volume": 0.6,
+    "shot": "S23"
+   },
+   {
+    "name": "hammer_nail",
+    "file": "hammer_nail.mp3",
+    "from": 1479,
+    "durationInFrames": 13,
+    "volume": 0.6,
+    "shot": "S23"
+   },
+   {
+    "name": "hammer_nail",
+    "file": "hammer_nail.mp3",
+    "from": 1491,
+    "durationInFrames": 13,
+    "volume": 0.6,
+    "shot": "S23"
+   },
+   {
+    "name": "paper_rustle",
+    "file": "paper_rustle.mp3",
+    "from": 1521,
+    "durationInFrames": 19,
+    "volume": 0.35,
+    "shot": "S24"
+   },
+   {
+    "name": "laugh_man",
+    "file": "laugh_man.mp3",
+    "from": 1557,
+    "durationInFrames": 25,
+    "volume": 0.25,
+    "shot": "S24"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1590,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S25"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1603,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S25"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1617,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S25"
+   },
+   {
+    "name": "suspense_sting",
+    "file": "suspense_sting.mp3",
+    "from": 1632,
+    "durationInFrames": 43,
+    "volume": 0.4,
+    "shot": "S25"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1677,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S26"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1689,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S26"
+   },
+   {
+    "name": "gasp",
+    "file": "gasp.mp3",
+    "from": 1695,
+    "durationInFrames": 13,
+    "volume": 0.4,
+    "shot": "S26"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1701,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S26"
+   },
+   {
+    "name": "wind_gust",
+    "file": "wind_gust.mp3",
+    "from": 1752,
+    "durationInFrames": 49,
+    "volume": 0.45,
+    "shot": "S27"
+   },
+   {
+    "name": "paper_rustle",
+    "file": "paper_rustle.mp3",
+    "from": 1794,
+    "durationInFrames": 19,
+    "volume": 0.5,
+    "shot": "S28"
+   },
+   {
+    "name": "stamp_thud",
+    "file": "stamp_thud.mp3",
+    "from": 1815,
+    "durationInFrames": 10,
+    "volume": 0.4,
+    "shot": "S28"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1840,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S29"
+   },
+   {
+    "name": "crowd_murmur",
+    "file": "crowd_murmur.mp3",
+    "from": 1848,
+    "durationInFrames": 61,
+    "volume": 0.4,
+    "shot": "S29"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1850,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S29"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1858,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S29"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1868,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S29"
+   },
+   {
+    "name": "hand_bell",
+    "file": "hand_bell.mp3",
+    "from": 1869,
+    "durationInFrames": 49,
+    "volume": 0.25,
+    "shot": "S29"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1876,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S29"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1885,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S29"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1894,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S29"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1903,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S29"
+   },
+   {
+    "name": "coin_clink",
+    "file": "coin_clink.mp3",
+    "from": 1950,
+    "durationInFrames": 19,
+    "volume": 0.55,
+    "shot": "S30"
+   },
+   {
+    "name": "paper_rustle",
+    "file": "paper_rustle.mp3",
+    "from": 1956,
+    "durationInFrames": 19,
+    "volume": 0.45,
+    "shot": "S30"
+   },
+   {
+    "name": "school_bell",
+    "file": "school_bell.mp3",
+    "from": 1989,
+    "durationInFrames": 55,
+    "volume": 0.5,
+    "shot": "S31"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1995,
+    "durationInFrames": 5,
+    "volume": 0.2,
+    "shot": "S31"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 2005,
+    "durationInFrames": 5,
+    "volume": 0.2,
+    "shot": "S31"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 2016,
+    "durationInFrames": 5,
+    "volume": 0.2,
+    "shot": "S31"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 2026,
+    "durationInFrames": 5,
+    "volume": 0.2,
+    "shot": "S31"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 2040,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S32"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 2051,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S32"
+   },
+   {
+    "name": "laugh_kid",
+    "file": "laugh_kid.mp3",
+    "from": 2055,
+    "durationInFrames": 28,
+    "volume": 0.4,
+    "shot": "S32"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 2061,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S32"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 2072,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S32"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 2082,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S32"
+   },
+   {
+    "name": "stove_crackle",
+    "file": "stove_crackle.mp3",
+    "from": 2109,
+    "durationInFrames": 46,
+    "volume": 0.3,
+    "shot": "S33"
+   },
+   {
+    "name": "page_flip",
+    "file": "page_flip.mp3",
+    "from": 2127,
+    "durationInFrames": 16,
+    "volume": 0.45,
+    "shot": "S33"
+   },
+   {
+    "name": "hand_bell",
+    "file": "hand_bell.mp3",
+    "from": 2154,
+    "durationInFrames": 49,
+    "volume": 0.7,
+    "shot": "S34"
+   },
+   {
+    "name": "door_creak",
+    "file": "door_creak.mp3",
+    "from": 2157,
+    "durationInFrames": 31,
+    "volume": 0.35,
+    "shot": "S34"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 2166,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S34"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 2178,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S34"
+   },
+   {
+    "name": "sigh_breath",
+    "file": "sigh_breath.mp3",
+    "from": 2208,
+    "durationInFrames": 28,
+    "volume": 0.45,
+    "shot": "S35"
+   },
+   {
+    "name": "page_flip",
+    "file": "page_flip.mp3",
+    "from": 2229,
+    "durationInFrames": 16,
+    "volume": 0.4,
+    "shot": "S35"
+   },
+   {
+    "name": "hat_whoosh",
+    "file": "hat_whoosh.mp3",
+    "from": 2262,
+    "durationInFrames": 22,
+    "volume": 0.6,
+    "shot": "S36"
+   },
+   {
+    "name": "hat_settle",
+    "file": "hat_settle.mp3",
+    "from": 2292,
+    "durationInFrames": 7,
+    "volume": 0.5,
+    "shot": "S36"
+   },
+   {
+    "name": "lift_ding",
+    "file": "lift_ding.mp3",
+    "from": 2304,
+    "durationInFrames": 49,
+    "volume": 0.6,
+    "shot": "S37"
+   },
+   {
+    "name": "lift_door",
+    "file": "lift_door.mp3",
+    "from": 2307,
+    "durationInFrames": 31,
+    "volume": 0.5,
+    "shot": "S37"
+   },
+   {
+    "name": "lift_door",
+    "file": "lift_door.mp3",
+    "from": 2400,
+    "durationInFrames": 31,
+    "volume": 0.45,
+    "shot": "S38"
+   },
+   {
+    "name": "lift_ding",
+    "file": "lift_ding.mp3",
+    "from": 2430,
+    "durationInFrames": 49,
+    "volume": 0.3,
+    "shot": "S38"
+   }
+  ]
+ }
+}

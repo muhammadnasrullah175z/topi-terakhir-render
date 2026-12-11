@@ -1,0 +1,10 @@
+{
+ "model": "elevenlabs/eleven_v3",
+ "voice_id": "ktkP7Nsj67dw2zcplQYt",
+ "seed": 7,
+ "language_code": "id",
+ "jobs": {"P1": "aud_53d41cc496e54c01b3a1a5d54ec240fb", "P2": "aud_ec82b174e3e940899619b1299f7fab20", "P3": "aud_74a335fbc3ad4893a51908c8e8e8b38d", "P4": "aud_0e34b432b5634b019ce2e6b101e4833f", "P5": "aud_47e6b232719044ec9174054e55048c55"},
+ "characters": 1257,
+ "estimated_credits": 0.40,
+ "postprocess": "jeda > 0,38 s dipadatkan (tools/compress_pauses.py), P1 dipotong ke 2,95 s; raw/ = rekaman asli"
+}

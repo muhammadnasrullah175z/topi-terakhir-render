@@ -1,0 +1,240 @@
+{
+ "source": "google/gemini-3.5-transcribe word timestamps on transcript_P2.json; text = locked script words (tools/align_timestamps.py)",
+ "words": [
+  {
+   "text": "Dulu,",
+   "start": 0.1,
+   "end": 0.7
+  },
+  {
+   "text": "kebanyakan",
+   "start": 0.8,
+   "end": 1.2
+  },
+  {
+   "text": "orang",
+   "start": 1.2,
+   "end": 1.4
+  },
+  {
+   "text": "nggak",
+   "start": 1.4,
+   "end": 1.6
+  },
+  {
+   "text": "bisa",
+   "start": 1.6,
+   "end": 1.8
+  },
+  {
+   "text": "baca.",
+   "start": 1.8,
+   "end": 2.4
+  },
+  {
+   "text": "Tahun",
+   "start": 2.7,
+   "end": 3
+  },
+  {
+   "text": "seribu",
+   "start": 3.0,
+   "end": 3.333
+  },
+  {
+   "text": "delapan",
+   "start": 3.333,
+   "end": 3.667
+  },
+  {
+   "text": "ratus",
+   "start": 3.667,
+   "end": 4.0
+  },
+  {
+   "text": "empat",
+   "start": 4.0,
+   "end": 4.333
+  },
+  {
+   "text": "puluhan",
+   "start": 4.333,
+   "end": 4.667
+  },
+  {
+   "text": "aja,",
+   "start": 4.667,
+   "end": 5.0
+  },
+  {
+   "text": "hampir",
+   "start": 5.3,
+   "end": 5.7
+  },
+  {
+   "text": "separuh",
+   "start": 5.7,
+   "end": 6.1
+  },
+  {
+   "text": "pengantin",
+   "start": 6.1,
+   "end": 6.5
+  },
+  {
+   "text": "perempuan",
+   "start": 6.5,
+   "end": 6.9
+  },
+  {
+   "text": "di",
+   "start": 6.9,
+   "end": 7
+  },
+  {
+   "text": "Inggris",
+   "start": 7,
+   "end": 7.6
+  },
+  {
+   "text": "tanda",
+   "start": 7.8,
+   "end": 8
+  },
+  {
+   "text": "tangan",
+   "start": 8,
+   "end": 8.4
+  },
+  {
+   "text": "pakai",
+   "start": 8.4,
+   "end": 8.6
+  },
+  {
+   "text": "silang.",
+   "start": 8.6,
+   "end": 9.1
+  },
+  {
+   "text": "Jadi",
+   "start": 9.4,
+   "end": 9.7
+  },
+  {
+   "text": "berita",
+   "start": 9.7,
+   "end": 10
+  },
+  {
+   "text": "raja,",
+   "start": 10,
+   "end": 10.6
+  },
+  {
+   "text": "pajak",
+   "start": 10.9,
+   "end": 11.2
+  },
+  {
+   "text": "baru,",
+   "start": 11.2,
+   "end": 11.7
+  },
+  {
+   "text": "hari",
+   "start": 12,
+   "end": 12.2
+  },
+  {
+   "text": "pasar…",
+   "start": 12.2,
+   "end": 12.8
+  },
+  {
+   "text": "semuanya",
+   "start": 13.2,
+   "end": 13.7
+  },
+  {
+   "text": "harus",
+   "start": 13.7,
+   "end": 14.1
+  },
+  {
+   "text": "diteriakin.",
+   "start": 14.1,
+   "end": 14.9
+  },
+  {
+   "text": "Orang",
+   "start": 15.2,
+   "end": 15.4
+  },
+  {
+   "text": "bawa",
+   "start": 15.4,
+   "end": 15.6
+  },
+  {
+   "text": "lonceng",
+   "start": 15.6,
+   "end": 16
+  },
+  {
+   "text": "tangan",
+   "start": 16,
+   "end": 16.4
+  },
+  {
+   "text": "udah",
+   "start": 16.4,
+   "end": 16.6
+  },
+  {
+   "text": "kejahit",
+   "start": 16.6,
+   "end": 17.1
+  },
+  {
+   "text": "di",
+   "start": 17.1,
+   "end": 17.2
+  },
+  {
+   "text": "Permadani",
+   "start": 17.2,
+   "end": 17.6
+  },
+  {
+   "text": "Bayeux,",
+   "start": 17.6,
+   "end": 18.2
+  },
+  {
+   "text": "zaman",
+   "start": 18.5,
+   "end": 18.9
+  },
+  {
+   "text": "seribu",
+   "start": 18.9,
+   "end": 19.175
+  },
+  {
+   "text": "enam",
+   "start": 19.175,
+   "end": 19.45
+  },
+  {
+   "text": "puluh",
+   "start": 19.45,
+   "end": 19.725
+  },
+  {
+   "text": "enam.",
+   "start": 19.725,
+   "end": 20.0
+  }
+ ]
+}

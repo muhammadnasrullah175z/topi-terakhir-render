@@ -1,0 +1,469 @@
+{
+ "version": "1.0",
+ "changelog": [
+  {
+   "version": "1.0",
+   "reason": "kunci awal episode penyeru-kota: Si Topi (tricorn + kostum penyeru kota), 16 karakter pendukung, alun-alun pasar 3 era (tumbuh dari seed/penyeru-kota), vestry/galeri, kedai The Crown, teaser lobi lift (seed/operator-lift), 7 rig cahaya baru, narasi eleven_v3, ambience + SFX + ducking"
+  }
+ ],
+ "channel": {
+  "name": "Topi Terakhir",
+  "watermark": true,
+  "outro": true,
+  "outroFromFrame": 2331
+ },
+ "characters": [
+  {
+   "id": "topi",
+   "name": "Si Topi (penyeru kota)",
+   "outfitColor": "#5b4a3a",
+   "height": 1.7,
+   "proportions": "kepala bulat putih ~40% tinggi badan, wajah minimal (2 mata titik, alis garis, mulut garis), lengan dan kaki garis hitam tipis",
+   "hat": "tricorn",
+   "hatColor": "#16161a",
+   "accessories": [
+    "bell_hand",
+    "frock_coat",
+    "crier_sash",
+    "breeches_boots",
+    "scroll_hand"
+   ],
+   "notes": "tricorn hitam bergaris emas (topi dari akhir episode pengantar-susu), lonceng tangan, jas panjang, selempang emas + jabot renda, celana putih + sepatu bot, gulungan maklumat (baru: crier_sash, breeches_boots, scroll_hand, hammer_hand)"
+  },
+  {
+   "id": "warga",
+   "name": "Warga pasar 1750",
+   "hat": "flat_cap",
+   "hatColor": "#5d5446",
+   "outfitColor": "#6a5a42",
+   "height": 1.7,
+   "crowd": 9,
+   "crowdSpread": [
+    8,
+    3.5
+   ],
+   "crowdHats": [
+    "flat_cap",
+    "bonnet",
+    "cap",
+    "knit_cap"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "kerumunan hari pasar"
+  },
+  {
+   "id": "petani",
+   "name": "Petani buta huruf",
+   "hat": "flat_cap",
+   "hatColor": "#5d5446",
+   "outfitColor": "#7a6a4a",
+   "height": 1.68,
+   "accessories": [
+    "mustache",
+    "apron"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "tidak bisa membaca maklumat (R1)"
+  },
+  {
+   "id": "juru_tulis",
+   "name": "Juru tulis yang bisa membaca",
+   "hat": "none",
+   "hatColor": "#3a2a1e",
+   "outfitColor": "#3a4a5a",
+   "height": 1.72,
+   "accessories": [
+    "high_collar"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "membacakan maklumat yang dipaku (R6)"
+  },
+  {
+   "id": "pengantin",
+   "name": "Pengantin perempuan 1843",
+   "hat": "bonnet",
+   "hatColor": "#e8e0d0",
+   "outfitColor": "#d8ccb8",
+   "height": 1.6,
+   "accessories": [
+    "long_skirt",
+    "shawl",
+    "quill_hand"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "menandatangani register dengan tanda X (R1)"
+  },
+  {
+   "id": "mempelai",
+   "name": "Pengantin laki-laki 1843",
+   "hat": "none",
+   "hatColor": "#4a2e1a",
+   "outfitColor": "#2c2f3a",
+   "height": 1.74,
+   "accessories": [
+    "high_collar"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R1"
+  },
+  {
+   "id": "aktor",
+   "name": "Aktor rombongan pemain",
+   "hat": "none",
+   "hatColor": "#2a1a10",
+   "outfitColor": "#5a2a6a",
+   "height": 1.72,
+   "accessories": [
+    "frock_coat",
+    "scarf",
+    "mustache"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "sindiran Hamlet (R5)"
+  },
+  {
+   "id": "preman",
+   "name": "Preman pasar",
+   "hat": "knit_cap",
+   "hatColor": "#4a3a2a",
+   "outfitColor": "#5a4632",
+   "height": 1.75,
+   "accessories": [
+    "mustache"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "konon menyerang penyeru = melawan raja (R7)"
+  },
+  {
+   "id": "konstabel",
+   "name": "Konstabel paroki",
+   "hat": "cap",
+   "hatColor": "#1c2433",
+   "outfitColor": "#1c2433",
+   "height": 1.78,
+   "accessories": [
+    "staff_hand",
+    "high_collar"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "tongkat jabatan berkepala kuningan (R7)"
+  },
+  {
+   "id": "loper",
+   "name": "Loper koran 1855",
+   "hat": "flat_cap",
+   "hatColor": "#4a4036",
+   "outfitColor": "#6a5a42",
+   "height": 1.42,
+   "accessories": [
+    "news_bag",
+    "newspaper_hand"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "koran harian satu penny (R8)"
+  },
+  {
+   "id": "pembeli",
+   "name": "Pembeli koran 1855",
+   "hat": "top_hat",
+   "hatColor": "#141414",
+   "outfitColor": "#2a2a30",
+   "height": 1.78,
+   "accessories": [
+    "frock_coat",
+    "mustache"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R8"
+  },
+  {
+   "id": "warga_1860",
+   "name": "Warga kota 1855-1871",
+   "hat": "top_hat",
+   "hatColor": "#141414",
+   "outfitColor": "#2c2f3a",
+   "height": 1.72,
+   "crowd": 6,
+   "crowdSpread": [
+    5,
+    2.5
+   ],
+   "crowdHats": [
+    "top_hat",
+    "bowler",
+    "bonnet",
+    "flat_cap"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R8"
+  },
+  {
+   "id": "murid",
+   "name": "Murid board school 1871",
+   "hat": "cap",
+   "hatColor": "#3a3a5a",
+   "outfitColor": "#5a4a6a",
+   "height": 1.15,
+   "crowd": 6,
+   "crowdSpread": [
+    2.4,
+    1.6
+   ],
+   "crowdHats": [
+    "cap",
+    "flat_cap",
+    "bonnet"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R9"
+  },
+  {
+   "id": "pembaca1",
+   "name": "Pembaca koran 1",
+   "hat": "bowler",
+   "hatColor": "#1c1c1c",
+   "outfitColor": "#3b4a3a",
+   "height": 1.74,
+   "accessories": [
+    "newspaper_hand",
+    "mustache"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R10"
+  },
+  {
+   "id": "pembaca2",
+   "name": "Pembaca koran 2",
+   "hat": "top_hat",
+   "hatColor": "#141414",
+   "outfitColor": "#4a3b2c",
+   "height": 1.76,
+   "accessories": [
+    "newspaper_hand"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R10"
+  },
+  {
+   "id": "pembaca3",
+   "name": "Pembaca koran 3",
+   "hat": "flat_cap",
+   "hatColor": "#5d5446",
+   "outfitColor": "#5a2a2e",
+   "height": 1.7,
+   "accessories": [
+    "newspaper_hand",
+    "mustache"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R10"
+  },
+  {
+   "id": "operator_lift",
+   "name": "Operator lift (teaser episode berikutnya)",
+   "hat": "pillbox",
+   "hatColor": "#7a1e22",
+   "outfitColor": "#7a1e22",
+   "height": 1.74,
+   "accessories": [
+    "high_collar"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "teaser R12"
+  }
+ ],
+ "locations": [
+  {
+   "kit": "square",
+   "seed": 89,
+   "seedFrom": "library/seed/penyeru-kota",
+   "notes": "SquareKit: alun-alun pasar Inggris, salib pasar bertangga 3, 22 fasad TerraceHouse, penginapan The Crown + tiang maklumat, menara gereja jauh, 3200 rumput instanced; era 1750 = 9 lapak, kandang domba, jerami, panggung pemain; 1860 = lampu gas, poster, lapak berkurang, batu basah; 1870 = + board school 1871"
+  },
+  {
+   "kit": "chapel",
+   "seed": 97,
+   "notes": "ChapelKit: ruang batu, jendela berkepala bundar sebagai satu-satunya sumber matahari (M-032); mode vestry = meja register miring + lilin; mode gallery = Permadani Bayeux prosedural + tiang tali + lampu sorot"
+  },
+  {
+   "kit": "inn",
+   "seed": 103,
+   "notes": "InnKit (cangkang ruangan dari KitchenKit pengantar-susu): kedai The Crown 1870-an, dua jendela timah, pintu jalan terbuka, perapian menyala, meja panjang + bangku, bar + tankard"
+  },
+  {
+   "kit": "lobby",
+   "seed": 113,
+   "teaser": true,
+   "nextProfession": "operator lift (elevator operator)",
+   "seedPath": "library/seed/operator-lift",
+   "notes": "teaser: lobi gedung akhir 1930-an, pintu lift kuningan geser, dial lantai, lantai marmer catur, kolom, palem; disimpan sebagai library/seed/operator-lift untuk BUATKAN berikutnya"
+  }
+ ],
+ "scaleRefs": {
+  "door": 2.1,
+  "stair_step": 0.2,
+  "table": 0.76,
+  "bench": 0.45,
+  "counter": 1.04,
+  "ceiling": 2.8,
+  "window_sill": 0.9
+ },
+ "palette": [
+  "#16161a",
+  "#d9a93c",
+  "#8a1c22",
+  "#efe9dc",
+  "#b8ab92",
+  "#3a6ab0",
+  "#c9a14a",
+  "#7a1e22"
+ ],
+ "lighting": {
+  "square_1750": {
+   "time_of_day": "10:30",
+   "sun_direction": [
+    0.54,
+    0.74,
+    0.47
+   ],
+   "weather": "alun-alun pasar Inggris 1750-an, hari pasar: matahari hangat dari tenggara, debu jerami melayang"
+  },
+  "square_dawn_1750": {
+   "time_of_day": "06:30",
+   "sun_direction": [
+    0.95,
+    0.28,
+    0.19
+   ],
+   "weather": "pagi hari pasar 1750-an: matahari emas rendah dari timur di sela atap, bayangan panjang, kabut tipis"
+  },
+  "square_1860": {
+   "time_of_day": "15:00",
+   "sun_direction": [
+    -0.56,
+    0.72,
+    0.48
+   ],
+   "weather": "alun-alun yang sama 1855-1871: sore pucat di balik asap batu bara, batu jalan basah, lampu gas"
+  },
+  "vestry_1843": {
+   "time_of_day": "11:00",
+   "sun_direction": [
+    -0.85,
+    0.52,
+    0.05
+   ],
+   "weather": "ruang vestry gereja paroki 1843: matahari hanya lewat jendela kiri, lilin di meja register"
+  },
+  "gallery_bayeux": {
+   "time_of_day": "14:00",
+   "sun_direction": [
+    -0.87,
+    0.48,
+    0.1
+   ],
+   "weather": "galeri museum: redup, lampu sorot di permadani, cahaya siang lembut dari jendela kiri"
+  },
+  "inn_1870": {
+   "time_of_day": "16:00",
+   "sun_direction": [
+    -0.9,
+    0.4,
+    0.13
+   ],
+   "weather": "kedai The Crown 1870-an: matahari sore lewat jendela timah, api perapian, pintu jalan terbuka"
+  },
+  "lobby_1930": {
+   "time_of_day": "17:00",
+   "sun_direction": [
+    -0.92,
+    0.37,
+    0.28
+   ],
+   "weather": "teaser: lobi gedung kantor akhir 1930-an, matahari rendah lewat jendela tinggi, pintu lift kuningan"
+  }
+ },
+ "camera": {
+  "defaultFov": 45,
+  "style": "CU/MCU rendah ke Si Topi di tangga salib pasar, crane establishing pasar, tracking samping setinggi mata, ECU lonceng/register/koran, shot baru tiap 1.5-3 s"
+ },
+ "music": {
+  "bpm": 96,
+  "key": "D major",
+  "file": "public/audio/music.mp3",
+  "planFrames": 2442,
+  "measuredSeconds": 81.4,
+  "model": "elevenlabs/music_v2",
+  "job": "audio_37ry435cqt9cevjmwp3q6jxh4y",
+  "seed": 11,
+  "billed_credits": 0.83,
+  "note": "composition plan 5 chunk = 5 tahap (3.0/20.6/34.6/17.0/7.2 s): fanfare lonceng, harpsichord + recorder pasar barok, jig fiddle + bodhran, kotak musik Victoria + cello yang melemah, piano hangat + sentuhan jazz 1930-an; dipotong 81.4 s, fade-out 1.6 s"
+ },
+ "voice": {
+  "provider": "elevenlabs",
+  "voice_id": "ktkP7Nsj67dw2zcplQYt",
+  "voice_name": "Lawrence",
+  "model_id": "eleven_v3",
+  "language": "id",
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0.0,
+  "speed": 1.0,
+  "output_format": "mp3_44100_128",
+  "seed": 7,
+  "jobs": {
+   "model": "elevenlabs/eleven_v3",
+   "voice_id": "ktkP7Nsj67dw2zcplQYt",
+   "seed": 7,
+   "language_code": "id",
+   "jobs": {
+    "P1": "aud_53d41cc496e54c01b3a1a5d54ec240fb",
+    "P2": "aud_ec82b174e3e940899619b1299f7fab20",
+    "P3": "aud_74a335fbc3ad4893a51908c8e8e8b38d",
+    "P4": "aud_0e34b432b5634b019ce2e6b101e4833f",
+    "P5": "aud_47e6b232719044ec9174054e55048c55"
+   },
+   "characters": 1257,
+   "estimated_credits": 0.4,
+   "postprocess": "jeda > 0,38 s dipadatkan (tools/compress_pauses.py), P1 dipotong ke 2,95 s; raw/ = rekaman asli"
+  },
+  "note": "voice_id dari channel/voice.json tidak diubah; model eleven_v3 (tag emosi inline, rule 17); dibuat lewat Lovable AI (ElevenLabs) — jeda > 0,38 s dipadatkan",
+  "timestamps": "google/gemini-3.5-transcribe, granularity word; teks = kata naskah terkunci (tools/align_timestamps.py)"
+ },
+ "sound": {
+  "ambience": "tools/make_audio.py: satu bed kontinu per lokasi/era (square_1750, square_dawn, square_1860, vestry, gallery, inn, lobby), crossfade 0.3 s",
+  "sfx": "sintesis prosedural deterministik (numpy, seed tetap) di tools/make_audio.py",
+  "ducking": "musik base di jeda, x0.4 saat narasi, attack 6 / release 12 frame"
+ },
+ "library": [
+  {
+   "id": "seed/penyeru-kota",
+   "from": "1.0",
+   "upgrade": "jalan teaser (StreetKit, seed 89) tumbuh menjadi alun-alun pasar 3 era dengan salib pasar, lapak, rumput instanced dan penginapan"
+  },
+  {
+   "id": "kit/bowling-alley",
+   "from": "3.0",
+   "upgrade": "cangkang ruangan (lewat KitchenKit) jadi InnKit + ChapelKit: dinding dibangun di sekitar jendela, poros cahaya, perapian"
+  }
+ ],
+ "assets": {
+  "reused": [
+   "TerraceHouse/GasLamp/Motes/Scatter/Smoke/Barrel/Crate (props.tsx)",
+   "Character3D rig + hat swap (pengantar-susu)",
+   "DocumentSheet (operator-telepon)",
+   "Coins (pemasang-pin-bowling)",
+   "camera/dof/captions/brand/audio pipeline",
+   "build_storyboard.py + make_audio.py + align_timestamps.py"
+  ],
+  "new": [
+   "SquareKit (3 era)",
+   "ChapelKit (vestry/gallery)",
+   "InnKit",
+   "LobbyKit (teaser)",
+   "props/crier.tsx MarketCross/Stall/Cow/Pigeons/Tapestry/RegisterBook/PlayersStage/Notice/NewsStack/SignBoard",
+   "Character3D state proclaim/read/nail/write/point/cover_ears/fist/hat_raise/offer + topi pillbox",
+   "kostum crier_sash/breeches_boots/scroll_hand/hammer_hand/newspaper_hand/staff_hand/quill_hand/news_bag",
+   "7 rig cahaya"
+  ]
+ }
+}

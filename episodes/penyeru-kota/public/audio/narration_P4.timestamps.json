@@ -1,0 +1,210 @@
+{
+ "source": "google/gemini-3.5-transcribe word timestamps on transcript_P4.json; text = locked script words (tools/align_timestamps.py)",
+ "words": [
+  {
+   "text": "Sampai",
+   "start": 0.1,
+   "end": 0.5
+  },
+  {
+   "text": "suatu",
+   "start": 0.5,
+   "end": 0.7
+  },
+  {
+   "text": "hari…",
+   "start": 0.7,
+   "end": 1.1
+  },
+  {
+   "text": "pajak",
+   "start": 1.5,
+   "end": 1.8
+  },
+  {
+   "text": "koran",
+   "start": 1.8,
+   "end": 2.1
+  },
+  {
+   "text": "dihapus,",
+   "start": 2.1,
+   "end": 2.6
+  },
+  {
+   "text": "tahun",
+   "start": 3.1,
+   "end": 3.4
+  },
+  {
+   "text": "seribu",
+   "start": 3.4,
+   "end": 3.75
+  },
+  {
+   "text": "delapan",
+   "start": 3.75,
+   "end": 4.1
+  },
+  {
+   "text": "ratus",
+   "start": 4.1,
+   "end": 4.45
+  },
+  {
+   "text": "lima",
+   "start": 4.45,
+   "end": 4.8
+  },
+  {
+   "text": "puluh",
+   "start": 4.8,
+   "end": 5.15
+  },
+  {
+   "text": "lima.",
+   "start": 5.15,
+   "end": 5.5
+  },
+  {
+   "text": "Koran",
+   "start": 5.9,
+   "end": 6.1
+  },
+  {
+   "text": "harian",
+   "start": 6.1,
+   "end": 6.5
+  },
+  {
+   "text": "jadi",
+   "start": 6.5,
+   "end": 6.7
+  },
+  {
+   "text": "cuma",
+   "start": 6.7,
+   "end": 6.9
+  },
+  {
+   "text": "satu",
+   "start": 6.9,
+   "end": 7.1
+  },
+  {
+   "text": "penny!",
+   "start": 7.1,
+   "end": 7.8
+  },
+  {
+   "text": "Lima",
+   "start": 8.1,
+   "end": 8.3
+  },
+  {
+   "text": "belas",
+   "start": 8.3,
+   "end": 8.5
+  },
+  {
+   "text": "tahun",
+   "start": 8.5,
+   "end": 8.8
+  },
+  {
+   "text": "kemudian,",
+   "start": 8.8,
+   "end": 9.6
+  },
+  {
+   "text": "sekolah",
+   "start": 9.7,
+   "end": 10
+  },
+  {
+   "text": "dasar",
+   "start": 10,
+   "end": 10.3
+  },
+  {
+   "text": "dibangun",
+   "start": 10.3,
+   "end": 10.7
+  },
+  {
+   "text": "di",
+   "start": 10.7,
+   "end": 10.8
+  },
+  {
+   "text": "seluruh",
+   "start": 10.8,
+   "end": 11.2
+  },
+  {
+   "text": "Inggris.",
+   "start": 11.2,
+   "end": 11.8
+  },
+  {
+   "text": "Orang",
+   "start": 12.1,
+   "end": 12.4
+  },
+  {
+   "text": "bisa",
+   "start": 12.4,
+   "end": 12.5
+  },
+  {
+   "text": "baca",
+   "start": 12.5,
+   "end": 12.8
+  },
+  {
+   "text": "sendiri…",
+   "start": 12.8,
+   "end": 13.4
+  },
+  {
+   "text": "dan",
+   "start": 13.7,
+   "end": 13.9
+  },
+  {
+   "text": "lonceng",
+   "start": 13.9,
+   "end": 14.3
+  },
+  {
+   "text": "itu,",
+   "start": 14.3,
+   "end": 14.8
+  },
+  {
+   "text": "nggak",
+   "start": 15.1,
+   "end": 15.4
+  },
+  {
+   "text": "ada",
+   "start": 15.4,
+   "end": 15.6
+  },
+  {
+   "text": "yang",
+   "start": 15.6,
+   "end": 15.7
+  },
+  {
+   "text": "noleh",
+   "start": 15.7,
+   "end": 16
+  },
+  {
+   "text": "lagi.",
+   "start": 16,
+   "end": 16.4
+  }
+ ]
+}

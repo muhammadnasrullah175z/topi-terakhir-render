@@ -1,0 +1,350 @@
+{
+ "source": "google/gemini-3.5-transcribe word timestamps on transcript_P3.json; text = locked script words (tools/align_timestamps.py)",
+ "words": [
+  {
+   "text": "Begini",
+   "start": 0.1,
+   "end": 0.4
+  },
+  {
+   "text": "kerjanya.",
+   "start": 0.4,
+   "end": 1.1
+  },
+  {
+   "text": "Pagi",
+   "start": 1.3,
+   "end": 1.5
+  },
+  {
+   "text": "hari",
+   "start": 1.5,
+   "end": 1.7
+  },
+  {
+   "text": "pasar,",
+   "start": 1.7,
+   "end": 2.3
+  },
+  {
+   "text": "dia",
+   "start": 2.6,
+   "end": 2.9
+  },
+  {
+   "text": "jalan",
+   "start": 2.9,
+   "end": 3.2
+  },
+  {
+   "text": "ke",
+   "start": 3.2,
+   "end": 3.3
+  },
+  {
+   "text": "tengah",
+   "start": 3.3,
+   "end": 3.6
+  },
+  {
+   "text": "alun-alun.",
+   "start": 3.6,
+   "end": 4.1
+  },
+  {
+   "text": "Lonceng",
+   "start": 4.5,
+   "end": 4.9
+  },
+  {
+   "text": "digoyang…",
+   "start": 4.9,
+   "end": 5.6
+  },
+  {
+   "text": "terus",
+   "start": 5.9,
+   "end": 6.1
+  },
+  {
+   "text": "teriak",
+   "start": 6.1,
+   "end": 6.6
+  },
+  {
+   "text": "\"Oyez!\",",
+   "start": 6.8,
+   "end": 7.5
+  },
+  {
+   "text": "artinya,",
+   "start": 7.8,
+   "end": 8.4
+  },
+  {
+   "text": "dengarlah!",
+   "start": 8.6,
+   "end": 9
+  },
+  {
+   "text": "Isinya",
+   "start": 10.1,
+   "end": 10.4
+  },
+  {
+   "text": "macem-macem.",
+   "start": 10.4,
+   "end": 11.1
+  },
+  {
+   "text": "Dari",
+   "start": 11.4,
+   "end": 11.6
+  },
+  {
+   "text": "perintah",
+   "start": 11.6,
+   "end": 12
+  },
+  {
+   "text": "raja…",
+   "start": 12,
+   "end": 12.5
+  },
+  {
+   "text": "sampai",
+   "start": 12.9,
+   "end": 13.3
+  },
+  {
+   "text": "sapi",
+   "start": 13.3,
+   "end": 13.8
+  },
+  {
+   "text": "jangan",
+   "start": 13.8,
+   "end": 14.1
+  },
+  {
+   "text": "keluyuran",
+   "start": 14.1,
+   "end": 14.6
+  },
+  {
+   "text": "di",
+   "start": 14.6,
+   "end": 14.7
+  },
+  {
+   "text": "jalan",
+   "start": 14.7,
+   "end": 15
+  },
+  {
+   "text": "malam-malam.",
+   "start": 15,
+   "end": 15.6
+  },
+  {
+   "text": "Suaranya",
+   "start": 16,
+   "end": 16.4
+  },
+  {
+   "text": "harus",
+   "start": 16.4,
+   "end": 16.6
+  },
+  {
+   "text": "kenceng.",
+   "start": 16.6,
+   "end": 17.0
+  },
+  {
+   "text": "Shakespeare",
+   "start": 17.5,
+   "end": 17.8
+  },
+  {
+   "text": "aja",
+   "start": 17.8,
+   "end": 18.1
+  },
+  {
+   "text": "nyindir",
+   "start": 18.1,
+   "end": 18.7
+  },
+  {
+   "text": "aktor",
+   "start": 18.7,
+   "end": 19
+  },
+  {
+   "text": "lebay:",
+   "start": 19,
+   "end": 19.4
+  },
+  {
+   "text": "mending",
+   "start": 19.7,
+   "end": 20.1
+  },
+  {
+   "text": "penyeru",
+   "start": 20.1,
+   "end": 20.5
+  },
+  {
+   "text": "kota",
+   "start": 20.5,
+   "end": 20.8
+  },
+  {
+   "text": "aja",
+   "start": 20.8,
+   "end": 21.1
+  },
+  {
+   "text": "yang",
+   "start": 21.1,
+   "end": 21.2
+  },
+  {
+   "text": "baca",
+   "start": 21.2,
+   "end": 21.5
+  },
+  {
+   "text": "dialogku.",
+   "start": 21.5,
+   "end": 22.1
+  },
+  {
+   "text": "Ditutup",
+   "start": 22.5,
+   "end": 23.1
+  },
+  {
+   "text": "\"God",
+   "start": 23.1,
+   "end": 23.55
+  },
+  {
+   "text": "save",
+   "start": 23.55,
+   "end": 24.0
+  },
+  {
+   "text": "the",
+   "start": 24.0,
+   "end": 24.45
+  },
+  {
+   "text": "King\"…",
+   "start": 24.45,
+   "end": 24.9
+  },
+  {
+   "text": "kertasnya",
+   "start": 24.9,
+   "end": 25.3
+  },
+  {
+   "text": "dipaku",
+   "start": 25.3,
+   "end": 25.7
+  },
+  {
+   "text": "di",
+   "start": 25.7,
+   "end": 25.8
+  },
+  {
+   "text": "pintu",
+   "start": 25.8,
+   "end": 26.1
+  },
+  {
+   "text": "penginapan,",
+   "start": 26.1,
+   "end": 26.7
+  },
+  {
+   "text": "biar",
+   "start": 27,
+   "end": 27.2
+  },
+  {
+   "text": "yang",
+   "start": 27.2,
+   "end": 27.4
+  },
+  {
+   "text": "bisa",
+   "start": 27.4,
+   "end": 27.6
+  },
+  {
+   "text": "baca,",
+   "start": 27.6,
+   "end": 28.1
+  },
+  {
+   "text": "baca",
+   "start": 28.2,
+   "end": 28.5
+  },
+  {
+   "text": "sendiri.",
+   "start": 28.5,
+   "end": 29
+  },
+  {
+   "text": "Dan",
+   "start": 29.4,
+   "end": 29.6
+  },
+  {
+   "text": "konon,",
+   "start": 29.6,
+   "end": 30.2
+  },
+  {
+   "text": "nyakitin",
+   "start": 30.4,
+   "end": 31.1
+  },
+  {
+   "text": "penyeru",
+   "start": 31.1,
+   "end": 31.4
+  },
+  {
+   "text": "kota…",
+   "start": 31.4,
+   "end": 31.9
+  },
+  {
+   "text": "sama",
+   "start": 32.3,
+   "end": 32.8
+  },
+  {
+   "text": "aja",
+   "start": 32.8,
+   "end": 33.2
+  },
+  {
+   "text": "ngelawan",
+   "start": 33.2,
+   "end": 33.6
+  },
+  {
+   "text": "raja.",
+   "start": 33.6,
+   "end": 34
+  }
+ ]
+}
