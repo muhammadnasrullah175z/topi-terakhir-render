@@ -2485,7 +2485,7 @@
    "start": 28.1,
    "duration": 1.5,
    "purpose": "CU: gerbang lipat kuningan ditarik menutup, kisi-kisi berlipat terbuka seperti akordeon",
-   "action": "tangan bersarung menarik gerbang dari kanan ke kiri (0.1-0.9 s), gerbang terkunci (0.9 s); kamera di lantai pendaratan 0.9 m dari kait gerbang, menatap ke dalam kabin: kisi-kisi menyapu frame, sarung tangan kecil masuk dari kanan",
+   "action": "Topi melangkah ke samping bersama gerbang, tangan kanan di ujung gerbang dari kanan ke kiri (0.1-0.9 s), gerbang terkunci (0.9 s); kamera di lantai pendaratan 0.9 m dari kait gerbang, menatap ke dalam kabin",
    "scale": "CU",
    "cameraPlan": "dolly pelan, kait gerbang di tengah",
    "environment": {
@@ -2520,38 +2520,47 @@
       0,
       0.35
      ],
-     "facing": -0.778,
+     "facing": 0.0,
      "expression": "deadpan",
      "accessories": [
       "white_gloves",
       "epaulettes",
       "aiguillette",
       "service_stripes"
-     ]
+     ],
+     "walk": {
+      "to": [
+       -0.25,
+       0,
+       0.35
+      ],
+      "start": 0.1,
+      "end": 0.9
+     }
     }
    ],
    "camera": {
     "fov": 40,
     "path": [
      [
-      -0.2,
+      -0.1,
       1.25,
-      1.65
+      1.45
      ],
      [
-      -0.23,
+      -0.13,
       1.24,
-      1.59
+      1.39
      ]
     ],
     "target": [
      [
-      -0.3,
+      -0.5,
       1.1,
       0.76
      ],
      [
-      -0.3,
+      -0.5,
       1.1,
       0.76
      ]
@@ -2559,7 +2568,7 @@
     "easing": "linear",
     "object": [
      [
-      -0.3,
+      -0.5,
       1.1,
       0.76
      ]
@@ -2577,26 +2586,50 @@
      "keys": [
       [
        0.1,
-       0.62,
+       0.57,
+       1.05,
+       0.72
+      ],
+      [
+       0.25,
+       0.456,
+       1.05,
+       0.72
+      ],
+      [
+       0.4,
+       0.178,
+       1.05,
+       0.72
+      ],
+      [
+       0.55,
+       -0.166,
+       1.05,
+       0.72
+      ],
+      [
+       0.7,
+       -0.476,
        1.05,
        0.72
       ],
       [
        0.9,
-       -0.5,
+       -0.67,
        1.05,
        0.72
       ],
       [
        1.5,
-       -0.5,
+       -0.67,
        1.05,
        0.72
       ]
      ],
      "span": [
       0.1,
-      1.2
+      1.4
      ]
     }
    ],
@@ -2814,7 +2847,17 @@
     ],
     "weather": "dalam kabin lift manual 1930-an: bohlam hangat, lampu koridor tiap lantai, cahaya siang hanya masuk lewat bukaan pintu lantai"
    },
-   "ambience": "car"
+   "ambience": "car",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "elipsis waktu: topi pindah 0.4 m di antara dua shot"
+    },
+    {
+     "field": "camera",
+     "reason": "elipsis waktu: topi pindah 0.4 m di antara dua shot"
+    }
+   ]
   },
   {
    "id": "S17",
