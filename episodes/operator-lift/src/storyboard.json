@@ -2485,9 +2485,9 @@
    "start": 28.1,
    "duration": 1.5,
    "purpose": "CU: gerbang lipat kuningan ditarik menutup, kisi-kisi berlipat terbuka seperti akordeon",
-   "action": "tangan bersarung menarik gerbang dari kanan ke kiri (0.1-0.9 s), gerbang terkunci (0.9 s); kamera dari dalam kabin",
+   "action": "tangan bersarung menarik gerbang dari kanan ke kiri (0.1-0.9 s), gerbang terkunci (0.9 s); kamera di lantai pendaratan 0.9 m dari kait gerbang, menatap ke dalam kabin: kisi-kisi menyapu frame, sarung tangan kecil masuk dari kanan",
    "scale": "CU",
-   "cameraPlan": "pan mengikuti gerbang",
+   "cameraPlan": "dolly pelan, kait gerbang di tengah",
    "environment": {
     "kit": "car",
     "seed": 131,
@@ -2520,7 +2520,7 @@
       0,
       0.35
      ],
-     "facing": 0.67,
+     "facing": -0.778,
      "expression": "deadpan",
      "accessories": [
       "white_gloves",
@@ -2534,24 +2534,24 @@
     "fov": 40,
     "path": [
      [
-      -0.663,
-      1.15,
-      0.526
+      -0.2,
+      1.25,
+      1.65
      ],
      [
-      -0.627,
-      1.15,
-      0.544
+      -0.23,
+      1.24,
+      1.59
      ]
     ],
     "target": [
      [
-      0.1,
+      -0.3,
       1.1,
       0.76
      ],
      [
-      0.1,
+      -0.3,
       1.1,
       0.76
      ]
@@ -2559,7 +2559,7 @@
     "easing": "linear",
     "object": [
      [
-      0.1,
+      -0.3,
       1.1,
       0.76
      ]
@@ -3653,7 +3653,7 @@
    "start": 42.5,
    "duration": 2.1,
    "purpose": "sudut baru ECU low dari lantai toko: ambang kabin rata sempurna dengan lantai, angka kuningan '3' terbaca, sepatu penumpang melangkah keluar",
-   "action": "gerbang dibuka (0.1-0.7 s), sepatu penumpang melangkah melewati ambang tanpa tersandung (0.8-1.8 s); kamera rendah di lantai, dolly mundur",
+   "action": "gerbang dibuka (0.1-0.7 s), ujung rok dan sepatu penumpang melangkah ke ambang di atas frame (0.8-2.1 s), tidak pernah mendekati lensa; kamera rendah di lantai, dolly mundur",
    "scale": "ECU low",
    "cameraPlan": "dolly mundur rendah",
    "environment": {
@@ -3698,9 +3698,9 @@
      "expression": "smirk",
      "walk": {
       "to": [
-       -0.1,
+       -0.2,
        0,
-       1.9
+       0.6
       ],
       "start": 0.8,
       "end": 2.1
@@ -3846,9 +3846,9 @@
     {
      "id": "penumpang_w",
      "position": [
-      -0.1,
+      -0.6,
       0,
-      1.9
+      2.2
      ],
      "facing": 2.316,
      "expression": "smirk"
@@ -3914,7 +3914,17 @@
     ],
     "weather": "dalam kabin lift manual 1930-an: bohlam hangat, lampu koridor tiap lantai, cahaya siang hanya masuk lewat bukaan pintu lantai"
    },
-   "ambience": "car"
+   "ambience": "car",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "elipsis waktu: penumpang_w pindah 1.6 m di antara dua shot"
+    },
+    {
+     "field": "camera",
+     "reason": "elipsis waktu: penumpang_w pindah 1.6 m di antara dua shot"
+    }
+   ]
   },
   {
    "id": "S24",
