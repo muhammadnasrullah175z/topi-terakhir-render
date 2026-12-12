@@ -1,0 +1,320 @@
+{
+ "source": "google/gemini-3.5-transcribe word timestamps on transcript_P3.json; text = locked script words (tools/align_timestamps.py)",
+ "words": [
+  {
+   "text": "Jadi",
+   "start": 0.1,
+   "end": 0.6
+  },
+  {
+   "text": "tiap",
+   "start": 0.6,
+   "end": 0.9
+  },
+  {
+   "text": "lift",
+   "start": 0.9,
+   "end": 1.3
+  },
+  {
+   "text": "ada",
+   "start": 1.3,
+   "end": 1.4
+  },
+  {
+   "text": "sopirnya.",
+   "start": 1.4,
+   "end": 2.3
+  },
+  {
+   "text": "Seragam",
+   "start": 2.4,
+   "end": 2.7
+  },
+  {
+   "text": "rapi,",
+   "start": 2.7,
+   "end": 3.4
+  },
+  {
+   "text": "sarung",
+   "start": 3.5,
+   "end": 3.8
+  },
+  {
+   "text": "tangan",
+   "start": 3.8,
+   "end": 4
+  },
+  {
+   "text": "putih.",
+   "start": 4,
+   "end": 4.5
+  },
+  {
+   "text": "\"Lantai",
+   "start": 4.7,
+   "end": 5
+  },
+  {
+   "text": "berapa,",
+   "start": 5,
+   "end": 5.3
+  },
+  {
+   "text": "Pak?\"",
+   "start": 5.3,
+   "end": 5.8
+  },
+  {
+   "text": "Pintu",
+   "start": 5.9,
+   "end": 6.1
+  },
+  {
+   "text": "lipat",
+   "start": 6.1,
+   "end": 6.4
+  },
+  {
+   "text": "ditarik,",
+   "start": 6.4,
+   "end": 7
+  },
+  {
+   "text": "tuas",
+   "start": 7.2,
+   "end": 7.6
+  },
+  {
+   "text": "didorong…",
+   "start": 7.6,
+   "end": 8.1
+  },
+  {
+   "text": "naik.",
+   "start": 8.5,
+   "end": 9.1
+  },
+  {
+   "text": "Nah,",
+   "start": 9.4,
+   "end": 9.9
+  },
+  {
+   "text": "ini",
+   "start": 10.2,
+   "end": 10.7
+  },
+  {
+   "text": "susahnya.",
+   "start": 10.7,
+   "end": 11.4
+  },
+  {
+   "text": "Lift",
+   "start": 11.7,
+   "end": 12
+  },
+  {
+   "text": "tuas",
+   "start": 12,
+   "end": 12.4
+  },
+  {
+   "text": "nggak",
+   "start": 12.4,
+   "end": 12.6
+  },
+  {
+   "text": "bisa",
+   "start": 12.6,
+   "end": 12.8
+  },
+  {
+   "text": "berhenti",
+   "start": 12.8,
+   "end": 13.2
+  },
+  {
+   "text": "rata",
+   "start": 13.2,
+   "end": 13.4
+  },
+  {
+   "text": "sendiri.",
+   "start": 13.4,
+   "end": 13.9
+  },
+  {
+   "text": "Lepas",
+   "start": 14.2,
+   "end": 14.6
+  },
+  {
+   "text": "kecepetan,",
+   "start": 14.6,
+   "end": 15.3
+  },
+  {
+   "text": "berhentinya",
+   "start": 15.4,
+   "end": 15.9
+  },
+  {
+   "text": "kurang.",
+   "start": 15.9,
+   "end": 16.4
+  },
+  {
+   "text": "Telat",
+   "start": 16.7,
+   "end": 17
+  },
+  {
+   "text": "dikit,",
+   "start": 17,
+   "end": 17.5
+  },
+  {
+   "text": "kebablasan.",
+   "start": 17.6,
+   "end": 18.4
+  },
+  {
+   "text": "Operator",
+   "start": 18.7,
+   "end": 19.4
+  },
+  {
+   "text": "jago",
+   "start": 19.4,
+   "end": 19.9
+  },
+  {
+   "text": "berhentinya",
+   "start": 19.9,
+   "end": 20.4
+  },
+  {
+   "text": "pas,",
+   "start": 20.4,
+   "end": 20.9
+  },
+  {
+   "text": "rata",
+   "start": 21.1,
+   "end": 21.6
+  },
+  {
+   "text": "sama",
+   "start": 21.6,
+   "end": 21.8
+  },
+  {
+   "text": "lantai.",
+   "start": 21.8,
+   "end": 22.3
+  },
+  {
+   "text": "Di",
+   "start": 22.6,
+   "end": 22.7
+  },
+  {
+   "text": "toko",
+   "start": 22.7,
+   "end": 23
+  },
+  {
+   "text": "serba",
+   "start": 23,
+   "end": 23.3
+  },
+  {
+   "text": "ada,",
+   "start": 23.3,
+   "end": 23.8
+  },
+  {
+   "text": "dia",
+   "start": 23.9,
+   "end": 24.1
+  },
+  {
+   "text": "juga",
+   "start": 24.1,
+   "end": 24.4
+  },
+  {
+   "text": "jadi",
+   "start": 24.4,
+   "end": 24.6
+  },
+  {
+   "text": "pemandu:",
+   "start": 24.6,
+   "end": 25.1
+  },
+  {
+   "text": "\"Lantai",
+   "start": 25.5,
+   "end": 25.7
+  },
+  {
+   "text": "tiga,",
+   "start": 25.7,
+   "end": 26.3
+  },
+  {
+   "text": "topi",
+   "start": 26.4,
+   "end": 26.8
+  },
+  {
+   "text": "dan",
+   "start": 26.8,
+   "end": 27
+  },
+  {
+   "text": "sarung",
+   "start": 27,
+   "end": 27.3
+  },
+  {
+   "text": "tangan!\"",
+   "start": 27.3,
+   "end": 27.8
+  },
+  {
+   "text": "Kalau",
+   "start": 28.1,
+   "end": 28.3
+  },
+  {
+   "text": "macet,",
+   "start": 28.3,
+   "end": 28.9
+  },
+  {
+   "text": "dia",
+   "start": 29,
+   "end": 29.4
+  },
+  {
+   "text": "yang",
+   "start": 29.4,
+   "end": 29.5
+  },
+  {
+   "text": "nenangin",
+   "start": 29.5,
+   "end": 29.9
+  },
+  {
+   "text": "penumpang.",
+   "start": 29.9,
+   "end": 30.4
+  }
+ ]
+}

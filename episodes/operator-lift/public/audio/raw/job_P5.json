@@ -1,0 +1,22 @@
+lovable: job aud_72cef2b639174ae588944e908de692ec completed
+{
+  "job": {
+    "kind": "audio",
+    "job": {
+      "bytes": 89069,
+      "content_type": "audio/mpeg",
+      "id": "aud_72cef2b639174ae588944e908de692ec",
+      "model": "elevenlabs/eleven_v3",
+      "object": "audio",
+      "status": "completed"
+    },
+    "id": "aud_72cef2b639174ae588944e908de692ec",
+    "status": "completed",
+    "done": true
+  },
+  "file": {
+    "bytes": 89069,
+    "mime": "audio/mpeg",
+    "path": "raw/narration_P5_raw.mp3"
+  }
+}

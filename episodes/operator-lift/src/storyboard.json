@@ -1,0 +1,7954 @@
+{
+ "title": "Operator Lift: Lantai Berapa, Pak?",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "dissolveFrames": 8,
+ "episode": {
+  "slug": "operator-lift",
+  "title": "Operator Lift: Lantai Berapa, Pak?",
+  "kitVersion": "1.0",
+  "durationInFrames": 2514,
+  "profession": "operator lift (elevator operator)",
+  "aliases": [
+   "elevator operator",
+   "elevator operators",
+   "lift operator",
+   "lift attendant",
+   "elevator boy",
+   "liftman",
+   "operator lift",
+   "sopir lift",
+   "petugas lift"
+  ],
+  "next_profession": "penjaga mercusuar (lighthouse keeper)",
+  "music": {
+   "bpm": 104,
+   "key": "F major",
+   "file": "public/audio/music.mp3",
+   "planFrames": 2514
+  },
+  "parts": [
+   {
+    "n": 1,
+    "title": "HOOK: tuas, kabin menyentak, 'kenapa kamu nggak bisa nyetir lift sendiri?'",
+    "stage": 1,
+    "narration": "public/audio/narration_P1.mp3",
+    "timestamps": "public/audio/narration_P1.timestamps.json",
+    "measuredDuration": 2.272653
+   },
+   {
+    "n": 2,
+    "title": "Kenapa ini ada: Otis 1854 (tali dipotong, lift tidak jatuh), gedung makin tinggi, lift disetir tuas; lift tanpa sopir ±1900 ditolak orang",
+    "stage": 2,
+    "narration": "public/audio/narration_P2.mp3",
+    "timestamps": "public/audio/narration_P2.timestamps.json",
+    "measuredDuration": 19.276621
+   },
+   {
+    "n": 3,
+    "title": "Prosesnya: seragam + sarung tangan putih, 'Lantai berapa?', gerbang lipat, tuas, berhenti rata (kurang / kebablasan / pas), pemandu toko, menenangkan penumpang",
+    "stage": 3,
+    "narration": "public/audio/narration_P3.mp3",
+    "timestamps": "public/audio/narration_P3.timestamps.json",
+    "measuredDuration": 30.402971
+   },
+   {
+    "n": 4,
+    "title": "Twist: mogok 1945 New York (15 ribu pekerja, 1,5 juta orang), pemilik gedung sadar, Dallas 1950 tanpa operator: tombol darurat, suara rekaman, tuas hilang",
+    "stage": 4,
+    "narration": "public/audio/narration_P4.mp3",
+    "timestamps": "public/audio/narration_P4.timestamps.json",
+    "measuredDuration": 24.174059
+   },
+   {
+    "n": 5,
+    "title": "Topi berpindah: pillbox → topi penjaga mercusuar",
+    "stage": 5,
+    "narration": "public/audio/narration_P5.mp3",
+    "timestamps": "public/audio/narration_P5.timestamps.json",
+    "measuredDuration": 4.790998
+   }
+  ],
+  "outro": {
+   "fromFrame": 2415
+  },
+  "cameraSolids": {
+   "car": [
+    [
+     -3,
+     -2,
+     -3,
+     -0.75,
+     5,
+     0.8
+    ],
+    [
+     0.75,
+     -2,
+     -3,
+     3,
+     5,
+     0.8
+    ],
+    [
+     -3,
+     -2,
+     -3,
+     3,
+     5,
+     -0.8
+    ],
+    [
+     -0.79,
+     2.3,
+     -0.84,
+     0.79,
+     5,
+     0.8
+    ],
+    [
+     -5,
+     -2,
+     0.93,
+     -0.7,
+     6,
+     7
+    ],
+    [
+     0.7,
+     -2,
+     0.93,
+     5,
+     6,
+     7
+    ],
+    [
+     -5,
+     2.2,
+     0.93,
+     5,
+     6,
+     7
+    ],
+    [
+     -5,
+     -2,
+     5.9,
+     5,
+     6,
+     7
+    ]
+   ],
+   "lobby": [
+    [
+     -5,
+     -1,
+     -5,
+     -3.9,
+     4,
+     6
+    ],
+    [
+     3.9,
+     -1,
+     -5,
+     5,
+     4,
+     6
+    ],
+    [
+     -5,
+     -1,
+     -4.6,
+     -0.65,
+     4,
+     -2.9
+    ],
+    [
+     0.65,
+     -1,
+     -4.6,
+     5,
+     4,
+     -2.9
+    ],
+    [
+     -5,
+     -1,
+     4.9,
+     5,
+     4,
+     6
+    ],
+    [
+     -5,
+     3.15,
+     -5,
+     5,
+     4,
+     6
+    ],
+    [
+     -0.65,
+     2.3,
+     -4.6,
+     0.65,
+     4,
+     -2.9
+    ],
+    [
+     -0.9,
+     -1,
+     -5,
+     0.9,
+     4,
+     -4.4
+    ]
+   ],
+   "shaft": [
+    [
+     -3,
+     -2,
+     -3,
+     -1.0,
+     30,
+     3
+    ],
+    [
+     1.0,
+     -2,
+     -3,
+     3,
+     30,
+     3
+    ],
+    [
+     -3,
+     -2,
+     -3,
+     3,
+     30,
+     -0.95
+    ],
+    [
+     -3,
+     -2,
+     0.92,
+     3,
+     30,
+     3
+    ],
+    [
+     -3,
+     26.5,
+     -3,
+     3,
+     30,
+     3
+    ]
+   ],
+   "palace": [
+    [
+     -20,
+     -1,
+     -20,
+     20,
+     0.05,
+     20
+    ]
+   ]
+  },
+  "lensBlockers": {},
+  "interiorKits": [
+   "lobby",
+   "car",
+   "shaft"
+  ],
+  "extraBoxes": {},
+  "kitOccluders": {
+   "lobby": [
+    {
+     "box": [
+      -2.65,
+      0,
+      -1.85,
+      -2.15,
+      3.2,
+      -1.35
+     ],
+     "name": "kolom 0"
+    },
+    {
+     "box": [
+      2.15,
+      0,
+      -1.85,
+      2.65,
+      3.2,
+      -1.35
+     ],
+     "name": "kolom 1"
+    },
+    {
+     "box": [
+      1.9,
+      0,
+      0.1,
+      3.3,
+      0.9,
+      1.1
+     ],
+     "name": "karung surat"
+    }
+   ],
+   "car": [
+    {
+     "box": [
+      0.4,
+      0.8,
+      0.5,
+      0.6,
+      1.0,
+      0.7
+     ],
+     "name": "kotak tuas"
+    }
+   ],
+   "palace": [
+    {
+     "box": [
+      -0.97,
+      0,
+      -0.97,
+      -0.8300000000000001,
+      10.2,
+      -0.8300000000000001
+     ],
+     "name": "tiang menara 0"
+    },
+    {
+     "box": [
+      0.8300000000000001,
+      0,
+      -0.97,
+      0.97,
+      10.2,
+      -0.8300000000000001
+     ],
+     "name": "tiang menara 1"
+    },
+    {
+     "box": [
+      -0.97,
+      0,
+      0.8300000000000001,
+      -0.8300000000000001,
+      10.2,
+      0.97
+     ],
+     "name": "tiang menara 2"
+    },
+    {
+     "box": [
+      0.8300000000000001,
+      0,
+      0.8300000000000001,
+      0.97,
+      10.2,
+      0.97
+     ],
+     "name": "tiang menara 3"
+    }
+   ],
+   "street": [
+    {
+     "box": [
+      5.0,
+      0.15,
+      -2.5,
+      6.3,
+      2.15,
+      -1.5
+     ],
+     "name": "kios koran"
+    }
+   ]
+  }
+ },
+ "characters": [
+  {
+   "id": "topi",
+   "name": "Si Topi (operator lift)",
+   "outfitColor": "#5b4a3a",
+   "height": 1.7,
+   "proportions": "kepala bulat putih ~40% tinggi badan, wajah minimal (2 mata titik, alis garis, mulut garis), lengan dan kaki garis hitam tipis",
+   "hat": "pillbox",
+   "hatColor": "#7a1e22",
+   "accessories": [
+    "white_gloves",
+    "epaulettes",
+    "aiguillette",
+    "service_stripes"
+   ],
+   "notes": "pillbox merah marun bertali dagu (topi dari akhir episode penyeru-kota), seragam operator: sarung tangan putih, epolet emas berumbai, aiguillette emas di bahu kanan, garis dinas emas di lengan (keempatnya baru)"
+  },
+  {
+   "id": "penumpang",
+   "name": "Penumpang pria 1930-an",
+   "hat": "bowler",
+   "hatColor": "#1c1c1e",
+   "outfitColor": "#2c3240",
+   "height": 1.74,
+   "accessories": [
+    "mustache",
+    "bow_tie"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "pegawai kantor; mencoba meraih tuas di HOOK"
+  },
+  {
+   "id": "penumpang_w",
+   "name": "Penumpang wanita 1930-an",
+   "hat": "cloche",
+   "hatColor": "#3a4a6a",
+   "outfitColor": "#5a3a4a",
+   "height": 1.64,
+   "accessories": [
+    "long_skirt",
+    "scarf"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "ke lantai 3 (topi & sarung tangan); topi cloche baru"
+  },
+  {
+   "id": "otis",
+   "name": "Elisha Otis (1854)",
+   "hat": "top_hat",
+   "hatColor": "#141414",
+   "outfitColor": "#2a2a30",
+   "height": 1.78,
+   "accessories": [
+    "frock_coat",
+    "beard",
+    "high_collar"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "demonstrasi rem pengaman di Crystal Palace New York (R1)"
+  },
+  {
+   "id": "asisten",
+   "name": "Asisten Otis",
+   "hat": "flat_cap",
+   "hatColor": "#4a4036",
+   "outfitColor": "#6a5a42",
+   "height": 1.7,
+   "accessories": [
+    "axe_hand",
+    "suspenders"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "memotong tali (R1)"
+  },
+  {
+   "id": "penonton",
+   "name": "Penonton pameran 1854",
+   "hat": "top_hat",
+   "hatColor": "#141414",
+   "outfitColor": "#3a3a40",
+   "height": 1.72,
+   "crowd": 10,
+   "crowdSpread": [
+    7,
+    3
+   ],
+   "crowdHats": [
+    "top_hat",
+    "bonnet",
+    "bowler",
+    "flat_cap"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R1"
+  },
+  {
+   "id": "pejalan",
+   "name": "Pejalan kaki ±1900",
+   "hat": "bowler",
+   "hatColor": "#1c1c1e",
+   "outfitColor": "#3a3028",
+   "height": 1.72,
+   "accessories": [
+    "mustache"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R2"
+  },
+  {
+   "id": "pria1900",
+   "name": "Pria curiga ±1900",
+   "hat": "bowler",
+   "hatColor": "#2a2420",
+   "outfitColor": "#4a3a2a",
+   "height": 1.74,
+   "accessories": [
+    "mustache",
+    "high_collar"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "masuk lift tanpa sopir, langsung keluar lagi (R3)"
+  },
+  {
+   "id": "pembeli",
+   "name": "Pembeli toko 1930-an",
+   "hat": "cloche",
+   "hatColor": "#7a2a3a",
+   "outfitColor": "#6a5a7a",
+   "height": 1.62,
+   "accessories": [
+    "long_skirt"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R5"
+  },
+  {
+   "id": "piket",
+   "name": "Barisan piket 1945",
+   "hat": "flat_cap",
+   "hatColor": "#4a4036",
+   "outfitColor": "#4a4a52",
+   "height": 1.72,
+   "crowd": 6,
+   "crowdSpread": [
+    1.4,
+    6
+   ],
+   "crowdHats": [
+    "flat_cap",
+    "fedora",
+    "peaked_cap"
+   ],
+   "accessories": [
+    "placard_hand"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "mogok Local 32B, September 1945 (R7)"
+  },
+  {
+   "id": "piket1",
+   "name": "Rekan operator pemogok",
+   "hat": "peaked_cap",
+   "hatColor": "#2a2a3a",
+   "outfitColor": "#3a3a4a",
+   "height": 1.74,
+   "accessories": [
+    "placard_hand",
+    "white_gloves"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R7"
+  },
+  {
+   "id": "pekerja",
+   "name": "Pekerja kantor 1945",
+   "hat": "fedora",
+   "hatColor": "#3a3028",
+   "outfitColor": "#3a4050",
+   "height": 1.72,
+   "crowd": 7,
+   "crowdSpread": [
+    2.0,
+    4.0
+   ],
+   "crowdHats": [
+    "fedora",
+    "cloche",
+    "bowler"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "1,5 juta orang tidak bisa naik ke kantor (R7)"
+  },
+  {
+   "id": "pemilik",
+   "name": "Pemilik gedung 1945",
+   "hat": "fedora",
+   "hatColor": "#1c1c1e",
+   "outfitColor": "#22242a",
+   "height": 1.76,
+   "accessories": [
+    "mustache",
+    "bow_tie"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R8"
+  },
+  {
+   "id": "penumpang50",
+   "name": "Penumpang Dallas 1950",
+   "hat": "fedora",
+   "hatColor": "#6a5a44",
+   "outfitColor": "#4a5a6a",
+   "height": 1.74,
+   "accessories": [
+    "bow_tie"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "lift tanpa operator pertama (R9)"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "part": 1,
+   "stage": 1,
+   "start": 0.0,
+   "duration": 1.3,
+   "purpose": "HOOK: tangan bersarung putih menarik tuas kuningan, kabin menyentak naik, bata lubang lift meluncur di balik gerbang lipat, penumpang berpegangan",
+   "action": "tangan di tuas sejak frame 0, tarik (0-0.25 s), kabin menyentak (car_jolt 0.2 s), dinding lubang bergeser turun di balik gerbang; kamera CU dari bahu kiri Si Topi",
+   "scale": "CU",
+   "cameraPlan": "CU push dari bahu",
+   "environment": {
+    "kit": "car",
+    "seed": 131,
+    "props": {
+     "mode": "manual",
+     "ride": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.2,
+       0.05
+      ],
+      [
+       1.3,
+       1.6
+      ]
+     ],
+     "lever": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.25,
+       0.55
+      ],
+      [
+       1.3,
+       0.55
+      ]
+     ],
+     "gate": [
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   "lighting": "car_1930",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.24,
+      0,
+      0.3
+     ],
+     "facing": 0.67,
+     "expression": "deadpan",
+     "accessories": [
+      "white_gloves",
+      "epaulettes",
+      "aiguillette",
+      "service_stripes"
+     ],
+     "state": "lever"
+    },
+    {
+     "id": "penumpang",
+     "position": [
+      -0.35,
+      0,
+      -0.35
+     ],
+     "facing": -0.38,
+     "expression": "shocked",
+     "state": "grip"
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "path": [
+     [
+      0.05,
+      1.32,
+      -0.2
+     ],
+     [
+      0.12,
+      1.3,
+      -0.09
+     ]
+    ],
+    "target": [
+     [
+      0.5,
+      1.22,
+      0.66
+     ],
+     [
+      0.5,
+      1.24,
+      0.66
+     ]
+    ],
+    "easing": "easeInOutCubic",
+    "shake": [
+     {
+      "t": 0.2,
+      "strength": 0.012
+     }
+    ]
+   },
+   "extras": [
+    {
+     "type": "hand_path",
+     "p": [
+      0.5,
+      1.25,
+      0.65
+     ],
+     "hand": "topi",
+     "keys": [
+      [
+       0.0,
+       0.5,
+       1.25,
+       0.65
+      ],
+      [
+       0.25,
+       0.5,
+       1.251,
+       0.554
+      ],
+      [
+       1.3,
+       0.5,
+       1.251,
+       0.554
+      ]
+     ],
+     "span": [
+      0.0,
+      1.3
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "lever_clunk",
+     "volume": 0.7
+    },
+    {
+     "t": 0.2,
+     "name": "car_jolt",
+     "volume": 0.6
+    },
+    {
+     "t": 0.25,
+     "name": "machine_hum",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "props": [
+    "tuas kuningan",
+    "gerbang lipat"
+   ],
+   "foregroundProps": [
+    "gerbang lipat"
+   ],
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "Kenapa kamu dulu nggak bisa",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:40",
+    "sun_direction": [
+     0.05,
+     0.36,
+     0.93
+    ],
+    "weather": "dalam kabin lift manual 1930-an: bohlam hangat, lampu koridor tiap lantai, cahaya siang hanya masuk lewat bukaan pintu lantai"
+   },
+   "ambience": "car"
+  },
+  {
+   "id": "S02",
+   "part": 1,
+   "stage": 1,
+   "start": 1.3,
+   "duration": 1.3,
+   "purpose": "HOOK: Si Topi menoleh ke kamera dan menggoyang telunjuk saat penumpang mencoba meraih tuas",
+   "action": "penumpang mengulurkan tangan ke tuas (0.1-0.6 s), Si Topi menoleh dan menggoyang telunjuk (state point 0.3 s), penumpang menarik tangan; kabin terus naik",
+   "scale": "MCU",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "car",
+    "seed": 131,
+    "props": {
+     "mode": "manual",
+     "ride": [
+      [
+       1.3,
+       1.6
+      ],
+      [
+       2.6,
+       3.0
+      ]
+     ],
+     "lever": [
+      [
+       0,
+       0.55
+      ]
+     ],
+     "gate": [
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   "lighting": "car_1930",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.24,
+      0,
+      0.3
+     ],
+     "facing": -0.38,
+     "expression": "smug",
+     "accessories": [
+      "white_gloves",
+      "epaulettes",
+      "aiguillette",
+      "service_stripes"
+     ],
+     "state": "point",
+     "talking": true
+    },
+    {
+     "id": "penumpang",
+     "position": [
+      -0.35,
+      0,
+      -0.35
+     ],
+     "facing": 0.656,
+     "expression": "thinking",
+     "expressionChanges": [
+      {
+       "t": 0.7,
+       "expression": "sad"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "path": [
+     [
+      -0.5,
+      1.55,
+      0.66
+     ],
+     [
+      -0.42,
+      1.55,
+      0.6
+     ]
+    ],
+    "target": [
+     [
+      0.24,
+      1.5,
+      0.3
+     ],
+     [
+      0.24,
+      1.52,
+      0.3
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "hand_path",
+     "p": [
+      -0.05,
+      1.1,
+      0.1
+     ],
+     "hand": "penumpang",
+     "keys": [
+      [
+       0.1,
+       -0.05,
+       1.1,
+       0.1
+      ],
+      [
+       0.55,
+       0.3,
+       1.2,
+       0.45
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ],
+     "span": [
+      0.1,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "machine_hum",
+     "volume": 0.35
+    },
+    {
+     "t": 0.35,
+     "name": "finger_tap",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "cut"
+   },
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "nyetir lift sendiri?",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:40",
+    "sun_direction": [
+     0.05,
+     0.36,
+     0.93
+    ],
+    "weather": "dalam kabin lift manual 1930-an: bohlam hangat, lampu koridor tiap lantai, cahaya siang hanya masuk lewat bukaan pintu lantai"
+   },
+   "ambience": "car"
+  },
+  {
+   "id": "S03",
+   "part": 2,
+   "stage": 2,
+   "start": 2.6,
+   "duration": 2.4,
+   "purpose": "Crystal Palace New York 1854: aula kaca-besi penuh penonton, crane naik ke menara platform Otis",
+   "action": "penonton berkerumun dan menunjuk (0-1 s), kamera crane naik + maju menuju platform setinggi 4 m; bendera bergoyang",
+   "scale": "wide crane",
+   "cameraPlan": "establishing: crane naik",
+   "environment": {
+    "kit": "palace",
+    "seed": 137,
+    "props": {
+     "platform": [
+      [
+       2.6,
+       4.0
+      ]
+     ]
+    }
+   },
+   "lighting": "palace_1854",
+   "characters": [
+    {
+     "id": "otis",
+     "position": [
+      0,
+      4.0,
+      0
+     ],
+     "facing": -0.38,
+     "expression": "smug",
+     "state": "wave",
+     "offGround": "berdiri di platform kayu menara Otis (4.0 m), kaki di papan platform"
+    },
+    {
+     "id": "penonton",
+     "position": [
+      0.5,
+      0,
+      5.2
+     ],
+     "facing": 1.937,
+     "expression": "shocked"
+    }
+   ],
+   "camera": {
+    "fov": 72,
+    "path": [
+     [
+      5.5,
+      1.7,
+      9.0
+     ],
+     [
+      4.2,
+      3.4,
+      6.8
+     ]
+    ],
+    "target": [
+     [
+      0,
+      3.2,
+      0
+     ],
+     [
+      0,
+      4.6,
+      0
+     ]
+    ],
+    "easing": "easeInOutCubic",
+    "angle": "crane"
+   },
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "crowd_murmur",
+     "volume": 0.4
+    },
+    {
+     "t": 1.2,
+     "name": "crowd_cheer",
+     "volume": 0.25
+    }
+   ],
+   "transition_out": "hard_cut",
+   "status": "DONE",
+   "narration": "Tahun seribu delapan ratus lima puluh empat,",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "12:30",
+    "sun_direction": [
+     0.36,
+     0.86,
+     0.29
+    ],
+    "weather": "Crystal Palace New York, Juli 1854: matahari siang menembus atap kaca, bayangan rusuk besi bergaris, debu pameran melayang"
+   },
+   "ambience": "palace",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "cut ke lokasi lain (car -> palace, koordinat kit berbeda)"
+    },
+    {
+     "field": "camera",
+     "reason": "cut ke lokasi lain (car -> palace, koordinat kit berbeda)"
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "part": 2,
+   "stage": 2,
+   "start": 5.0,
+   "duration": 2.2,
+   "purpose": "Elisha Otis di platform mengangkat topi ke penonton; asisten bersiap dengan kapak di dekat tali",
+   "action": "Otis mengangkat topi tinggi (state hat_raise 0.2 s), asisten mengangkat kapak (0.8 s); kamera low dari galeri, orbit pelan",
+   "scale": "medium low",
+   "cameraPlan": "orbit pelan rendah",
+   "environment": {
+    "kit": "palace",
+    "seed": 137,
+    "props": {
+     "platform": [
+      [
+       5.0,
+       4.0
+      ]
+     ]
+    }
+   },
+   "lighting": "palace_1854",
+   "characters": [
+    {
+     "id": "otis",
+     "position": [
+      0,
+      4.0,
+      0
+     ],
+     "facing": -0.38,
+     "expression": "smug",
+     "state": "hat_raise",
+     "talking": true,
+     "offGround": "berdiri di platform menara Otis (4.0 m)"
+    },
+    {
+     "id": "asisten",
+     "position": [
+      -0.45,
+      4.0,
+      -0.2
+     ],
+     "facing": 0.16,
+     "expression": "deadpan",
+     "state": "chop",
+     "actFrom": 0.8,
+     "offGround": "berdiri di platform menara Otis (4.0 m)"
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "path": [
+     [
+      1.8,
+      3.2,
+      3.0
+     ],
+     [
+      1.3,
+      3.25,
+      3.3
+     ]
+    ],
+    "target": [
+     [
+      0,
+      5.1,
+      0
+     ],
+     [
+      0,
+      5.15,
+      0
+     ]
+    ],
+    "easing": "easeInOutCubic",
+    "angle": "low"
+   },
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "cloth_whoosh",
+     "volume": 0.4
+    },
+    {
+     "t": 0.8,
+     "name": "crowd_murmur",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "Elisha Otis berdiri di atas lift…",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "12:30",
+    "sun_direction": [
+     0.36,
+     0.86,
+     0.29
+    ],
+    "weather": "Crystal Palace New York, Juli 1854: matahari siang menembus atap kaca, bayangan rusuk besi bergaris, debu pameran melayang"
+   },
+   "ambience": "palace"
+  },
+  {
+   "id": "S05",
+   "part": 2,
+   "stage": 2,
+   "start": 7.2,
+   "duration": 1.5,
+   "purpose": "tali dipotong: kapak menebas, tali putus dan ujungnya terlempar ke atas katrol",
+   "action": "kapak turun (0.0-0.35 s), tali putus di 0.4 s, ujung atas mencambuk naik ke katrol, penonton terkesiap; kamera CU miring ke atas",
+   "scale": "CU low",
+   "cameraPlan": "tilt naik mengikuti tali",
+   "environment": {
+    "kit": "palace",
+    "seed": 137,
+    "props": {
+     "platform": [
+      [
+       7.2,
+       4.0
+      ]
+     ],
+     "cut": 7.6
+    }
+   },
+   "lighting": "palace_1854",
+   "characters": [
+    {
+     "id": "asisten",
+     "position": [
+      -0.45,
+      4.0,
+      -0.2
+     ],
+     "facing": 0.093,
+     "expression": "deadpan",
+     "state": "chop",
+     "actFrom": 0.0,
+     "offGround": "berdiri di platform menara Otis (4.0 m)"
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "path": [
+     [
+      0.6,
+      5.0,
+      1.1
+     ],
+     [
+      0.55,
+      5.1,
+      1.05
+     ]
+    ],
+    "target": [
+     [
+      0,
+      5.35,
+      0
+     ],
+     [
+      0,
+      6.6,
+      0
+     ]
+    ],
+    "easing": "easeInOutCubic",
+    "angle": "low"
+   },
+   "sfx": [
+    {
+     "t": 0.3,
+     "name": "axe_chop",
+     "volume": 0.7
+    },
+    {
+     "t": 0.4,
+     "name": "rope_snap",
+     "volume": 0.75
+    },
+    {
+     "t": 0.6,
+     "name": "gasp",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "terus talinya dipotong.",
+   "subjectOffscreen": "tilt naik mengikuti tali yang dipotong; asisten keluar dari bawah frame",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "12:30",
+    "sun_direction": [
+     0.36,
+     0.86,
+     0.29
+    ],
+    "weather": "Crystal Palace New York, Juli 1854: matahari siang menembus atap kaca, bayangan rusuk besi bergaris, debu pameran melayang"
+   },
+   "ambience": "palace"
+  },
+  {
+   "id": "S06",
+   "part": 2,
+   "stage": 2,
+   "start": 8.7,
+   "duration": 1.6,
+   "purpose": "platform hanya turun beberapa senti: pengunci menancap ke rel bergigi; penonton kaget lalu bersorak",
+   "action": "platform turun 6 cm (0.0-0.15 s), percikan di pengunci, Otis tetap berdiri dan membungkuk (0.6 s), penonton bersorak; kamera push-in",
+   "scale": "medium",
+   "cameraPlan": "push-in",
+   "environment": {
+    "kit": "palace",
+    "seed": 137,
+    "props": {
+     "platform": [
+      [
+       8.7,
+       4.0
+      ],
+      [
+       8.85,
+       3.94
+      ]
+     ],
+     "cut": 8.5
+    }
+   },
+   "lighting": "palace_1854",
+   "characters": [
+    {
+     "id": "otis",
+     "position": [
+      0.1,
+      4.0,
+      0.1
+     ],
+     "facing": -0.38,
+     "expression": "smug",
+     "state": "bow",
+     "talking": true,
+     "offGround": "berdiri di platform menara Otis yang ditahan pengunci",
+     "rideY": [
+      [
+       0.0,
+       4.0
+      ],
+      [
+       0.15,
+       3.94
+      ]
+     ]
+    },
+    {
+     "id": "penonton",
+     "position": [
+      0.5,
+      0,
+      5.2
+     ],
+     "facing": 0.67,
+     "expression": "shocked",
+     "expressionChanges": [
+      {
+       "t": 0.5,
+       "expression": "smirk"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 48,
+    "path": [
+     [
+      3.45,
+      2.2,
+      4.5
+     ],
+     [
+      2.85,
+      2.4,
+      3.8
+     ]
+    ],
+    "target": [
+     [
+      0,
+      4.4,
+      0
+     ],
+     [
+      0,
+      4.6,
+      0
+     ]
+    ],
+    "easing": "easeInOutCubic",
+    "shake": [
+     {
+      "t": 0.1,
+      "strength": 0.01
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "t": 0.05,
+     "name": "pawl_clang",
+     "volume": 0.7
+    },
+    {
+     "t": 0.5,
+     "name": "crowd_cheer",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "Liftnya nggak jatuh!",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "12:30",
+    "sun_direction": [
+     0.36,
+     0.86,
+     0.29
+    ],
+    "weather": "Crystal Palace New York, Juli 1854: matahari siang menembus atap kaca, bayangan rusuk besi bergaris, debu pameran melayang"
+   },
+   "ambience": "palace"
+  },
+  {
+   "id": "S07",
+   "part": 2,
+   "stage": 2,
+   "start": 10.3,
+   "duration": 1.7,
+   "purpose": "gedung kantor ±1900 makin tinggi: kamera tilt naik sepanjang fasad bertingkat",
+   "action": "pejalan kaki lewat di trotoar, kamera tilt naik dari pintu masuk ke puncak menara dan tangki air",
+   "scale": "wide tilt",
+   "cameraPlan": "establishing: tilt naik fasad",
+   "environment": {
+    "kit": "street",
+    "seed": 139,
+    "props": {
+     "cars": false,
+     "door": "OFFICES ▸ ELEVATOR"
+    }
+   },
+   "lighting": "street_1900",
+   "characters": [
+    {
+     "id": "pejalan",
+     "position": [
+      5.4,
+      0.15,
+      3.0
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       5.4,
+       0.15,
+       -2.0
+      ],
+      "start": 0.0,
+      "end": 1.7
+     },
+     "offGround": "berdiri di trotoar StreetKit (kerb 0.15 m)"
+    }
+   ],
+   "camera": {
+    "fov": 74,
+    "path": [
+     [
+      -2.2,
+      1.6,
+      9.5
+     ],
+     [
+      -2.0,
+      1.7,
+      9.0
+     ]
+    ],
+    "target": [
+     [
+      7.0,
+      4.0,
+      -6.0
+     ],
+     [
+      7.0,
+      30.0,
+      -10.0
+     ]
+    ],
+    "easing": "easeInOutCubic",
+    "angle": "low"
+   },
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 0.6,
+     "name": "hoof_clop",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "status": "DONE",
+   "narration": "Gedung pun makin tinggi. Tapi",
+   "subjectOffscreen": "establishing: tilt naik fasad gedung tinggi New York",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "09:00",
+    "sun_direction": [
+     0.8,
+     0.59,
+     -0.16
+    ],
+    "weather": "fasad gedung kantor ±1900, pagi cerah, matahari rendah dari timur di sela gedung"
+   },
+   "ambience": "street",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "cut ke lokasi lain (palace -> street, koordinat kit berbeda)"
+    },
+    {
+     "field": "camera",
+     "reason": "cut ke lokasi lain (palace -> street, koordinat kit berbeda)"
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "part": 2,
+   "stage": 2,
+   "start": 12.0,
+   "duration": 2.4,
+   "purpose": "ECU: tuas kuningan digerakkan tangan bersarung putih, skala tuas berangka terbaca",
+   "action": "tangan menarik tuas ke posisi naik (0-0.5 s), menahan, mengembalikan ke tengah (1.6-2.0 s); kamera ECU slide pelan",
+   "scale": "ECU",
+   "cameraPlan": "slide pelan",
+   "environment": {
+    "kit": "car",
+    "seed": 131,
+    "props": {
+     "mode": "manual",
+     "ride": [
+      [
+       12.0,
+       0.0
+      ],
+      [
+       12.5,
+       0.1
+      ],
+      [
+       14.0,
+       2.4
+      ],
+      [
+       14.4,
+       2.5
+      ]
+     ],
+     "lever": [
+      [
+       12.0,
+       0.0
+      ],
+      [
+       12.5,
+       0.45
+      ],
+      [
+       13.6,
+       0.45
+      ],
+      [
+       14.0,
+       0.0
+      ]
+     ],
+     "gate": [
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   "lighting": "car_1930",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.24,
+      0,
+      0.3
+     ],
+     "facing": 0.001,
+     "expression": "neutral",
+     "accessories": [
+      "white_gloves",
+      "epaulettes",
+      "aiguillette",
+      "service_stripes"
+     ],
+     "state": "lever"
+    }
+   ],
+   "camera": {
+    "fov": 36,
+    "path": [
+     [
+      0.37,
+      1.18,
+      0.7
+     ],
+     [
+      0.45,
+      1.2,
+      0.66
+     ]
+    ],
+    "target": [
+     [
+      0.5,
+      1.15,
+      0.63
+     ],
+     [
+      0.5,
+      1.16,
+      0.63
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "hand_path",
+     "p": [
+      0.5,
+      1.25,
+      0.65
+     ],
+     "hand": "topi",
+     "keys": [
+      [
+       0.0,
+       0.5,
+       1.25,
+       0.65
+      ],
+      [
+       0.5,
+       0.5,
+       1.255,
+       0.571
+      ],
+      [
+       1.6,
+       0.5,
+       1.255,
+       0.571
+      ],
+      [
+       2.0,
+       0.5,
+       1.25,
+       0.65
+      ]
+     ],
+     "span": [
+      0.0,
+      2.4
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "lever_clunk",
+     "volume": 0.6
+    },
+    {
+     "t": 0.4,
+     "name": "machine_hum",
+     "volume": 0.35
+    },
+    {
+     "t": 2.0,
+     "name": "lever_clunk",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "liftnya disetir pakai tuas.",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:40",
+    "sun_direction": [
+     0.05,
+     0.36,
+     0.93
+    ],
+    "weather": "dalam kabin lift manual 1930-an: bohlam hangat, lampu koridor tiap lantai, cahaya siang hanya masuk lewat bukaan pintu lantai"
+   },
+   "ambience": "car",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "cut ke lokasi lain (street -> car, koordinat kit berbeda)"
+    },
+    {
+     "field": "camera",
+     "reason": "cut ke lokasi lain (street -> car, koordinat kit berbeda)"
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "part": 2,
+   "stage": 2,
+   "start": 14.4,
+   "duration": 3.0,
+   "purpose": "lift otomatis ±1900: pintu terbuka, kabin kosong tanpa sopir; pria bowler mengintip curiga dari balik kolom",
+   "action": "ding, pintu membuka (0.2-1.0 s), kabin kosong terang; pria bowler mencondongkan badan mengintip (1.2 s); kamera dolly maju setinggi mata",
+   "scale": "wide",
+   "cameraPlan": "establishing: dolly maju",
+   "environment": {
+    "kit": "lobby",
+    "seed": 113,
+    "props": {
+     "sign": "AUTOMATIC ELEVATOR",
+     "auto": true,
+     "open": [
+      14.6,
+      15.4
+     ],
+     "close": 21.0
+    }
+   },
+   "lighting": "office_1900",
+   "characters": [
+    {
+     "id": "pria1900",
+     "position": [
+      1.2,
+      0,
+      -0.8
+     ],
+     "facing": 3.089,
+     "expression": "thinking"
+    }
+   ],
+   "camera": {
+    "fov": 70,
+    "path": [
+     [
+      1.6,
+      1.55,
+      3.6
+     ],
+     [
+      1.3,
+      1.55,
+      2.9
+     ]
+    ],
+    "target": [
+     [
+      0,
+      1.3,
+      -3.2
+     ],
+     [
+      0,
+      1.3,
+      -3.2
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "lift_ding",
+     "volume": 0.6
+    },
+    {
+     "t": 0.2,
+     "name": "lift_door",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "hard_cut",
+   "status": "DONE",
+   "narration": "Lift tanpa sopir sebenernya udah ada sekitar tahun seribu",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "09:30",
+    "sun_direction": [
+     -0.89,
+     0.45,
+     0.18
+    ],
+    "weather": "lobi kantor ±1900: cahaya pagi sejuk lewat jendela tinggi kiri, lampu dinding"
+   },
+   "ambience": "lobby",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "cut ke lokasi lain (car -> lobby, koordinat kit berbeda)"
+    },
+    {
+     "field": "camera",
+     "reason": "cut ke lokasi lain (car -> lobby, koordinat kit berbeda)"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "part": 2,
+   "stage": 2,
+   "start": 17.4,
+   "duration": 2.2,
+   "purpose": "pria masuk ke kabin, menoleh kiri-kanan mencari sopir, kaget tak ada siapa-siapa",
+   "action": "pria berjalan masuk (0-1.0 s), menoleh ke sekeliling kabin (1.0-1.6 s), terkejut (1.6 s); kamera dari lobi ke dalam kabin",
+   "scale": "medium",
+   "cameraPlan": "dolly pelan",
+   "environment": {
+    "kit": "lobby",
+    "seed": 113,
+    "props": {
+     "sign": "AUTOMATIC ELEVATOR",
+     "auto": true,
+     "open": [
+      14.6,
+      15.4
+     ],
+     "close": 21.0
+    }
+   },
+   "lighting": "office_1900",
+   "characters": [
+    {
+     "id": "pria1900",
+     "position": [
+      0.3,
+      0,
+      -2.2
+     ],
+     "facing": 0,
+     "expression": "thinking",
+     "walk": {
+      "to": [
+       0.05,
+       0,
+       -3.7
+      ],
+      "start": 0.0,
+      "end": 1.0
+     },
+     "expressionChanges": [
+      {
+       "t": 1.6,
+       "expression": "shocked"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "path": [
+     [
+      -0.9,
+      1.5,
+      -1.6
+     ],
+     [
+      -0.7,
+      1.5,
+      -1.9
+     ]
+    ],
+    "target": [
+     [
+      0,
+      1.4,
+      -3.6
+     ],
+     [
+      0,
+      1.45,
+      -3.7
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 0.6,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 1.6,
+     "name": "gasp",
+     "volume": 0.45
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "sembilan ratus… orang masuk,",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "09:30",
+    "sun_direction": [
+     -0.89,
+     0.45,
+     0.18
+    ],
+    "weather": "lobi kantor ±1900: cahaya pagi sejuk lewat jendela tinggi kiri, lampu dinding"
+   },
+   "ambience": "lobby",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "elipsis waktu: pria1900 pindah 1.7 m di antara dua shot"
+    },
+    {
+     "field": "camera",
+     "reason": "elipsis waktu: pria1900 pindah 1.7 m di antara dua shot"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "part": 2,
+   "stage": 2,
+   "start": 19.6,
+   "duration": 2.6,
+   "purpose": "pria langsung keluar lagi sambil menggeleng; pintu lift menutup di belakangnya",
+   "action": "pria berjalan cepat keluar ke lobi (0-1.2 s), menoleh ke kamera menggeleng (1.4 s); pintu menutup (1.4-2.3 s); kamera pan mengikuti",
+   "scale": "medium",
+   "cameraPlan": "pan mengikuti",
+   "environment": {
+    "kit": "lobby",
+    "seed": 113,
+    "props": {
+     "sign": "AUTOMATIC ELEVATOR",
+     "auto": true,
+     "open": [
+      14.6,
+      15.4
+     ],
+     "close": 21.0
+    }
+   },
+   "lighting": "office_1900",
+   "characters": [
+    {
+     "id": "pria1900",
+     "position": [
+      0.05,
+      0,
+      -3.7
+     ],
+     "facing": 0,
+     "expression": "angry",
+     "walk": {
+      "to": [
+       0.7,
+       0,
+       -1.2
+      ],
+      "start": 0.0,
+      "end": 1.2
+     },
+     "expressionChanges": [
+      {
+       "t": 1.3,
+       "expression": "deadpan"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "path": [
+     [
+      1.4,
+      1.5,
+      -0.15
+     ],
+     [
+      1.6,
+      1.5,
+      0.15
+     ]
+    ],
+    "target": [
+     [
+      0.1,
+      1.4,
+      -3.0
+     ],
+     [
+      0.6,
+      1.45,
+      -1.4
+     ]
+    ],
+    "easing": "linear"
+   },
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 0.6,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 1.4,
+     "name": "lift_door",
+     "volume": 0.45
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "cut"
+   },
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "lihat kosong, langsung keluar lagi.",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "09:30",
+    "sun_direction": [
+     -0.89,
+     0.45,
+     0.18
+    ],
+    "weather": "lobi kantor ±1900: cahaya pagi sejuk lewat jendela tinggi kiri, lampu dinding"
+   },
+   "ambience": "lobby"
+  },
+  {
+   "id": "S12",
+   "part": 3,
+   "stage": 3,
+   "start": 22.2,
+   "duration": 2.3,
+   "purpose": "lobi kantor 1930-an: pintu kuningan terbuka, Si Topi berseragam berdiri tegak di samping tuas kabin",
+   "action": "ding, pintu kuningan membuka (0.1-0.8 s), Si Topi memberi hormat kecil (0.9 s), penumpang lewat di depan; kamera dolly maju setinggi mata",
+   "scale": "wide",
+   "cameraPlan": "establishing: dolly maju",
+   "environment": {
+    "kit": "lobby",
+    "seed": 113,
+    "props": {
+     "open": [
+      22.3,
+      23.0
+     ],
+     "dial": [
+      22.2,
+      22.4
+     ]
+    }
+   },
+   "lighting": "lobby_1930b",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.3,
+      0,
+      -3.65
+     ],
+     "facing": -0.38,
+     "expression": "smirk",
+     "accessories": [
+      "white_gloves",
+      "epaulettes",
+      "aiguillette",
+      "service_stripes"
+     ],
+     "state": "wave"
+    },
+    {
+     "id": "penumpang",
+     "position": [
+      1.4,
+      0,
+      0.8
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       0.6,
+       0,
+       -1.6
+      ],
+      "start": 0.3,
+      "end": 2.3
+     }
+    }
+   ],
+   "camera": {
+    "fov": 70,
+    "path": [
+     [
+      1.8,
+      1.55,
+      3.4
+     ],
+     [
+      1.4,
+      1.55,
+      2.6
+     ]
+    ],
+    "target": [
+     [
+      0,
+      1.4,
+      -3.4
+     ],
+     [
+      0,
+      1.4,
+      -3.4
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.05,
+     "name": "lift_ding",
+     "volume": 0.6
+    },
+    {
+     "t": 0.1,
+     "name": "lift_door",
+     "volume": 0.5
+    },
+    {
+     "t": 0.5,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 1.0,
+     "name": "foot_step",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "narration": "Jadi tiap lift ada sopirnya.",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:30",
+    "sun_direction": [
+     -0.92,
+     0.37,
+     0.28
+    ],
+    "weather": "lobi gedung kantor 1930-an, jam masuk kantor: matahari rendah lewat jendela tinggi kiri"
+   },
+   "ambience": "lobby"
+  },
+  {
+   "id": "S13",
+   "part": 3,
+   "stage": 3,
+   "start": 24.5,
+   "duration": 2.0,
+   "purpose": "MCU: Si Topi menarik sarung tangan putih, epolet dan aiguillette emas berkilau, pillbox dirapikan",
+   "action": "menarik sarung tangan kanan (state glove_tug 0-1.2 s), mengangkat tangan ke pillbox (1.3 s), tersenyum bangga; kamera push-in",
+   "scale": "MCU",
+   "cameraPlan": "push-in",
+   "environment": {
+    "kit": "lobby",
+    "seed": 113,
+    "props": {
+     "open": [
+      22.3,
+      23.0
+     ]
+    }
+   },
+   "lighting": "lobby_1930b",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.3,
+      0,
+      -3.65
+     ],
+     "facing": -0.38,
+     "expression": "smug",
+     "accessories": [
+      "white_gloves",
+      "epaulettes",
+      "aiguillette",
+      "service_stripes"
+     ],
+     "state": "glove_tug"
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      0.35,
+      1.6,
+      -2.35
+     ],
+     [
+      0.33,
+      1.6,
+      -2.6
+     ]
+    ],
+    "target": [
+     [
+      0.3,
+      1.5,
+      -3.65
+     ],
+     [
+      0.3,
+      1.52,
+      -3.65
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "cloth_rustle",
+     "volume": 0.45
+    },
+    {
+     "t": 1.3,
+     "name": "cloth_rustle",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "Seragam rapi, sarung tangan putih.",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:30",
+    "sun_direction": [
+     -0.92,
+     0.37,
+     0.28
+    ],
+    "weather": "lobi gedung kantor 1930-an, jam masuk kantor: matahari rendah lewat jendela tinggi kiri"
+   },
+   "ambience": "lobby"
+  },
+  {
+   "id": "S14",
+   "part": 3,
+   "stage": 3,
+   "start": 26.5,
+   "duration": 1.6,
+   "purpose": "penumpang wanita bertopi cloche masuk; Si Topi bertanya 'Lantai berapa, Pak?' sambil sedikit membungkuk",
+   "action": "penumpang melangkah masuk (0-0.8 s), Si Topi bertanya, menunjuk panel (0.6 s), penumpang mengangkat tiga jari",
+   "scale": "medium",
+   "cameraPlan": "dolly pelan",
+   "environment": {
+    "kit": "lobby",
+    "seed": 113,
+    "props": {
+     "open": [
+      22.3,
+      23.0
+     ]
+    }
+   },
+   "lighting": "lobby_1930b",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.3,
+      0,
+      -3.65
+     ],
+     "facing": -1.197,
+     "expression": "smirk",
+     "accessories": [
+      "white_gloves",
+      "epaulettes",
+      "aiguillette",
+      "service_stripes"
+     ],
+     "state": "offer",
+     "talking": true
+    },
+    {
+     "id": "penumpang_w",
+     "position": [
+      -0.35,
+      0,
+      -2.6
+     ],
+     "facing": 0,
+     "expression": "neutral",
+     "walk": {
+      "to": [
+       -0.3,
+       0,
+       -3.55
+      ],
+      "start": 0.0,
+      "end": 0.8
+     }
+    }
+   ],
+   "camera": {
+    "fov": 48,
+    "path": [
+     [
+      -0.9,
+      1.5,
+      -1.3
+     ],
+     [
+      -0.75,
+      1.5,
+      -1.55
+     ]
+    ],
+    "target": [
+     [
+      0,
+      1.45,
+      -3.6
+     ],
+     [
+      0,
+      1.45,
+      -3.6
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 0.5,
+     "name": "foot_step",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "\"Lantai berapa, Pak?\"",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:30",
+    "sun_direction": [
+     -0.92,
+     0.37,
+     0.28
+    ],
+    "weather": "lobi gedung kantor 1930-an, jam masuk kantor: matahari rendah lewat jendela tinggi kiri"
+   },
+   "ambience": "lobby"
+  },
+  {
+   "id": "S15",
+   "part": 3,
+   "stage": 3,
+   "start": 28.1,
+   "duration": 1.5,
+   "purpose": "CU: gerbang lipat kuningan ditarik menutup, kisi-kisi berlipat terbuka seperti akordeon",
+   "action": "tangan bersarung menarik gerbang dari kanan ke kiri (0.1-0.9 s), gerbang terkunci (0.9 s); kamera dari dalam kabin",
+   "scale": "CU",
+   "cameraPlan": "pan mengikuti gerbang",
+   "environment": {
+    "kit": "car",
+    "seed": 131,
+    "props": {
+     "mode": "manual",
+     "gate": [
+      [
+       28.200000000000003,
+       0.0
+      ],
+      [
+       29.0,
+       1.0
+      ]
+     ],
+     "lever": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "lighting": "car_1930",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.15,
+      0,
+      0.35
+     ],
+     "facing": 0.67,
+     "expression": "deadpan",
+     "accessories": [
+      "white_gloves",
+      "epaulettes",
+      "aiguillette",
+      "service_stripes"
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "path": [
+     [
+      0.1,
+      1.35,
+      -0.1
+     ],
+     [
+      0.2,
+      1.35,
+      -0.05
+     ]
+    ],
+    "target": [
+     [
+      0.55,
+      1.1,
+      0.76
+     ],
+     [
+      -0.35,
+      1.1,
+      0.76
+     ]
+    ],
+    "easing": "linear"
+   },
+   "extras": [
+    {
+     "type": "hand_path",
+     "p": [
+      0.62,
+      1.05,
+      0.72
+     ],
+     "hand": "topi",
+     "keys": [
+      [
+       0.1,
+       0.62,
+       1.05,
+       0.72
+      ],
+      [
+       0.9,
+       -0.5,
+       1.05,
+       0.72
+      ],
+      [
+       1.5,
+       -0.5,
+       1.05,
+       0.72
+      ]
+     ],
+     "span": [
+      0.1,
+      1.2
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "gate_rattle",
+     "volume": 0.6
+    },
+    {
+     "t": 0.9,
+     "name": "lever_clunk",
+     "volume": 0.35
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "Pintu lipat ditarik, tuas",
+   "subjectOffscreen": "insert tangan menggeser gerbang lipat",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:40",
+    "sun_direction": [
+     0.05,
+     0.36,
+     0.93
+    ],
+    "weather": "dalam kabin lift manual 1930-an: bohlam hangat, lampu koridor tiap lantai, cahaya siang hanya masuk lewat bukaan pintu lantai"
+   },
+   "ambience": "car",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "cut ke lokasi lain (lobby -> car, koordinat kit berbeda)"
+    },
+    {
+     "field": "camera",
+     "reason": "cut ke lokasi lain (lobby -> car, koordinat kit berbeda)"
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "part": 3,
+   "stage": 3,
+   "start": 29.6,
+   "duration": 1.8,
+   "purpose": "CU: tuas didorong ke NAIK, kabin mulai naik; ambang lantai turun keluar frame di balik gerbang",
+   "action": "tangan mendorong tuas (0-0.45 s), kabin menyentak naik (0.4 s), lantai lobi menghilang ke bawah; kamera CU sedikit tinggi",
+   "scale": "CU",
+   "cameraPlan": "tilt turun mengikuti ambang",
+   "environment": {
+    "kit": "car",
+    "seed": 131,
+    "props": {
+     "mode": "manual",
+     "ride": [
+      [
+       29.6,
+       0.0
+      ],
+      [
+       30.0,
+       0.0
+      ],
+      [
+       31.4,
+       2.2
+      ]
+     ],
+     "lever": [
+      [
+       29.6,
+       0.0
+      ],
+      [
+       30.05,
+       0.6
+      ],
+      [
+       31.4,
+       0.6
+      ]
+     ],
+     "gate": [
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   "lighting": "car_1930",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.15,
+      0,
+      0.35
+     ],
+     "facing": 0.67,
+     "expression": "deadpan",
+     "accessories": [
+      "white_gloves",
+      "epaulettes",
+      "aiguillette",
+      "service_stripes"
+     ],
+     "state": "lever"
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "path": [
+     [
+      -0.3,
+      1.45,
+      0.4
+     ],
+     [
+      -0.25,
+      1.42,
+      0.45
+     ]
+    ],
+    "target": [
+     [
+      0.5,
+      1.2,
+      0.65
+     ],
+     [
+      0.4,
+      0.9,
+      0.85
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "hand_path",
+     "p": [
+      0.5,
+      1.25,
+      0.65
+     ],
+     "hand": "topi",
+     "keys": [
+      [
+       0.0,
+       0.5,
+       1.25,
+       0.65
+      ],
+      [
+       0.45,
+       0.5,
+       1.249,
+       0.545
+      ],
+      [
+       1.8,
+       0.5,
+       1.249,
+       0.545
+      ]
+     ],
+     "span": [
+      0.0,
+      1.8
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "lever_clunk",
+     "volume": 0.6
+    },
+    {
+     "t": 0.4,
+     "name": "car_jolt",
+     "volume": 0.5
+    },
+    {
+     "t": 0.5,
+     "name": "machine_hum",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "didorong… naik.",
+   "subjectOffscreen": "insert ambang lantai: celah kabin vs lantai",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:40",
+    "sun_direction": [
+     0.05,
+     0.36,
+     0.93
+    ],
+    "weather": "dalam kabin lift manual 1930-an: bohlam hangat, lampu koridor tiap lantai, cahaya siang hanya masuk lewat bukaan pintu lantai"
+   },
+   "ambience": "car"
+  },
+  {
+   "id": "S17",
+   "part": 3,
+   "stage": 3,
+   "start": 31.4,
+   "duration": 1.7,
+   "purpose": "sudut baru: dari dasar lubang lift menatap ke atas, kabin naik menjauh, bobot penyeimbang meluncur turun melewati kamera",
+   "action": "kabin naik dari 2.5 ke 7 m, bobot penyeimbang turun (berlawanan), kabel bergetar, pita cahaya dari tiap bukaan lantai; kamera worm's-eye naik pelan",
+   "scale": "low-angle worm's-eye vertikal",
+   "cameraPlan": "worm's-eye naik (sekilas lubang lift, satu shot)",
+   "environment": {
+    "kit": "shaft",
+    "seed": 131,
+    "props": {
+     "mode": "manual",
+     "ride": [
+      [
+       31.4,
+       2.5
+      ],
+      [
+       33.1,
+       7.0
+      ]
+     ],
+     "gate": [
+      [
+       0,
+       1
+      ]
+     ],
+     "lever": [
+      [
+       0,
+       0.6
+      ]
+     ]
+    }
+   },
+   "lighting": "shaft_1930",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.24,
+      2.5,
+      0.3
+     ],
+     "facing": 0,
+     "expression": "deadpan",
+     "accessories": [
+      "white_gloves",
+      "epaulettes",
+      "aiguillette",
+      "service_stripes"
+     ],
+     "state": "lever",
+     "offGround": "berdiri di lantai kabin yang naik di lubang lift (rideY = tinggi kabin)",
+     "rideY": [
+      [
+       0.0,
+       2.5
+      ],
+      [
+       1.7,
+       7.0
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 78,
+    "path": [
+     [
+      0.35,
+      0.3,
+      0.7
+     ],
+     [
+      0.3,
+      0.6,
+      0.65
+     ]
+    ],
+    "target": [
+     [
+      0.0,
+      6.0,
+      -0.2
+     ],
+     [
+      0.0,
+      9.5,
+      -0.2
+     ]
+    ],
+    "easing": "easeInOutCubic",
+    "angle": "worm"
+   },
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "machine_hum",
+     "volume": 0.5
+    },
+    {
+     "t": 0.3,
+     "name": "rail_rumble",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "narration": "Nah, ini susahnya.",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:45",
+    "sun_direction": [
+     0.03,
+     0.75,
+     0.66
+    ],
+    "weather": "dasar lubang lift: bata gelap berjelaga, pita cahaya hangat jatuh dari tiap bukaan lantai"
+   },
+   "ambience": "shaft",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "cut ke lokasi lain (car -> shaft, koordinat kit berbeda)"
+    },
+    {
+     "field": "camera",
+     "reason": "cut ke lokasi lain (car -> shaft, koordinat kit berbeda)"
+    }
+   ]
+  },
+  {
+   "id": "S18",
+   "part": 3,
+   "stage": 3,
+   "start": 33.1,
+   "duration": 2.5,
+   "purpose": "dari dalam kabin: ambang lantai dan angka cat '2', '3' lewat di balik gerbang; Si Topi menatap tanda lantai dengan fokus",
+   "action": "lintel bernomor 2 lalu 3 lewat turun di balik gerbang, Si Topi menyipitkan mata ke tanda (0.8 s), tangan siap di tuas; kamera static-slide",
+   "scale": "MCU",
+   "cameraPlan": "slide pelan",
+   "environment": {
+    "kit": "car",
+    "seed": 131,
+    "props": {
+     "mode": "manual",
+     "ride": [
+      [
+       33.1,
+       3.3
+      ],
+      [
+       35.6,
+       6.6
+      ]
+     ],
+     "lever": [
+      [
+       0,
+       0.6
+      ]
+     ],
+     "gate": [
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   "lighting": "car_1930",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.24,
+      0,
+      0.3
+     ],
+     "facing": 0.67,
+     "expression": "thinking",
+     "accessories": [
+      "white_gloves",
+      "epaulettes",
+      "aiguillette",
+      "service_stripes"
+     ],
+     "state": "lever",
+     "expressionChanges": [
+      {
+       "t": 0.8,
+       "expression": "deadpan"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "path": [
+     [
+      -0.65,
+      2.05,
+      0.72
+     ],
+     [
+      -0.6,
+      2.05,
+      0.65
+     ]
+    ],
+    "target": [
+     [
+      0.15,
+      1.55,
+      0.6
+     ],
+     [
+      0.15,
+      1.58,
+      0.6
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "hand_path",
+     "p": [
+      0.5,
+      1.249,
+      0.545
+     ],
+     "hand": "topi",
+     "keys": [
+      [
+       0.0,
+       0.5,
+       1.249,
+       0.545
+      ],
+      [
+       2.5,
+       0.5,
+       1.249,
+       0.545
+      ]
+     ],
+     "span": [
+      0.0,
+      2.5
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "machine_hum",
+     "volume": 0.4
+    },
+    {
+     "t": 1.2,
+     "name": "rail_rumble",
+     "volume": 0.25
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "Lift tuas nggak bisa berhenti rata",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:40",
+    "sun_direction": [
+     0.05,
+     0.36,
+     0.93
+    ],
+    "weather": "dalam kabin lift manual 1930-an: bohlam hangat, lampu koridor tiap lantai, cahaya siang hanya masuk lewat bukaan pintu lantai"
+   },
+   "ambience": "car",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "cut ke lokasi lain (shaft -> car, koordinat kit berbeda)"
+    },
+    {
+     "field": "camera",
+     "reason": "cut ke lokasi lain (shaft -> car, koordinat kit berbeda)"
+    }
+   ]
+  },
+  {
+   "id": "S19",
+   "part": 3,
+   "stage": 3,
+   "start": 35.6,
+   "duration": 2.9,
+   "purpose": "tuas dilepas kecepetan: kabin berhenti terlalu rendah, lantai toko setinggi lutut di balik gerbang; penumpang kesal",
+   "action": "tuas kembali ke tengah (0.3 s), kabin berhenti 0.5 m di bawah lantai (0.6 s), penumpang menatap tepi lantai setinggi lutut lalu ke Si Topi kesal (1.4 s)",
+   "scale": "MCU",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "car",
+    "seed": 131,
+    "props": {
+     "mode": "manual",
+     "ride": [
+      [
+       35.6,
+       6.2
+      ],
+      [
+       36.2,
+       6.7
+      ]
+     ],
+     "lever": [
+      [
+       35.6,
+       0.6
+      ],
+      [
+       35.9,
+       0.0
+      ],
+      [
+       38.5,
+       0.0
+      ]
+     ],
+     "gate": [
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   "lighting": "car_1930",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.24,
+      0,
+      0.3
+     ],
+     "facing": -0.38,
+     "expression": "sad",
+     "accessories": [
+      "white_gloves",
+      "epaulettes",
+      "aiguillette",
+      "service_stripes"
+     ],
+     "state": "lever"
+    },
+    {
+     "id": "penumpang_w",
+     "position": [
+      -0.3,
+      0,
+      -0.25
+     ],
+     "facing": 0.072,
+     "expression": "angry",
+     "expressionChanges": [
+      {
+       "t": 1.4,
+       "expression": "deadpan"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 52,
+    "path": [
+     [
+      -0.62,
+      1.5,
+      0.62
+     ],
+     [
+      -0.55,
+      1.48,
+      0.56
+     ]
+    ],
+    "target": [
+     [
+      0.0,
+      1.0,
+      0.5
+     ],
+     [
+      0.0,
+      1.05,
+      0.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "hand_path",
+     "p": [
+      0.5,
+      1.249,
+      0.545
+     ],
+     "hand": "topi",
+     "keys": [
+      [
+       0.0,
+       0.5,
+       1.249,
+       0.545
+      ],
+      [
+       0.3,
+       0.5,
+       1.25,
+       0.65
+      ],
+      [
+       2.9,
+       0.5,
+       1.25,
+       0.65
+      ]
+     ],
+     "span": [
+      0.0,
+      0.8
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.3,
+     "name": "lever_clunk",
+     "volume": 0.55
+    },
+    {
+     "t": 0.6,
+     "name": "car_jolt",
+     "volume": 0.5
+    },
+    {
+     "t": 1.4,
+     "name": "angry_mutter",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "sendiri. Lepas kecepetan, berhentinya kurang.",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:40",
+    "sun_direction": [
+     0.05,
+     0.36,
+     0.93
+    ],
+    "weather": "dalam kabin lift manual 1930-an: bohlam hangat, lampu koridor tiap lantai, cahaya siang hanya masuk lewat bukaan pintu lantai"
+   },
+   "ambience": "car"
+  },
+  {
+   "id": "S20",
+   "part": 3,
+   "stage": 3,
+   "start": 38.5,
+   "duration": 2.0,
+   "purpose": "telat sedikit: kabin kebablasan, lantai toko di bawah sepatu (0.4 m); Si Topi meringis",
+   "action": "kabin naik melewati lantai (0-1.1 s), tuas dilepas telat (1.1 s), lantai berhenti 0.4 m di bawah ambang kabin, Si Topi meringis ke kamera (1.3 s)",
+   "scale": "MCU",
+   "cameraPlan": "tilt turun",
+   "environment": {
+    "kit": "car",
+    "seed": 131,
+    "props": {
+     "mode": "manual",
+     "ride": [
+      [
+       38.5,
+       6.8
+      ],
+      [
+       39.7,
+       7.6
+      ]
+     ],
+     "lever": [
+      [
+       38.5,
+       0.45
+      ],
+      [
+       39.4,
+       0.45
+      ],
+      [
+       39.6,
+       0.0
+      ]
+     ],
+     "gate": [
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   "lighting": "car_1930",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.24,
+      0,
+      0.3
+     ],
+     "facing": -0.38,
+     "expression": "shocked",
+     "accessories": [
+      "white_gloves",
+      "epaulettes",
+      "aiguillette",
+      "service_stripes"
+     ],
+     "state": "lever",
+     "expressionChanges": [
+      {
+       "t": 1.3,
+       "expression": "sad"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "path": [
+     [
+      -0.67,
+      1.55,
+      0.6
+     ],
+     [
+      -0.65,
+      1.5,
+      0.58
+     ]
+    ],
+    "target": [
+     [
+      0.1,
+      1.45,
+      0.45
+     ],
+     [
+      0.1,
+      1.0,
+      0.6
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "hand_path",
+     "p": [
+      0.5,
+      1.255,
+      0.571
+     ],
+     "hand": "topi",
+     "keys": [
+      [
+       0.0,
+       0.5,
+       1.255,
+       0.571
+      ],
+      [
+       0.9,
+       0.5,
+       1.255,
+       0.571
+      ],
+      [
+       1.1,
+       0.5,
+       1.25,
+       0.65
+      ]
+     ],
+     "span": [
+      0.0,
+      1.4
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "machine_hum",
+     "volume": 0.4
+    },
+    {
+     "t": 1.1,
+     "name": "lever_clunk",
+     "volume": 0.5
+    },
+    {
+     "t": 1.2,
+     "name": "car_jolt",
+     "volume": 0.45
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "Telat dikit, kebablasan.",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:40",
+    "sun_direction": [
+     0.05,
+     0.36,
+     0.93
+    ],
+    "weather": "dalam kabin lift manual 1930-an: bohlam hangat, lampu koridor tiap lantai, cahaya siang hanya masuk lewat bukaan pintu lantai"
+   },
+   "ambience": "car"
+  },
+  {
+   "id": "S21",
+   "part": 3,
+   "stage": 3,
+   "start": 40.5,
+   "duration": 2.0,
+   "purpose": "operator jago: tuas dilepas tepat waktu, tanda putih di dinding lubang tepat sejajar ambang",
+   "action": "tangan melepas tuas pada 1.0 s tepat saat garis putih di dinding lubang sejajar ambang kabin; kabin berhenti mulus; kamera CU dari bahu",
+   "scale": "CU",
+   "cameraPlan": "CU dari bahu, static-slide",
+   "environment": {
+    "kit": "car",
+    "seed": 131,
+    "props": {
+     "mode": "manual",
+     "ride": [
+      [
+       40.5,
+       6.1
+      ],
+      [
+       41.6,
+       7.2
+      ]
+     ],
+     "lever": [
+      [
+       40.5,
+       0.3
+      ],
+      [
+       41.3,
+       0.3
+      ],
+      [
+       41.5,
+       0.0
+      ]
+     ],
+     "gate": [
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   "lighting": "car_1930",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.24,
+      0,
+      0.3
+     ],
+     "facing": 0.67,
+     "expression": "deadpan",
+     "accessories": [
+      "white_gloves",
+      "epaulettes",
+      "aiguillette",
+      "service_stripes"
+     ],
+     "state": "lever",
+     "expressionChanges": [
+      {
+       "t": 1.1,
+       "expression": "smug"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "path": [
+     [
+      -0.23,
+      1.33,
+      0.32
+     ],
+     [
+      -0.2,
+      1.3,
+      0.3
+     ]
+    ],
+    "target": [
+     [
+      0.4,
+      1.0,
+      0.8
+     ],
+     [
+      0.4,
+      1.0,
+      0.8
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "hand_path",
+     "p": [
+      0.5,
+      1.257,
+      0.598
+     ],
+     "hand": "topi",
+     "keys": [
+      [
+       0.0,
+       0.5,
+       1.257,
+       0.598
+      ],
+      [
+       0.8,
+       0.5,
+       1.257,
+       0.598
+      ],
+      [
+       1.0,
+       0.5,
+       1.25,
+       0.65
+      ]
+     ],
+     "span": [
+      0.0,
+      1.6
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "machine_hum",
+     "volume": 0.35
+    },
+    {
+     "t": 1.0,
+     "name": "lever_clunk",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "Operator jago berhentinya",
+   "subjectOffscreen": "insert tuas + garis level dari bahu",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:40",
+    "sun_direction": [
+     0.05,
+     0.36,
+     0.93
+    ],
+    "weather": "dalam kabin lift manual 1930-an: bohlam hangat, lampu koridor tiap lantai, cahaya siang hanya masuk lewat bukaan pintu lantai"
+   },
+   "ambience": "car"
+  },
+  {
+   "id": "S22",
+   "part": 3,
+   "stage": 3,
+   "start": 42.5,
+   "duration": 2.1,
+   "purpose": "sudut baru ECU low dari lantai toko: ambang kabin rata sempurna dengan lantai, angka kuningan '3' terbaca, sepatu penumpang melangkah keluar",
+   "action": "gerbang dibuka (0.1-0.7 s), sepatu penumpang melangkah melewati ambang tanpa tersandung (0.8-1.8 s); kamera rendah di lantai, dolly mundur",
+   "scale": "ECU low",
+   "cameraPlan": "dolly mundur rendah",
+   "environment": {
+    "kit": "car",
+    "seed": 131,
+    "props": {
+     "mode": "manual",
+     "ride": [
+      [
+       0,
+       7.2
+      ]
+     ],
+     "lever": [
+      [
+       0,
+       0
+      ]
+     ],
+     "gate": [
+      [
+       42.6,
+       1.0
+      ],
+      [
+       43.2,
+       0.0
+      ]
+     ]
+    }
+   },
+   "lighting": "car_1930",
+   "characters": [
+    {
+     "id": "penumpang_w",
+     "position": [
+      -0.2,
+      0,
+      0.2
+     ],
+     "facing": 0,
+     "expression": "smirk",
+     "walk": {
+      "to": [
+       -0.1,
+       0,
+       1.9
+      ],
+      "start": 0.8,
+      "end": 2.1
+     }
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      0.25,
+      0.22,
+      2.1
+     ],
+     [
+      0.25,
+      0.2,
+      2.5
+     ]
+    ],
+    "target": [
+     [
+      0.0,
+      0.05,
+      1.1
+     ],
+     [
+      0.0,
+      0.05,
+      1.2
+     ]
+    ],
+    "easing": "easeInOutCubic",
+    "angle": "low"
+   },
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "gate_rattle",
+     "volume": 0.5
+    },
+    {
+     "t": 0.9,
+     "name": "foot_step",
+     "volume": 0.4
+    },
+    {
+     "t": 1.4,
+     "name": "foot_step",
+     "volume": 0.4
+    },
+    {
+     "t": 0.3,
+     "name": "store_music",
+     "volume": 0.25
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "pas, rata sama lantai.",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:40",
+    "sun_direction": [
+     0.05,
+     0.36,
+     0.93
+    ],
+    "weather": "dalam kabin lift manual 1930-an: bohlam hangat, lampu koridor tiap lantai, cahaya siang hanya masuk lewat bukaan pintu lantai"
+   },
+   "ambience": "car"
+  },
+  {
+   "id": "S23",
+   "part": 3,
+   "stage": 3,
+   "start": 44.6,
+   "duration": 2.7,
+   "purpose": "lantai 3 toko serba ada 1930-an dilihat dari kabin: konter topi dan sarung tangan, papan HATS & GLOVES, pembeli",
+   "action": "pembeli berjalan di antara konter, topi di dudukan berputar pelan; kamera mundur dari ambang ke dalam kabin setinggi mata (gerbang terbuka)",
+   "scale": "wide",
+   "cameraPlan": "establishing: dolly maju dari kabin",
+   "environment": {
+    "kit": "car",
+    "seed": 131,
+    "props": {
+     "mode": "manual",
+     "ride": [
+      [
+       0,
+       7.2
+      ]
+     ],
+     "lever": [
+      [
+       0,
+       0
+      ]
+     ],
+     "gate": [
+      [
+       0,
+       0.0
+      ]
+     ]
+    }
+   },
+   "lighting": "car_1930",
+   "characters": [
+    {
+     "id": "pembeli",
+     "position": [
+      -0.6,
+      0,
+      3.6
+     ],
+     "facing": 0,
+     "expression": "smirk",
+     "walk": {
+      "to": [
+       0.6,
+       0,
+       3.2
+      ],
+      "start": 0.0,
+      "end": 2.7
+     }
+    },
+    {
+     "id": "penumpang_w",
+     "position": [
+      -0.1,
+      0,
+      1.9
+     ],
+     "facing": 2.316,
+     "expression": "smirk"
+    }
+   ],
+   "camera": {
+    "fov": 72,
+    "path": [
+     [
+      0.1,
+      1.55,
+      -0.55
+     ],
+     [
+      0.1,
+      1.55,
+      -0.1
+     ]
+    ],
+    "target": [
+     [
+      0.0,
+      1.5,
+      5.0
+     ],
+     [
+      0.0,
+      1.5,
+      5.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "store_music",
+     "volume": 0.35
+    },
+    {
+     "t": 0.5,
+     "name": "foot_step",
+     "volume": 0.25
+    },
+    {
+     "t": 1.6,
+     "name": "paper_rustle",
+     "volume": 0.25
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "narration": "Di toko serba ada, dia juga jadi pemandu:",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:40",
+    "sun_direction": [
+     0.05,
+     0.36,
+     0.93
+    ],
+    "weather": "dalam kabin lift manual 1930-an: bohlam hangat, lampu koridor tiap lantai, cahaya siang hanya masuk lewat bukaan pintu lantai"
+   },
+   "ambience": "car"
+  },
+  {
+   "id": "S24",
+   "part": 3,
+   "stage": 3,
+   "start": 47.3,
+   "duration": 2.7,
+   "purpose": "Si Topi mengumumkan 'Lantai tiga, topi dan sarung tangan!' dengan telapak terbuka ke arah toko; penumpang keluar sambil tersenyum",
+   "action": "Si Topi berbicara, tangan terbuka ke luar (state announce), pria bowler keluar melewati kamera (0.6-2.0 s); kamera di lantai toko menatap ke dalam kabin",
+   "scale": "MCU",
+   "cameraPlan": "push-in",
+   "environment": {
+    "kit": "car",
+    "seed": 131,
+    "props": {
+     "mode": "manual",
+     "ride": [
+      [
+       0,
+       7.2
+      ]
+     ],
+     "lever": [
+      [
+       0,
+       0
+      ]
+     ],
+     "gate": [
+      [
+       0,
+       0.0
+      ]
+     ]
+    }
+   },
+   "lighting": "car_1930",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.24,
+      0,
+      0.3
+     ],
+     "facing": -0.38,
+     "expression": "smirk",
+     "accessories": [
+      "white_gloves",
+      "epaulettes",
+      "aiguillette",
+      "service_stripes"
+     ],
+     "state": "announce",
+     "talking": true
+    },
+    {
+     "id": "penumpang",
+     "position": [
+      -0.3,
+      0,
+      -0.1
+     ],
+     "facing": 0,
+     "expression": "smirk",
+     "walk": {
+      "to": [
+       -0.6,
+       0,
+       1.6
+      ],
+      "start": 0.6,
+      "end": 2.0
+     }
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "path": [
+     [
+      -0.1,
+      1.6,
+      1.55
+     ],
+     [
+      -0.05,
+      1.6,
+      1.35
+     ]
+    ],
+    "target": [
+     [
+      0.24,
+      1.5,
+      0.3
+     ],
+     [
+      0.24,
+      1.52,
+      0.3
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "store_music",
+     "volume": 0.3
+    },
+    {
+     "t": 0.7,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 1.2,
+     "name": "foot_step",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "\"Lantai tiga, topi dan sarung tangan!\"",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:40",
+    "sun_direction": [
+     0.05,
+     0.36,
+     0.93
+    ],
+    "weather": "dalam kabin lift manual 1930-an: bohlam hangat, lampu koridor tiap lantai, cahaya siang hanya masuk lewat bukaan pintu lantai"
+   },
+   "ambience": "car"
+  },
+  {
+   "id": "S25",
+   "part": 3,
+   "stage": 3,
+   "start": 50.0,
+   "duration": 1.6,
+   "purpose": "kabin macet di antara lantai: bohlam berkedip, kabin tersentak, dinding bata di balik gerbang; penumpang ketakutan",
+   "action": "kabin berhenti mendadak (0.1 s), bohlam berkedip (0.1-1.0 s), penumpang mencengkeram pegangan dan menjerit kecil",
+   "scale": "MCU",
+   "cameraPlan": "handheld getar",
+   "environment": {
+    "kit": "car",
+    "seed": 131,
+    "props": {
+     "mode": "manual",
+     "ride": [
+      [
+       50.0,
+       9.0
+      ],
+      [
+       50.15,
+       9.4
+      ]
+     ],
+     "lever": [
+      [
+       0,
+       0.4
+      ]
+     ],
+     "gate": [
+      [
+       0,
+       1
+      ]
+     ],
+     "flicker": [
+      50.1,
+      51.0
+     ]
+    }
+   },
+   "lighting": "car_1930",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.24,
+      0,
+      0.3
+     ],
+     "facing": -0.38,
+     "expression": "shocked",
+     "accessories": [
+      "white_gloves",
+      "epaulettes",
+      "aiguillette",
+      "service_stripes"
+     ],
+     "state": "lever"
+    },
+    {
+     "id": "penumpang_w",
+     "position": [
+      -0.3,
+      0,
+      -0.3
+     ],
+     "facing": -0.38,
+     "expression": "scared",
+     "state": "grip"
+    }
+   ],
+   "camera": {
+    "fov": 52,
+    "path": [
+     [
+      -0.07,
+      1.55,
+      0.7
+     ],
+     [
+      -0.03,
+      1.52,
+      0.66
+     ]
+    ],
+    "target": [
+     [
+      -0.05,
+      1.45,
+      0.0
+     ],
+     [
+      -0.05,
+      1.45,
+      0.0
+     ]
+    ],
+    "easing": "easeInOutCubic",
+    "shake": [
+     {
+      "t": 0.1,
+      "strength": 0.02
+     }
+    ]
+   },
+   "extras": [
+    {
+     "type": "hand_path",
+     "p": [
+      0.5,
+      1.256,
+      0.58
+     ],
+     "hand": "topi",
+     "keys": [
+      [
+       0.0,
+       0.5,
+       1.256,
+       0.58
+      ],
+      [
+       1.6,
+       0.5,
+       1.256,
+       0.58
+      ]
+     ],
+     "span": [
+      0.0,
+      1.6
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "car_jolt",
+     "volume": 0.7
+    },
+    {
+     "t": 0.15,
+     "name": "lamp_buzz",
+     "volume": 0.5
+    },
+    {
+     "t": 0.4,
+     "name": "gasp",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "Kalau macet, dia yang",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:40",
+    "sun_direction": [
+     0.05,
+     0.36,
+     0.93
+    ],
+    "weather": "dalam kabin lift manual 1930-an: bohlam hangat, lampu koridor tiap lantai, cahaya siang hanya masuk lewat bukaan pintu lantai"
+   },
+   "ambience": "car"
+  },
+  {
+   "id": "S26",
+   "part": 3,
+   "stage": 3,
+   "start": 51.6,
+   "duration": 1.4,
+   "purpose": "Si Topi mengangkat kedua tangan dengan tenang dan bicara pelan; penumpang menarik napas dan tenang",
+   "action": "Si Topi menenangkan (state calm), penumpang melepas pegangan dan mengangguk (0.8 s); cahaya stabil kembali; kamera diam pelan",
+   "scale": "MCU",
+   "cameraPlan": "push-in sangat pelan",
+   "environment": {
+    "kit": "car",
+    "seed": 131,
+    "props": {
+     "mode": "manual",
+     "ride": [
+      [
+       0,
+       9.4
+      ]
+     ],
+     "lever": [
+      [
+       0,
+       0.0
+      ]
+     ],
+     "gate": [
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   "lighting": "car_1930",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.24,
+      0,
+      0.3
+     ],
+     "facing": -1.43,
+     "expression": "smirk",
+     "accessories": [
+      "white_gloves",
+      "epaulettes",
+      "aiguillette",
+      "service_stripes"
+     ],
+     "state": "calm",
+     "talking": true
+    },
+    {
+     "id": "penumpang_w",
+     "position": [
+      -0.3,
+      0,
+      -0.3
+     ],
+     "facing": 0.514,
+     "expression": "scared",
+     "expressionChanges": [
+      {
+       "t": 0.8,
+       "expression": "smirk"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "path": [
+     [
+      -0.55,
+      1.7,
+      0.12
+     ],
+     [
+      -0.52,
+      1.7,
+      0.08
+     ]
+    ],
+    "target": [
+     [
+      0.0,
+      1.5,
+      0.1
+     ],
+     [
+      0.0,
+      1.5,
+      0.1
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.3,
+     "name": "sigh_breath",
+     "volume": 0.4
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "cut"
+   },
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "nenangin penumpang.",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:40",
+    "sun_direction": [
+     0.05,
+     0.36,
+     0.93
+    ],
+    "weather": "dalam kabin lift manual 1930-an: bohlam hangat, lampu koridor tiap lantai, cahaya siang hanya masuk lewat bukaan pintu lantai"
+   },
+   "ambience": "car"
+  },
+  {
+   "id": "S27",
+   "part": 4,
+   "stage": 4,
+   "start": 53.0,
+   "duration": 2.0,
+   "purpose": "'Sampai suatu hari…': papan ON STRIKE masuk frame di depan kabin, Si Topi membeku, cahaya berubah dingin",
+   "action": "kamera push-in ke Si Topi di kabin yang terbuka, rekan pekerja lewat di lantai depan mengangkat papan ON STRIKE (0.4-1.6 s), Si Topi membeku, senyum hilang (0.9 s)",
+   "scale": "MCU push-in",
+   "cameraPlan": "push-in",
+   "environment": {
+    "kit": "car",
+    "seed": 131,
+    "props": {
+     "mode": "manual",
+     "ride": [
+      [
+       0,
+       0
+      ]
+     ],
+     "lever": [
+      [
+       0,
+       0
+      ]
+     ],
+     "gate": [
+      [
+       0,
+       0.0
+      ]
+     ]
+    }
+   },
+   "lighting": "car_1930",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.24,
+      0,
+      0.3
+     ],
+     "facing": -0.38,
+     "expression": "smirk",
+     "accessories": [
+      "white_gloves",
+      "epaulettes",
+      "aiguillette",
+      "service_stripes"
+     ],
+     "state": "lever",
+     "expressionChanges": [
+      {
+       "t": 0.9,
+       "expression": "shocked"
+      }
+     ]
+    },
+    {
+     "id": "piket1",
+     "position": [
+      -1.4,
+      0,
+      1.5
+     ],
+     "facing": 0,
+     "expression": "angry",
+     "state": "placard",
+     "walk": {
+      "to": [
+       1.4,
+       0,
+       1.6
+      ],
+      "start": 0.3,
+      "end": 1.9
+     }
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "path": [
+     [
+      -0.25,
+      1.6,
+      0.7
+     ],
+     [
+      -0.15,
+      1.6,
+      -0.1
+     ]
+    ],
+    "target": [
+     [
+      0.24,
+      1.5,
+      0.3
+     ],
+     [
+      0.24,
+      1.55,
+      0.3
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "hand_path",
+     "p": [
+      0.5,
+      1.25,
+      0.65
+     ],
+     "hand": "topi",
+     "keys": [
+      [
+       0.0,
+       0.5,
+       1.25,
+       0.65
+      ],
+      [
+       2.0,
+       0.5,
+       1.25,
+       0.65
+      ]
+     ],
+     "span": [
+      0.0,
+      2.0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "suspense_sting",
+     "volume": 0.5
+    },
+    {
+     "t": 0.5,
+     "name": "foot_step",
+     "volume": 0.35
+    },
+    {
+     "t": 1.0,
+     "name": "foot_step",
+     "volume": 0.35
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "Sampai suatu hari… tahun",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:40",
+    "sun_direction": [
+     0.05,
+     0.36,
+     0.93
+    ],
+    "weather": "dalam kabin lift manual 1930-an: bohlam hangat, lampu koridor tiap lantai, cahaya siang hanya masuk lewat bukaan pintu lantai"
+   },
+   "ambience": "car"
+  },
+  {
+   "id": "S28",
+   "part": 4,
+   "stage": 4,
+   "start": 55.0,
+   "duration": 2.6,
+   "purpose": "New York September 1945: barisan piket mogok berjalan di depan gedung kantor tinggi, papan ON STRIKE, taksi kuning lewat",
+   "action": "piket mengangkat papan naik-turun, taksi dan mobil 1940-an lewat, uap dari lubang got; kamera crane turun pelan setinggi mata",
+   "scale": "wide",
+   "cameraPlan": "establishing: crane turun",
+   "environment": {
+    "kit": "street",
+    "seed": 139,
+    "props": {
+     "pickets": true,
+     "traffic": 4
+    }
+   },
+   "lighting": "street_1945",
+   "characters": [
+    {
+     "id": "piket",
+     "position": [
+      6.0,
+      0.15,
+      3.0
+     ],
+     "facing": -0.38,
+     "expression": "angry",
+     "state": "placard",
+     "offGround": "berdiri di trotoar StreetKit (kerb 0.15 m)"
+    }
+   ],
+   "camera": {
+    "fov": 74,
+    "path": [
+     [
+      -2.6,
+      1.6,
+      11.0
+     ],
+     [
+      -2.2,
+      1.5,
+      9.8
+     ]
+    ],
+    "target": [
+     [
+      6.0,
+      2.5,
+      -2.0
+     ],
+     [
+      6.0,
+      2.0,
+      -2.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "street_car",
+     "volume": 0.4
+    },
+    {
+     "t": 0.4,
+     "name": "crowd_murmur",
+     "volume": 0.4
+    },
+    {
+     "t": 1.6,
+     "name": "angry_mutter",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "status": "DONE",
+   "narration": "seribu sembilan ratus empat puluh lima, lima belas",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:00",
+    "sun_direction": [
+     0.8,
+     0.59,
+     -0.16
+    ],
+    "weather": "New York, 24 September 1945 pagi: matahari rendah dari timur menyayat di sela gedung, asap knalpot tipis"
+   },
+   "ambience": "street",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "cut ke lokasi lain (car -> street, koordinat kit berbeda)"
+    },
+    {
+     "field": "camera",
+     "reason": "cut ke lokasi lain (car -> street, koordinat kit berbeda)"
+    }
+   ]
+  },
+  {
+   "id": "S29",
+   "part": 4,
+   "stage": 4,
+   "start": 57.6,
+   "duration": 2.4,
+   "purpose": "Si Topi ikut barisan piket memegang papan ON STRIKE tinggi-tinggi, wajah tegas; kamera tracking di sampingnya",
+   "action": "Si Topi berjalan di trotoar mengangkat papan (state placard), rekan di belakang; kamera tracking samping setinggi mata",
+   "scale": "medium tracking",
+   "cameraPlan": "tracking samping",
+   "environment": {
+    "kit": "street",
+    "seed": 139,
+    "props": {
+     "pickets": true,
+     "traffic": 4
+    }
+   },
+   "lighting": "street_1945",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      5.2,
+      0.15,
+      6.0
+     ],
+     "facing": 0,
+     "expression": "angry",
+     "accessories": [
+      "white_gloves",
+      "epaulettes",
+      "aiguillette",
+      "service_stripes",
+      "placard_hand"
+     ],
+     "state": "placard",
+     "walk": {
+      "to": [
+       5.2,
+       0.15,
+       3.6
+      ],
+      "start": 0.0,
+      "end": 2.4
+     },
+     "offGround": "berdiri di trotoar StreetKit (kerb 0.15 m)"
+    },
+    {
+     "id": "piket1",
+     "position": [
+      5.6,
+      0.15,
+      7.6
+     ],
+     "facing": 0,
+     "expression": "angry",
+     "state": "placard",
+     "walk": {
+      "to": [
+       5.6,
+       0.15,
+       5.2
+      ],
+      "start": 0.0,
+      "end": 2.4
+     },
+     "offGround": "berdiri di trotoar StreetKit (kerb 0.15 m)"
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "path": [
+     [
+      3.2,
+      1.6,
+      7.6
+     ],
+     [
+      3.2,
+      1.6,
+      5.2
+     ]
+    ],
+    "target": [
+     [
+      5.2,
+      1.7,
+      6.0
+     ],
+     [
+      5.2,
+      1.7,
+      3.6
+     ]
+    ],
+    "easing": "linear"
+   },
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "crowd_murmur",
+     "volume": 0.4
+    },
+    {
+     "t": 0.3,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 0.9,
+     "name": "foot_step",
+     "volume": 0.3
+    },
+    {
+     "t": 1.5,
+     "name": "foot_step",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "ribu pekerja gedung di New York mogok.",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:00",
+    "sun_direction": [
+     0.8,
+     0.59,
+     -0.16
+    ],
+    "weather": "New York, 24 September 1945 pagi: matahari rendah dari timur menyayat di sela gedung, asap knalpot tipis"
+   },
+   "ambience": "street"
+  },
+  {
+   "id": "S30",
+   "part": 4,
+   "stage": 4,
+   "start": 60.0,
+   "duration": 2.6,
+   "purpose": "pekerja kantor berkerumun di trotoar menatap gedung; crane naik ke jendela lantai atas yang kosong",
+   "action": "pekerja menengadah dan menggeleng (0.5 s), satu orang melihat jam tangan; kamera crane naik dari kerumunan ke lantai atas",
+   "scale": "wide crane",
+   "cameraPlan": "crane naik",
+   "environment": {
+    "kit": "street",
+    "seed": 139,
+    "props": {
+     "pickets": true,
+     "traffic": 2
+    }
+   },
+   "lighting": "street_1945",
+   "characters": [
+    {
+     "id": "pekerja",
+     "position": [
+      -5.4,
+      0.15,
+      2.0
+     ],
+     "facing": 2.303,
+     "expression": "sad",
+     "offGround": "berdiri di trotoar StreetKit (kerb 0.15 m)"
+    }
+   ],
+   "camera": {
+    "fov": 72,
+    "path": [
+     [
+      -1.5,
+      1.6,
+      6.0
+     ],
+     [
+      -1.8,
+      6.5,
+      5.0
+     ]
+    ],
+    "target": [
+     [
+      -6.0,
+      2.0,
+      -2.0
+     ],
+     [
+      -8.0,
+      22.0,
+      -8.0
+     ]
+    ],
+    "easing": "easeInOutCubic",
+    "angle": "crane"
+   },
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "crowd_murmur",
+     "volume": 0.45
+    },
+    {
+     "t": 1.0,
+     "name": "sigh_breath",
+     "volume": 0.3
+    },
+    {
+     "t": 0.2,
+     "name": "street_car",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "narration": "Satu setengah juta orang nggak bisa naik ke kantor!",
+   "subjectOffscreen": "crane naik ke jendela kantor yang gelap",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:00",
+    "sun_direction": [
+     0.8,
+     0.59,
+     -0.16
+    ],
+    "weather": "New York, 24 September 1945 pagi: matahari rendah dari timur menyayat di sela gedung, asap knalpot tipis"
+   },
+   "ambience": "street"
+  },
+  {
+   "id": "S31",
+   "part": 4,
+   "stage": 4,
+   "start": 62.6,
+   "duration": 2.0,
+   "purpose": "lobi saat mogok: karung surat menumpuk, pintu lift kuningan tertutup dengan tulisan OUT OF SERVICE, lampu dinding mati",
+   "action": "kamera dolly maju setinggi mata melewati tumpukan karung ke pintu lift yang tertutup; debu melayang di cahaya kelabu",
+   "scale": "medium wide",
+   "cameraPlan": "establishing: dolly maju",
+   "environment": {
+    "kit": "lobby",
+    "seed": 113,
+    "props": {
+     "sacks": true,
+     "placards": true,
+     "notice": "OUT OF|SERVICE"
+    }
+   },
+   "lighting": "lobby_1945",
+   "characters": [],
+   "camera": {
+    "fov": 68,
+    "path": [
+     [
+      2.4,
+      1.55,
+      3.4
+     ],
+     [
+      1.9,
+      1.55,
+      2.6
+     ]
+    ],
+    "target": [
+     [
+      0,
+      1.5,
+      -3.0
+     ],
+     [
+      0,
+      1.5,
+      -3.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "clock_tick",
+     "volume": 0.3
+    },
+    {
+     "t": 1.0,
+     "name": "paper_rustle",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "status": "DONE",
+   "narration": "Pemilik gedung sadar, mereka",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "10:00",
+    "sun_direction": [
+     -0.89,
+     0.45,
+     0.18
+    ],
+    "weather": "lobi yang sama saat mogok: langit mendung lewat jendela, lampu dinding mati, karung surat menumpuk"
+   },
+   "ambience": "lobby_strike",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "cut ke lokasi lain (street -> lobby, koordinat kit berbeda)"
+    },
+    {
+     "field": "camera",
+     "reason": "cut ke lokasi lain (street -> lobby, koordinat kit berbeda)"
+    }
+   ]
+  },
+  {
+   "id": "S32",
+   "part": 4,
+   "stage": 4,
+   "start": 64.6,
+   "duration": 2.0,
+   "purpose": "pemilik gedung bertopi fedora menatap pintu lift yang tertutup, menghela napas panjang, sadar betapa tergantungnya pada operator",
+   "action": "pemilik menatap pintu (0-0.8 s), menoleh ke kamera, bahu turun dan menghela (1.0 s); kamera push-in pelan",
+   "scale": "medium",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "lobby",
+    "seed": 113,
+    "props": {
+     "sacks": true,
+     "placards": true,
+     "notice": "OUT OF|SERVICE"
+    }
+   },
+   "lighting": "lobby_1945",
+   "characters": [
+    {
+     "id": "pemilik",
+     "position": [
+      0.6,
+      0,
+      -1.4
+     ],
+     "facing": -1.43,
+     "expression": "sad",
+     "expressionChanges": [
+      {
+       "t": 1.0,
+       "expression": "deadpan"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 48,
+    "path": [
+     [
+      -0.6,
+      1.55,
+      0.6
+     ],
+     [
+      -0.4,
+      1.55,
+      0.2
+     ]
+    ],
+    "target": [
+     [
+      0.6,
+      1.55,
+      -1.4
+     ],
+     [
+      0.6,
+      1.55,
+      -1.4
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 1.0,
+     "name": "sigh_breath",
+     "volume": 0.5
+    },
+    {
+     "t": 0.0,
+     "name": "clock_tick",
+     "volume": 0.25
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "tergantung banget sama operator.",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "10:00",
+    "sun_direction": [
+     -0.89,
+     0.45,
+     0.18
+    ],
+    "weather": "lobi yang sama saat mogok: langit mendung lewat jendela, lampu dinding mati, karung surat menumpuk"
+   },
+   "ambience": "lobby_strike"
+  },
+  {
+   "id": "S33",
+   "part": 4,
+   "stage": 4,
+   "start": 66.6,
+   "duration": 2.4,
+   "purpose": "Dallas 1950: pintu stainless lift otomatis membuka, kabin terang tanpa operator, panel tombol menyala",
+   "action": "ding, pintu stainless membuka (0.2-1.0 s), kabin kosong bercahaya neon; kamera dolly maju dari lobi setinggi mata",
+   "scale": "wide",
+   "cameraPlan": "establishing: dolly maju",
+   "environment": {
+    "kit": "car",
+    "seed": 131,
+    "props": {
+     "mode": "auto",
+     "ride": [
+      [
+       0,
+       0
+      ]
+     ],
+     "gate": [
+      [
+       66.8,
+       1.0
+      ],
+      [
+       67.6,
+       0.0
+      ]
+     ],
+     "buttons": [
+      67.8,
+      75.6
+     ]
+    }
+   },
+   "lighting": "car_1950",
+   "characters": [],
+   "camera": {
+    "fov": 70,
+    "path": [
+     [
+      0.2,
+      1.55,
+      4.6
+     ],
+     [
+      0.15,
+      1.55,
+      3.9
+     ]
+    ],
+    "target": [
+     [
+      0.0,
+      1.3,
+      -0.6
+     ],
+     [
+      0.0,
+      1.3,
+      -0.6
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "lift_ding",
+     "volume": 0.6
+    },
+    {
+     "t": 0.2,
+     "name": "lift_door",
+     "volume": 0.55
+    }
+   ],
+   "transition_out": "hard_cut",
+   "status": "DONE",
+   "narration": "Tahun seribu sembilan ratus lima puluh,",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "12:00",
+    "sun_direction": [
+     0.04,
+     0.33,
+     0.94
+    ],
+    "weather": "Dallas 1950: kabin otomatis stainless, lampu neon dingin, cahaya siang lewat pintu yang terbuka"
+   },
+   "ambience": "car_auto",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "cut ke lokasi lain (lobby -> car, koordinat kit berbeda)"
+    },
+    {
+     "field": "camera",
+     "reason": "cut ke lokasi lain (lobby -> car, koordinat kit berbeda)"
+    }
+   ]
+  },
+  {
+   "id": "S34",
+   "part": 4,
+   "stage": 4,
+   "start": 69.0,
+   "duration": 2.4,
+   "purpose": "CU: tombol lantai menyala satu per satu, tombol darurat merah berdenyut",
+   "action": "jari penumpang menekan tombol (0.2 s), lampu tombol menyala berurutan, tombol darurat merah berdenyut (1.4 s); kamera slide pelan",
+   "scale": "CU",
+   "cameraPlan": "slide pelan",
+   "environment": {
+    "kit": "car",
+    "seed": 131,
+    "props": {
+     "mode": "auto",
+     "ride": [
+      [
+       0,
+       0
+      ]
+     ],
+     "gate": [
+      [
+       0,
+       1.0
+      ]
+     ],
+     "buttons": [
+      68.0,
+      78.0
+     ],
+     "alarm": 70.4
+    }
+   },
+   "lighting": "car_1950",
+   "characters": [
+    {
+     "id": "penumpang50",
+     "position": [
+      0.3,
+      0,
+      -0.1
+     ],
+     "facing": 0.374,
+     "expression": "thinking"
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      0.25,
+      1.2,
+      0.35
+     ],
+     [
+      0.3,
+      1.18,
+      0.3
+     ]
+    ],
+    "target": [
+     [
+      0.75,
+      1.15,
+      0.5
+     ],
+     [
+      0.75,
+      1.1,
+      0.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "hand_path",
+     "p": [
+      0.6,
+      1.1,
+      0.3
+     ],
+     "hand": "penumpang50",
+     "keys": [
+      [
+       0.0,
+       0.6,
+       1.1,
+       0.3
+      ],
+      [
+       0.2,
+       0.72,
+       1.2,
+       0.5
+      ],
+      [
+       0.6,
+       0.6,
+       1.0,
+       0.25
+      ]
+     ],
+     "span": [
+      0.0,
+      0.7
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "button_beep",
+     "volume": 0.5
+    },
+    {
+     "t": 0.5,
+     "name": "button_beep",
+     "volume": 0.35
+    },
+    {
+     "t": 1.4,
+     "name": "bell_ring",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "lift pertama tanpa operator dipasang di Dallas.",
+   "subjectOffscreen": "insert jari menekan tombol",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "12:00",
+    "sun_direction": [
+     0.04,
+     0.33,
+     0.94
+    ],
+    "weather": "Dallas 1950: kabin otomatis stainless, lampu neon dingin, cahaya siang lewat pintu yang terbuka"
+   },
+   "ambience": "car_auto"
+  },
+  {
+   "id": "S35",
+   "part": 4,
+   "stage": 4,
+   "start": 71.4,
+   "duration": 3.0,
+   "purpose": "penumpang ragu sendirian di kabin otomatis; pengeras suara berdenyut dengan suara rekaman, penumpang tenang kembali",
+   "action": "penumpang menatap sekeliling cemas (0-1.0 s), cincin suara berdenyut dari pengeras suara (0.8-2.6 s), penumpang menghela lega dan mengangguk (2.0 s)",
+   "scale": "MCU",
+   "cameraPlan": "push-in pelan",
+   "environment": {
+    "kit": "car",
+    "seed": 131,
+    "props": {
+     "mode": "auto",
+     "ride": [
+      [
+       71.4,
+       0.0
+      ],
+      [
+       74.4,
+       4.0
+      ]
+     ],
+     "gate": [
+      [
+       0,
+       1.0
+      ]
+     ],
+     "buttons": [
+      68.0,
+      80.4
+     ],
+     "speaker": [
+      72.2,
+      74.0
+     ]
+    }
+   },
+   "lighting": "car_1950",
+   "characters": [
+    {
+     "id": "penumpang50",
+     "position": [
+      0.3,
+      0,
+      -0.1
+     ],
+     "facing": -0.38,
+     "expression": "scared",
+     "expressionChanges": [
+      {
+       "t": 2.0,
+       "expression": "smirk"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "path": [
+     [
+      -0.5,
+      1.55,
+      -0.28
+     ],
+     [
+      -0.45,
+      1.55,
+      -0.35
+     ]
+    ],
+    "target": [
+     [
+      -0.1,
+      1.55,
+      -0.3
+     ],
+     [
+      -0.1,
+      1.6,
+      -0.3
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "machine_hum",
+     "volume": 0.35
+    },
+    {
+     "t": 0.8,
+     "name": "line_crackle",
+     "volume": 0.35
+    },
+    {
+     "t": 2.0,
+     "name": "sigh_breath",
+     "volume": 0.35
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "Ada tombol darurat, ada suara rekaman yang nenangin…",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "12:00",
+    "sun_direction": [
+     0.04,
+     0.33,
+     0.94
+    ],
+    "weather": "Dallas 1950: kabin otomatis stainless, lampu neon dingin, cahaya siang lewat pintu yang terbuka"
+   },
+   "ambience": "car_auto"
+  },
+  {
+   "id": "S36",
+   "part": 4,
+   "stage": 4,
+   "start": 74.4,
+   "duration": 1.6,
+   "purpose": "Si Topi di kabin manual yang redup melepas sarung tangan putih dan meletakkannya di atas tuas",
+   "action": "menarik lepas sarung tangan (state glove_tug 0-0.7 s), meletakkannya di gagang tuas (0.9 s), menunduk; kamera push-in",
+   "scale": "MCU",
+   "cameraPlan": "push-in",
+   "environment": {
+    "kit": "car",
+    "seed": 131,
+    "props": {
+     "mode": "manual",
+     "ride": [
+      [
+       0,
+       0
+      ]
+     ],
+     "lever": [
+      [
+       0,
+       0
+      ]
+     ],
+     "gate": [
+      [
+       0,
+       0.0
+      ]
+     ],
+     "gloves": false
+    }
+   },
+   "lighting": "car_1930",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.24,
+      0,
+      0.3
+     ],
+     "facing": -0.38,
+     "expression": "sad",
+     "accessories": [
+      "epaulettes",
+      "aiguillette",
+      "service_stripes",
+      "white_gloves"
+     ],
+     "state": "glove_tug",
+     "expressionChanges": [
+      {
+       "t": 0.9,
+       "expression": "sad"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "path": [
+     [
+      -0.45,
+      1.6,
+      0.62
+     ],
+     [
+      -0.4,
+      1.6,
+      0.56
+     ]
+    ],
+    "target": [
+     [
+      0.24,
+      1.5,
+      0.3
+     ],
+     [
+      0.24,
+      1.48,
+      0.3
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "extras": [
+    {
+     "type": "hand_path",
+     "p": [
+      0.3,
+      1.2,
+      0.35
+     ],
+     "hand": "topi",
+     "keys": [
+      [
+       0.7,
+       0.3,
+       1.2,
+       0.35
+      ],
+      [
+       1.0,
+       0.5,
+       1.25,
+       0.65
+      ],
+      [
+       1.6,
+       0.5,
+       1.25,
+       0.65
+      ]
+     ],
+     "span": [
+      0.75,
+      1.6
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.1,
+     "name": "cloth_rustle",
+     "volume": 0.45
+    },
+    {
+     "t": 0.95,
+     "name": "cloth_rustle",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "dissolve",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "dan tuasnya",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:40",
+    "sun_direction": [
+     0.05,
+     0.36,
+     0.93
+    ],
+    "weather": "dalam kabin lift manual 1930-an: bohlam hangat, lampu koridor tiap lantai, cahaya siang hanya masuk lewat bukaan pintu lantai"
+   },
+   "ambience": "car"
+  },
+  {
+   "id": "S37",
+   "part": 4,
+   "stage": 4,
+   "start": 76.0,
+   "duration": 1.5,
+   "purpose": "CU: dudukan tuas yang kosong, sepasang sarung tangan putih tergeletak di bawahnya; cahaya bohlam meredup",
+   "action": "cahaya meredup pelan (flicker lemah 0.3-1.2 s), kamera push-in ke dudukan kosong; sarung tangan diam",
+   "scale": "CU",
+   "cameraPlan": "push-in",
+   "environment": {
+    "kit": "car",
+    "seed": 131,
+    "props": {
+     "mode": "manual",
+     "ride": [
+      [
+       0,
+       0
+      ]
+     ],
+     "lever": [
+      [
+       0,
+       0
+      ]
+     ],
+     "gate": [
+      [
+       0,
+       0.0
+      ]
+     ],
+     "empty": true,
+     "flicker": [
+      76.3,
+      77.2
+     ]
+    }
+   },
+   "lighting": "car_1930",
+   "characters": [],
+   "camera": {
+    "fov": 40,
+    "path": [
+     [
+      0.2,
+      1.3,
+      0.25
+     ],
+     [
+      0.3,
+      1.25,
+      0.38
+     ]
+    ],
+    "target": [
+     [
+      0.5,
+      1.08,
+      0.63
+     ],
+     [
+      0.5,
+      1.07,
+      0.63
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.3,
+     "name": "lamp_buzz",
+     "volume": 0.35
+    },
+    {
+     "t": 0.9,
+     "name": "sigh_breath",
+     "volume": 0.25
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "camera_rest"
+   },
+   "status": "DONE",
+   "narration": "pun hilang.",
+   "foregroundProps": [
+    "kotak tuas"
+   ],
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:40",
+    "sun_direction": [
+     0.05,
+     0.36,
+     0.93
+    ],
+    "weather": "dalam kabin lift manual 1930-an: bohlam hangat, lampu koridor tiap lantai, cahaya siang hanya masuk lewat bukaan pintu lantai"
+   },
+   "ambience": "car"
+  },
+  {
+   "id": "S38",
+   "part": 5,
+   "stage": 5,
+   "start": 77.5,
+   "duration": 2.0,
+   "purpose": "hat transfer: pillbox merah marun terangkat, berputar dan berganti menjadi topi penjaga mercusuar biru tua",
+   "action": "pillbox terangkat (0.2 s), berputar, berganti topi penjaga mercusuar (0.2-1.2 s); Si Topi kaget lalu tersenyum",
+   "scale": "MCU",
+   "cameraPlan": "push-in",
+   "environment": {
+    "kit": "car",
+    "seed": 131,
+    "props": {
+     "mode": "manual",
+     "ride": [
+      [
+       0,
+       0
+      ]
+     ],
+     "lever": [
+      [
+       0,
+       0
+      ]
+     ],
+     "gate": [
+      [
+       0,
+       0.0
+      ]
+     ],
+     "empty": true
+    }
+   },
+   "lighting": "car_1930",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      0.24,
+      0,
+      0.3
+     ],
+     "facing": -0.38,
+     "expression": "sad",
+     "accessories": [
+      "epaulettes",
+      "aiguillette",
+      "service_stripes"
+     ],
+     "hatSwap": {
+      "at": 0.2,
+      "dur": 1.0,
+      "to": "keeper_cap",
+      "toColor": "#1c2a44"
+     },
+     "expressionChanges": [
+      {
+       "t": 0.2,
+       "expression": "shocked"
+      },
+      {
+       "t": 1.2,
+       "expression": "smug"
+      }
+     ]
+    }
+   ],
+   "hatTransfer": {
+    "fromHat": "pillbox",
+    "toHat": "keeper_cap",
+    "nextProfession": "penjaga mercusuar (lighthouse keeper)",
+    "at": 0.2
+   },
+   "camera": {
+    "fov": 42,
+    "path": [
+     [
+      -0.55,
+      1.6,
+      0.62
+     ],
+     [
+      -0.5,
+      1.62,
+      0.55
+     ]
+    ],
+    "target": [
+     [
+      0.24,
+      1.55,
+      0.3
+     ],
+     [
+      0.24,
+      1.6,
+      0.3
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "hat_whoosh",
+     "volume": 0.6
+    },
+    {
+     "t": 1.2,
+     "name": "hat_settle",
+     "volume": 0.5
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "captionY": 0.86,
+   "status": "DONE",
+   "narration": "Topi berikutnya: penjaga mercusuar.",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "08:40",
+    "sun_direction": [
+     0.05,
+     0.36,
+     0.93
+    ],
+    "weather": "dalam kabin lift manual 1930-an: bohlam hangat, lampu koridor tiap lantai, cahaya siang hanya masuk lewat bukaan pintu lantai"
+   },
+   "ambience": "car"
+  },
+  {
+   "id": "S39",
+   "part": 5,
+   "stage": 5,
+   "start": 79.5,
+   "duration": 2.0,
+   "purpose": "teaser: tanjung berbatu senja, mercusuar merah-putih menyala dan sorotnya menyapu, Si Topi bertopi penjaga berjalan di jalur ke menara",
+   "action": "Si Topi berjalan ke arah menara (0-2.0 s), sorot lampu berputar, camar melayang; kamera dolly samping",
+   "scale": "wide",
+   "cameraPlan": "dolly samping",
+   "environment": {
+    "kit": "lighthouse",
+    "seed": 149,
+    "props": {
+     "beam": 0.9
+    }
+   },
+   "lighting": "lighthouse_dusk",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      2.6,
+      0,
+      2.6
+     ],
+     "facing": 0,
+     "expression": "smirk",
+     "accessories": [
+      "epaulettes"
+     ],
+     "hat": "keeper_cap",
+     "hatColor": "#1c2a44",
+     "walk": {
+      "to": [
+       1.6,
+       0,
+       0.6
+      ],
+      "start": 0.0,
+      "end": 2.0
+     }
+    }
+   ],
+   "camera": {
+    "fov": 70,
+    "path": [
+     [
+      7.0,
+      1.6,
+      9.0
+     ],
+     [
+      5.8,
+      1.7,
+      9.4
+     ]
+    ],
+    "target": [
+     [
+      0.5,
+      4.0,
+      -3.0
+     ],
+     [
+      0.4,
+      4.4,
+      -3.0
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "wind_gust",
+     "volume": 0.4
+    },
+    {
+     "t": 0.8,
+     "name": "foot_step",
+     "volume": 0.3
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "continuityExceptions": [
+    {
+     "field": "characters",
+     "reason": "cut ke lokasi lain (car -> lighthouse, koordinat kit berbeda)"
+    },
+    {
+     "field": "camera",
+     "reason": "cut ke lokasi lain (car -> lighthouse, koordinat kit berbeda)"
+    }
+   ],
+   "status": "DONE",
+   "narration": "Satu topi lagi pensiun.",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "18:40",
+    "sun_direction": [
+     -0.82,
+     0.16,
+     -0.55
+    ],
+    "weather": "teaser: tanjung berbatu senja, matahari di atas cakrawala laut, lampu mercusuar menyala dan menyapu"
+   },
+   "ambience": "sea"
+  },
+  {
+   "id": "S40",
+   "part": 5,
+   "stage": 5,
+   "start": 81.5,
+   "duration": 2.3,
+   "purpose": "outro: wide mercusuar, sorot lampu lewat di atas kamera, langit ungu; kamera bergerak pelan (M-036)",
+   "action": "sorot lampu menyapu melewati kamera (0.8 s), Si Topi berdiri kecil di kaki menara melambai; kamera crane naik pelan 0.5 m",
+   "scale": "wide",
+   "cameraPlan": "crane naik pelan",
+   "environment": {
+    "kit": "lighthouse",
+    "seed": 149,
+    "props": {
+     "beam": 0.9
+    }
+   },
+   "lighting": "lighthouse_dusk",
+   "characters": [
+    {
+     "id": "topi",
+     "position": [
+      1.6,
+      0,
+      0.6
+     ],
+     "facing": -0.38,
+     "expression": "smirk",
+     "accessories": [
+      "epaulettes"
+     ],
+     "state": "wave",
+     "hat": "keeper_cap",
+     "hatColor": "#1c2a44"
+    }
+   ],
+   "camera": {
+    "fov": 74,
+    "path": [
+     [
+      9.0,
+      1.6,
+      12.0
+     ],
+     [
+      8.6,
+      2.1,
+      11.4
+     ]
+    ],
+    "target": [
+     [
+      0.0,
+      5.5,
+      -3.5
+     ],
+     [
+      0.0,
+      6.0,
+      -3.5
+     ]
+    ],
+    "easing": "easeInOutCubic"
+   },
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "wind_gust",
+     "volume": 0.35
+    },
+    {
+     "t": 0.8,
+     "name": "wink_ting",
+     "volume": 0.25
+    }
+   ],
+   "transition_out": "hard_cut",
+   "cutType": "new_angle",
+   "partEnd": {
+    "calm": true,
+    "type": "camera_rest"
+   },
+   "status": "DONE",
+   "narration": "",
+   "ground_y": 0,
+   "world": {
+    "time_of_day": "18:40",
+    "sun_direction": [
+     -0.82,
+     0.16,
+     -0.55
+    ],
+    "weather": "teaser: tanjung berbatu senja, matahari di atas cakrawala laut, lampu mercusuar menyala dan menyapu"
+   },
+   "ambience": "sea"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Kenapa",
+   "from": 6,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "kamu",
+   "from": 18,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "dulu",
+   "from": 24,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "nggak",
+   "from": 30,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "bisa",
+   "from": 36,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "nyetir",
+   "from": 42,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "lift",
+   "from": 51,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "sendiri",
+   "from": 54,
+   "durationInFrames": 21,
+   "emphasis": false
+  },
+  {
+   "text": "Tahun",
+   "from": 81,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "seribu",
+   "from": 90,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "delapan",
+   "from": 100,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "ratus",
+   "from": 110,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "lima",
+   "from": 120,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "puluh",
+   "from": 130,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "empat",
+   "from": 140,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "Elisha",
+   "from": 150,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "Otis",
+   "from": 162,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "berdiri",
+   "from": 174,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "di",
+   "from": 186,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "atas",
+   "from": 189,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "lift",
+   "from": 198,
+   "durationInFrames": 21,
+   "emphasis": false
+  },
+  {
+   "text": "terus",
+   "from": 219,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "talinya",
+   "from": 225,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "dipotong",
+   "from": 237,
+   "durationInFrames": 27,
+   "emphasis": true
+  },
+  {
+   "text": "Liftnya",
+   "from": 264,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "nggak",
+   "from": 276,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "jatuh",
+   "from": 279,
+   "durationInFrames": 30,
+   "emphasis": true
+  },
+  {
+   "text": "Gedung",
+   "from": 309,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "pun",
+   "from": 318,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "makin",
+   "from": 324,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "tinggi",
+   "from": 330,
+   "durationInFrames": 24,
+   "emphasis": false
+  },
+  {
+   "text": "Tapi",
+   "from": 354,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "liftnya",
+   "from": 363,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "disetir",
+   "from": 372,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "pakai",
+   "from": 387,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "tuas",
+   "from": 393,
+   "durationInFrames": 23,
+   "emphasis": true
+  },
+  {
+   "text": "Lift",
+   "from": 444,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "tanpa",
+   "from": 450,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "sopir",
+   "from": 459,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "sebenernya",
+   "from": 468,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "udah",
+   "from": 477,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "ada",
+   "from": 486,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "sekitar",
+   "from": 495,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "tahun",
+   "from": 504,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "seribu",
+   "from": 516,
+   "durationInFrames": 14,
+   "emphasis": false
+  },
+  {
+   "text": "sembilan",
+   "from": 530,
+   "durationInFrames": 14,
+   "emphasis": false
+  },
+  {
+   "text": "ratus",
+   "from": 544,
+   "durationInFrames": 20,
+   "emphasis": false
+  },
+  {
+   "text": "orang",
+   "from": 564,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "masuk",
+   "from": 570,
+   "durationInFrames": 21,
+   "emphasis": false
+  },
+  {
+   "text": "lihat",
+   "from": 591,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "kosong",
+   "from": 597,
+   "durationInFrames": 24,
+   "emphasis": true
+  },
+  {
+   "text": "langsung",
+   "from": 621,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "keluar",
+   "from": 636,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "lagi",
+   "from": 645,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "Jadi",
+   "from": 669,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "tiap",
+   "from": 684,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "lift",
+   "from": 693,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "ada",
+   "from": 705,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "sopirnya",
+   "from": 708,
+   "durationInFrames": 30,
+   "emphasis": true
+  },
+  {
+   "text": "Seragam",
+   "from": 738,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "rapi",
+   "from": 747,
+   "durationInFrames": 24,
+   "emphasis": false
+  },
+  {
+   "text": "sarung",
+   "from": 771,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "tangan",
+   "from": 780,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "putih",
+   "from": 786,
+   "durationInFrames": 21,
+   "emphasis": true
+  },
+  {
+   "text": "Lantai",
+   "from": 807,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "berapa",
+   "from": 816,
+   "durationInFrames": 9,
+   "emphasis": true
+  },
+  {
+   "text": "Pak",
+   "from": 825,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "Pintu",
+   "from": 843,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "lipat",
+   "from": 849,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "ditarik",
+   "from": 858,
+   "durationInFrames": 24,
+   "emphasis": false
+  },
+  {
+   "text": "tuas",
+   "from": 882,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "didorong",
+   "from": 894,
+   "durationInFrames": 19,
+   "emphasis": false
+  },
+  {
+   "text": "naik",
+   "from": 921,
+   "durationInFrames": 27,
+   "emphasis": false
+  },
+  {
+   "text": "Nah",
+   "from": 948,
+   "durationInFrames": 24,
+   "emphasis": false
+  },
+  {
+   "text": "ini",
+   "from": 972,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "susahnya",
+   "from": 987,
+   "durationInFrames": 30,
+   "emphasis": true
+  },
+  {
+   "text": "Lift",
+   "from": 1017,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "tuas",
+   "from": 1026,
+   "durationInFrames": 12,
+   "emphasis": true
+  },
+  {
+   "text": "nggak",
+   "from": 1038,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "bisa",
+   "from": 1044,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "berhenti",
+   "from": 1050,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "rata",
+   "from": 1062,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "sendiri",
+   "from": 1068,
+   "durationInFrames": 24,
+   "emphasis": false
+  },
+  {
+   "text": "Lepas",
+   "from": 1092,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "kecepetan",
+   "from": 1104,
+   "durationInFrames": 24,
+   "emphasis": false
+  },
+  {
+   "text": "berhentinya",
+   "from": 1128,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "kurang",
+   "from": 1143,
+   "durationInFrames": 24,
+   "emphasis": true
+  },
+  {
+   "text": "Telat",
+   "from": 1167,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "dikit",
+   "from": 1176,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "kebablasan",
+   "from": 1194,
+   "durationInFrames": 33,
+   "emphasis": true
+  },
+  {
+   "text": "Operator",
+   "from": 1227,
+   "durationInFrames": 21,
+   "emphasis": false
+  },
+  {
+   "text": "jago",
+   "from": 1248,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "berhentinya",
+   "from": 1263,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "pas",
+   "from": 1278,
+   "durationInFrames": 21,
+   "emphasis": true
+  },
+  {
+   "text": "rata",
+   "from": 1299,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "sama",
+   "from": 1314,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "lantai",
+   "from": 1320,
+   "durationInFrames": 24,
+   "emphasis": false
+  },
+  {
+   "text": "Di",
+   "from": 1344,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "toko",
+   "from": 1347,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "serba",
+   "from": 1356,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "ada",
+   "from": 1365,
+   "durationInFrames": 18,
+   "emphasis": false
+  },
+  {
+   "text": "dia",
+   "from": 1383,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "juga",
+   "from": 1389,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "jadi",
+   "from": 1398,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "pemandu",
+   "from": 1404,
+   "durationInFrames": 19,
+   "emphasis": false
+  },
+  {
+   "text": "Lantai",
+   "from": 1431,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "tiga",
+   "from": 1437,
+   "durationInFrames": 21,
+   "emphasis": true
+  },
+  {
+   "text": "topi",
+   "from": 1458,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "dan",
+   "from": 1470,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "sarung",
+   "from": 1476,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "tangan",
+   "from": 1485,
+   "durationInFrames": 24,
+   "emphasis": false
+  },
+  {
+   "text": "Kalau",
+   "from": 1509,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "macet",
+   "from": 1515,
+   "durationInFrames": 21,
+   "emphasis": true
+  },
+  {
+   "text": "dia",
+   "from": 1536,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "yang",
+   "from": 1548,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "nenangin",
+   "from": 1551,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "penumpang",
+   "from": 1563,
+   "durationInFrames": 24,
+   "emphasis": false
+  },
+  {
+   "text": "Sampai",
+   "from": 1593,
+   "durationInFrames": 15,
+   "emphasis": true
+  },
+  {
+   "text": "suatu",
+   "from": 1608,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "hari",
+   "from": 1617,
+   "durationInFrames": 21,
+   "emphasis": false
+  },
+  {
+   "text": "tahun",
+   "from": 1638,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "seribu",
+   "from": 1650,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "sembilan",
+   "from": 1660,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "ratus",
+   "from": 1670,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "empat",
+   "from": 1680,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "puluh",
+   "from": 1690,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "lima",
+   "from": 1700,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "lima",
+   "from": 1710,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "belas",
+   "from": 1720,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "ribu",
+   "from": 1730,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "pekerja",
+   "from": 1740,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "gedung",
+   "from": 1752,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "di",
+   "from": 1764,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "New",
+   "from": 1767,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "York",
+   "from": 1773,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "mogok",
+   "from": 1782,
+   "durationInFrames": 20,
+   "emphasis": true
+  },
+  {
+   "text": "Satu",
+   "from": 1812,
+   "durationInFrames": 8,
+   "emphasis": false
+  },
+  {
+   "text": "setengah",
+   "from": 1820,
+   "durationInFrames": 7,
+   "emphasis": false
+  },
+  {
+   "text": "juta",
+   "from": 1827,
+   "durationInFrames": 6,
+   "emphasis": true
+  },
+  {
+   "text": "orang",
+   "from": 1833,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "nggak",
+   "from": 1842,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "bisa",
+   "from": 1845,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "naik",
+   "from": 1851,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "ke",
+   "from": 1857,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "kantor",
+   "from": 1860,
+   "durationInFrames": 22,
+   "emphasis": false
+  },
+  {
+   "text": "Pemilik",
+   "from": 1890,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "gedung",
+   "from": 1902,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "sadar",
+   "from": 1908,
+   "durationInFrames": 24,
+   "emphasis": false
+  },
+  {
+   "text": "mereka",
+   "from": 1932,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "tergantung",
+   "from": 1938,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "banget",
+   "from": 1950,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "sama",
+   "from": 1962,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "operator",
+   "from": 1968,
+   "durationInFrames": 23,
+   "emphasis": true
+  },
+  {
+   "text": "Tahun",
+   "from": 1998,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "seribu",
+   "from": 2010,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "sembilan",
+   "from": 2020,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "ratus",
+   "from": 2030,
+   "durationInFrames": 11,
+   "emphasis": false
+  },
+  {
+   "text": "lima",
+   "from": 2041,
+   "durationInFrames": 10,
+   "emphasis": false
+  },
+  {
+   "text": "puluh",
+   "from": 2051,
+   "durationInFrames": 19,
+   "emphasis": false
+  },
+  {
+   "text": "lift",
+   "from": 2070,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "pertama",
+   "from": 2079,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "tanpa",
+   "from": 2091,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "operator",
+   "from": 2100,
+   "durationInFrames": 15,
+   "emphasis": true
+  },
+  {
+   "text": "dipasang",
+   "from": 2115,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "di",
+   "from": 2130,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "Dallas",
+   "from": 2133,
+   "durationInFrames": 27,
+   "emphasis": true
+  },
+  {
+   "text": "Ada",
+   "from": 2160,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "tombol",
+   "from": 2166,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "darurat",
+   "from": 2175,
+   "durationInFrames": 24,
+   "emphasis": true
+  },
+  {
+   "text": "ada",
+   "from": 2199,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "suara",
+   "from": 2205,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "rekaman",
+   "from": 2211,
+   "durationInFrames": 15,
+   "emphasis": true
+  },
+  {
+   "text": "yang",
+   "from": 2226,
+   "durationInFrames": 3,
+   "emphasis": false
+  },
+  {
+   "text": "nenangin",
+   "from": 2229,
+   "durationInFrames": 23,
+   "emphasis": false
+  },
+  {
+   "text": "dan",
+   "from": 2265,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "tuasnya",
+   "from": 2271,
+   "durationInFrames": 12,
+   "emphasis": false
+  },
+  {
+   "text": "pun",
+   "from": 2283,
+   "durationInFrames": 6,
+   "emphasis": false
+  },
+  {
+   "text": "hilang",
+   "from": 2289,
+   "durationInFrames": 21,
+   "emphasis": true
+  },
+  {
+   "text": "Topi",
+   "from": 2328,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "berikutnya",
+   "from": 2337,
+   "durationInFrames": 27,
+   "emphasis": true
+  },
+  {
+   "text": "penjaga",
+   "from": 2364,
+   "durationInFrames": 15,
+   "emphasis": false
+  },
+  {
+   "text": "mercusuar",
+   "from": 2379,
+   "durationInFrames": 25,
+   "emphasis": true
+  },
+  {
+   "text": "Satu",
+   "from": 2415,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "topi",
+   "from": 2424,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "lagi",
+   "from": 2433,
+   "durationInFrames": 9,
+   "emphasis": false
+  },
+  {
+   "text": "pensiun",
+   "from": 2442,
+   "durationInFrames": 27,
+   "emphasis": true
+  }
+ ],
+ "audio": {
+  "vo": [
+   "narration_P1.mp3",
+   "narration_P2.mp3",
+   "narration_P3.mp3",
+   "narration_P4.mp3",
+   "narration_P5.mp3"
+  ],
+  "music": "music.mp3",
+  "musicBase": 0.45,
+  "duckGain": 0.4,
+  "attackFrames": 6,
+  "releaseFrames": 12,
+  "speechSpans": [
+   [
+    6,
+    66
+   ],
+   [
+    81,
+    255
+   ],
+   [
+    264,
+    411
+   ],
+   [
+    444,
+    654
+   ],
+   [
+    669,
+    909
+   ],
+   [
+    921,
+    939
+   ],
+   [
+    948,
+    963
+   ],
+   [
+    972,
+    1008
+   ],
+   [
+    1017,
+    1083
+   ],
+   [
+    1092,
+    1158
+   ],
+   [
+    1167,
+    1218
+   ],
+   [
+    1227,
+    1335
+   ],
+   [
+    1344,
+    1419
+   ],
+   [
+    1431,
+    1500
+   ],
+   [
+    1509,
+    1578
+   ],
+   [
+    1593,
+    1629
+   ],
+   [
+    1638,
+    1797
+   ],
+   [
+    1812,
+    1878
+   ],
+   [
+    1890,
+    1923
+   ],
+   [
+    1932,
+    1986
+   ],
+   [
+    1998,
+    2061
+   ],
+   [
+    2070,
+    2151
+   ],
+   [
+    2160,
+    2247
+   ],
+   [
+    2265,
+    2301
+   ],
+   [
+    2328,
+    2355
+   ],
+   [
+    2364,
+    2400
+   ],
+   [
+    2415,
+    2460
+   ]
+  ],
+  "ambience": {
+   "file": "ambience.mp3",
+   "volume": 0.25,
+   "coverage": [
+    0,
+    2514
+   ]
+  },
+  "sfx": [
+   {
+    "name": "lever_clunk",
+    "file": "lever_clunk.mp3",
+    "from": 0,
+    "durationInFrames": 15,
+    "volume": 0.7,
+    "shot": "S01"
+   },
+   {
+    "name": "car_jolt",
+    "file": "car_jolt.mp3",
+    "from": 6,
+    "durationInFrames": 16,
+    "volume": 0.6,
+    "shot": "S01"
+   },
+   {
+    "name": "machine_hum",
+    "file": "machine_hum.mp3",
+    "from": 8,
+    "durationInFrames": 73,
+    "volume": 0.4,
+    "shot": "S01"
+   },
+   {
+    "name": "machine_hum",
+    "file": "machine_hum.mp3",
+    "from": 39,
+    "durationInFrames": 73,
+    "volume": 0.35,
+    "shot": "S02"
+   },
+   {
+    "name": "finger_tap",
+    "file": "finger_tap.mp3",
+    "from": 50,
+    "durationInFrames": 5,
+    "volume": 0.4,
+    "shot": "S02"
+   },
+   {
+    "name": "crowd_murmur",
+    "file": "crowd_murmur.mp3",
+    "from": 78,
+    "durationInFrames": 61,
+    "volume": 0.4,
+    "shot": "S03"
+   },
+   {
+    "name": "crowd_cheer",
+    "file": "crowd_cheer.mp3",
+    "from": 114,
+    "durationInFrames": 61,
+    "volume": 0.25,
+    "shot": "S03"
+   },
+   {
+    "name": "cloth_whoosh",
+    "file": "cloth_whoosh.mp3",
+    "from": 156,
+    "durationInFrames": 15,
+    "volume": 0.4,
+    "shot": "S04"
+   },
+   {
+    "name": "crowd_murmur",
+    "file": "crowd_murmur.mp3",
+    "from": 174,
+    "durationInFrames": 61,
+    "volume": 0.3,
+    "shot": "S04"
+   },
+   {
+    "name": "axe_chop",
+    "file": "axe_chop.mp3",
+    "from": 225,
+    "durationInFrames": 19,
+    "volume": 0.7,
+    "shot": "S05"
+   },
+   {
+    "name": "rope_snap",
+    "file": "rope_snap.mp3",
+    "from": 228,
+    "durationInFrames": 22,
+    "volume": 0.75,
+    "shot": "S05"
+   },
+   {
+    "name": "gasp",
+    "file": "gasp.mp3",
+    "from": 234,
+    "durationInFrames": 13,
+    "volume": 0.5,
+    "shot": "S05"
+   },
+   {
+    "name": "pawl_clang",
+    "file": "pawl_clang.mp3",
+    "from": 262,
+    "durationInFrames": 37,
+    "volume": 0.7,
+    "shot": "S06"
+   },
+   {
+    "name": "crowd_cheer",
+    "file": "crowd_cheer.mp3",
+    "from": 276,
+    "durationInFrames": 61,
+    "volume": 0.5,
+    "shot": "S06"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 309,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S07"
+   },
+   {
+    "name": "hoof_clop",
+    "file": "hoof_clop.mp3",
+    "from": 327,
+    "durationInFrames": 73,
+    "volume": 0.3,
+    "shot": "S07"
+   },
+   {
+    "name": "lever_clunk",
+    "file": "lever_clunk.mp3",
+    "from": 360,
+    "durationInFrames": 15,
+    "volume": 0.6,
+    "shot": "S08"
+   },
+   {
+    "name": "machine_hum",
+    "file": "machine_hum.mp3",
+    "from": 372,
+    "durationInFrames": 73,
+    "volume": 0.35,
+    "shot": "S08"
+   },
+   {
+    "name": "lever_clunk",
+    "file": "lever_clunk.mp3",
+    "from": 420,
+    "durationInFrames": 15,
+    "volume": 0.5,
+    "shot": "S08"
+   },
+   {
+    "name": "lift_ding",
+    "file": "lift_ding.mp3",
+    "from": 435,
+    "durationInFrames": 49,
+    "volume": 0.6,
+    "shot": "S09"
+   },
+   {
+    "name": "lift_door",
+    "file": "lift_door.mp3",
+    "from": 438,
+    "durationInFrames": 31,
+    "volume": 0.5,
+    "shot": "S09"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 525,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S10"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 540,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S10"
+   },
+   {
+    "name": "gasp",
+    "file": "gasp.mp3",
+    "from": 570,
+    "durationInFrames": 13,
+    "volume": 0.45,
+    "shot": "S10"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 591,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S11"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 606,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S11"
+   },
+   {
+    "name": "lift_door",
+    "file": "lift_door.mp3",
+    "from": 630,
+    "durationInFrames": 31,
+    "volume": 0.45,
+    "shot": "S11"
+   },
+   {
+    "name": "lift_ding",
+    "file": "lift_ding.mp3",
+    "from": 668,
+    "durationInFrames": 49,
+    "volume": 0.6,
+    "shot": "S12"
+   },
+   {
+    "name": "lift_door",
+    "file": "lift_door.mp3",
+    "from": 669,
+    "durationInFrames": 31,
+    "volume": 0.5,
+    "shot": "S12"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 681,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S12"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 696,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S12"
+   },
+   {
+    "name": "cloth_rustle",
+    "file": "cloth_rustle.mp3",
+    "from": 738,
+    "durationInFrames": 16,
+    "volume": 0.45,
+    "shot": "S13"
+   },
+   {
+    "name": "cloth_rustle",
+    "file": "cloth_rustle.mp3",
+    "from": 774,
+    "durationInFrames": 16,
+    "volume": 0.3,
+    "shot": "S13"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 798,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S14"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 810,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S14"
+   },
+   {
+    "name": "gate_rattle",
+    "file": "gate_rattle.mp3",
+    "from": 846,
+    "durationInFrames": 31,
+    "volume": 0.6,
+    "shot": "S15"
+   },
+   {
+    "name": "lever_clunk",
+    "file": "lever_clunk.mp3",
+    "from": 870,
+    "durationInFrames": 15,
+    "volume": 0.35,
+    "shot": "S15"
+   },
+   {
+    "name": "lever_clunk",
+    "file": "lever_clunk.mp3",
+    "from": 888,
+    "durationInFrames": 15,
+    "volume": 0.6,
+    "shot": "S16"
+   },
+   {
+    "name": "car_jolt",
+    "file": "car_jolt.mp3",
+    "from": 900,
+    "durationInFrames": 16,
+    "volume": 0.5,
+    "shot": "S16"
+   },
+   {
+    "name": "machine_hum",
+    "file": "machine_hum.mp3",
+    "from": 903,
+    "durationInFrames": 73,
+    "volume": 0.4,
+    "shot": "S16"
+   },
+   {
+    "name": "machine_hum",
+    "file": "machine_hum.mp3",
+    "from": 942,
+    "durationInFrames": 73,
+    "volume": 0.5,
+    "shot": "S17"
+   },
+   {
+    "name": "rail_rumble",
+    "file": "rail_rumble.mp3",
+    "from": 951,
+    "durationInFrames": 61,
+    "volume": 0.4,
+    "shot": "S17"
+   },
+   {
+    "name": "machine_hum",
+    "file": "machine_hum.mp3",
+    "from": 993,
+    "durationInFrames": 73,
+    "volume": 0.4,
+    "shot": "S18"
+   },
+   {
+    "name": "rail_rumble",
+    "file": "rail_rumble.mp3",
+    "from": 1029,
+    "durationInFrames": 61,
+    "volume": 0.25,
+    "shot": "S18"
+   },
+   {
+    "name": "lever_clunk",
+    "file": "lever_clunk.mp3",
+    "from": 1077,
+    "durationInFrames": 15,
+    "volume": 0.55,
+    "shot": "S19"
+   },
+   {
+    "name": "car_jolt",
+    "file": "car_jolt.mp3",
+    "from": 1086,
+    "durationInFrames": 16,
+    "volume": 0.5,
+    "shot": "S19"
+   },
+   {
+    "name": "angry_mutter",
+    "file": "angry_mutter.mp3",
+    "from": 1110,
+    "durationInFrames": 34,
+    "volume": 0.4,
+    "shot": "S19"
+   },
+   {
+    "name": "machine_hum",
+    "file": "machine_hum.mp3",
+    "from": 1155,
+    "durationInFrames": 73,
+    "volume": 0.4,
+    "shot": "S20"
+   },
+   {
+    "name": "lever_clunk",
+    "file": "lever_clunk.mp3",
+    "from": 1188,
+    "durationInFrames": 15,
+    "volume": 0.5,
+    "shot": "S20"
+   },
+   {
+    "name": "car_jolt",
+    "file": "car_jolt.mp3",
+    "from": 1191,
+    "durationInFrames": 16,
+    "volume": 0.45,
+    "shot": "S20"
+   },
+   {
+    "name": "machine_hum",
+    "file": "machine_hum.mp3",
+    "from": 1215,
+    "durationInFrames": 73,
+    "volume": 0.35,
+    "shot": "S21"
+   },
+   {
+    "name": "lever_clunk",
+    "file": "lever_clunk.mp3",
+    "from": 1245,
+    "durationInFrames": 15,
+    "volume": 0.5,
+    "shot": "S21"
+   },
+   {
+    "name": "gate_rattle",
+    "file": "gate_rattle.mp3",
+    "from": 1278,
+    "durationInFrames": 31,
+    "volume": 0.5,
+    "shot": "S22"
+   },
+   {
+    "name": "store_music",
+    "file": "store_music.mp3",
+    "from": 1284,
+    "durationInFrames": 73,
+    "volume": 0.25,
+    "shot": "S22"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1302,
+    "durationInFrames": 5,
+    "volume": 0.4,
+    "shot": "S22"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1317,
+    "durationInFrames": 5,
+    "volume": 0.4,
+    "shot": "S22"
+   },
+   {
+    "name": "store_music",
+    "file": "store_music.mp3",
+    "from": 1338,
+    "durationInFrames": 73,
+    "volume": 0.35,
+    "shot": "S23"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1353,
+    "durationInFrames": 5,
+    "volume": 0.25,
+    "shot": "S23"
+   },
+   {
+    "name": "paper_rustle",
+    "file": "paper_rustle.mp3",
+    "from": 1386,
+    "durationInFrames": 19,
+    "volume": 0.25,
+    "shot": "S23"
+   },
+   {
+    "name": "store_music",
+    "file": "store_music.mp3",
+    "from": 1419,
+    "durationInFrames": 73,
+    "volume": 0.3,
+    "shot": "S24"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1440,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S24"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1455,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S24"
+   },
+   {
+    "name": "car_jolt",
+    "file": "car_jolt.mp3",
+    "from": 1503,
+    "durationInFrames": 16,
+    "volume": 0.7,
+    "shot": "S25"
+   },
+   {
+    "name": "lamp_buzz",
+    "file": "lamp_buzz.mp3",
+    "from": 1504,
+    "durationInFrames": 16,
+    "volume": 0.5,
+    "shot": "S25"
+   },
+   {
+    "name": "gasp",
+    "file": "gasp.mp3",
+    "from": 1512,
+    "durationInFrames": 13,
+    "volume": 0.5,
+    "shot": "S25"
+   },
+   {
+    "name": "sigh_breath",
+    "file": "sigh_breath.mp3",
+    "from": 1557,
+    "durationInFrames": 28,
+    "volume": 0.4,
+    "shot": "S26"
+   },
+   {
+    "name": "suspense_sting",
+    "file": "suspense_sting.mp3",
+    "from": 1590,
+    "durationInFrames": 43,
+    "volume": 0.5,
+    "shot": "S27"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1605,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S27"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1620,
+    "durationInFrames": 5,
+    "volume": 0.35,
+    "shot": "S27"
+   },
+   {
+    "name": "street_car",
+    "file": "street_car.mp3",
+    "from": 1650,
+    "durationInFrames": 61,
+    "volume": 0.4,
+    "shot": "S28"
+   },
+   {
+    "name": "crowd_murmur",
+    "file": "crowd_murmur.mp3",
+    "from": 1662,
+    "durationInFrames": 61,
+    "volume": 0.4,
+    "shot": "S28"
+   },
+   {
+    "name": "angry_mutter",
+    "file": "angry_mutter.mp3",
+    "from": 1698,
+    "durationInFrames": 34,
+    "volume": 0.3,
+    "shot": "S28"
+   },
+   {
+    "name": "crowd_murmur",
+    "file": "crowd_murmur.mp3",
+    "from": 1728,
+    "durationInFrames": 61,
+    "volume": 0.4,
+    "shot": "S29"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1737,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S29"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1755,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S29"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 1773,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S29"
+   },
+   {
+    "name": "crowd_murmur",
+    "file": "crowd_murmur.mp3",
+    "from": 1800,
+    "durationInFrames": 61,
+    "volume": 0.45,
+    "shot": "S30"
+   },
+   {
+    "name": "street_car",
+    "file": "street_car.mp3",
+    "from": 1806,
+    "durationInFrames": 61,
+    "volume": 0.3,
+    "shot": "S30"
+   },
+   {
+    "name": "sigh_breath",
+    "file": "sigh_breath.mp3",
+    "from": 1830,
+    "durationInFrames": 28,
+    "volume": 0.3,
+    "shot": "S30"
+   },
+   {
+    "name": "clock_tick",
+    "file": "clock_tick.mp3",
+    "from": 1878,
+    "durationInFrames": 3,
+    "volume": 0.3,
+    "shot": "S31"
+   },
+   {
+    "name": "paper_rustle",
+    "file": "paper_rustle.mp3",
+    "from": 1908,
+    "durationInFrames": 19,
+    "volume": 0.3,
+    "shot": "S31"
+   },
+   {
+    "name": "clock_tick",
+    "file": "clock_tick.mp3",
+    "from": 1938,
+    "durationInFrames": 3,
+    "volume": 0.25,
+    "shot": "S32"
+   },
+   {
+    "name": "sigh_breath",
+    "file": "sigh_breath.mp3",
+    "from": 1968,
+    "durationInFrames": 28,
+    "volume": 0.5,
+    "shot": "S32"
+   },
+   {
+    "name": "lift_ding",
+    "file": "lift_ding.mp3",
+    "from": 2001,
+    "durationInFrames": 49,
+    "volume": 0.6,
+    "shot": "S33"
+   },
+   {
+    "name": "lift_door",
+    "file": "lift_door.mp3",
+    "from": 2004,
+    "durationInFrames": 31,
+    "volume": 0.55,
+    "shot": "S33"
+   },
+   {
+    "name": "button_beep",
+    "file": "button_beep.mp3",
+    "from": 2076,
+    "durationInFrames": 6,
+    "volume": 0.5,
+    "shot": "S34"
+   },
+   {
+    "name": "button_beep",
+    "file": "button_beep.mp3",
+    "from": 2085,
+    "durationInFrames": 6,
+    "volume": 0.35,
+    "shot": "S34"
+   },
+   {
+    "name": "bell_ring",
+    "file": "bell_ring.mp3",
+    "from": 2112,
+    "durationInFrames": 43,
+    "volume": 0.3,
+    "shot": "S34"
+   },
+   {
+    "name": "machine_hum",
+    "file": "machine_hum.mp3",
+    "from": 2142,
+    "durationInFrames": 73,
+    "volume": 0.35,
+    "shot": "S35"
+   },
+   {
+    "name": "line_crackle",
+    "file": "line_crackle.mp3",
+    "from": 2166,
+    "durationInFrames": 25,
+    "volume": 0.35,
+    "shot": "S35"
+   },
+   {
+    "name": "sigh_breath",
+    "file": "sigh_breath.mp3",
+    "from": 2202,
+    "durationInFrames": 28,
+    "volume": 0.35,
+    "shot": "S35"
+   },
+   {
+    "name": "cloth_rustle",
+    "file": "cloth_rustle.mp3",
+    "from": 2235,
+    "durationInFrames": 16,
+    "volume": 0.45,
+    "shot": "S36"
+   },
+   {
+    "name": "cloth_rustle",
+    "file": "cloth_rustle.mp3",
+    "from": 2261,
+    "durationInFrames": 16,
+    "volume": 0.3,
+    "shot": "S36"
+   },
+   {
+    "name": "lamp_buzz",
+    "file": "lamp_buzz.mp3",
+    "from": 2289,
+    "durationInFrames": 16,
+    "volume": 0.35,
+    "shot": "S37"
+   },
+   {
+    "name": "sigh_breath",
+    "file": "sigh_breath.mp3",
+    "from": 2307,
+    "durationInFrames": 28,
+    "volume": 0.25,
+    "shot": "S37"
+   },
+   {
+    "name": "hat_whoosh",
+    "file": "hat_whoosh.mp3",
+    "from": 2331,
+    "durationInFrames": 22,
+    "volume": 0.6,
+    "shot": "S38"
+   },
+   {
+    "name": "hat_settle",
+    "file": "hat_settle.mp3",
+    "from": 2361,
+    "durationInFrames": 7,
+    "volume": 0.5,
+    "shot": "S38"
+   },
+   {
+    "name": "wind_gust",
+    "file": "wind_gust.mp3",
+    "from": 2385,
+    "durationInFrames": 49,
+    "volume": 0.4,
+    "shot": "S39"
+   },
+   {
+    "name": "foot_step",
+    "file": "foot_step.mp3",
+    "from": 2409,
+    "durationInFrames": 5,
+    "volume": 0.3,
+    "shot": "S39"
+   },
+   {
+    "name": "wind_gust",
+    "file": "wind_gust.mp3",
+    "from": 2445,
+    "durationInFrames": 49,
+    "volume": 0.35,
+    "shot": "S40"
+   },
+   {
+    "name": "wink_ting",
+    "file": "wink_ting.mp3",
+    "from": 2469,
+    "durationInFrames": 19,
+    "volume": 0.25,
+    "shot": "S40"
+   }
+  ]
+ }
+}

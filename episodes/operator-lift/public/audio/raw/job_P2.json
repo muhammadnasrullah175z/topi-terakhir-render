@@ -1,0 +1,22 @@
+lovable: job aud_8cbf63897dd0447c989686276a11731e completed
+{
+  "job": {
+    "kind": "audio",
+    "job": {
+      "bytes": 329813,
+      "content_type": "audio/mpeg",
+      "id": "aud_8cbf63897dd0447c989686276a11731e",
+      "model": "elevenlabs/eleven_v3",
+      "object": "audio",
+      "status": "completed"
+    },
+    "id": "aud_8cbf63897dd0447c989686276a11731e",
+    "status": "completed",
+    "done": true
+  },
+  "file": {
+    "bytes": 329813,
+    "mime": "audio/mpeg",
+    "path": "raw/narration_P2_raw.mp3"
+  }
+}

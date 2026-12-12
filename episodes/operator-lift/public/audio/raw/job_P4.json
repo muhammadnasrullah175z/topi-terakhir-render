@@ -1,0 +1,22 @@
+lovable: job aud_dbb2c3fa825543b59a7e76967fb9fa9a completed
+{
+  "job": {
+    "kind": "audio",
+    "job": {
+      "bytes": 440990,
+      "content_type": "audio/mpeg",
+      "id": "aud_dbb2c3fa825543b59a7e76967fb9fa9a",
+      "model": "elevenlabs/eleven_v3",
+      "object": "audio",
+      "status": "completed"
+    },
+    "id": "aud_dbb2c3fa825543b59a7e76967fb9fa9a",
+    "status": "completed",
+    "done": true
+  },
+  "file": {
+    "bytes": 440990,
+    "mime": "audio/mpeg",
+    "path": "raw/narration_P4_raw.mp3"
+  }
+}

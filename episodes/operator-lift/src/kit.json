@@ -1,0 +1,453 @@
+{
+ "version": "1.0",
+ "changelog": [
+  {
+   "version": "1.0",
+   "reason": "kunci awal episode operator-lift: Si Topi (pillbox + seragam operator: white_gloves, epaulettes, aiguillette, service_stripes), 13 karakter pendukung, kabin + lubang lift baru (tumbuh dari seed/operator-lift), Crystal Palace 1854, jalan New York 1945, lobi 3 era, teaser mercusuar (seed/penjaga-mercusuar), 11 rig cahaya, narasi eleven_v3, ambience + SFX + ducking"
+  }
+ ],
+ "channel": {
+  "name": "Topi Terakhir",
+  "watermark": true,
+  "outro": true,
+  "outroFromFrame": 2415
+ },
+ "characters": [
+  {
+   "id": "topi",
+   "name": "Si Topi (operator lift)",
+   "outfitColor": "#5b4a3a",
+   "height": 1.7,
+   "proportions": "kepala bulat putih ~40% tinggi badan, wajah minimal (2 mata titik, alis garis, mulut garis), lengan dan kaki garis hitam tipis",
+   "hat": "pillbox",
+   "hatColor": "#7a1e22",
+   "accessories": [
+    "white_gloves",
+    "epaulettes",
+    "aiguillette",
+    "service_stripes"
+   ],
+   "notes": "pillbox merah marun bertali dagu (topi dari akhir episode penyeru-kota), seragam operator: sarung tangan putih, epolet emas berumbai, aiguillette emas di bahu kanan, garis dinas emas di lengan (keempatnya baru)"
+  },
+  {
+   "id": "penumpang",
+   "name": "Penumpang pria 1930-an",
+   "hat": "bowler",
+   "hatColor": "#1c1c1e",
+   "outfitColor": "#2c3240",
+   "height": 1.74,
+   "accessories": [
+    "mustache",
+    "bow_tie"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "pegawai kantor; mencoba meraih tuas di HOOK"
+  },
+  {
+   "id": "penumpang_w",
+   "name": "Penumpang wanita 1930-an",
+   "hat": "cloche",
+   "hatColor": "#3a4a6a",
+   "outfitColor": "#5a3a4a",
+   "height": 1.64,
+   "accessories": [
+    "long_skirt",
+    "scarf"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "ke lantai 3 (topi & sarung tangan); topi cloche baru"
+  },
+  {
+   "id": "otis",
+   "name": "Elisha Otis (1854)",
+   "hat": "top_hat",
+   "hatColor": "#141414",
+   "outfitColor": "#2a2a30",
+   "height": 1.78,
+   "accessories": [
+    "frock_coat",
+    "beard",
+    "high_collar"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "demonstrasi rem pengaman di Crystal Palace New York (R1)"
+  },
+  {
+   "id": "asisten",
+   "name": "Asisten Otis",
+   "hat": "flat_cap",
+   "hatColor": "#4a4036",
+   "outfitColor": "#6a5a42",
+   "height": 1.7,
+   "accessories": [
+    "axe_hand",
+    "suspenders"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "memotong tali (R1)"
+  },
+  {
+   "id": "penonton",
+   "name": "Penonton pameran 1854",
+   "hat": "top_hat",
+   "hatColor": "#141414",
+   "outfitColor": "#3a3a40",
+   "height": 1.72,
+   "crowd": 10,
+   "crowdSpread": [
+    7,
+    3
+   ],
+   "crowdHats": [
+    "top_hat",
+    "bonnet",
+    "bowler",
+    "flat_cap"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R1"
+  },
+  {
+   "id": "pejalan",
+   "name": "Pejalan kaki ±1900",
+   "hat": "bowler",
+   "hatColor": "#1c1c1e",
+   "outfitColor": "#3a3028",
+   "height": 1.72,
+   "accessories": [
+    "mustache"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R2"
+  },
+  {
+   "id": "pria1900",
+   "name": "Pria curiga ±1900",
+   "hat": "bowler",
+   "hatColor": "#2a2420",
+   "outfitColor": "#4a3a2a",
+   "height": 1.74,
+   "accessories": [
+    "mustache",
+    "high_collar"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "masuk lift tanpa sopir, langsung keluar lagi (R3)"
+  },
+  {
+   "id": "pembeli",
+   "name": "Pembeli toko 1930-an",
+   "hat": "cloche",
+   "hatColor": "#7a2a3a",
+   "outfitColor": "#6a5a7a",
+   "height": 1.62,
+   "accessories": [
+    "long_skirt"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R5"
+  },
+  {
+   "id": "piket",
+   "name": "Barisan piket 1945",
+   "hat": "flat_cap",
+   "hatColor": "#4a4036",
+   "outfitColor": "#4a4a52",
+   "height": 1.72,
+   "crowd": 6,
+   "crowdSpread": [
+    1.4,
+    6
+   ],
+   "crowdHats": [
+    "flat_cap",
+    "fedora",
+    "peaked_cap"
+   ],
+   "accessories": [
+    "placard_hand"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "mogok Local 32B, September 1945 (R7)"
+  },
+  {
+   "id": "piket1",
+   "name": "Rekan operator pemogok",
+   "hat": "peaked_cap",
+   "hatColor": "#2a2a3a",
+   "outfitColor": "#3a3a4a",
+   "height": 1.74,
+   "accessories": [
+    "placard_hand",
+    "white_gloves"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R7"
+  },
+  {
+   "id": "pekerja",
+   "name": "Pekerja kantor 1945",
+   "hat": "fedora",
+   "hatColor": "#3a3028",
+   "outfitColor": "#3a4050",
+   "height": 1.72,
+   "crowd": 7,
+   "crowdSpread": [
+    2.0,
+    4.0
+   ],
+   "crowdHats": [
+    "fedora",
+    "cloche",
+    "bowler"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "1,5 juta orang tidak bisa naik ke kantor (R7)"
+  },
+  {
+   "id": "pemilik",
+   "name": "Pemilik gedung 1945",
+   "hat": "fedora",
+   "hatColor": "#1c1c1e",
+   "outfitColor": "#22242a",
+   "height": 1.76,
+   "accessories": [
+    "mustache",
+    "bow_tie"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "R8"
+  },
+  {
+   "id": "penumpang50",
+   "name": "Penumpang Dallas 1950",
+   "hat": "fedora",
+   "hatColor": "#6a5a44",
+   "outfitColor": "#4a5a6a",
+   "height": 1.74,
+   "accessories": [
+    "bow_tie"
+   ],
+   "proportions": "gaya kanal yang sama",
+   "notes": "lift tanpa operator pertama (R9)"
+  }
+ ],
+ "locations": [
+  {
+   "kit": "car",
+   "seed": 131,
+   "seedFrom": "library/seed/operator-lift",
+   "notes": "CarKit: kabin kayu berpanel (manual) / stainless (otomatis 1950), gerbang lipat kuningan, tuas car-switch, panel tombol + pengeras suara; tampak dalam: kabin diam, ShaftKit bergeser (ambang lantai dengan angka cat, garis level putih, lantai 3 toko HATS & GLOVES)"
+  },
+  {
+   "kit": "shaft",
+   "seed": 131,
+   "notes": "ShaftKit tampak tetap: kamera di dasar lubang, kabin naik, bobot penyeimbang berlawanan, rel, kabel, bata berjelaga, pita cahaya dari tiap bukaan"
+  },
+  {
+   "kit": "palace",
+   "seed": 137,
+   "notes": "PalaceKit: Crystal Palace New York 1854, kolom besi bervariasi, rusuk + kubah kaca, galeri berbendera, pameran mesin/peti/patung, menara Otis dengan rel bergigi, platform, tali yang dipotong + pengunci"
+  },
+  {
+   "kit": "street",
+   "seed": 139,
+   "notes": "StreetKit: avenue New York, trotoar berkerb, menara 25-90 m berjendela, tangki air, skyline jauh, lampu jalan, hidran, mobil + taksi 1940-an (cars false untuk ±1900), kios koran, uap got, papan piket"
+  },
+  {
+   "kit": "lobby",
+   "seed": 113,
+   "seedFrom": "library/seed/operator-lift",
+   "notes": "LobbyKit (teaser penyeru-kota) tumbuh: era 1900 (AUTOMATIC ELEVATOR, panel tombol), 1930 (operator), 1945 (karung surat, papan mogok, OUT OF SERVICE)"
+  },
+  {
+   "kit": "lighthouse",
+   "seed": 149,
+   "teaser": true,
+   "nextProfession": "penjaga mercusuar (lighthouse keeper)",
+   "seedPath": "library/seed/penjaga-mercusuar",
+   "notes": "teaser: tanjung berbatu senja, mercusuar merah-putih 16 m dengan sorot berputar, rumah penjaga, pagar, 700 rumput, laut beralun, camar, kapal jauh; disimpan sebagai library/seed/penjaga-mercusuar"
+  }
+ ],
+ "scaleRefs": {
+  "door": 2.2,
+  "stair_step": 0.15,
+  "counter": 0.96,
+  "ceiling": 2.3,
+  "window_sill": 0.9,
+  "table": 0.76
+ },
+ "palette": [
+  "#7a1e22",
+  "#d9a93c",
+  "#c9a14a",
+  "#f6f3ea",
+  "#2a2420",
+  "#3a64a8",
+  "#b02a24",
+  "#1c2a44"
+ ],
+ "lighting": {
+  "palace_1854": {
+   "time_of_day": "12:30",
+   "sun_direction": [
+    0.36,
+    0.86,
+    0.29
+   ],
+   "weather": "Crystal Palace New York, Juli 1854: matahari siang menembus atap kaca, bayangan rusuk besi bergaris, debu pameran melayang"
+  },
+  "street_1900": {
+   "time_of_day": "09:00",
+   "sun_direction": [
+    0.8,
+    0.59,
+    -0.16
+   ],
+   "weather": "fasad gedung kantor ±1900, pagi cerah, matahari rendah dari timur di sela gedung"
+  },
+  "office_1900": {
+   "time_of_day": "09:30",
+   "sun_direction": [
+    -0.89,
+    0.45,
+    0.18
+   ],
+   "weather": "lobi kantor ±1900: cahaya pagi sejuk lewat jendela tinggi kiri, lampu dinding"
+  },
+  "lobby_1930b": {
+   "time_of_day": "08:30",
+   "sun_direction": [
+    -0.92,
+    0.37,
+    0.28
+   ],
+   "weather": "lobi gedung kantor 1930-an, jam masuk kantor: matahari rendah lewat jendela tinggi kiri"
+  },
+  "car_1930": {
+   "time_of_day": "08:40",
+   "sun_direction": [
+    0.05,
+    0.36,
+    0.93
+   ],
+   "weather": "dalam kabin lift manual 1930-an: bohlam hangat, lampu koridor tiap lantai, cahaya siang hanya masuk lewat bukaan pintu lantai"
+  },
+  "shaft_1930": {
+   "time_of_day": "08:45",
+   "sun_direction": [
+    0.03,
+    0.75,
+    0.66
+   ],
+   "weather": "dasar lubang lift: bata gelap berjelaga, pita cahaya hangat jatuh dari tiap bukaan lantai"
+  },
+  "street_1945": {
+   "time_of_day": "08:00",
+   "sun_direction": [
+    0.8,
+    0.59,
+    -0.16
+   ],
+   "weather": "New York, 24 September 1945 pagi: matahari rendah dari timur menyayat di sela gedung, asap knalpot tipis"
+  },
+  "lobby_1945": {
+   "time_of_day": "10:00",
+   "sun_direction": [
+    -0.89,
+    0.45,
+    0.18
+   ],
+   "weather": "lobi yang sama saat mogok: langit mendung lewat jendela, lampu dinding mati, karung surat menumpuk"
+  },
+  "car_1950": {
+   "time_of_day": "12:00",
+   "sun_direction": [
+    0.04,
+    0.33,
+    0.94
+   ],
+   "weather": "Dallas 1950: kabin otomatis stainless, lampu neon dingin, cahaya siang lewat pintu yang terbuka"
+  },
+  "lobby_1950": {
+   "time_of_day": "12:00",
+   "sun_direction": [
+    -0.85,
+    0.51,
+    0.13
+   ],
+   "weather": "lobi Dallas 1950: siang terik lewat jendela, batu mengilap"
+  },
+  "lighthouse_dusk": {
+   "time_of_day": "18:40",
+   "sun_direction": [
+    -0.82,
+    0.16,
+    -0.55
+   ],
+   "weather": "teaser: tanjung berbatu senja, matahari di atas cakrawala laut, lampu mercusuar menyala dan menyapu"
+  }
+ },
+ "camera": {
+  "defaultFov": 46,
+  "style": "CU/MCU di dalam kabin dari sudut depan-kiri (35-50 mm), ECU tuas/tombol, sudut baru: worm's-eye dari dasar lubang, low-angle di ambang lantai, crane fasad; establishing tiap lokasi setinggi mata fov 68-78; shot baru tiap 1.3-3 s"
+ },
+ "music": {
+  "bpm": 104,
+  "key": "F major",
+  "file": "public/audio/music.mp3",
+  "planFrames": 2514,
+  "measuredSeconds": 83.8,
+  "model": "elevenlabs/music_v2",
+  "job": "audio_5nxfn7wd8d81ks57z7s0th2apc",
+  "billed_credits": 0.87,
+  "note": "prompt 5 bagian = 5 tahap (0-3 / 3-22 / 22-53 / 53-77 / 77-86 s): brass + celesta ding, band pameran 1850-an + jeda tegang, swing big-band 1930-an dengan stop-start lucu (36-41 s), senar + klarinet serius + kotak musik, piano hangat; instrumental, dipotong 83.8 s, fade-out 1.8 s. Diukur, belum didengar."
+ },
+ "voice": {
+  "provider": "elevenlabs",
+  "voice_id": "ktkP7Nsj67dw2zcplQYt",
+  "voice_name": "Lawrence",
+  "model_id": "eleven_v3",
+  "language": "id",
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0.0,
+  "speed": 1.0,
+  "output_format": "mp3_44100_128",
+  "seed": 7,
+  "jobs": {},
+  "note": "voice_id dari channel/voice.json tidak diubah; model eleven_v3 (tag emosi inline, rule 17); dibuat lewat Lovable AI (ElevenLabs) — jeda > 0,38 s dipadatkan",
+  "timestamps": "timestamps per kata dari naskah terkunci (public/audio/narration_P*.timestamps.json)"
+ },
+ "sound": {
+  "ambience": "tools/make_audio.py: satu bed kontinu per lokasi/era (palace, street, lobby, car, shaft, lobby_strike, car_auto, sea), crossfade 0.3 s",
+  "sfx": "sintesis prosedural deterministik (numpy, seed tetap) — baru: lever_clunk, gate_rattle, rope_snap, pawl_clang, button_beep, car_jolt, axe_chop",
+  "ducking": "musik base di jeda, x0.4 saat narasi, attack 6 / release 12 frame"
+ },
+ "library": [
+  {
+   "id": "seed/operator-lift",
+   "from": "1.0",
+   "upgrade": "lobi teaser (LobbyKit) tumbuh jadi 3 era + kabin/lubang lift penuh (CarKit/ShaftKit) dengan tuas, gerbang lipat, angka lantai"
+  }
+ ],
+ "assets": {
+  "reused": [
+   "LobbyKit + SignBoard/useStone/vary (penyeru-kota)",
+   "Character3D rig + hat swap",
+   "Motes/Crate/Barrel (props.tsx)",
+   "camera/dof/captions/brand/audio pipeline",
+   "build_storyboard.py + make_audio.py"
+  ],
+  "new": [
+   "CarKit",
+   "ShaftKit",
+   "PalaceKit",
+   "StreetKit (New York)",
+   "LighthouseKit (teaser)",
+   "props/lift.tsx CarSwitch/ScissorGate/ButtonPanel/Speaker/MailSacks/Placard/HatCounter/TextPanel + tekstur bata/wallpaper/stainless/angka",
+   "Character3D state lever/announce/calm/glove_tug/grip/placard/chop/bow + topi cloche/keeper_cap + aksesori white_gloves/epaulettes/aiguillette/service_stripes/placard_hand/beard/axe_hand",
+   "extra hand_path (tangan ke tuas/gerbang/tombol)"
+  ]
+ }
+}

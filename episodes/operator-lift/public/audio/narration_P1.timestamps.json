@@ -1,0 +1,45 @@
+{
+ "source": "google/gemini-3.5-transcribe word timestamps on transcript_P1.json; text = locked script words (tools/align_timestamps.py)",
+ "words": [
+  {
+   "text": "Kenapa",
+   "start": 0.2,
+   "end": 0.6
+  },
+  {
+   "text": "kamu",
+   "start": 0.6,
+   "end": 0.8
+  },
+  {
+   "text": "dulu",
+   "start": 0.8,
+   "end": 1
+  },
+  {
+   "text": "nggak",
+   "start": 1.0,
+   "end": 1.2
+  },
+  {
+   "text": "bisa",
+   "start": 1.2,
+   "end": 1.4
+  },
+  {
+   "text": "nyetir",
+   "start": 1.4,
+   "end": 1.7
+  },
+  {
+   "text": "lift",
+   "start": 1.7,
+   "end": 1.8
+  },
+  {
+   "text": "sendiri?",
+   "start": 1.8,
+   "end": 2.2
+  }
+ ]
+}

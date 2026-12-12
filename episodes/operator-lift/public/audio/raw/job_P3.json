@@ -1,0 +1,22 @@
+lovable: job aud_e627f322030c4703b5e442c5d467497b completed
+{
+  "job": {
+    "kind": "audio",
+    "job": {
+      "bytes": 540883,
+      "content_type": "audio/mpeg",
+      "id": "aud_e627f322030c4703b5e442c5d467497b",
+      "model": "elevenlabs/eleven_v3",
+      "object": "audio",
+      "status": "completed"
+    },
+    "id": "aud_e627f322030c4703b5e442c5d467497b",
+    "status": "completed",
+    "done": true
+  },
+  "file": {
+    "bytes": 540883,
+    "mime": "audio/mpeg",
+    "path": "raw/narration_P3_raw.mp3"
+  }
+}

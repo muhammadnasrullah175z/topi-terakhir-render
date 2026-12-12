@@ -1,0 +1,235 @@
+{
+ "source": "google/gemini-3.5-transcribe word timestamps on transcript_P2.json; text = locked script words (tools/align_timestamps.py)",
+ "words": [
+  {
+   "text": "Tahun",
+   "start": 0.1,
+   "end": 0.4
+  },
+  {
+   "text": "seribu",
+   "start": 0.4,
+   "end": 0.733
+  },
+  {
+   "text": "delapan",
+   "start": 0.733,
+   "end": 1.067
+  },
+  {
+   "text": "ratus",
+   "start": 1.067,
+   "end": 1.4
+  },
+  {
+   "text": "lima",
+   "start": 1.4,
+   "end": 1.733
+  },
+  {
+   "text": "puluh",
+   "start": 1.733,
+   "end": 2.067
+  },
+  {
+   "text": "empat,",
+   "start": 2.067,
+   "end": 2.4
+  },
+  {
+   "text": "Elisha",
+   "start": 2.4,
+   "end": 2.8
+  },
+  {
+   "text": "Otis",
+   "start": 2.8,
+   "end": 3.2
+  },
+  {
+   "text": "berdiri",
+   "start": 3.2,
+   "end": 3.6
+  },
+  {
+   "text": "di",
+   "start": 3.6,
+   "end": 3.7
+  },
+  {
+   "text": "atas",
+   "start": 3.7,
+   "end": 4
+  },
+  {
+   "text": "lift…",
+   "start": 4,
+   "end": 4.6
+  },
+  {
+   "text": "terus",
+   "start": 4.7,
+   "end": 4.9
+  },
+  {
+   "text": "talinya",
+   "start": 4.9,
+   "end": 5.3
+  },
+  {
+   "text": "dipotong.",
+   "start": 5.3,
+   "end": 5.9
+  },
+  {
+   "text": "Liftnya",
+   "start": 6.2,
+   "end": 6.6
+  },
+  {
+   "text": "nggak",
+   "start": 6.6,
+   "end": 6.7
+  },
+  {
+   "text": "jatuh!",
+   "start": 6.7,
+   "end": 7.5
+  },
+  {
+   "text": "Gedung",
+   "start": 7.7,
+   "end": 8
+  },
+  {
+   "text": "pun",
+   "start": 8,
+   "end": 8.2
+  },
+  {
+   "text": "makin",
+   "start": 8.2,
+   "end": 8.4
+  },
+  {
+   "text": "tinggi.",
+   "start": 8.4,
+   "end": 9
+  },
+  {
+   "text": "Tapi",
+   "start": 9.2,
+   "end": 9.5
+  },
+  {
+   "text": "liftnya",
+   "start": 9.5,
+   "end": 9.8
+  },
+  {
+   "text": "disetir",
+   "start": 9.8,
+   "end": 10.3
+  },
+  {
+   "text": "pakai",
+   "start": 10.3,
+   "end": 10.5
+  },
+  {
+   "text": "tuas.",
+   "start": 10.5,
+   "end": 11.1
+  },
+  {
+   "text": "Lift",
+   "start": 12.2,
+   "end": 12.4
+  },
+  {
+   "text": "tanpa",
+   "start": 12.4,
+   "end": 12.7
+  },
+  {
+   "text": "sopir",
+   "start": 12.7,
+   "end": 13
+  },
+  {
+   "text": "sebenernya",
+   "start": 13.0,
+   "end": 13.3
+  },
+  {
+   "text": "udah",
+   "start": 13.3,
+   "end": 13.6
+  },
+  {
+   "text": "ada",
+   "start": 13.6,
+   "end": 13.9
+  },
+  {
+   "text": "sekitar",
+   "start": 13.9,
+   "end": 14.2
+  },
+  {
+   "text": "tahun",
+   "start": 14.2,
+   "end": 14.6
+  },
+  {
+   "text": "seribu",
+   "start": 14.6,
+   "end": 15.067
+  },
+  {
+   "text": "sembilan",
+   "start": 15.067,
+   "end": 15.533
+  },
+  {
+   "text": "ratus…",
+   "start": 15.533,
+   "end": 16.0
+  },
+  {
+   "text": "orang",
+   "start": 16.2,
+   "end": 16.4
+  },
+  {
+   "text": "masuk,",
+   "start": 16.4,
+   "end": 17
+  },
+  {
+   "text": "lihat",
+   "start": 17.1,
+   "end": 17.3
+  },
+  {
+   "text": "kosong,",
+   "start": 17.3,
+   "end": 17.9
+  },
+  {
+   "text": "langsung",
+   "start": 18.1,
+   "end": 18.6
+  },
+  {
+   "text": "keluar",
+   "start": 18.6,
+   "end": 18.9
+  },
+  {
+   "text": "lagi.",
+   "start": 18.9,
+   "end": 19.2
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+lovable: job aud_9fa361339bcd46b4aa73b343dbf030f1 completed
+{
+  "job": {
+    "kind": "audio",
+    "job": {
+      "bytes": 36406,
+      "content_type": "audio/mpeg",
+      "id": "aud_9fa361339bcd46b4aa73b343dbf030f1",
+      "model": "elevenlabs/eleven_v3",
+      "object": "audio",
+      "status": "completed"
+    },
+    "id": "aud_9fa361339bcd46b4aa73b343dbf030f1",
+    "status": "completed",
+    "done": true
+  },
+  "file": {
+    "bytes": 36406,
+    "mime": "audio/mpeg",
+    "path": "raw/narration_P1_raw.mp3"
+  }
+}

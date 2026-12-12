@@ -1,0 +1,310 @@
+{
+ "source": "google/gemini-3.5-transcribe word timestamps on transcript_P4.json; text = locked script words (tools/align_timestamps.py)",
+ "words": [
+  {
+   "text": "Sampai",
+   "start": 0.1,
+   "end": 0.6
+  },
+  {
+   "text": "suatu",
+   "start": 0.6,
+   "end": 0.9
+  },
+  {
+   "text": "hari…",
+   "start": 0.9,
+   "end": 1.3
+  },
+  {
+   "text": "tahun",
+   "start": 1.6,
+   "end": 2
+  },
+  {
+   "text": "seribu",
+   "start": 2.0,
+   "end": 2.333
+  },
+  {
+   "text": "sembilan",
+   "start": 2.333,
+   "end": 2.667
+  },
+  {
+   "text": "ratus",
+   "start": 2.667,
+   "end": 3.0
+  },
+  {
+   "text": "empat",
+   "start": 3.0,
+   "end": 3.333
+  },
+  {
+   "text": "puluh",
+   "start": 3.333,
+   "end": 3.667
+  },
+  {
+   "text": "lima,",
+   "start": 3.667,
+   "end": 4.0
+  },
+  {
+   "text": "lima",
+   "start": 4.0,
+   "end": 4.333
+  },
+  {
+   "text": "belas",
+   "start": 4.333,
+   "end": 4.667
+  },
+  {
+   "text": "ribu",
+   "start": 4.667,
+   "end": 5.0
+  },
+  {
+   "text": "pekerja",
+   "start": 5,
+   "end": 5.4
+  },
+  {
+   "text": "gedung",
+   "start": 5.4,
+   "end": 5.8
+  },
+  {
+   "text": "di",
+   "start": 5.8,
+   "end": 5.9
+  },
+  {
+   "text": "New",
+   "start": 5.9,
+   "end": 6.1
+  },
+  {
+   "text": "York",
+   "start": 6.1,
+   "end": 6.4
+  },
+  {
+   "text": "mogok.",
+   "start": 6.4,
+   "end": 6.9
+  },
+  {
+   "text": "Satu",
+   "start": 7.4,
+   "end": 7.65
+  },
+  {
+   "text": "setengah",
+   "start": 7.65,
+   "end": 7.9
+  },
+  {
+   "text": "juta",
+   "start": 7.9,
+   "end": 8.1
+  },
+  {
+   "text": "orang",
+   "start": 8.1,
+   "end": 8.4
+  },
+  {
+   "text": "nggak",
+   "start": 8.4,
+   "end": 8.5
+  },
+  {
+   "text": "bisa",
+   "start": 8.5,
+   "end": 8.7
+  },
+  {
+   "text": "naik",
+   "start": 8.7,
+   "end": 8.9
+  },
+  {
+   "text": "ke",
+   "start": 8.9,
+   "end": 9
+  },
+  {
+   "text": "kantor!",
+   "start": 9,
+   "end": 9.6
+  },
+  {
+   "text": "Pemilik",
+   "start": 10,
+   "end": 10.4
+  },
+  {
+   "text": "gedung",
+   "start": 10.4,
+   "end": 10.6
+  },
+  {
+   "text": "sadar,",
+   "start": 10.6,
+   "end": 11.1
+  },
+  {
+   "text": "mereka",
+   "start": 11.4,
+   "end": 11.6
+  },
+  {
+   "text": "tergantung",
+   "start": 11.6,
+   "end": 12
+  },
+  {
+   "text": "banget",
+   "start": 12,
+   "end": 12.4
+  },
+  {
+   "text": "sama",
+   "start": 12.4,
+   "end": 12.6
+  },
+  {
+   "text": "operator.",
+   "start": 12.6,
+   "end": 13.2
+  },
+  {
+   "text": "Tahun",
+   "start": 13.6,
+   "end": 14
+  },
+  {
+   "text": "seribu",
+   "start": 14.0,
+   "end": 14.34
+  },
+  {
+   "text": "sembilan",
+   "start": 14.34,
+   "end": 14.68
+  },
+  {
+   "text": "ratus",
+   "start": 14.68,
+   "end": 15.02
+  },
+  {
+   "text": "lima",
+   "start": 15.02,
+   "end": 15.36
+  },
+  {
+   "text": "puluh,",
+   "start": 15.36,
+   "end": 15.7
+  },
+  {
+   "text": "lift",
+   "start": 16,
+   "end": 16.3
+  },
+  {
+   "text": "pertama",
+   "start": 16.3,
+   "end": 16.7
+  },
+  {
+   "text": "tanpa",
+   "start": 16.7,
+   "end": 17
+  },
+  {
+   "text": "operator",
+   "start": 17,
+   "end": 17.5
+  },
+  {
+   "text": "dipasang",
+   "start": 17.5,
+   "end": 18
+  },
+  {
+   "text": "di",
+   "start": 18,
+   "end": 18.1
+  },
+  {
+   "text": "Dallas.",
+   "start": 18.1,
+   "end": 18.7
+  },
+  {
+   "text": "Ada",
+   "start": 19,
+   "end": 19.2
+  },
+  {
+   "text": "tombol",
+   "start": 19.2,
+   "end": 19.5
+  },
+  {
+   "text": "darurat,",
+   "start": 19.5,
+   "end": 20.1
+  },
+  {
+   "text": "ada",
+   "start": 20.3,
+   "end": 20.5
+  },
+  {
+   "text": "suara",
+   "start": 20.5,
+   "end": 20.7
+  },
+  {
+   "text": "rekaman",
+   "start": 20.7,
+   "end": 21.2
+  },
+  {
+   "text": "yang",
+   "start": 21.2,
+   "end": 21.3
+  },
+  {
+   "text": "nenangin…",
+   "start": 21.3,
+   "end": 21.9
+  },
+  {
+   "text": "dan",
+   "start": 22.5,
+   "end": 22.7
+  },
+  {
+   "text": "tuasnya",
+   "start": 22.7,
+   "end": 23.1
+  },
+  {
+   "text": "pun",
+   "start": 23.1,
+   "end": 23.3
+  },
+  {
+   "text": "hilang.",
+   "start": 23.3,
+   "end": 23.7
+  }
+ ]
+}
