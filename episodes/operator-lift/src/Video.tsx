@@ -75,7 +75,7 @@ export const Video: React.FC = () => {
           </Sequence>
         );
       })}
-      {board.captions && <WordCaptions captions={board.captions} yAt={(f) => board.shots.find((s) => f >= Math.round(s.start * fps) && f < Math.round((s.start + s.duration) * fps))?.captionY} />}
+      {board.captions && <WordCaptions captions={board.captions} />}
       <ChannelBrand outroFrom={board.episode.outro?.fromFrame ?? board.episode.durationInFrames - 60} />
       {/* one narration file per part, placed at the part's first shot */}
       {(board.audio?.vo ?? []).map((file, i) => {

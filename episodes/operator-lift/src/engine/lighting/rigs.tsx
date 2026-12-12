@@ -142,6 +142,14 @@ export const LightingRig: React.FC<{ name: string; t: number }> = ({ name }) => 
         <directionalLight position={[5, 4, 6]} intensity={0.4} color="#b0c0e0" />
         <fog attach="fog" args={["#c0b098", 14, 34]} />
       </>);
+    case "street_1900": // office street ±1900, clear 09:00: low sun from the east between the facades, warm key, blue shade, light dust haze
+      return (<>
+        <SkyDome zenith="#3468b4" mid="#a2bedc" horizon="#f0dcb8" glow="#fff0cc" glowDir={[0.8, 0.25, -0.16]} />
+        <hemisphereLight args={["#b4cbea", "#5a4a3a", 0.85]} />
+        <directionalLight castShadow position={[32, 24, -6.4]} intensity={3.1} color="#ffe8c4" {...shadow(4096, 30)} />
+        <directionalLight position={[-10, 8, 10]} intensity={0.5} color="#a8bce0" />
+        <fog attach="fog" args={["#d4cab8", 34, 150]} />
+      </>);
     case "street_1945": // New York, 24 Sept 1945, morning: low sun from the east slicing between towers, cool shade, exhaust haze
       return (<>
         <SkyDome zenith="#3a64a8" mid="#9cb4d4" horizon="#e8d4b4" glow="#ffe0b0" glowDir={[1, 0.2, -0.3]} />
