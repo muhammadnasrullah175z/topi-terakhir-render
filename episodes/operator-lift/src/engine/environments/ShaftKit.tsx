@@ -4,6 +4,7 @@ import { Motes } from "../props/props";
 import { vary } from "../props/crier";
 import { HatCounter, TextPanel, keyLerp, useBrickTex, useNumeral, useWallpaper } from "../props/lift";
 import type { KitProps } from "../../types";
+import { Wild } from "./Wild";
 
 /**
  * Lift shaft (new, operator-lift). Interior with no sky: brick walls on three sides cast shadows; the only openings are the
@@ -49,12 +50,13 @@ const Landing: React.FC<{ y: number; n: number; seed: number; store: boolean; ne
   </group>);
 };
 
-export const Shaft: React.FC<{ seed: number; carY: number; t: number }> = ({ seed, carY, t }) => {
+export const Shaft: React.FC<{ seed: number; carY: number; t: number; wild?: Set<string> }> = ({ seed, carY, t, wild = new Set() }) => {
+  const side = (sx: number) => wild.has(sx < 0 ? "left" : "right");
   const brick = useBrickTex(seed, 2, 14); const brickF = useBrickTex(seed + 1, 0.4, 1.2);
   const H = FLOORS * FLOOR_H + 3; const cw = 18 - carY * 0.85; // counterweight runs opposite
   return (<group>
-    {[-1, 1].map((s) => <mesh key={s} position={[s * 1.1, H / 2 - 1.5, 0]} castShadow receiveShadow><boxGeometry args={[0.2, H, 2.2]} /><meshStandardMaterial map={brick} roughness={0.92} /></mesh>)}
-    <mesh position={[0, H / 2 - 1.5, -1.05]} castShadow receiveShadow><boxGeometry args={[2.4, H, 0.2]} /><meshStandardMaterial map={brick} roughness={0.92} /></mesh>
+    {[-1, 1].map((s) => <Wild key={s} hide={side(s)}><mesh position={[s * 1.1, H / 2 - 1.5, 0]} castShadow receiveShadow><boxGeometry args={[0.2, H, 2.2]} /><meshStandardMaterial map={brick} roughness={0.92} /></mesh></Wild>)}
+    <Wild hide={wild.has("back")}><mesh position={[0, H / 2 - 1.5, -1.05]} castShadow receiveShadow><boxGeometry args={[2.4, H, 0.2]} /><meshStandardMaterial map={brick} roughness={0.92} /></mesh></Wild>
     {/* machine-room slab closing the top of the shaft, with the sheave the cables run over */}
     <mesh position={[0, H - 1.4, 0]} castShadow receiveShadow><boxGeometry args={[2.4, 0.3, 2.4]} /><meshStandardMaterial map={brickF} color="#5a5048" roughness={0.95} /></mesh>
     <mesh position={[0, H - 1.85, 0]} rotation-x={Math.PI / 2} castShadow><cylinderGeometry args={[0.45, 0.45, 0.12, 28]} /><meshStandardMaterial color="#3a3a3e" metalness={0.8} roughness={0.4} /></mesh>
@@ -67,12 +69,12 @@ export const Shaft: React.FC<{ seed: number; carY: number; t: number }> = ({ see
       <mesh position={[-0.82, 0.0, -0.035]}><boxGeometry args={[0.18, 0.025, 0.01]} /><meshBasicMaterial color="#f2e8c8" toneMapped={false} /></mesh>
     </group>)}
     {/* guide rails, counterweight, cables */}
-    {[-1, 1].map((s) => <mesh key={`r${s}`} position={[s * 0.95, H / 2 - 1.5, 0]} castShadow><boxGeometry args={[0.06, H, 0.1]} /><meshStandardMaterial color="#4a4640" metalness={0.8} roughness={0.4} /></mesh>)}
-    <group position={[-0.6, cw, -0.85]}>
+    {[-1, 1].map((s) => <Wild key={`r${s}`} hide={side(s)}><mesh position={[s * 0.95, H / 2 - 1.5, 0]} castShadow><boxGeometry args={[0.06, H, 0.1]} /><meshStandardMaterial color="#4a4640" metalness={0.8} roughness={0.4} /></mesh></Wild>)}
+    <Wild hide={wild.has("back") || wild.has("left")}><group position={[-0.6, cw, -0.85]}>
       <mesh castShadow><boxGeometry args={[0.5, 1.4, 0.2]} /><meshStandardMaterial color="#3a3836" metalness={0.6} roughness={0.5} /></mesh>
       {[0, 1, 2, 3, 4].map((k) => <mesh key={k} position={[0, -0.6 + k * 0.3, 0.101]}><boxGeometry args={[0.48, 0.02, 0.005]} /><meshStandardMaterial color="#1a1a1a" /></mesh>)}
       <mesh position={[0, (H - cw) / 2 + 0.7, 0]}><cylinderGeometry args={[0.01, 0.01, H - cw, 6]} /><meshStandardMaterial color="#2a2a2a" metalness={0.7} /></mesh>
-    </group>
+    </group></Wild>
     {Array.from({ length: FLOORS }, (_, i) => <Landing key={i} y={i * FLOOR_H} n={i} seed={seed} store={i === 2} near={Math.abs(i * FLOOR_H - carY) < 5} />)}
     <Motes seed={seed} t={t} n={160} box={[2, 8, 1.8]} center={[0, carY - 2, 0]} color="#e8d8b0" size={0.012} rise={0.02} />
   </group>);

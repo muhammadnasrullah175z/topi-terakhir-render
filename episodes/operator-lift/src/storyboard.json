@@ -265,6 +265,64 @@
    "car",
    "shaft"
   ],
+  "wildWalls": {
+   "car": {
+    "left": {
+     "axis": 0,
+     "inner": -0.75,
+     "dir": -1,
+     "solids": [
+      0
+     ],
+     "span": {
+      "1": [
+       0.03,
+       2.28
+      ],
+      "2": [
+       -0.79,
+       0.74
+      ]
+     }
+    },
+    "right": {
+     "axis": 0,
+     "inner": 0.75,
+     "dir": 1,
+     "solids": [
+      1
+     ],
+     "span": {
+      "1": [
+       0.03,
+       2.28
+      ],
+      "2": [
+       -0.79,
+       0.74
+      ]
+     }
+    },
+    "back": {
+     "axis": 2,
+     "inner": -0.8,
+     "dir": -1,
+     "solids": [
+      2
+     ],
+     "span": {
+      "0": [
+       -0.74,
+       0.74
+      ],
+      "1": [
+       0.03,
+       2.28
+      ]
+     }
+    }
+   }
+  },
   "extraBoxes": {},
   "kitOccluders": {
    "lobby": [
@@ -680,17 +738,17 @@
     }
    ],
    "camera": {
-    "fov": 46,
+    "fov": 40,
     "path": [
      [
-      0.05,
-      1.32,
-      -0.2
+      0.672,
+      1.22,
+      -0.121
      ],
      [
-      0.12,
-      1.3,
-      -0.09
+      0.651,
+      1.22,
+      -0.028
      ]
     ],
     "target": [
@@ -776,6 +834,7 @@
    "captionY": 0.86,
    "status": "DONE",
    "narration": "Kenapa kamu dulu nggak bisa",
+   "subjectOffscreen": "insert HOOK: tangan bersarung putih di tuas dari bahu kiri",
    "ground_y": 0,
    "world": {
     "time_of_day": "08:40",
@@ -796,7 +855,7 @@
    "duration": 1.3,
    "purpose": "HOOK: Si Topi menoleh ke kamera dan menggoyang telunjuk saat penumpang mencoba meraih tuas",
    "action": "penumpang mengulurkan tangan ke tuas (0.1-0.6 s), Si Topi menoleh dan menggoyang telunjuk (state point 0.3 s), penumpang menarik tangan; kabin terus naik",
-   "scale": "MCU",
+   "scale": "medium",
    "cameraPlan": "push-in pelan",
    "environment": {
     "kit": "car",
@@ -824,6 +883,9 @@
        0,
        1
       ]
+     ],
+     "wild": [
+      "left"
      ]
     }
    },
@@ -865,29 +927,29 @@
     }
    ],
    "camera": {
-    "fov": 44,
+    "fov": 54,
     "path": [
      [
-      -0.5,
+      -2.28,
       1.55,
-      0.66
+      0.562
      ],
      [
-      -0.42,
-      1.55,
-      0.6
+      -1.977,
+      1.518,
+      0.531
      ]
     ],
     "target": [
      [
-      0.24,
-      1.5,
-      0.3
+      0.0,
+      1.3,
+      0.0
      ],
      [
-      0.24,
-      1.52,
-      0.3
+      0.0,
+      1.32,
+      0.0
      ]
     ],
     "easing": "easeInOutCubic"
@@ -1605,17 +1667,17 @@
     }
    ],
    "camera": {
-    "fov": 36,
+    "fov": 40,
     "path": [
      [
-      0.37,
+      -0.298,
       1.18,
-      0.7
+      0.676
      ],
      [
-      0.45,
-      1.2,
-      0.66
+      -0.25,
+      1.192,
+      0.652
      ]
     ],
     "target": [
@@ -1695,6 +1757,7 @@
    "captionY": 0.86,
    "status": "DONE",
    "narration": "liftnya disetir pakai tuas.",
+   "subjectOffscreen": "ECU tuas + skala berangka",
    "ground_y": 0,
    "world": {
     "time_of_day": "08:40",
@@ -1873,14 +1936,14 @@
     "fov": 50,
     "path": [
      [
-      -0.9,
+      -2.552,
       1.5,
-      -1.6
+      -0.448
      ],
      [
-      -0.7,
+      -2.48,
       1.5,
-      -1.9
+      -0.556
      ]
     ],
     "target": [
@@ -1996,14 +2059,14 @@
     "fov": 50,
     "path": [
      [
-      1.4,
-      1.5,
-      -0.15
+      3.205,
+      1.6,
+      -2.603
      ],
      [
+      3.277,
       1.6,
-      1.5,
-      0.15
+      -2.495
      ]
     ],
     "target": [
@@ -2125,12 +2188,12 @@
     "fov": 70,
     "path": [
      [
-      1.8,
+      0.0,
       1.55,
       3.4
      ],
      [
-      1.4,
+      -0.4,
       1.55,
       2.6
      ]
@@ -2172,9 +2235,9 @@
     }
    ],
    "transition_out": "hard_cut",
-   "cutType": "new_angle",
    "status": "DONE",
    "narration": "Jadi tiap lift ada sopirnya.",
+   "cutType": "new_angle",
    "ground_y": 0,
    "world": {
     "time_of_day": "08:30",
@@ -2231,14 +2294,14 @@
     "fov": 42,
     "path": [
      [
-      0.35,
+      0.422,
       1.6,
-      -2.35
+      -0.475
      ],
      [
-      0.33,
-      1.6,
-      -2.6
+      0.407,
+      1.562,
+      -0.856
      ]
     ],
     "target": [
@@ -2348,14 +2411,14 @@
     "fov": 48,
     "path": [
      [
-      -0.9,
-      1.5,
-      -1.3
+      -0.695,
+      1.8,
+      -0.407
      ],
      [
-      -0.75,
-      1.5,
-      -1.55
+      -0.605,
+      1.8,
+      -0.557
      ]
     ],
     "target": [
@@ -2431,6 +2494,9 @@
        0,
        0
       ]
+     ],
+     "wild": [
+      "left"
      ]
     }
    },
@@ -2454,27 +2520,27 @@
     }
    ],
    "camera": {
-    "fov": 44,
+    "fov": 40,
     "path": [
      [
-      0.1,
-      1.35,
-      -0.1
+      -0.912,
+      1.15,
+      0.45
      ],
      [
-      0.2,
-      1.35,
-      -0.05
+      -0.852,
+      1.15,
+      0.48
      ]
     ],
     "target": [
      [
-      0.55,
+      0.35,
       1.1,
       0.76
      ],
      [
-      -0.35,
+      -0.1,
       1.1,
       0.76
      ]
@@ -2628,17 +2694,17 @@
     }
    ],
    "camera": {
-    "fov": 46,
+    "fov": 40,
     "path": [
      [
-      -0.3,
-      1.45,
-      0.4
+      0.602,
+      1.25,
+      -0.142
      ],
      [
-      -0.25,
-      1.42,
-      0.45
+      0.632,
+      1.232,
+      -0.112
      ]
     ],
     "target": [
@@ -2898,6 +2964,9 @@
        0,
        1
       ]
+     ],
+     "wild": [
+      "back"
      ]
     }
    },
@@ -2931,14 +3000,14 @@
     "fov": 50,
     "path": [
      [
-      -0.65,
-      2.05,
-      0.72
+      -0.74,
+      1.85,
+      -1.778
      ],
      [
-      -0.6,
-      2.05,
-      0.65
+      -0.71,
+      1.85,
+      -1.82
      ]
     ],
     "target": [
@@ -3067,6 +3136,9 @@
        0,
        1
       ]
+     ],
+     "wild": [
+      "back"
      ]
     }
    },
@@ -3110,14 +3182,14 @@
     "fov": 52,
     "path": [
      [
-      -0.62,
+      -0.425,
       1.5,
-      0.62
+      -2.114
      ],
      [
-      -0.55,
-      1.48,
-      0.56
+      -0.345,
+      1.474,
+      -1.824
      ]
     ],
     "target": [
@@ -3247,6 +3319,9 @@
        0,
        1
       ]
+     ],
+     "wild": [
+      "left"
      ]
     }
    },
@@ -3280,14 +3355,14 @@
     "fov": 50,
     "path": [
      [
-      -0.67,
+      -2.011,
       1.55,
-      0.6
+      -0.378
      ],
      [
-      -0.65,
-      1.5,
-      0.58
+      -1.999,
+      1.52,
+      -0.39
      ]
     ],
     "target": [
@@ -3447,17 +3522,17 @@
     }
    ],
    "camera": {
-    "fov": 44,
+    "fov": 40,
     "path": [
      [
-      -0.23,
-      1.33,
-      0.32
+      -0.395,
+      1.13,
+      0.297
      ],
      [
-      -0.2,
-      1.3,
-      0.3
+      -0.377,
+      1.112,
+      0.285
      ]
     ],
     "target": [
@@ -3784,6 +3859,7 @@
    "cutType": "new_angle",
    "status": "DONE",
    "narration": "Di toko serba ada, dia juga jadi pemandu:",
+   "passingCharacterOk": "penumpang keluar melewati pembeli (lewat di depan, disengaja)",
    "ground_y": 0,
    "world": {
     "time_of_day": "08:40",
@@ -3872,17 +3948,17 @@
     }
    ],
    "camera": {
-    "fov": 44,
+    "fov": 50,
     "path": [
      [
-      -0.1,
+      0.638,
       1.6,
-      1.55
+      2.61
      ],
      [
-      -0.05,
-      1.6,
-      1.35
+      0.591,
+      1.562,
+      2.333
      ]
     ],
     "target": [
@@ -3973,6 +4049,9 @@
      "flicker": [
       50.1,
       51.0
+     ],
+     "wild": [
+      "left"
      ]
     }
    },
@@ -4011,14 +4090,14 @@
     "fov": 52,
     "path": [
      [
-      -0.07,
+      -2.239,
       1.55,
-      0.7
+      0.614
      ],
      [
-      -0.03,
-      1.52,
-      0.66
+      -2.215,
+      1.532,
+      0.59
      ]
     ],
     "target": [
@@ -4136,6 +4215,9 @@
        0,
        1
       ]
+     ],
+     "wild": [
+      "left"
      ]
     }
    },
@@ -4180,14 +4262,14 @@
     "fov": 46,
     "path": [
      [
-      -0.55,
+      -2.324,
       1.7,
-      0.12
+      0.397
      ],
      [
-      -0.52,
-      1.7,
-      0.08
+      -2.016,
+      1.65,
+      0.385
      ]
     ],
     "target": [
@@ -4317,14 +4399,14 @@
     "fov": 44,
     "path": [
      [
-      -0.25,
+      -0.033,
       1.6,
-      0.7
+      2.998
      ],
      [
-      -0.15,
-      1.6,
-      -0.1
+      -0.0,
+      1.562,
+      2.675
      ]
     ],
     "target": [
@@ -4834,7 +4916,7 @@
    "duration": 2.0,
    "purpose": "pemilik gedung bertopi fedora menatap pintu lift yang tertutup, menghela napas panjang, sadar betapa tergantungnya pada operator",
    "action": "pemilik menatap pintu (0-0.8 s), menoleh ke kamera, bahu turun dan menghela (1.0 s); kamera push-in pelan",
-   "scale": "medium",
+   "scale": "MCU",
    "cameraPlan": "push-in pelan",
    "environment": {
     "kit": "lobby",
@@ -4868,14 +4950,14 @@
     "fov": 48,
     "path": [
      [
-      -0.6,
+      -0.862,
       1.55,
-      0.6
+      1.037
      ],
      [
-      -0.4,
-      1.55,
-      0.2
+      -0.687,
+      1.524,
+      0.744
      ]
     ],
     "target": [
@@ -5208,6 +5290,9 @@
      "speaker": [
       72.2,
       74.0
+     ],
+     "wild": [
+      "left"
      ]
     }
    },
@@ -5234,14 +5319,14 @@
     "fov": 50,
     "path": [
      [
-      -0.5,
+      -2.051,
       1.55,
-      -0.28
+      -0.629
      ],
      [
-      -0.45,
-      1.55,
-      -0.35
+      -1.769,
+      1.522,
+      -0.566
      ]
     ],
     "target": [
@@ -5325,7 +5410,10 @@
        0.0
       ]
      ],
-     "gloves": false
+     "gloves": false,
+     "wild": [
+      "left"
+     ]
     }
    },
    "lighting": "car_1930",
@@ -5358,14 +5446,14 @@
     "fov": 44,
     "path": [
      [
-      -0.45,
+      -2.472,
       1.6,
-      0.62
+      0.294
      ],
      [
-      -0.4,
-      1.6,
-      0.56
+      -2.147,
+      1.562,
+      0.295
      ]
     ],
     "target": [
@@ -5584,7 +5672,10 @@
        0.0
       ]
      ],
-     "empty": true
+     "empty": true,
+     "wild": [
+      "left"
+     ]
     }
    },
    "lighting": "car_1930",
@@ -5631,14 +5722,14 @@
     "fov": 42,
     "path": [
      [
-      -0.55,
-      1.6,
-      0.62
+      -2.622,
+      1.5,
+      0.153
      ],
      [
-      -0.5,
-      1.62,
-      0.55
+      -2.278,
+      1.474,
+      0.17
      ]
     ],
     "target": [
@@ -5692,7 +5783,7 @@
    "duration": 2.0,
    "purpose": "teaser: tanjung berbatu senja, mercusuar merah-putih menyala dan sorotnya menyapu, Si Topi bertopi penjaga berjalan di jalur ke menara",
    "action": "Si Topi berjalan ke arah menara (0-2.0 s), sorot lampu berputar, camar melayang; kamera dolly samping",
-   "scale": "wide",
+   "scale": "medium wide tracking",
    "cameraPlan": "dolly samping",
    "environment": {
     "kit": "lighthouse",
@@ -5729,29 +5820,29 @@
     }
    ],
    "camera": {
-    "fov": 70,
+    "fov": 60,
     "path": [
      [
-      7.0,
-      1.6,
-      9.0
+      4.6,
+      1.4,
+      5.6
      ],
      [
-      5.8,
-      1.7,
-      9.4
+      3.6,
+      1.45,
+      3.8
      ]
     ],
     "target": [
      [
-      0.5,
-      4.0,
-      -3.0
+      1.2,
+      1.55,
+      -1.2
      ],
      [
-      0.4,
-      4.4,
-      -3.0
+      0.8,
+      1.6,
+      -1.8
      ]
     ],
     "easing": "easeInOutCubic"
@@ -5831,29 +5922,29 @@
     }
    ],
    "camera": {
-    "fov": 74,
+    "fov": 66,
     "path": [
      [
-      9.0,
-      1.6,
-      12.0
+      5.0,
+      1.3,
+      6.2
      ],
      [
-      8.6,
-      2.1,
-      11.4
+      4.7,
+      1.8,
+      5.7
      ]
     ],
     "target": [
      [
-      0.0,
-      5.5,
-      -3.5
+      0.8,
+      2.2,
+      -2.5
      ],
      [
-      0.0,
-      6.0,
-      -3.5
+      0.7,
+      2.5,
+      -2.5
      ]
     ],
     "easing": "easeInOutCubic"

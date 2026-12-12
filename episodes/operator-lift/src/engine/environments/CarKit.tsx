@@ -6,6 +6,7 @@ import { vary } from "../props/crier";
 import { ButtonPanel, CarSwitch, ScissorGate, Speaker, TextPanel, keyLerp, useBrushed, useGrime } from "../props/lift";
 import { Shaft, ShaftKit } from "./ShaftKit";
 import type { KitProps } from "../../types";
+import { Wild, wildSides } from "./Wild";
 
 /**
  * Lift car (new, operator-lift); the shaft lives in ShaftKit. Interior: the car walls and ceiling cast shadows, light comes from
@@ -29,24 +30,25 @@ const Car: React.FC<{ seed: number; t: number; props: Record<string, unknown>; c
   const fl = props.flicker as [number, number] | undefined;
   const flick = fl && t > fl[0] && t < fl[1] ? (Math.sin(t * 47) > 0.2 ? 0.25 : 1) : 1;
   const jolt = fl ? Math.sin(Math.max(0, Math.min(1, (t - fl[0]) / 0.25)) * Math.PI) * 0.015 : 0;
+  const wild = wildSides(props); const side = (sx: number) => wild.has(sx < 0 ? "left" : "right");
   const wallM = auto ? <meshStandardMaterial map={steel} metalness={0.85} roughness={0.28} /> : <meshStandardMaterial map={wood} roughness={0.55} />;
   return (<group position={[0, carY - jolt, 0]}>
     <mesh rotation-x={-Math.PI / 2} position={[0, 0.002, 0]} receiveShadow><planeGeometry args={[1.5, 1.6]} /><meshStandardMaterial map={floorT} roughness={0.6} /></mesh>
     <mesh position={[0, -0.08, 0]} castShadow><boxGeometry args={[1.56, 0.16, 1.66]} /><meshStandardMaterial color="#2a2622" metalness={0.5} roughness={0.5} roughnessMap={grime} bumpMap={grime} bumpScale={0.015} /></mesh>
-    {[-1, 1].map((s) => <mesh key={s} position={[s * 0.77, 1.15, 0]} castShadow receiveShadow><boxGeometry args={[0.04, 2.3, 1.6]} />{wallM}</mesh>)}
-    <mesh position={[0, 1.15, -0.82]} castShadow receiveShadow><boxGeometry args={[1.58, 2.3, 0.04]} />{wallM}</mesh>
+    {[-1, 1].map((s) => <Wild key={s} hide={side(s)}><mesh position={[s * 0.77, 1.15, 0]} castShadow receiveShadow><boxGeometry args={[0.04, 2.3, 1.6]} />{wallM}</mesh></Wild>)}
+    <Wild hide={wild.has("back")}><mesh position={[0, 1.15, -0.82]} castShadow receiveShadow><boxGeometry args={[1.58, 2.3, 0.04]} />{wallM}</mesh></Wild>
     <mesh position={[0, 2.32, 0]} castShadow><boxGeometry args={[1.58, 0.05, 1.66]} /><meshStandardMaterial map={grain()} color={auto ? "#d8dcdc" : "#e8d8b8"} roughness={0.6} /></mesh>
     {/* panel mouldings (per-panel variation) + brass hand rails */}
-    {!auto && [-1, 1].flatMap((s) => [0, 1, 2].map((k) => <mesh key={`${s}${k}`} position={[s * 0.745, 1.2, -0.5 + k * 0.5]}><boxGeometry args={[0.01, 1.5, 0.38]} /><meshStandardMaterial map={wood} color={vary("#c89868", seed + k + s * 5, 0.14)} roughness={0.5} /></mesh>))}
-    {[-1, 1].map((s) => <mesh key={`h${s}`} position={[s * 0.72, 0.95, -0.05]} rotation-x={Math.PI / 2}><cylinderGeometry args={[0.015, 0.015, 1.3, 10]} /><meshStandardMaterial color={auto ? "#d0d4d8" : "#c9a14a"} metalness={0.9} roughness={0.25} /></mesh>)}
+    {!auto && [-1, 1].flatMap((s) => [0, 1, 2].map((k) => <Wild key={`${s}${k}`} hide={side(s)}><mesh position={[s * 0.745, 1.2, -0.5 + k * 0.5]}><boxGeometry args={[0.01, 1.5, 0.38]} /><meshStandardMaterial map={wood} color={vary("#c89868", seed + k + s * 5, 0.14)} roughness={0.5} /></mesh></Wild>))}
+    {[-1, 1].map((s) => <Wild key={`h${s}`} hide={side(s)}><mesh position={[s * 0.72, 0.95, -0.05]} rotation-x={Math.PI / 2}><cylinderGeometry args={[0.015, 0.015, 1.3, 10]} /><meshStandardMaterial color={auto ? "#d0d4d8" : "#c9a14a"} metalness={0.9} roughness={0.25} /></mesh></Wild>)}
     {/* ceiling bulb / light box */}
     <mesh position={[0, 2.27, 0]}><sphereGeometry args={[auto ? 0.2 : 0.09, 16, 10]} /><meshBasicMaterial color={auto ? "#f4f8ff" : "#ffe2a0"} toneMapped={false} /></mesh>
     <pointLight position={[0, 2.05, 0.1]} intensity={(auto ? 5 : 4) * flick} distance={4.5} decay={2} color={auto ? "#f0f4ff" : "#ffd49a"} />
-    <TextPanel p={[0, 1.95, -0.79]} text={auto ? "AUTOMATIC|NO ATTENDANT" : "CAPACITY|10 PERSONS"} w={0.42} h={0.18} bg={auto ? "#202428" : "#2a1a10"} fg="#e8d090" />
+    <Wild hide={wild.has("back")}><TextPanel p={[0, 1.95, -0.79]} text={auto ? "AUTOMATIC|NO ATTENDANT" : "CAPACITY|10 PERSONS"} w={0.42} h={0.18} bg={auto ? "#202428" : "#2a1a10"} fg="#e8d090" /></Wild>
     {auto ? (<group>
       {[-1, 1].map((s) => <mesh key={`d${s}`} position={[s * (0.36 + (1 - g) * 0.62), 1.1, 0.8]} castShadow><boxGeometry args={[0.72, 2.2, 0.03]} /><meshStandardMaterial map={steel} metalness={0.9} roughness={0.25} /></mesh>)}
-      <ButtonPanel p={[0.745, 1.15, 0.5]} rotY={-Math.PI / 2} t={t} lit={props.buttons as [number, number] | undefined} alarm={props.alarm as number | undefined} />
-      <Speaker p={[0, 2.05, -0.79]} t={t} on={props.speaker as [number, number] | undefined} />
+      <Wild hide={wild.has("right")}><ButtonPanel p={[0.745, 1.15, 0.5]} rotY={-Math.PI / 2} t={t} lit={props.buttons as [number, number] | undefined} alarm={props.alarm as number | undefined} /></Wild>
+      <Wild hide={wild.has("back")}><Speaker p={[0, 2.05, -0.79]} t={t} on={props.speaker as [number, number] | undefined} /></Wild>
     </group>) : (<group>
       <ScissorGate g={g} />
       <CarSwitch ang={ang} gloves={Boolean(props.gloves)} empty={Boolean(props.empty)} />
@@ -60,7 +62,7 @@ const Car: React.FC<{ seed: number; t: number; props: Record<string, unknown>; c
 export const CarKit: React.FC<KitProps & { view?: "inside" | "shaft" }> = ({ seed, t, props = {}, view = "inside" }) => {
   const carY = keyLerp(props.ride as [number, number][] | undefined, t, 0);
   if (view === "shaft") return <ShaftKit seed={seed} t={t} props={props} Car={Car} />;
-  return (<group><group position={[0, -carY, 0]}><Shaft seed={seed} carY={carY} t={t} /></group><Car seed={seed} t={t} props={props} carY={0} /></group>);
+  return (<group><group position={[0, -carY, 0]}><Shaft seed={seed} carY={carY} t={t} wild={wildSides(props)} /></group><Car seed={seed} t={t} props={props} carY={0} /></group>);
 };
 export const ShaftViewKit: React.FC<KitProps> = (p) => <CarKit {...p} view="shaft" />;
 void THREE; void ramp;
