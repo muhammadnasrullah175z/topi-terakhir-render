@@ -81,6 +81,8 @@ export const CarSwitch: React.FC<{ ang: number; gloves?: boolean; empty?: boolea
       {gloves && [0, 1].map((k) => <mesh key={k} position={[0.02 - k * 0.04, LEVER_LEN - 0.02, 0.085]} rotation-z={0.3 - k * 0.6} castShadow><boxGeometry args={[0.05, 0.09, 0.015]} /><meshStandardMaterial color="#f6f3ea" roughness={0.9} /></mesh>)}
     </group>}
     {empty && <mesh position={[0, 0, 0.05]} rotation-x={Math.PI / 2}><cylinderGeometry args={[0.03, 0.03, 0.02, 12]} /><meshStandardMaterial color="#5a5048" metalness={0.4} roughness={0.6} /></mesh>}
+    {/* S37: the operator's white gloves left on the floor under the empty mount (M-048 object point [0.5, 0.02, 0.55]) */}
+    {empty && gloves && [0, 1].map((k) => <mesh key={`fg${k}`} position={[0.03 - k * 0.07, -LEVER_PIVOT[1] + 0.012, -0.05 + k * 0.03]} rotation-y={0.5 - k * 1.1} castShadow receiveShadow><boxGeometry args={[0.06, 0.02, 0.11]} /><meshStandardMaterial color="#f4f2ec" roughness={0.8} /></mesh>)}
   </group>
 );
 
